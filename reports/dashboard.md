@@ -1,6 +1,6 @@
 # AI Intelligence Archive Dashboard
 
-**Last Updated**: 2026-11-28T13:53:53.152312+00:00
+**Last Updated**: 2026-11-28T21:32:48.734281+00:00
 **Status**: unknown
 
 ## Sync Status
@@ -8,7 +8,7 @@
 - **Failed Connectors**: None
 
 ## Statistics
-- **Total Entities**: 94218
+- **Total Entities**: 94230
 - **Cache Hits**: 0
 - **Cache Misses**: 0
 - **Warnings**: 0

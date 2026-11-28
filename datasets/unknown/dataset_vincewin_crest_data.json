@@ -4,15 +4,14 @@
   "author": "vincewin",
   "disabled": false,
   "gated": false,
-  "lastModified": "2026-11-28T13:50:40.000Z",
+  "lastModified": "2026-11-28T21:31:55.000Z",
   "likes": 14,
   "private": false,
-  "sha": "087de776372615e6226d08e5be6ee104f5ef818c",
+  "sha": "c93135146485362e82be17618e2af85879e2a033",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tCREST forcing (parquet)\n\t\n\nEF5/CREST hourly forcing for CONUS, 2016-present, packed as one tar per variable/year.\n\n\t\n\t\t\ndir\nvariable\nsource\ncadence\n\n\n\t\t\nmrms/\nprecipitation\nMRMS QPE (corrected)\nhourly\n\n\ntemp/\n2 m temperature\nNLDAS-2 FORA\nhourly\n\n\npet/\npotential ET\nFEWS NET daily PET\ndaily\n\n\n\t\n\nEach *.tar expands to individual .pqf (Apache Arrow parquet) grids readable by the\nEF5 v4.5 native parquet reader. Used by the Space vincewin/CREST_AI.\nDownload + extract one year, e.g.:\nfrom… See the full description on the dataset page: https://huggingface.co/datasets/vincewin/CREST_data.",
   "downloads": 97077,
   "tags": [
     "license:cc-by-4.0",
-    "modality:image",
     "region:us"
   ],
   "createdAt": "2026-06-26T23:54:37.000Z",

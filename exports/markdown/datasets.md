@@ -1673,6 +1673,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_chfrank_earth_tensors
+- **Source**: 
+
+## 
 - **ID**: dataset_chienyu704_mowe_hindcast_6h
 - **Source**: 
 
@@ -3985,6 +3989,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_huggingfacem4_websight
+- **Source**: 
+
+## 
 - **ID**: dataset_huggingfaceswarms_swarmchat_v8
 - **Source**: 
 
@@ -5674,6 +5682,10 @@
 
 ## 
 - **ID**: dataset_internlm_wildclawbench
+- **Source**: 
+
+## 
+- **ID**: dataset_internrobotics_gamerealm
 - **Source**: 
 
 ## 
@@ -8321,6 +8333,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_onethink_onethinker_train_data
+- **Source**: 
+
+## 
 - **ID**: dataset_onfdata_content_20260603b1a2
 - **Source**: 
 
@@ -8594,6 +8610,10 @@
 
 ## 
 - **ID**: dataset_openfoodfacts_product_database
+- **Source**: 
+
+## 
+- **ID**: dataset_openformosa_barbet_long_context_sft
 - **Source**: 
 
 ## 
@@ -9977,6 +9997,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_shilenbag_vid_copyright_dataset
+- **Source**: 
+
+## 
 - **ID**: dataset_shofo_shofo_tiktok_general_small
 - **Source**: 
 
@@ -10650,6 +10674,10 @@
 
 ## 
 - **ID**: dataset_themohal_saraiki_llm_bench
+- **Source**: 
+
+## 
+- **ID**: dataset_thengbeo_data_v2
 - **Source**: 
 
 ## 

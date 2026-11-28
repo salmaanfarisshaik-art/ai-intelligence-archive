@@ -488,6 +488,10 @@
 - **ID**: model_atomicchat_ripple_65b_preview_gguf
 - **Source**: 
 
+## AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF
+- **ID**: model_atomicchat_ternary_bonsai_2_5_27b_uncensored_gguf
+- **Source**: 
+
 ## aubmindlab/aragpt2-base
 - **ID**: model_aubmindlab_aragpt2_base
 - **Source**: 
@@ -1704,6 +1708,10 @@
 - **ID**: model_distilbert_distilgpt2
 - **Source**: 
 
+## Do0rMaMu/sarvam-105b-1711-GGUF
+- **ID**: model_do0rmamu_sarvam_105b_1711_gguf
+- **Source**: 
+
 ## DogContext/GLM-5.3-Flash-Uncensored-Q2-ds4
 - **ID**: model_dogcontext_glm_5_3_flash_uncensored_q2_ds4
 - **Source**: 
@@ -2536,6 +2544,10 @@
 - **ID**: model_huihui_ai_huihui_gemma_4_12b_agentic_fable5_abliterated
 - **Source**: 
 
+## huihui-ai/Huihui-GLM-5.3-abliterated-GGUF
+- **ID**: model_huihui_ai_huihui_glm_5_3_abliterated_gguf
+- **Source**: 
+
 ## huihui-ai/Huihui-gpt-oss-20b-BF16-abliterated
 - **ID**: model_huihui_ai_huihui_gpt_oss_20b_bf16_abliterated
 - **Source**: 
@@ -2882,6 +2894,10 @@
 
 ## ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF
 - **ID**: model_ista_daslab_deepseek_v4_1_flash_1017_gsq_rco_gguf
+- **Source**: 
+
+## ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF
+- **ID**: model_ista_daslab_inkling_2_mini_gsq_rco_gguf
 - **Source**: 
 
 ## ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF
@@ -6902,6 +6918,10 @@
 
 ## shibing624/macbert4csc-base-chinese
 - **ID**: model_shibing624_macbert4csc_base_chinese
+- **Source**: 
+
+## Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF
+- **ID**: model_shozi007_qwen3_coder_next_uncensored_heretic_gguf
 - **Source**: 
 
 ## SillyTilly/mistralai_Mistral-Nemo-Instruct-2407
