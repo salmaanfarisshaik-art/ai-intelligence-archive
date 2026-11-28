@@ -814,6 +814,12 @@
 - **URL**: [https://huggingface.co/datasets/HuggingFaceM4/FineVisionMax](https://huggingface.co/datasets/HuggingFaceM4/FineVisionMax)
 - **Tags**: agent, arxiv:2510.17269, format:optimized-parquet, format:parquet, language:en, language:zh, library:dask, library:datasets, library:mlcroissant, library:polars, modality:image, modality:text, region:us, size_categories:10M<n<100M, task_categories:image-text-to-text, vision
 
+## Ideallll/OpenFly
+- **ID**: hf_ds_68e8e70bd849e754caef8510
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/Ideallll/OpenFly](https://huggingface.co/datasets/Ideallll/OpenFly)
+- **Tags**: license:apache-2.0, modality:image, modality:text, region:us, size_categories:100K<n<1M
+
 ## vyokky/GUI-360
 - **ID**: hf_ds_68e91443c366e5879388a4d4
 - **Source**: HuggingFace Datasets
@@ -944,7 +950,7 @@
 - **ID**: hf_ds_698c9e10c98ef9ef0a6f27b3
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/evaleval/EEE_datastore](https://huggingface.co/datasets/evaleval/EEE_datastore)
-- **Tags**: annotations_creators:found, annotations_creators:machine-generated, arxiv:2606.14516, benchmarks, evalevalai, evaluation, format:parquet, leaderboards, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, meta-evaluation, modality:text, model-evaluation, multilingual, region:us, size_categories:1K<n<10K, source_datasets:original, task_categories:other
+- **Tags**: annotations_creators:found, annotations_creators:machine-generated, arxiv:2606.14516, benchmarks, evalevalai, evaluation, leaderboards, license:mit, meta-evaluation, model-evaluation, multilingual, region:us, size_categories:10K<n<100K, source_datasets:original, task_categories:other
 
 ## sjkhfuk/rdp
 - **ID**: hf_ds_6990e1d8b5d312712696ef21
@@ -1143,6 +1149,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/nyarlathotep12/MXStuff](https://huggingface.co/datasets/nyarlathotep12/MXStuff)
 - **Tags**: format:text, library:datasets, library:mlcroissant, modality:text, region:us, size_categories:n<1K
+
+## gyung/LFM2-Terminal-SFT-Processed
+- **ID**: hf_ds_69e2200384095e8257fe5be2
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/gyung/LFM2-Terminal-SFT-Processed](https://huggingface.co/datasets/gyung/LFM2-Terminal-SFT-Processed)
+- **Tags**: format:parquet, library:dask, library:datasets, library:mlcroissant, library:polars, modality:text, region:us, size_categories:100K<n<1M
 
 ## babyhari/gt
 - **ID**: hf_ds_69e6aa6a6c2bdbeca4448187

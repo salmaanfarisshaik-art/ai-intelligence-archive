@@ -1,0 +1,33 @@
+{
+  "_id": "659683af994d0ef5817d8e42",
+  "id": "HuggingFaceM4/WebSight",
+  "author": "HuggingFaceM4",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2024-03-26T15:37:29.000Z",
+  "likes": 415,
+  "private": false,
+  "sha": "b11f8172f89c992b56ac702319e02c428cca4a4e",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for WebSight\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Description\n\t\n\nWebSight is a large synthetic dataset containing HTML/CSS codes representing synthetically generated English websites, each accompanied by a corresponding screenshot.\nThis dataset serves as a valuable resource for tasks such as generating UI codes from a screenshot.\nIt comes in two versions:\n\nv0.1: Websites are coded with HTML + CSS. They do not include real images.\nv0.2: Websites are coded with HTML + Tailwind CSS.… See the full description on the dataset page: https://huggingface.co/datasets/HuggingFaceM4/WebSight.",
+  "downloads": 43634,
+  "tags": [
+    "language:en",
+    "license:cc-by-4.0",
+    "size_categories:1M<n<10M",
+    "format:parquet",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:mlcroissant",
+    "library:polars",
+    "arxiv:2403.09029",
+    "region:us",
+    "code",
+    "synthetic"
+  ],
+  "createdAt": "2024-01-04T10:08:47.000Z",
+  "key": "",
+  "unique_id": "dataset_huggingfacem4_websight",
+  "schema_version": "1.0"
+}

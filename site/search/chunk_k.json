@@ -9492,6 +9492,13 @@
       "score": 1.5
     }
   ],
+  "khoa": [
+    {
+      "entity_id": "dataset_thengbeo_data_v2",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "khs": [
     {
       "entity_id": "dataset_huggingfacefw_finepdfs",
@@ -15089,6 +15096,11 @@
     },
     {
       "entity_id": "model_bosonai_higgs_tts_3_4b",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_do0rmamu_sarvam_105b_1711_gguf",
       "match_type": "exact",
       "score": 1.5
     },

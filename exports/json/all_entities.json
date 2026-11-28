@@ -353723,6 +353723,27 @@
     "local_path": "datasets/huggingfacem4/hf_ds_68d557964414197cfe5a942a.json"
   },
   {
+    "id": "hf_ds_68e8e70bd849e754caef8510",
+    "title": "Ideallll/OpenFly",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "license:apache-2.0",
+      "modality:image",
+      "modality:text",
+      "region:us",
+      "size_categories:100K<n<1M"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/Ideallll/OpenFly",
+    "local_path": "datasets/ideallll/hf_ds_68e8e70bd849e754caef8510.json"
+  },
+  {
     "id": "hf_ds_68e91443c366e5879388a4d4",
     "title": "vyokky/GUI-360",
     "category": "dataset",
@@ -354229,19 +354250,13 @@
       "benchmarks",
       "evalevalai",
       "evaluation",
-      "format:parquet",
       "leaderboards",
-      "library:datasets",
-      "library:mlcroissant",
-      "library:pandas",
-      "library:polars",
       "license:mit",
       "meta-evaluation",
-      "modality:text",
       "model-evaluation",
       "multilingual",
       "region:us",
-      "size_categories:1K<n<10K",
+      "size_categories:10K<n<100K",
       "source_datasets:original",
       "task_categories:other"
     ],
@@ -355113,6 +355128,30 @@
     },
     "source_url": "https://huggingface.co/datasets/nyarlathotep12/MXStuff",
     "local_path": "datasets/nyarlathotep12/hf_ds_69dea0a636a3f56ff6f91b7f.json"
+  },
+  {
+    "id": "hf_ds_69e2200384095e8257fe5be2",
+    "title": "gyung/LFM2-Terminal-SFT-Processed",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "format:parquet",
+      "library:dask",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:polars",
+      "modality:text",
+      "region:us",
+      "size_categories:100K<n<1M"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/gyung/LFM2-Terminal-SFT-Processed",
+    "local_path": "datasets/gyung/hf_ds_69e2200384095e8257fe5be2.json"
   },
   {
     "id": "hf_ds_69e6aa6a6c2bdbeca4448187",

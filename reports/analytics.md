@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 94216
+**Total Entities Tracked**: 94218
 
 ## Category Distribution
 
@@ -11,7 +11,7 @@
 - **models**: 2142
 - **cs.CV**: 1853
 - **news**: 1464
-- **dataset**: 1271
+- **dataset**: 1273
 - **cs.CL**: 1166
 - **cs.AI**: 1160
 - **text-generation**: 1022
@@ -108,7 +108,7 @@
 - **ArXiv**: 5958
 - **Hugging Face**: 2030
 - **OpenAI Blog**: 1449
-- **HuggingFace Datasets**: 271
+- **HuggingFace Datasets**: 273
 - **GitHub Trending**: 60
 - **BAIR Blog**: 15
 - **Backend**: 10
@@ -148,13 +148,13 @@
 
 ## Top Tags
 
-- **region:us**: 368
+- **region:us**: 370
 - **library:datasets**: 107
 - **library:mlcroissant**: 107
+- **modality:text**: 99
 - **text-generation**: 99
-- **modality:text**: 98
 - **language:en**: 92
-- **license:apache-2.0**: 87
+- **license:apache-2.0**: 88
 - **endpoints_compatible**: 83
 - **conversational**: 80
 - **safetensors**: 79
@@ -162,24 +162,24 @@
 - **library:polars**: 75
 - **format:parquet**: 60
 - **license:mit**: 60
-- **modality:image**: 41
+- **modality:image**: 42
+- **library:dask**: 39
 - **text-generation-inference**: 39
 - **deploy:azure**: 38
-- **library:dask**: 38
-- **library:pandas**: 38
 - **en**: 37
+- **library:pandas**: 37
 - **task_categories:text-generation**: 36
 - **license:other**: 35
 - **modality:tabular**: 32
 - **deploy:sagemaker**: 30
 - **size_categories:n<1K**: 30
 - **eval-results**: 29
-- **size_categories:10K<n<100K**: 27
+- **size_categories:10K<n<100K**: 28
 - **license:cc-by-4.0**: 26
 - **enterprise**: 25
 - **modality:video**: 25
+- **size_categories:100K<n<1M**: 24
 - **qwen3**: 22
-- **size_categories:100K<n<1M**: 22
 - **task_categories:robotics**: 22
 - **gguf**: 19
 - **size_categories:1M<n<10M**: 17
@@ -193,8 +193,8 @@
 - **pytorch**: 14
 - **robotics**: 14
 - **format:json**: 13
-- **size_categories:1K<n<10K**: 13
 - **custom_code**: 12
 - **size_categories:100M<n<1B**: 12
 - **size_categories:10M<n<100M**: 12
+- **size_categories:1K<n<10K**: 12
 - **size_categories:n>1T**: 12
