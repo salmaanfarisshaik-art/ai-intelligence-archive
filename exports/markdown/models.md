@@ -172,6 +172,10 @@
 - **ID**: model_ai_sage_gigachat3_1_audio_10b_a1_8b
 - **Source**: 
 
+## ai-sage/GigaChat4-37B-A4B-GGUF
+- **ID**: model_ai_sage_gigachat4_37b_a4b_gguf
+- **Source**: 
+
 ## AIDC-AI/Ovis1.6-Gemma2-9B
 - **ID**: model_aidc_ai_ovis1_6_gemma2_9b
 - **Source**: 
@@ -666,6 +670,10 @@
 
 ## bartowski/EVA-Qwen2.5-14B-v0.2-GGUF
 - **ID**: model_bartowski_eva_qwen2_5_14b_v0_2_gguf
+- **Source**: 
+
+## bartowski/FrostWolfAI_Frost-Cyber-Mini-Uncensored-v1.1-GGUF
+- **ID**: model_bartowski_frostwolfai_frost_cyber_mini_uncensored_v1_1_gguf
 - **Source**: 
 
 ## bartowski/gemma-2-27b-it-GGUF
@@ -2148,6 +2156,10 @@
 - **ID**: model_fla_hub_transformer_1_3b_100b
 - **Source**: 
 
+## florian862-art/ERNIE-5.5-Flash-Preview-Basalt
+- **ID**: model_florian862_art_ernie_5_5_flash_preview_basalt
+- **Source**: 
+
 ## flywheel-ai/automotive
 - **ID**: model_flywheel_ai_automotive
 - **Source**: 
@@ -3126,6 +3138,10 @@
 
 ## kosbu/Llama-3.3-70B-Instruct-AWQ
 - **ID**: model_kosbu_llama_3_3_70b_instruct_awq
+- **Source**: 
+
+## KRAFTON/Raon-1-mini-gguf
+- **ID**: model_krafton_raon_1_mini_gguf
 - **Source**: 
 
 ## KRAFTON/Raon-1-mini-preview-gguf
@@ -8314,6 +8330,10 @@
 
 ## XiaomiMiMo/MiMo-V2.5-Pro-FP4-DFlash
 - **ID**: model_xiaomimimo_mimo_v2_5_pro_fp4_dflash
+- **Source**: 
+
+## XiaomiMiMo/MiMo-V2.6-Flash-MOPD
+- **ID**: model_xiaomimimo_mimo_v2_6_flash_mopd
 - **Source**: 
 
 ## XiaomiMiMo/MiMo-V2.6-Flash-RL

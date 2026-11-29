@@ -4,10 +4,10 @@
   "author": "akderekaan",
   "disabled": false,
   "gated": false,
-  "lastModified": "2026-11-29T11:18:25.000Z",
+  "lastModified": "2026-11-29T19:48:26.000Z",
   "likes": 0,
   "private": false,
-  "sha": "f27b15096bd6828c28752b42fd6df4d874667b06",
+  "sha": "1339566b2c2c18e45f8d6b0b73e342b077deae4e",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tDE Power Forecast – data\n\t\n\nInput and target data for forecasting German solar, onshore wind and offshore wind\ngeneration, collected automatically by the GitHub Actions jobs in\nak16o7/de-power-forecast.\nThe rule behind the layout: every value carries the time it became available.\nA forecast issued at time T may only use rows with seen_at / available_at ≤ T.\nThat is what makes backtests on this data honest.\nRevisions. Every job run is a commit; load an exact past state with… See the full description on the dataset page: https://huggingface.co/datasets/akderekaan/de-power-forecast-data.",
   "downloads": 43520,
   "tags": [
