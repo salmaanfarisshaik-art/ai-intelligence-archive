@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:50:18Z",
+  "generated_at": "2026-11-29T11:31:44Z",
   "related": {
     "hf_01-ai_Yi-1.5-34B": [
       "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
@@ -287,6 +287,7 @@
       "model_mratsim_minimax_m2_5_bf16_int4_awq"
     ],
     "hf_FrostWolfAI_Frost-Cyber-Mini-Uncensored-v1.1": [
+      "model_bartowski_frostwolfai_frost_cyber_mini_uncensored_v1_1_gguf",
       "model_frostwolfai_frost_cyber_mini_uncensored_v1_1_gguf"
     ],
     "hf_GBaker_MedQA-USMLE-4-options-hf": [
@@ -623,6 +624,9 @@
       "model_kblueleaf_tipo_500m",
       "model_kblueleaf_tipo_500m_ft",
       "model_kblueleaf_tipo_v2_1_1b_a200m"
+    ],
+    "hf_KRAFTON_Raon-1-mini": [
+      "model_krafton_raon_1_mini_gguf"
     ],
     "hf_KRAFTON_Raon-1-mini-preview": [
       "model_krafton_raon_1_mini_preview_gguf"
@@ -1181,6 +1185,7 @@
     "hf_Qwen_Qwen3-14B": [
       "hf_Qwen_Qwen3-14B-AWQ",
       "hf_Qwen_Qwen3-14B-Base",
+      "hf_Qwen_Qwen3-14B-FP8",
       "model_bartowski_qwen_qwen3_14b_gguf",
       "model_junhowie_qwen3_14b_gptq_int4",
       "model_lmstudio_community_qwen3_14b_gguf",
@@ -1205,6 +1210,9 @@
       "hf_Qwen_Qwen3-14B",
       "model_openpipe_qwen3_14b_instruct",
       "model_qwen_qwen3_14b"
+    ],
+    "hf_Qwen_Qwen3-14B-FP8": [
+      "hf_Qwen_Qwen3-14B"
     ],
     "hf_Qwen_Qwen3-235B-A22B": [
       "model_null_space_qwen3_235b_a22b_abliterated_fp8",
@@ -1801,6 +1809,9 @@
     "hf_ai-sage_GigaChat3.1-10B-A1.8B": [
       "model_ai_sage_gigachat3_1_audio_10b_a1_8b"
     ],
+    "hf_ai-sage_GigaChat4-37B-A4B-bf16": [
+      "model_ai_sage_gigachat4_37b_a4b_gguf"
+    ],
     "hf_ai2-adapt-dev_flan_v2_converted": [
       "model_openllm_france_lucie_7b_instruct_v1_1"
     ],
@@ -1975,6 +1986,9 @@
     ],
     "hf_baidu_ERNIE-4.5-21B-A3B-Thinking": [
       "model_cyankiwi_ernie_4_5_21b_a3b_thinking_awq_4bit"
+    ],
+    "hf_baidu_ERNIE-5.5-Flash-Preview": [
+      "model_florian862_art_ernie_5_5_flash_preview_basalt"
     ],
     "hf_behbudiy_alpaca-cleaned-uz": [
       "model_uzlm_alloma_3b_instruct"
@@ -4499,6 +4513,9 @@
     "model_ai_sage_gigachat3_1_audio_10b_a1_8b": [
       "hf_ai-sage_GigaChat3.1-10B-A1.8B"
     ],
+    "model_ai_sage_gigachat4_37b_a4b_gguf": [
+      "hf_ai-sage_GigaChat4-37B-A4B-bf16"
+    ],
     "model_aidc_ai_ovis1_6_gemma2_9b": [
       "hf_AIDC-AI_Ovis-dataset"
     ],
@@ -4864,6 +4881,9 @@
       "hf_anthracite-org_kalo-opus-instruct-22k-no-refusal",
       "hf_cognitivecomputations_dolphin-2.9.3",
       "hf_nothingiisreal_Reddit-Dirty-And-WritingPrompts"
+    ],
+    "model_bartowski_frostwolfai_frost_cyber_mini_uncensored_v1_1_gguf": [
+      "hf_FrostWolfAI_Frost-Cyber-Mini-Uncensored-v1.1"
     ],
     "model_bartowski_gemma_2_27b_it_gguf": [
       "hf_google_gemma-2-27b-it"
@@ -5745,6 +5765,9 @@
     "model_fla_hub_transformer_1_3b_100b": [
       "hf_cerebras_SlimPajama-627B"
     ],
+    "model_florian862_art_ernie_5_5_flash_preview_basalt": [
+      "hf_baidu_ERNIE-5.5-Flash-Preview"
+    ],
     "model_flywheel_ai_automotive": [
       "hf_Qwen_Qwen3.6-35B-A3B"
     ],
@@ -6263,6 +6286,9 @@
     ],
     "model_kosbu_llama_3_3_70b_instruct_awq": [
       "hf_meta-llama_Llama-3.3-70B-Instruct"
+    ],
+    "model_krafton_raon_1_mini_gguf": [
+      "hf_KRAFTON_Raon-1-mini"
     ],
     "model_krafton_raon_1_mini_preview_gguf": [
       "hf_KRAFTON_Raon-1-mini-preview"

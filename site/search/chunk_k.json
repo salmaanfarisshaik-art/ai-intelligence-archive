@@ -23305,6 +23305,11 @@
   ],
   "krafton": [
     {
+      "entity_id": "model_krafton_raon_1_mini_gguf",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
       "entity_id": "model_krafton_raon_1_mini_preview_gguf",
       "match_type": "exact",
       "score": 5.0
@@ -24731,6 +24736,13 @@
       "score": 1.5
     }
   ],
+  "kvm": [
+    {
+      "entity_id": "dataset_agents_last_exam_ale_images_qcow2",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "kvn": [
     {
       "entity_id": "dataset_huggingfacefw_finepdfs",
@@ -25191,6 +25203,13 @@
     },
     {
       "entity_id": "model_kylehessling1_qwopus_glm_18b_merged_gguf",
+      "match_type": "exact",
+      "score": 2.0
+    }
+  ],
+  "kylie": [
+    {
+      "entity_id": "dataset_robbie_kylie_nn_sprint_counterfactual_investigator_agent_with_olens",
       "match_type": "exact",
       "score": 2.0
     }

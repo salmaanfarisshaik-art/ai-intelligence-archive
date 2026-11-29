@@ -1,5 +1,6 @@
 {
   "unique_id": "hf_Qwen_Qwen3-14B-FP8",
+  "schema_version": "1.0",
   "name": "Qwen/Qwen3-14B-FP8",
   "parameters": "Unknown",
   "license": "Unknown",
@@ -8,8 +9,39 @@
   "source_name": "Hugging Face",
   "source_type": "huggingface",
   "category": "text-generation",
-  "schema_version": "1.0",
-  "retrieval_timestamp": "2026-06-14T13:52:09Z",
-  "last_updated": "2026-06-14T13:52:09Z",
-  "raw_payload": {}
+  "raw_payload": {
+    "_id": "680f7626a95a28ecf6f0fcf7",
+    "id": "Qwen/Qwen3-14B-FP8",
+    "likes": 56,
+    "private": false,
+    "downloads": 1250255,
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2309.00071",
+      "arxiv:2505.09388",
+      "base_model:Qwen/Qwen3-14B",
+      "base_model:quantized:Qwen/Qwen3-14B",
+      "license:apache-2.0",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "fp8",
+      "region:us"
+    ],
+    "pipeline_tag": "text-generation",
+    "library_name": "transformers",
+    "createdAt": "2025-04-28T12:35:50.000Z",
+    "modelId": "Qwen/Qwen3-14B-FP8"
+  },
+  "retrieval_timestamp": "2026-11-29T11:30:35Z",
+  "last_updated": "",
+  "links": {
+    "related_models": [],
+    "related_papers": [],
+    "related_datasets": [],
+    "related_tools": []
+  }
 }

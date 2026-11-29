@@ -2,7 +2,7 @@
 # Repository Integrity Report
 
 **Status:** unhealthy
-**Generated:** 2026-11-29T02:49:25.017000+00:00
+**Generated:** 2026-11-29T11:30:51.221491+00:00
 **Warnings:** 6237
 **Errors:** 331
 

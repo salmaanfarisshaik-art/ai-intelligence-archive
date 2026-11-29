@@ -1426,6 +1426,7 @@
 - **ID**: hf_Qwen_Qwen3-14B-FP8
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/Qwen/Qwen3-14B-FP8](https://huggingface.co/Qwen/Qwen3-14B-FP8)
+- **Tags**: arxiv:2309.00071, arxiv:2505.09388, base_model:Qwen/Qwen3-14B, base_model:quantized:Qwen/Qwen3-14B, conversational, endpoints_compatible, fp8, license:apache-2.0, qwen3, region:us, safetensors, text-generation, text-generation-inference, transformers
 
 ## Qwen/Qwen3-14B-GGUF
 - **ID**: hf_Qwen_Qwen3-14B-GGUF

@@ -963,6 +963,13 @@
       "score": 1.0
     }
   ],
+  "qcow2": [
+    {
+      "entity_id": "dataset_agents_last_exam_ale_images_qcow2",
+      "match_type": "exact",
+      "score": 2.0
+    }
+  ],
   "qcri": [
     {
       "entity_id": "model_qcri_fanar_1_9b_instruct",
@@ -997,6 +1004,13 @@
       "entity_id": "arxiv_2610.33964v1",
       "match_type": "exact",
       "score": 2.0
+    }
+  ],
+  "qemu": [
+    {
+      "entity_id": "dataset_agents_last_exam_ale_images_qcow2",
+      "match_type": "exact",
+      "score": 5.0
     }
   ],
   "qg": [
@@ -2309,6 +2323,11 @@
       "entity_id": "dataset_aletheiaaing_data_quality",
       "match_type": "exact",
       "score": 5.5
+    },
+    {
+      "entity_id": "dataset_visualprior_disrqad",
+      "match_type": "exact",
+      "score": 5.0
     },
     {
       "entity_id": "dataset_vsevolodpl_repid",
@@ -4322,6 +4341,11 @@
     },
     {
       "entity_id": "dataset_deepghs_generic_character_skins",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_dharini24_avid",
       "match_type": "exact",
       "score": 1.0
     },
@@ -7328,6 +7352,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_ai_sage_gigachat4_37b_a4b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_aiopsinspace_qwen3_6_27b_uncensored_hauhaucs_aggressive_mtp",
       "match_type": "exact",
       "score": 1.5
@@ -7484,6 +7513,11 @@
     },
     {
       "entity_id": "model_bartowski_eva_qwen2_5_14b_v0_2_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_bartowski_frostwolfai_frost_cyber_mini_uncensored_v1_1_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -8233,6 +8267,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_florian862_art_ernie_5_5_flash_preview_basalt",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_flywheel_ai_automotive",
       "match_type": "exact",
       "score": 1.5
@@ -8499,6 +8538,11 @@
     },
     {
       "entity_id": "model_kosbu_llama_3_3_70b_instruct_awq",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_krafton_raon_1_mini_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -27278,6 +27322,11 @@
     },
     {
       "entity_id": "dataset_sungmine_korean_atomic_infographic",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_togethercomputer_coderforge_preview",
       "match_type": "exact",
       "score": 1.0
     },

@@ -1,0 +1,31 @@
+{
+  "_id": "6a8e89a55a1b968637dc32e5",
+  "id": "ceil2/ArenaBench",
+  "author": "ceil2",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-08-26T09:41:00.000Z",
+  "likes": 2,
+  "private": false,
+  "sha": "14bc6b21a22184ae543d9e462bd4677b77926a76",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tArenaBench\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Description\n\t\n\nArenaBench is a large-scale benchmark designed for comprehensive evaluation of deepfake detection methods. It contains approximately 45K testing samples and evaluates detectors across five levels, including in-domain, cross-model, cross-manipulation, commercial models, and real-world scenarios.\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\n\n  \n\n\n\n  Overview of the ArenaBench benchmark.\n\n\n\n\t\n\t\t\n\t\n\t\n\t\tBenchmark Design\n\t\n\nArenaBench evaluates deepfake… See the full description on the dataset page: https://huggingface.co/datasets/ceil2/ArenaBench.",
+  "downloads": 43246,
+  "tags": [
+    "task_categories:image-classification",
+    "language:en",
+    "license:unknown",
+    "size_categories:10K<n<100K",
+    "format:imagefolder",
+    "modality:image",
+    "library:datasets",
+    "library:mlcroissant",
+    "region:us",
+    "deepfake-detection",
+    "synthetic-image-detection",
+    "benchmark"
+  ],
+  "createdAt": "2026-08-26T06:37:25.000Z",
+  "key": "",
+  "unique_id": "dataset_ceil2_arenabench",
+  "schema_version": "1.0"
+}

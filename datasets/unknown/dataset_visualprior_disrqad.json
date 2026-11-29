@@ -1,0 +1,33 @@
+{
+  "_id": "6aa46012e29d415b0d50088f",
+  "id": "visualprior/DISRQAD",
+  "author": "visualprior",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-11-03T13:57:11.000Z",
+  "likes": 1,
+  "private": false,
+  "sha": "addd505574c9cc3d34d2ac1cce45678edc6dc58e",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tDSR Benchmark — Public Release\n\t\n\nDSR Benchmark is a dataset for studying the quality of images produced by\nclassic and diffusion-based Super-Resolution (SR) methods. The public release\ncontains all selected SR images, along with the LR inputs, HR source links, and\nsubjective quality scores for 60% of the SR images in each category. The data\nassociated with the remaining 40% are reserved for a future challenge.\n\n\t\n\t\t\n\t\n\t\n\t\tProject resources\n\t\n\n\nDSR-IQA model: visualprior/DSR-IQA —… See the full description on the dataset page: https://huggingface.co/datasets/visualprior/DISRQAD.",
+  "downloads": 49640,
+  "tags": [
+    "task_categories:image-to-image",
+    "license:bsd-3-clause",
+    "size_categories:1K<n<10K",
+    "format:imagefolder",
+    "modality:image",
+    "library:datasets",
+    "library:mlcroissant",
+    "arxiv:1910.06180",
+    "arxiv:2610.09077",
+    "region:us",
+    "super-resolution",
+    "image-quality-assessment",
+    "no-reference-image-quality-assessment",
+    "mean-opinion-score"
+  ],
+  "createdAt": "2026-09-11T20:09:54.000Z",
+  "key": "",
+  "unique_id": "dataset_visualprior_disrqad",
+  "schema_version": "1.0"
+}
