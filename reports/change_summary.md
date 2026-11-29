@@ -1,67 +1,35 @@
 # Change Summary
 
-**Total Changes:** 105
+**Total Changes:** 73
 
 ## Added
 None
 
 ## Modified
-- data/metadata/analytics.json
 - data/metadata/api_manifest.json
-- data/metadata/category_index.json
 - data/metadata/connector_manifest.json
-- data/metadata/entity_index.json
 - data/metadata/feature_manifest.json
-- data/metadata/relationship_graph.json
-- data/metadata/repo_metrics.json
 - data/metadata/repository_manifest.json
 - data/metadata/schema_manifest.json
-- data/metadata/tag_index.json
-- datasets/allenai/hf_ds_63977bb96bdef8095268ded0.json
-- datasets/evaleval/hf_ds_698c9e10c98ef9ef0a6f27b3.json
-- datasets/google/hf_ds_6ad4893ea6e143550bed4f47.json
-- datasets/hf-doc-build/hf_ds_6356b19985da6f13863228bd.json
-- datasets/hublabs/hf_ds_6af5ee05f9e1e18cb55478eb.json
-- datasets/huggingfacefw/hf_ds_6655eb19d17e141dcb546ed5.json
-- datasets/openai/hf_ds_625552d2b339bb03abe3432d.json
-- datasets/wikimedia/hf_ds_621ffdd236468d709f184284.json
-- exports/csv/all_entities.csv
-- exports/csv/dataset.csv
-- exports/csv/datasets.csv
-- exports/csv/models.csv
-- exports/json/all_entities.json
-- exports/json/dataset.json
-- exports/json/datasets.json
-- exports/json/models.json
-- exports/markdown/dataset.md
-- exports/markdown/datasets.md
-- exports/markdown/models.md
 - graph/edges.json
 - graph/graph_api.json
 - graph/nodes.json
-- models/0bserverx/hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF.json
 - models/deepseek-ai/hf_deepseek-ai_DeepSeek-R1.json
+- models/ista-daslab/hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF.json
 - models/jonathancoletti/hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF.json
-- models/meta-llama/hf_meta-llama_Llama-3.1-8B-Instruct.json
 - models/openai-community/hf_openai-community_gpt2.json
 - models/openai/hf_openai_gpt-oss-120b.json
-- models/openai/hf_openai_gpt-oss-20b.json
 - models/ornith-ai/hf_ornith-ai_Ornith-1.5-9B-GGUF.json
-- models/qwen/hf_Qwen_Qwen3-0.6B.json
-- models/qwen/hf_Qwen_Qwen3-Embedding-0.6B.json
-- models/qwen/hf_Qwen_Qwen3-Embedding-8B.json
+- models/qwen/hf_Qwen_Qwen3-14B.json
 - models/ukisai/hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF.json
 - releases/CHANGELOG.generated.md
 - releases/latest_release.json
-- reports/analytics.md
 - reports/change_summary.json
 - reports/change_summary.md
 - reports/dashboard.md
 - reports/integrity_report.md
 - reports/integrity_status.json
 - reports/project_status.json
-- reports/repository_metrics.md
-- site/index.json
 - site/search_index.json
 - site/timeline.json
 - tools/github-trending/gh_1024554267.json
