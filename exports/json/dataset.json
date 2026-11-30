@@ -1153,9 +1153,12 @@
       "3d",
       "arxiv:2212.08051",
       "language:en",
+      "library:datasets",
+      "library:mlcroissant",
       "license:odc-by",
       "modality:3d",
-      "region:us"
+      "region:us",
+      "size_categories:100K<n<1M"
     ],
     "links": {
       "related_models": [
@@ -2551,6 +2554,7 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
+      "modality:text",
       "region:us"
     ],
     "links": {
@@ -3498,6 +3502,7 @@
     "source": "HuggingFace Datasets",
     "tags": [
       "license:cc-by-4.0",
+      "modality:video",
       "region:us",
       "robotics",
       "task_categories:robotics"
@@ -7271,6 +7276,7 @@
       "lerobot",
       "license:cc-by-sa-4.0",
       "manipulation",
+      "modality:video",
       "region:us",
       "robotics"
     ],

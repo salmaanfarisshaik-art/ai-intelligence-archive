@@ -5800,3 +5800,33 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.34841v1](http://arxiv.org/abs/2611.34841v1)
 
+## Explanation-Guided Distillation for Human-Aligned LLM-Judges
+- **ID**: arxiv_2611.37828v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37828v1](http://arxiv.org/abs/2611.37828v1)
+
+## ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision
+- **ID**: arxiv_2611.37849v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37849v1](http://arxiv.org/abs/2611.37849v1)
+
+## A Proactive Longitudinal Clinical Agent for ICU Monitoring
+- **ID**: arxiv_2611.37906v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37906v1](http://arxiv.org/abs/2611.37906v1)
+
+## Native Position Reindexing for Sparse Attention
+- **ID**: arxiv_2611.37952v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37952v1](http://arxiv.org/abs/2611.37952v1)
+
+## Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments
+- **ID**: arxiv_2611.37955v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37955v1](http://arxiv.org/abs/2611.37955v1)
+
+## MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses
+- **ID**: arxiv_2611.37957v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37957v1](http://arxiv.org/abs/2611.37957v1)
+

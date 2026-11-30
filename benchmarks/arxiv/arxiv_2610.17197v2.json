@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.17197v2",
+  "schema_version": "1.0",
+  "name": "Vibe Coding 3.0: Deleting Code Without Losing Knowledge",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.17197v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.SE",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.17197v2",
+    "updated": "2026-11-27T18:16:07Z",
+    "published": "2026-10-12T17:57:40Z",
+    "title": "Vibe Coding 3.0: Deleting Code Without Losing Knowledge",
+    "summary": "When an agent can rewrite a program in minutes, code as the sole source of truth becomes questionable. Fowler proposed seven primitives of regenerative software, so that a module can be deleted and rebuilt without losing its knowledge. The open-source package spotregen implements them as records, a static check, and commands. For each unit it builds a regeneration bundle that holds everything but the implementation. This article is an exploratory single-case study on release 0.15.0 of spotregen itself. An earlier study on four large units accepted none of 39 runs, a floor effect that left the records untested. The present study climbs a ladder from boring to scary: three small units with characterisation tests and provenance written by hand, and the smallest earlier unit as a bridge. One local open-weight model rebuilt each deleted module from its bundle alone, under a protocol fixed in the release tag. The acceptance rule accepted 4 of 13 runs: all three of the smallest unit and one of a second unit. Two agent coders traced 4 of the 9 rejections to two gaps in the declared dependencies, which neither the static check nor the human review had found. At a gate with blind first ratings and a sealed seeded wrong proposal, the maintainer's final verdicts followed every proposal, the wrong one included, although his blind rating of it had been right. A worked example in the appendix takes a package of two functions through all seven primitives, from an empty directory to a module that a local model rebuilt from its bundle.",
+    "primary_category": "cs.SE"
+  },
+  "retrieval_timestamp": "2026-11-30T11:04:00Z",
+  "last_updated": "2026-11-27T18:16:07Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.17197v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

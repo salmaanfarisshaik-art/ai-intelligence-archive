@@ -30,3 +30,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.27392v1](http://arxiv.org/abs/2608.27392v1)
 
+## First-Frame Guided Target Propagation for Vision-Radar Beam Prediction in Crowded V2I
+- **ID**: arxiv_2611.37802v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37802v1](http://arxiv.org/abs/2611.37802v1)
+

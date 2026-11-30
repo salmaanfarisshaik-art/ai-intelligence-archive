@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.37871v1",
+  "schema_version": "1.0",
+  "name": "Evaluating the Diagnostic Contribution of Learned Myocardial Motion Beyond Volumetric Indices in Cine MRI",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.37871v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.37871v1",
+    "updated": "2026-11-27T18:25:01Z",
+    "published": "2026-11-27T18:25:01Z",
+    "title": "Evaluating the Diagnostic Contribution of Learned Myocardial Motion Beyond Volumetric Indices in Cine MRI",
+    "summary": "Recent deep learning models for cardiac diagnosis from cine MRI encode myocardial motion and measure its benefit by classification accuracy on the ACDC benchmark. However, ACDC defines its diagnostic classes by thresholds on ejection fraction (EF), ventricular volume, and wall thickness, and among the disease classes, only infarction also requires abnormal myocardial contraction. Therefore, a motion representation can improve ACDC accuracy only by adding label information that these indices do not capture. We test this with DyMRL (which combines diffeomorphic registration, a learned motion encoder, a selective state-space model with optional cardiac-phase conditioning, and eight clinical indices) against a clinical-only model on the same folds and seeds, with last-epoch evaluation and paired tests. Clinical indices alone reach 92.5% four-class accuracy. Across two motion encoders and two phase-conditioning mechanisms, no configuration with learned motion exceeds this (joint fusion 82.5-85.0%, late fusion 87.9-91.7%, motion alone 50.0-61.2%). For infarction versus dilated cardiomyopathy, pre-specified regional strain features add +2.5 points [0.0, +7.5], which is not statistically significant (p=1.00), and correlate with EF (Spearman |rho| up to 0.78). Selecting the epoch by held-out-fold accuracy picks an epoch before the registration network is trained in 11-13 of 15 folds (3-class, with clinical indices), so high accuracy need not come from learned motion. Therefore, accuracy on volumetrically defined labels cannot separate the contribution of motion from that of the indices.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-11-30T11:04:00Z",
+  "last_updated": "2026-11-27T18:25:01Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.37871v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

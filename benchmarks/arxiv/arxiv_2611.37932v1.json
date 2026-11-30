@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.37932v1",
+  "schema_version": "1.0",
+  "name": "Mundo: Towards Customizable World Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.37932v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.37932v1",
+    "updated": "2026-11-27T18:56:17Z",
+    "published": "2026-11-27T18:56:17Z",
+    "title": "Mundo: Towards Customizable World Models",
+    "summary": "World models simulate how environments evolve under actions and physical conditions. Existing video models capture rich appearance and motion priors, but implicit scene states limit direct control over the objects and physical properties that determine an interaction. We present Mundo, a customizable world model that represents objects and their physical properties in an editable, executable scene program. Given context views of a scene, a vision-language agent recovers the object layout and refines it through automatic visual verification and numerical fitting. The program separates spatial layout and physical properties from appearance, allowing a coarse geometric proxy to support interaction while the images retain scene detail. Executing the program computes motion and contact under specified actions, forces, and physical settings. The resulting states are rendered as proxy frames that guide a video model, with the context views providing appearance references. Mundo supports spatial exploration and controllable physical simulation, while outperforming existing methods in 3D proxy reconstruction and camera-controlled video generation.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-11-30T11:04:00Z",
+  "last_updated": "2026-11-27T18:56:17Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.37932v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

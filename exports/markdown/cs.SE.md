@@ -370,6 +370,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.33875v2](http://arxiv.org/abs/2609.33875v2)
 
+## Vibe Coding 3.0: Deleting Code Without Losing Knowledge
+- **ID**: arxiv_2610.17197v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.17197v2](http://arxiv.org/abs/2610.17197v2)
+
 ## When LLM-Generated Refactorings Ripple: An Empirical Study of Repository Adoption Readiness
 - **ID**: arxiv_2610.24790v1
 - **Source**: ArXiv

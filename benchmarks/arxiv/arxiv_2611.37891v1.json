@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.37891v1",
+  "schema_version": "1.0",
+  "name": "InstanceRecon: Instance-Decomposed Scene Reconstruction from Sparse Views",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.37891v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.37891v1",
+    "updated": "2026-11-27T18:40:27Z",
+    "published": "2026-11-27T18:40:27Z",
+    "title": "InstanceRecon: Instance-Decomposed Scene Reconstruction from Sparse Views",
+    "summary": "We introduce a new approach to instance-decomposed 3D scene reconstruction from sparse multi-view RGB images, producing indoor scenes whose objects are individually complete, editable, and high-fidelity. Rather than reconstructing objects independently and composing them afterward, we formulate scene reconstruction as the joint generation of N volumes in a shared coordinate frame. We distribute instances across volumes via proximity-weighted graph coloring with soft constraints: touching objects are placed in different volumes, and where no valid coloring exists, only the least-close contacts share one. Each volume thus contains a variable number of spatially separated objects, keeping $N$ small and independent of scene complexity, while each object can be extracted as a complete 3D entity. We lift a strong object-level 3D generative prior to this representation and jointly infer object geometry and spatial arrangement with a single scene-level model, guided by per-volume geometry conditioning. This joint formulation improves reconstruction quality over compositional approaches, while the volume-based representation scales to scenes with an arbitrarily large number of objects.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-11-30T11:04:00Z",
+  "last_updated": "2026-11-27T18:40:27Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.37891v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

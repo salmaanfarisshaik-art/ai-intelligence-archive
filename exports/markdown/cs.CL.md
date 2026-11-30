@@ -455,6 +455,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2602.09373v2](http://arxiv.org/abs/2602.09373v2)
 
+## Are Language Models Sensitive to Morally Irrelevant Distractors?
+- **ID**: arxiv_2602.09416v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2602.09416v3](http://arxiv.org/abs/2602.09416v3)
+
 ## LLMs Encode Their Failures: Predicting Success from Pre-Generation Activations
 - **ID**: arxiv_2602.09924v4
 - **Source**: ArXiv
@@ -795,6 +800,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.02608v2](http://arxiv.org/abs/2605.02608v2)
 
+## Fuzzy Fingerprinting Encoder Pre-trained Language Models for Emotion Recognition in Conversations: Human Assessment and Validity Study
+- **ID**: arxiv_2605.02665v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.02665v3](http://arxiv.org/abs/2605.02665v3)
+
 ## FlexSQL: Flexible Exploration and Execution Make Better Text-to-SQL Agents
 - **ID**: arxiv_2605.02815v2
 - **Source**: ArXiv
@@ -819,6 +829,11 @@
 - **ID**: arxiv_2605.03799v4
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.03799v4](http://arxiv.org/abs/2605.03799v4)
+
+## Safety and accuracy diverge across deployment conditions in clinical large language models
+- **ID**: arxiv_2605.04039v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.04039v3](http://arxiv.org/abs/2605.04039v3)
 
 ## Text Corpora as Concept Fields: Black-Box Hallucination and Novelty Measurement
 - **ID**: arxiv_2605.05103v3
@@ -5829,4 +5844,29 @@
 - **ID**: arxiv_2611.34938v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.34938v1](http://arxiv.org/abs/2611.34938v1)
+
+## Rectifying Latent Dynamics inside Looped Transformers
+- **ID**: arxiv_2611.37814v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37814v1](http://arxiv.org/abs/2611.37814v1)
+
+## GeoGroup: Scalable Geometry-Preserving Dictionary Sharing for LLM Compression
+- **ID**: arxiv_2611.37838v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37838v1](http://arxiv.org/abs/2611.37838v1)
+
+## A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation
+- **ID**: arxiv_2611.37839v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37839v1](http://arxiv.org/abs/2611.37839v1)
+
+## Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation
+- **ID**: arxiv_2611.37881v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37881v1](http://arxiv.org/abs/2611.37881v1)
+
+## Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks
+- **ID**: arxiv_2611.37917v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37917v1](http://arxiv.org/abs/2611.37917v1)
 

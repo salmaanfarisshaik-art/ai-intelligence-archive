@@ -100,3 +100,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.27983v1](http://arxiv.org/abs/2611.27983v1)
 
+## Local Matters: Calibration Requirements in Online Conformal Forecasting
+- **ID**: arxiv_2611.37953v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37953v1](http://arxiv.org/abs/2611.37953v1)
+

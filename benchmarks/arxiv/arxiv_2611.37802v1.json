@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.37802v1",
+  "schema_version": "1.0",
+  "name": "First-Frame Guided Target Propagation for Vision-Radar Beam Prediction in Crowded V2I",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.37802v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "eess.SP",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.37802v1",
+    "updated": "2026-11-27T17:35:21Z",
+    "published": "2026-11-27T17:35:21Z",
+    "title": "First-Frame Guided Target Propagation for Vision-Radar Beam Prediction in Crowded V2I",
+    "summary": "Beam prediction can reduce training overhead for millimeter-wave (mmWave) vehicle-to-infrastructure (V2I) links, but in crowded roadside scenes it is difficult to associate camera and radar evidence with the target vehicle. In this paper, we propose a target-conditioned vision-radar beam prediction framework. First, a first-frame guided target propagation scheme identifies the target vehicle once and propagates this association through the image sequence, including occluded frames. Then, a calibrated image-to-range mapping transfers the propagated box to the radar domain, where it selects local range-angle/range-velocity (RA/RV) windows of the same vehicle. The target masks and local RA/RV windows are fused by a multimodal network for beam prediction. Experiments on DeepSense 6G Scenario 31 show that the proposed propagation misses the target in 0.6% of the test frames and 5.3% of the occluded frames. Consequently, the framework improves distance-based accuracy (DBA) by 0.0358 and Top-1 accuracy by 3.97% over the scene-level baseline and outperforms three image-radar fusion networks.",
+    "primary_category": "eess.SP"
+  },
+  "retrieval_timestamp": "2026-11-30T11:04:00Z",
+  "last_updated": "2026-11-27T17:35:21Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.37802v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

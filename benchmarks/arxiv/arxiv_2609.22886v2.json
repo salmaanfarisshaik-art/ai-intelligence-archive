@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2609.22886v2",
+  "schema_version": "1.0",
+  "name": "Merge++: Universal Merge Refinement Through Data-Free Checkpoint Inversion",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2609.22886v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2609.22886v2",
+    "updated": "2026-11-27T17:40:33Z",
+    "published": "2026-09-19T08:43:27Z",
+    "title": "Merge++: Universal Merge Refinement Through Data-Free Checkpoint Inversion",
+    "summary": "Model merging consolidates fine-tuned experts into one multi-task model without retraining. All existing data-free methods approach this problem entirely in weight space. Restricted to arithmetic on parameters, these methods never observe how each expert behaves, a signal that only emerges through forward evaluation. Accessing this behavioural signal requires inputs to evaluate on, which the data-free setting prohibits. We propose Merge++, a post-hoc method that inverts the expert checkpoints to synthesise task-representative images and then uses these images to distill the experts into the merged model. Because all experts are distilled into the same weights, the updates induced by the images of different tasks can interfere with one another. To avoid such interference, we constrain the images of each task to the part of its task vector's subspace that is not shared with other tasks. Merge++ requires no data beyond the checkpoints and can be applied on top of any weight-space merging algorithm. It consistently improves merging algorithms ranging from simple task arithmetic to state-of-the-art spectral and optimisation-based methods across three architectures and three task scales, with average gains of up to 6.6 points.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-11-30T11:04:00Z",
+  "last_updated": "2026-11-27T17:40:33Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2609.22886v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

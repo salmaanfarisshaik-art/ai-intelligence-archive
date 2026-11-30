@@ -250,6 +250,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.27163v3](http://arxiv.org/abs/2606.27163v3)
 
+## FurnitureVLA: Learning Long-Horizon Bimanual Furniture Assembly with Vision-Language-Action Model
+- **ID**: arxiv_2607.01212v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.01212v2](http://arxiv.org/abs/2607.01212v2)
+
 ## Route-MHT: Multimodal Transformer Guardrails for Thermal Visual Place Recognition
 - **ID**: arxiv_2607.04745v2
 - **Source**: ArXiv
@@ -1414,4 +1419,39 @@
 - **ID**: arxiv_2611.34914v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.34914v1](http://arxiv.org/abs/2611.34914v1)
+
+## Metric-VLA: Closing the Loop Between 3D Object Pose and Action
+- **ID**: arxiv_2611.37830v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37830v1](http://arxiv.org/abs/2611.37830v1)
+
+## ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision
+- **ID**: arxiv_2611.37854v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37854v1](http://arxiv.org/abs/2611.37854v1)
+
+## Parvulus: A 10M-Scale World Action Model for Robot Manipulation
+- **ID**: arxiv_2611.37870v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37870v1](http://arxiv.org/abs/2611.37870v1)
+
+## Localization Is Sufficient for GPS-Denied Aerial Navigation
+- **ID**: arxiv_2611.37888v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37888v1](http://arxiv.org/abs/2611.37888v1)
+
+## Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving
+- **ID**: arxiv_2611.37909v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37909v1](http://arxiv.org/abs/2611.37909v1)
+
+## COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields
+- **ID**: arxiv_2611.37941v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37941v1](http://arxiv.org/abs/2611.37941v1)
+
+## CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation
+- **ID**: arxiv_2611.37948v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37948v1](http://arxiv.org/abs/2611.37948v1)
 

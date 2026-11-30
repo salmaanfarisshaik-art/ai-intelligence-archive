@@ -1890,6 +1890,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.09133v3](http://arxiv.org/abs/2607.09133v3)
 
+## DGSfM: Depth-Guided Scale-Aware Global Structure-from-Motion
+- **ID**: arxiv_2607.09507v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.09507v3](http://arxiv.org/abs/2607.09507v3)
+
 ## Promptable Concept Segmentation from Above: Evaluating Zero-Shot Textual and Visual Prompting of SAM 3 in Remote Sensing
 - **ID**: arxiv_2607.09583v2
 - **Source**: ArXiv
@@ -9020,6 +9025,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.31240v1](http://arxiv.org/abs/2611.31240v1)
 
+## BEARING: Who Is Talking to Whom? Grounding Acoustic Direction in Vision for Online Multi-Party Conversation
+- **ID**: arxiv_2611.31735v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.31735v2](http://arxiv.org/abs/2611.31735v2)
+
 ## EditText: Structure-Aware Generation and Selective Visual Transport for Fine-Grained Text Editing
 - **ID**: arxiv_2611.32134v2
 - **Source**: ArXiv
@@ -9264,4 +9274,89 @@
 - **ID**: arxiv_2611.34944v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.34944v1](http://arxiv.org/abs/2611.34944v1)
+
+## Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators
+- **ID**: arxiv_2611.37825v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37825v1](http://arxiv.org/abs/2611.37825v1)
+
+## Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion
+- **ID**: arxiv_2611.37846v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37846v1](http://arxiv.org/abs/2611.37846v1)
+
+## MineNetTrace: A trajectory inference approach and Sentinel-2 benchmark for global mine monitoring
+- **ID**: arxiv_2611.37858v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37858v1](http://arxiv.org/abs/2611.37858v1)
+
+## Evaluating the Diagnostic Contribution of Learned Myocardial Motion Beyond Volumetric Indices in Cine MRI
+- **ID**: arxiv_2611.37871v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37871v1](http://arxiv.org/abs/2611.37871v1)
+
+## Argus: From Rasterized-Camera Self-Play to Real-Camera Driving
+- **ID**: arxiv_2611.37876v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37876v1](http://arxiv.org/abs/2611.37876v1)
+
+## EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents
+- **ID**: arxiv_2611.37877v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37877v1](http://arxiv.org/abs/2611.37877v1)
+
+## The Role of Recurrent Memory in Event-Based Vision
+- **ID**: arxiv_2611.37880v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37880v1](http://arxiv.org/abs/2611.37880v1)
+
+## InstanceRecon: Instance-Decomposed Scene Reconstruction from Sparse Views
+- **ID**: arxiv_2611.37891v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37891v1](http://arxiv.org/abs/2611.37891v1)
+
+## AnyStitch: Generative Large Parallax Image Stitching
+- **ID**: arxiv_2611.37898v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37898v1](http://arxiv.org/abs/2611.37898v1)
+
+## Structure-Constrained Optimal Transport for Pulmonary Vessel Point Cloud Registration in Longitudinal Chest CT
+- **ID**: arxiv_2611.37901v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37901v1](http://arxiv.org/abs/2611.37901v1)
+
+## Neurosymbolic disaster assessment from satellite imagery
+- **ID**: arxiv_2611.37905v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37905v1](http://arxiv.org/abs/2611.37905v1)
+
+## Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image
+- **ID**: arxiv_2611.37929v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37929v1](http://arxiv.org/abs/2611.37929v1)
+
+## Mundo: Towards Customizable World Models
+- **ID**: arxiv_2611.37932v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37932v1](http://arxiv.org/abs/2611.37932v1)
+
+## Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding
+- **ID**: arxiv_2611.37943v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37943v1](http://arxiv.org/abs/2611.37943v1)
+
+## Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes
+- **ID**: arxiv_2611.37946v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37946v1](http://arxiv.org/abs/2611.37946v1)
+
+## TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks
+- **ID**: arxiv_2611.37954v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37954v1](http://arxiv.org/abs/2611.37954v1)
+
+## 4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids
+- **ID**: arxiv_2611.37956v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37956v1](http://arxiv.org/abs/2611.37956v1)
 

@@ -3380,11 +3380,6 @@
       "score": 2.0
     },
     {
-      "entity_id": "dataset_phields_a_share_l2_trades",
-      "match_type": "exact",
-      "score": 2.0
-    },
-    {
       "entity_id": "hf_01-ai_Yi-34B-Chat",
       "match_type": "exact",
       "score": 2.0
@@ -3496,6 +3491,11 @@
     },
     {
       "entity_id": "dataset_omniaicreator_asmr_archive_processed",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_phields_a_share_l2_trades",
       "match_type": "exact",
       "score": 1.0
     },
@@ -12054,6 +12054,13 @@
       "score": 1.5
     }
   ],
+  "089": [
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "08905": [
     {
       "entity_id": "model_microsoft_phi_4",
@@ -12491,6 +12498,13 @@
   "09167": [
     {
       "entity_id": "dataset_disco_eth_worldspeech",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
+  "09184": [
+    {
+      "entity_id": "model_simplestories_simplestories_1_25m",
       "match_type": "exact",
       "score": 1.5
     }

@@ -2025,6 +2025,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.22005v1](http://arxiv.org/abs/2609.22005v1)
 
+## Merge++: Universal Merge Refinement Through Data-Free Checkpoint Inversion
+- **ID**: arxiv_2609.22886v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.22886v2](http://arxiv.org/abs/2609.22886v2)
+
 ## CTRL: Control-Based Time Series Forecasting with LLM-Guided Residual Learning
 - **ID**: arxiv_2609.23257v1
 - **Source**: ArXiv
@@ -3419,4 +3424,24 @@
 - **ID**: arxiv_2611.34935v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.34935v1](http://arxiv.org/abs/2611.34935v1)
+
+## Generalization, Explainability and Limitation of Weight-Space Programming
+- **ID**: arxiv_2611.37841v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37841v1](http://arxiv.org/abs/2611.37841v1)
+
+## A Quantum Duality for Grokking Transformers
+- **ID**: arxiv_2611.37934v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37934v1](http://arxiv.org/abs/2611.37934v1)
+
+## Bench the Weights: Can AI Agents Debug Neural Networks?
+- **ID**: arxiv_2611.37936v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37936v1](http://arxiv.org/abs/2611.37936v1)
+
+## PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090
+- **ID**: arxiv_2611.37942v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37942v1](http://arxiv.org/abs/2611.37942v1)
 

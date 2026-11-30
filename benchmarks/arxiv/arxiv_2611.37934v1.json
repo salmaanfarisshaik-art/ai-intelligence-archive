@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.37934v1",
+  "schema_version": "1.0",
+  "name": "A Quantum Duality for Grokking Transformers",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.37934v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.37934v1",
+    "updated": "2026-11-27T18:56:43Z",
+    "published": "2026-11-27T18:56:43Z",
+    "title": "A Quantum Duality for Grokking Transformers",
+    "summary": "We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the exact correspondence between the kernel formulation of Transformers and coherent-state representation of bosonic quantum dynamical systems. We highlight its usefulness through a quantum-chaos-style analysis of Grokking in Transformer training dynamics. In particular, we introduce $\\underline{E}$qual-$\\underline{T}$ime-$\\underline{O}$rdered $\\underline{C}$orrelator (ETOC) to characterize the memorization-generalization transitions in Grokking. Our key insight is - ETOC predicts and locates Grokking during training, with key-key changes $\\textit{right before}$ Grokking and query-key changes $\\textit{right after}$ Grokking. This provides precise characterizations and effective detections of Grokking in real time. Numerical results on modular addition and multiplication tasks corroborate with our theory.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-11-30T11:04:00Z",
+  "last_updated": "2026-11-27T18:56:43Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.37934v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

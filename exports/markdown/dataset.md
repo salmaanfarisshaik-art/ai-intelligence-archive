@@ -152,7 +152,7 @@
 - **ID**: hf_ds_63977bb96bdef8095268ded0
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/allenai/objaverse](https://huggingface.co/datasets/allenai/objaverse)
-- **Tags**: 3d, arxiv:2212.08051, language:en, license:odc-by, modality:3d, region:us
+- **Tags**: 3d, arxiv:2212.08051, language:en, library:datasets, library:mlcroissant, license:odc-by, modality:3d, region:us, size_categories:100K<n<1M
 
 ## bigcode/the-stack-metadata
 - **ID**: hf_ds_63a02c28f3334a6553d23fe0
@@ -416,7 +416,7 @@
 - **ID**: hf_ds_66e156679460cd79bfe3b2d6
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/longisland3/ptb-xl](https://huggingface.co/datasets/longisland3/ptb-xl)
-- **Tags**: region:us
+- **Tags**: modality:text, region:us
 
 ## Zyphra/Zyda-2
 - **ID**: hf_ds_66e4b270f5579b829f4c18eb
@@ -596,7 +596,7 @@
 - **ID**: hf_ds_67d97c4be2b27852325fd8e2
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim](https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim)
-- **Tags**: license:cc-by-4.0, region:us, robotics, task_categories:robotics
+- **Tags**: license:cc-by-4.0, modality:video, region:us, robotics, task_categories:robotics
 
 ## shenyunhang/VoiceAssistant-400K
 - **ID**: hf_ds_67da25756b2007f151daeca0
@@ -1466,7 +1466,7 @@
 - **ID**: hf_ds_6a7460ebf3031d8573c2fe30
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/challenge-2026/challenge_data](https://huggingface.co/datasets/challenge-2026/challenge_data)
-- **Tags**: arxiv:2609.03591, bimanual-robot, household, language:en, language:zh, lerobot, license:cc-by-sa-4.0, manipulation, region:us, robotics
+- **Tags**: arxiv:2609.03591, bimanual-robot, household, language:en, language:zh, lerobot, license:cc-by-sa-4.0, manipulation, modality:video, region:us, robotics
 
 ## RekaAI/RekaDaily-10k-raw
 - **ID**: hf_ds_6a7609d6663f80dd30d388fc

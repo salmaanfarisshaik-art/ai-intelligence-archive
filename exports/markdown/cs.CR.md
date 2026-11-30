@@ -640,3 +640,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.34868v1](http://arxiv.org/abs/2611.34868v1)
 
+## Monitoring Activations for Real-Time Detection of Cyber Misuse
+- **ID**: arxiv_2611.37857v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37857v1](http://arxiv.org/abs/2611.37857v1)
+
