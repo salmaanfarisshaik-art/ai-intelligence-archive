@@ -2,8 +2,8 @@
 # Repository Integrity Report
 
 **Status:** unhealthy
-**Generated:** 2026-11-30T11:04:15.907503+00:00
-**Warnings:** 6287
+**Generated:** 2026-12-01T01:05:15.496150+00:00
+**Warnings:** 6290
 **Errors:** 331
 
 ## Issues
@@ -6537,6 +6537,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/anisoleai
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/picbreeder-vlm
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/MINT-SJTU
+- **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/Rooftech650
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/tencent
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/gutoportelaa
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/wei82
@@ -6554,8 +6555,10 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/axisrobotics
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/laion
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/HuggingFaceCode
+- **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/trentmkelly
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/zdbfv
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/ACERobotics
+- **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/PNNL
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/challenge-2026
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/RekaAI
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/gifoe

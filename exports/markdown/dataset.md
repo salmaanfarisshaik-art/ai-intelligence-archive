@@ -920,7 +920,7 @@
 - **ID**: hf_ds_697716f663bd3f05cc3c7760
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/VoiceOfML/VOMEBOOK](https://huggingface.co/datasets/VoiceOfML/VOMEBOOK)
-- **Tags**: license:gpl-3.0, modality:document, modality:image, region:us, size_categories:10K<n<100K
+- **Tags**: library:datasets, library:mlcroissant, license:gpl-3.0, modality:document, modality:image, region:us, size_categories:10K<n<100K
 
 ## utter-project/EuroWeb-2512
 - **ID**: hf_ds_69822b12f4c99fc122169639
@@ -1040,7 +1040,7 @@
 - **ID**: hf_ds_69b0d60653fc22f5d5d3c07f
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/agibot-world/AgiBotWorld2026](https://huggingface.co/datasets/agibot-world/AgiBotWorld2026)
-- **Tags**: agibot, dual-arm, embodied-ai, imitation-learning, language:en, lerobot, license:cc-by-nc-sa-4.0, modality:image, modality:video, real-world, region:us, size_categories:100K<n<1M, task_categories:robotics
+- **Tags**: agibot, dual-arm, embodied-ai, format:imagefolder, imitation-learning, language:en, lerobot, library:datasets, library:lerobot, library:mlcroissant, license:cc-by-nc-sa-4.0, modality:image, modality:video, real-world, region:us, size_categories:100K<n<1M, task_categories:robotics
 
 ## chuhaojie/MELD
 - **ID**: hf_ds_69b169093bb915e5a938f797
@@ -1250,7 +1250,7 @@
 - **ID**: hf_ds_6a12a89c37f564db4d5c51d1
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/YipengGao/3DCodeBench](https://huggingface.co/datasets/YipengGao/3DCodeBench)
-- **Tags**: arxiv:2606.01057, benchmark, blender, code-generation, language:en, license:mit, modality:3d, modality:image, modality:text, procedural-3d, region:us, size_categories:10K<n<100K, task_categories:image-to-3d, task_categories:text-to-3d
+- **Tags**: arxiv:2606.01057, benchmark, blender, code-generation, format:parquet, language:en, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, modality:3d, modality:image, modality:text, procedural-3d, region:us, size_categories:10K<n<100K, task_categories:image-to-3d, task_categories:text-to-3d
 
 ## just-me7ss/American-Sign-Language-Dataset
 - **ID**: hf_ds_6a139a707f615e6fc818bde7
@@ -1287,6 +1287,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/MINT-SJTU/RW-RL-Dataset](https://huggingface.co/datasets/MINT-SJTU/RW-RL-Dataset)
 - **Tags**: arxiv:2610.13345, embodied-ai, human-intervention, language:en, library:datasets, library:mlcroissant, license:cc-by-4.0, modality:video, multimodal, real-world-robotics, region:us, reinforcement-learning, robotics, size_categories:100K<n<1M, teleoperation
+
+## Rooftech650/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim
+- **ID**: hf_ds_6a2321975bd7fd24937fc050
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/Rooftech650/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim](https://huggingface.co/datasets/Rooftech650/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim)
+- **Tags**: license:cc-by-4.0, region:us, robotics, task_categories:robotics
 
 ## RoboDojo-Benchmark/RoboDojo
 - **ID**: hf_ds_6a252aa1e7f978cbccbe94ed
@@ -1426,6 +1432,12 @@
 - **URL**: [https://huggingface.co/datasets/HuggingFaceCode/stack-v3-train](https://huggingface.co/datasets/HuggingFaceCode/stack-v3-train)
 - **Tags**: arxiv:2402.19173, code, language:code, language_creators:crowdsourced, language_creators:expert-generated, license:odc-by, multilinguality:multilingual, region:us, size_categories:100M<n<1B, task_categories:text-generation
 
+## trentmkelly/polymarket_historical_data
+- **ID**: hf_ds_6a621659c3e05052122482a1
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/trentmkelly/polymarket_historical_data](https://huggingface.co/datasets/trentmkelly/polymarket_historical_data)
+- **Tags**: format:parquet, language:en, library:dask, library:datasets, library:mlcroissant, library:polars, license:cc-by-4.0, modality:tabular, modality:text, order-books, polymarket, prediction-markets, region:us, size_categories:100M<n<1B, time-series
+
 ## zdbfv/M3_VOS
 - **ID**: hf_ds_6a622c79b2821966cdd3c17a
 - **Source**: HuggingFace Datasets
@@ -1456,6 +1468,12 @@
 - **URL**: [https://huggingface.co/datasets/ACERobotics/ACE-Data-0](https://huggingface.co/datasets/ACERobotics/ACE-Data-0)
 - **Tags**: 3d, arxiv:2607.28625, audio, egocentric, embodied-ai, human-object-interaction, human-scene-interaction, imitation-learning, language:en, license:other, long-horizon, mano, modality:3d, modality:audio, modality:timeseries, modality:video, motion-capture, multi-view, multimodal, region:us, robotics, size_categories:10K<n<100K, smpl-x, tactile-sensing, task_categories:audio-classification, task_categories:keypoint-detection, task_categories:robotics, task_categories:video-classification, timeseries, video, vision-language-action
 
+## PNNL/NEPATEC3.0
+- **ID**: hf_ds_6a6941268f214bd8f2a1221a
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/PNNL/NEPATEC3.0](https://huggingface.co/datasets/PNNL/NEPATEC3.0)
+- **Tags**: environment, geoai, gis, language:en, license:cc0-1.0, nepa, permitting, region:us, size_categories:100K<n<1M, task_categories:image-classification, task_categories:text-classification, task_categories:text-generation
+
 ## anilili/anilili-apk
 - **ID**: hf_ds_6a702b9b89beb4ee925c3e28
 - **Source**: HuggingFace Datasets
@@ -1466,7 +1484,7 @@
 - **ID**: hf_ds_6a7460ebf3031d8573c2fe30
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/challenge-2026/challenge_data](https://huggingface.co/datasets/challenge-2026/challenge_data)
-- **Tags**: arxiv:2609.03591, bimanual-robot, household, language:en, language:zh, lerobot, license:cc-by-sa-4.0, manipulation, modality:video, region:us, robotics
+- **Tags**: arxiv:2609.03591, bimanual-robot, household, language:en, language:zh, lerobot, library:datasets, library:lerobot, library:mlcroissant, license:cc-by-sa-4.0, manipulation, modality:video, region:us, robotics, size_categories:100K<n<1M
 
 ## RekaAI/RekaDaily-10k-raw
 - **ID**: hf_ds_6a7609d6663f80dd30d388fc

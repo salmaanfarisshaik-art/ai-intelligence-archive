@@ -4890,6 +4890,8 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
+      "library:datasets",
+      "library:mlcroissant",
       "license:gpl-3.0",
       "modality:document",
       "modality:image",
@@ -5343,9 +5345,13 @@
       "agibot",
       "dual-arm",
       "embodied-ai",
+      "format:imagefolder",
       "imitation-learning",
       "language:en",
       "lerobot",
+      "library:datasets",
+      "library:lerobot",
+      "library:mlcroissant",
       "license:cc-by-nc-sa-4.0",
       "modality:image",
       "modality:video",
@@ -6290,7 +6296,12 @@
       "benchmark",
       "blender",
       "code-generation",
+      "format:parquet",
       "language:en",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:pandas",
+      "library:polars",
       "license:mit",
       "modality:3d",
       "modality:image",
@@ -6485,6 +6496,28 @@
     },
     "source_url": "https://huggingface.co/datasets/MINT-SJTU/RW-RL-Dataset",
     "local_path": "datasets/mint-sjtu/hf_ds_6a2109cc17dad4ca26c80eb7.json"
+  },
+  {
+    "id": "hf_ds_6a2321975bd7fd24937fc050",
+    "title": "Rooftech650/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "license:cc-by-4.0",
+      "region:us",
+      "robotics",
+      "task_categories:robotics"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/Rooftech650"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/Rooftech650/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim",
+    "local_path": "datasets/rooftech650/hf_ds_6a2321975bd7fd24937fc050.json"
   },
   {
     "id": "hf_ds_6a252aa1e7f978cbccbe94ed",
@@ -7110,6 +7143,39 @@
     "local_path": "datasets/huggingfacecode/hf_ds_6a615c95fb10b1093e0ea9ed.json"
   },
   {
+    "id": "hf_ds_6a621659c3e05052122482a1",
+    "title": "trentmkelly/polymarket_historical_data",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "format:parquet",
+      "language:en",
+      "library:dask",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:polars",
+      "license:cc-by-4.0",
+      "modality:tabular",
+      "modality:text",
+      "order-books",
+      "polymarket",
+      "prediction-markets",
+      "region:us",
+      "size_categories:100M<n<1B",
+      "time-series"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/trentmkelly"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/trentmkelly/polymarket_historical_data",
+    "local_path": "datasets/trentmkelly/hf_ds_6a621659c3e05052122482a1.json"
+  },
+  {
     "id": "hf_ds_6a622c79b2821966cdd3c17a",
     "title": "zdbfv/M3_VOS",
     "category": "dataset",
@@ -7243,6 +7309,36 @@
     "local_path": "datasets/acerobotics/hf_ds_6a68e4ea0c35d2a3ed8c033e.json"
   },
   {
+    "id": "hf_ds_6a6941268f214bd8f2a1221a",
+    "title": "PNNL/NEPATEC3.0",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "environment",
+      "geoai",
+      "gis",
+      "language:en",
+      "license:cc0-1.0",
+      "nepa",
+      "permitting",
+      "region:us",
+      "size_categories:100K<n<1M",
+      "task_categories:image-classification",
+      "task_categories:text-classification",
+      "task_categories:text-generation"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/PNNL"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/PNNL/NEPATEC3.0",
+    "local_path": "datasets/pnnl/hf_ds_6a6941268f214bd8f2a1221a.json"
+  },
+  {
     "id": "hf_ds_6a702b9b89beb4ee925c3e28",
     "title": "anilili/anilili-apk",
     "category": "dataset",
@@ -7274,11 +7370,15 @@
       "language:en",
       "language:zh",
       "lerobot",
+      "library:datasets",
+      "library:lerobot",
+      "library:mlcroissant",
       "license:cc-by-sa-4.0",
       "manipulation",
       "modality:video",
       "region:us",
-      "robotics"
+      "robotics",
+      "size_categories:100K<n<1M"
     ],
     "links": {
       "related_models": [

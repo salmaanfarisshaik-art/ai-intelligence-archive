@@ -3151,7 +3151,17 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_espnet_yodas1_1",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_espnet_yodas2",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_espnet_yodas2_1",
       "match_type": "exact",
       "score": 1.5
     }
@@ -5486,6 +5496,11 @@
   ],
   "02951": [
     {
+      "entity_id": "dataset_kodcode_kodcode_v1",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_kodcode_kodcode_v1_sft_r1",
       "match_type": "exact",
       "score": 1.5
@@ -6420,6 +6435,11 @@
       "entity_id": "dataset_formospeech_klokah",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "dataset_nebius_swe_agent_trajectories",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "03600": [
@@ -6519,13 +6539,6 @@
       "entity_id": "dataset_onboard_coop_starcop_fast_products",
       "match_type": "exact",
       "score": 1.5
-    }
-  ],
-  "037": [
-    {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
     }
   ],
   "03702": [
@@ -7769,6 +7782,13 @@
       "entity_id": "alpaca_6800640548562182598",
       "match_type": "exact",
       "score": 1.0
+    }
+  ],
+  "04905": [
+    {
+      "entity_id": "dataset_opencoder_llm_opc_sft_stage2",
+      "match_type": "exact",
+      "score": 1.5
     }
   ],
   "04906": [
@@ -9442,6 +9462,13 @@
       "score": 1.5
     }
   ],
+  "06535": [
+    {
+      "entity_id": "dataset_lingada_3dharnessbench",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
   "06560": [
     {
       "entity_id": "dataset_sensenova_sensenova_vision_corpus_50m",
@@ -10073,6 +10100,11 @@
     },
     {
       "entity_id": "dataset_espnet_yodas",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_espnet_yodas1_1",
       "match_type": "exact",
       "score": 1.0
     },
@@ -11786,11 +11818,6 @@
       "entity_id": "dataset_airoa_org_airoa_moma_5k",
       "match_type": "exact",
       "score": 1.0
-    },
-    {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
     }
   ],
   "08417": [
@@ -12054,13 +12081,6 @@
       "score": 1.5
     }
   ],
-  "089": [
-    {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
-    }
-  ],
   "08905": [
     {
       "entity_id": "model_microsoft_phi_4",
@@ -12173,6 +12193,11 @@
     },
     {
       "entity_id": "dataset_espnet_yodas",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_espnet_yodas1_1",
       "match_type": "exact",
       "score": 1.0
     },
@@ -13875,6 +13900,11 @@
     },
     {
       "entity_id": "alpaca_-8766740629502541705",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
       "match_type": "exact",
       "score": 1.0
     },

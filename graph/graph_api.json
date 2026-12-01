@@ -30992,6 +30992,11 @@
     },
     {
       "relationship": "related_models",
+      "source": "hf_ds_6a2321975bd7fd24937fc050",
+      "target": "datasets/Rooftech650"
+    },
+    {
+      "relationship": "related_models",
       "source": "hf_ds_6a2a5f5f2ef38e1f849a8ebf",
       "target": "datasets/tencent"
     },
@@ -31077,6 +31082,11 @@
     },
     {
       "relationship": "related_models",
+      "source": "hf_ds_6a621659c3e05052122482a1",
+      "target": "datasets/trentmkelly"
+    },
+    {
+      "relationship": "related_models",
       "source": "hf_ds_6a622c79b2821966cdd3c17a",
       "target": "datasets/zdbfv"
     },
@@ -31084,6 +31094,11 @@
       "relationship": "related_models",
       "source": "hf_ds_6a68e4ea0c35d2a3ed8c033e",
       "target": "datasets/ACERobotics"
+    },
+    {
+      "relationship": "related_models",
+      "source": "hf_ds_6a6941268f214bd8f2a1221a",
+      "target": "datasets/PNNL"
     },
     {
       "relationship": "related_models",
@@ -31436,7 +31451,7 @@
       "target": "2610.28480"
     }
   ],
-  "generated_at": "2026-11-30T11:04:13.971909+00:00",
+  "generated_at": "2026-12-01T01:05:13.104060+00:00",
   "generated_by": "AI Intelligence Archive",
   "generator_phase": "phase_5",
   "nodes": [
@@ -173752,6 +173767,11 @@
     },
     {
       "category": "datasets",
+      "id": "dataset_ipec_community_aerobrain",
+      "label": ""
+    },
+    {
+      "category": "datasets",
       "id": "dataset_ipec_community_bc_z_lerobot",
       "label": ""
     },
@@ -185832,6 +185852,11 @@
     },
     {
       "category": "dataset",
+      "id": "hf_ds_6a2321975bd7fd24937fc050",
+      "label": "Rooftech650/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim"
+    },
+    {
+      "category": "dataset",
       "id": "hf_ds_6a252aa1e7f978cbccbe94ed",
       "label": "RoboDojo-Benchmark/RoboDojo"
     },
@@ -185947,6 +185972,11 @@
     },
     {
       "category": "dataset",
+      "id": "hf_ds_6a621659c3e05052122482a1",
+      "label": "trentmkelly/polymarket_historical_data"
+    },
+    {
+      "category": "dataset",
       "id": "hf_ds_6a622c79b2821966cdd3c17a",
       "label": "zdbfv/M3_VOS"
     },
@@ -185969,6 +185999,11 @@
       "category": "dataset",
       "id": "hf_ds_6a68e4ea0c35d2a3ed8c033e",
       "label": "ACERobotics/ACE-Data-0"
+    },
+    {
+      "category": "dataset",
+      "id": "hf_ds_6a6941268f214bd8f2a1221a",
+      "label": "PNNL/NEPATEC3.0"
     },
     {
       "category": "dataset",
@@ -194847,6 +194882,11 @@
     },
     {
       "category": "models",
+      "id": "model_bartowski_qwen2_5_math_7b_instruct_gguf",
+      "label": "bartowski/Qwen2.5-Math-7B-Instruct-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_bartowski_qwen_qwen2_5_vl_32b_instruct_gguf",
       "label": "bartowski/Qwen_Qwen2.5-VL-32B-Instruct-GGUF"
     },
@@ -194899,6 +194939,11 @@
       "category": "models",
       "id": "model_bartowski_qwen_qwen3_next_80b_a3b_thinking_gguf",
       "label": "bartowski/Qwen_Qwen3-Next-80B-A3B-Thinking-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_bartowski_qwq_32b_preview_gguf",
+      "label": "bartowski/QwQ-32B-Preview-GGUF"
     },
     {
       "category": "models",
@@ -197107,6 +197152,11 @@
     },
     {
       "category": "models",
+      "id": "model_ibm_granite_granite_4_2_8b_fp8",
+      "label": "ibm-granite/granite-4.2-8b-fp8"
+    },
+    {
+      "category": "models",
       "id": "model_ibm_granite_granite_docling_258m",
       "label": "ibm-granite/granite-docling-258M"
     },
@@ -197612,6 +197662,11 @@
     },
     {
       "category": "models",
+      "id": "model_kelsey1337_ternary_bonsai_2_5_27b_uncensored_mtp_gguf",
+      "label": "kelsey1337/Ternary-Bonsai-2.5-27B-Uncensored-MTP-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_kenpath_svara_tts_v1",
       "label": "kenpath/svara-tts-v1"
     },
@@ -197739,6 +197794,11 @@
       "category": "models",
       "id": "model_leaderboardmodel1_zeta_2_1_autoround_w4a16",
       "label": "LeaderboardModel1/zeta-2.1-autoround-W4A16"
+    },
+    {
+      "category": "models",
+      "id": "model_lefromage_qwen3_next_80b_a3b_instruct_gguf",
+      "label": "lefromage/Qwen3-Next-80B-A3B-Instruct-GGUF"
     },
     {
       "category": "models",
@@ -200077,6 +200137,11 @@
     },
     {
       "category": "models",
+      "id": "model_obliteratus_deepseek_v4_1_flash_1017_obliterated",
+      "label": "OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated"
+    },
+    {
+      "category": "models",
       "id": "model_obliteratus_gemma_4_12b_obliterated",
       "label": "OBLITERATUS/Gemma-4-12B-OBLITERATED"
     },
@@ -200624,6 +200689,11 @@
       "category": "models",
       "id": "model_pearl_ai_llama_3_1_8b_instruct_pearl",
       "label": "pearl-ai/Llama-3.1-8B-Instruct-pearl"
+    },
+    {
+      "category": "models",
+      "id": "model_peasantsmith_cyber_frost_3_8_ps_guff",
+      "label": "peasantsmith/CYBER-FROST-3.8-PS-GUFF"
     },
     {
       "category": "models",
@@ -202407,6 +202477,11 @@
     },
     {
       "category": "models",
+      "id": "model_simplestories_simplestories_1_25m",
+      "label": "SimpleStories/SimpleStories-1.25M"
+    },
+    {
+      "category": "models",
       "id": "model_skt_a_x_4_0_light",
       "label": "skt/A.X-4.0-Light"
     },
@@ -202459,6 +202534,11 @@
       "category": "models",
       "id": "model_solidrust_mistral_7b_instruct_v0_3_awq",
       "label": "solidrust/Mistral-7B-Instruct-v0.3-AWQ"
+    },
+    {
+      "category": "models",
+      "id": "model_soofi_project_soofi_s_isar_preview",
+      "label": "Soofi-Project/Soofi-S-Isar-Preview"
     },
     {
       "category": "models",
@@ -340847,6 +340927,11 @@
     },
     {
       "category": "news",
+      "id": "rss_https://openai.com/business/customer-stories/netomi-2026",
+      "label": ""
+    },
+    {
+      "category": "news",
       "id": "rss_https://openai.com/business/customer-stories/revolut",
       "label": ""
     },
@@ -340858,6 +340943,11 @@
     {
       "category": "news",
       "id": "rss_https://openai.com/business/customer-stories/shield",
+      "label": ""
+    },
+    {
+      "category": "news",
+      "id": "rss_https://openai.com/business/customer-stories/smart-biz-it-dots",
       "label": ""
     },
     {
@@ -346233,6 +346323,11 @@
     {
       "category": "news",
       "id": "rss_https://openai.com/index/people-first-ai-fund-grantees",
+      "label": ""
+    },
+    {
+      "category": "news",
+      "id": "rss_https://openai.com/index/people-must-remain-in-control-of-the-future",
       "label": ""
     },
     {
@@ -502927,6 +503022,6 @@
     }
   ],
   "schema_version": "1.0",
-  "total_edges": 6287,
-  "total_nodes": 94297
+  "total_edges": 6290,
+  "total_nodes": 94313
 }

@@ -351,6 +351,11 @@
 - **URL**: [https://openai.com/business/customer-stories/intentful-dots](https://openai.com/business/customer-stories/intentful-dots)
 
 ## 
+- **ID**: rss_https://openai.com/business/customer-stories/netomi-2026
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/customer-stories/netomi-2026](https://openai.com/business/customer-stories/netomi-2026)
+
+## 
 - **ID**: rss_https://openai.com/business/customer-stories/revolut
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/customer-stories/revolut](https://openai.com/business/customer-stories/revolut)
@@ -364,6 +369,11 @@
 - **ID**: rss_https://openai.com/business/customer-stories/shield
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/customer-stories/shield](https://openai.com/business/customer-stories/shield)
+
+## 
+- **ID**: rss_https://openai.com/business/customer-stories/smart-biz-it-dots
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/customer-stories/smart-biz-it-dots](https://openai.com/business/customer-stories/smart-biz-it-dots)
 
 ## 
 - **ID**: rss_https://openai.com/business/customer-stories/sumitomo-life
@@ -5739,6 +5749,11 @@
 - **ID**: rss_https://openai.com/index/people-first-ai-fund-grantees
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/people-first-ai-fund-grantees](https://openai.com/index/people-first-ai-fund-grantees)
+
+## 
+- **ID**: rss_https://openai.com/index/people-must-remain-in-control-of-the-future
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/people-must-remain-in-control-of-the-future](https://openai.com/index/people-must-remain-in-control-of-the-future)
 
 ## 
 - **ID**: rss_https://openai.com/index/perplexity-and-intelligence

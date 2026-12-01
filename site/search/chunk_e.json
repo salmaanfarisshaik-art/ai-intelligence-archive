@@ -1645,11 +1645,6 @@
       "score": 2.0
     },
     {
-      "entity_id": "dataset_quantfeatures_hyperliquid_live_features",
-      "match_type": "exact",
-      "score": 2.0
-    },
-    {
       "entity_id": "dataset_ritwika96_qwen3_8_27b_arc1120_base_traces_20261025",
       "match_type": "exact",
       "score": 2.0
@@ -4900,12 +4895,22 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_choucsan_mimo_claude_code_traces_1k",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_cmpatino_chatbot_swarm",
       "match_type": "exact",
       "score": 1.0
     },
     {
       "entity_id": "dataset_codepawl_abo_glb",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_codepawl_objaverse_clean_glb",
       "match_type": "exact",
       "score": 1.0
     },
@@ -5011,6 +5016,11 @@
     },
     {
       "entity_id": "dataset_espnet_yodas2",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_espnet_yodas2_1",
       "match_type": "exact",
       "score": 1.0
     },
@@ -5675,6 +5685,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_quantfeatures_hyperliquid_live_features",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_renton_ren_vgcp_robosuite",
       "match_type": "exact",
       "score": 1.0
@@ -6110,6 +6125,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "hf_ds_6a2321975bd7fd24937fc050",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "hf_ds_6a2ec08ae425e2822f53fef3",
       "match_type": "exact",
       "score": 1.0
@@ -6151,6 +6171,11 @@
     },
     {
       "entity_id": "hf_ds_6ad82fcedf69b48f86bb012f",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/business/customer-stories/netomi-2026",
       "match_type": "exact",
       "score": 1.0
     },
@@ -21546,6 +21571,11 @@
     },
     {
       "entity_id": "dataset_inclusionai_conceptedit_12m",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_laion_academic_textbook_links",
       "match_type": "exact",
       "score": 1.0
     },
@@ -37401,6 +37431,13 @@
       "score": 1.0
     }
   ],
+  "egra": [
+    {
+      "entity_id": "dataset_jiaxuannn_llm_as_reviewer",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "egress": [
     {
       "entity_id": "dataset_scholarweave_arxiv_latex",
@@ -47676,6 +47713,11 @@
       "entity_id": "alpaca_939650587463975446",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "gh_787076358",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "elsevier": [
@@ -51310,6 +51352,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "hf_ds_6a2321975bd7fd24937fc050",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "hf_ds_6a5466cdd7c4631ab9b28b80",
       "match_type": "exact",
       "score": 1.0
@@ -51380,6 +51427,11 @@
     },
     {
       "entity_id": "hf_ds_67d97c4be2b27852325fd8e2",
+      "match_type": "exact",
+      "score": 4.0
+    },
+    {
+      "entity_id": "hf_ds_6a2321975bd7fd24937fc050",
       "match_type": "exact",
       "score": 4.0
     },
@@ -51562,6 +51614,11 @@
     },
     {
       "entity_id": "hf_ds_68822a776cf08537cb6be0af",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6a2321975bd7fd24937fc050",
       "match_type": "exact",
       "score": 1.0
     }
@@ -60459,6 +60516,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_choucsan_mimo_claude_code_traces_1k",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_chrisneverdie_onlysports_dataset",
       "match_type": "exact",
       "score": 1.5
@@ -61779,6 +61841,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_kodcode_kodcode_v1",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_kodcode_kodcode_v1_sft_r1",
       "match_type": "exact",
       "score": 1.5
@@ -61825,6 +61892,11 @@
     },
     {
       "entity_id": "dataset_labelmaker_arkit_labelmaker",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_laion_academic_textbook_links",
       "match_type": "exact",
       "score": 1.5
     },
@@ -62025,6 +62097,11 @@
     },
     {
       "entity_id": "dataset_luisrh_etci_2021_flood_detection",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_lukakuma_web_trajectories_preference_raw",
       "match_type": "exact",
       "score": 1.5
     },
@@ -62425,6 +62502,11 @@
     },
     {
       "entity_id": "dataset_near_ai_officeqa",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_nebius_swe_rebench_leaderboard_trajectories",
       "match_type": "exact",
       "score": 1.5
     },
@@ -63650,6 +63732,11 @@
     },
     {
       "entity_id": "dataset_vibrantlabsai_amnesty_qa",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_villanovaai_multi_cosyn_400k",
       "match_type": "exact",
       "score": 1.5
     },
@@ -72371,6 +72458,11 @@
     },
     {
       "entity_id": "dataset_espnet_yodas2",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_espnet_yodas2_1",
       "match_type": "exact",
       "score": 1.0
     },
@@ -93514,6 +93606,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_codepawl_objaverse_clean_glb",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_damaru_ai_damru_knowledge",
       "match_type": "exact",
       "score": 1.0
@@ -94515,6 +94612,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "dataset_nebius_swe_agent_trajectories",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "hf_ds_67d6a013de70b91cc5a7a8f6",
       "match_type": "exact",
       "score": 2.0
@@ -94561,6 +94663,11 @@
     },
     {
       "entity_id": "dataset_benchmark_anon_2026_roadmapbench",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_choucsan_mimo_claude_code_traces_1k",
       "match_type": "exact",
       "score": 1.5
     },
@@ -94931,6 +95038,11 @@
     },
     {
       "entity_id": "dataset_nebius_swe_rebench",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_nebius_swe_rebench_leaderboard_trajectories",
       "match_type": "exact",
       "score": 1.0
     },
@@ -103239,6 +103351,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "rss_https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/planning-for-agi-and-beyond",
       "match_type": "exact",
       "score": 1.0
@@ -104720,6 +104837,11 @@
     },
     {
       "entity_id": "enterprise-prisma-schema-generator",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/business/customer-stories/netomi-2026",
       "match_type": "exact",
       "score": 2.0
     },
@@ -106500,6 +106622,11 @@
     },
     {
       "entity_id": "dataset_espnet_yodas2",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_espnet_yodas2_1",
       "match_type": "exact",
       "score": 1.0
     },
@@ -110821,6 +110948,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_choucsan_mimo_claude_code_traces_1k",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_docling_project_deskforge_1m",
       "match_type": "exact",
       "score": 1.0
@@ -110949,6 +111081,11 @@
     },
     {
       "entity_id": "dataset_pnnl_nepatec3_0",
+      "match_type": "exact",
+      "score": 4.0
+    },
+    {
+      "entity_id": "hf_ds_6a6941268f214bd8f2a1221a",
       "match_type": "exact",
       "score": 4.0
     },
@@ -119987,6 +120124,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_villanovaai_multi_cosyn_400k",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_wan_fen52_mavos_dd",
       "match_type": "exact",
       "score": 1.5
@@ -122061,6 +122203,11 @@
       "score": 3.0
     },
     {
+      "entity_id": "dataset_espnet_yodas2_1",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "hf_ds_65c7e3da4451e58b8ded6212",
       "match_type": "exact",
       "score": 3.0
@@ -122092,6 +122239,11 @@
     },
     {
       "entity_id": "dataset_espnet_yodas",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_espnet_yodas1_1",
       "match_type": "exact",
       "score": 1.0
     },
@@ -124885,6 +125037,11 @@
     },
     {
       "entity_id": "dataset_trentmkelly_polymarket_historical_data",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6a621659c3e05052122482a1",
       "match_type": "exact",
       "score": 1.0
     },
@@ -136685,6 +136842,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_lingada_3dharnessbench",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_livebench_data_analysis",
       "match_type": "exact",
       "score": 1.0
@@ -136805,6 +136967,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_nebius_swe_rebench_leaderboard_trajectories",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_nvidia_pointworld_droid",
       "match_type": "exact",
       "score": 1.0
@@ -136891,6 +137058,11 @@
     },
     {
       "entity_id": "dataset_salesforce_xlam_function_calling_60k",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_servicenow_workarena_instances",
       "match_type": "exact",
       "score": 1.0
     },
@@ -141080,6 +141252,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "hf_ds_6a621659c3e05052122482a1",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/ads/customers/vistaprint",
       "match_type": "exact",
       "score": 1.0
@@ -144701,6 +144878,11 @@
     },
     {
       "entity_id": "dataset_clinc_clinc_oos",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "dataset_codepawl_objaverse_clean_glb",
       "match_type": "exact",
       "score": 2.0
     },
@@ -148356,6 +148538,11 @@
     },
     {
       "entity_id": "gh_1048065319",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "gh_787076358",
       "match_type": "exact",
       "score": 1.0
     },
@@ -157636,6 +157823,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_villanovaai_multi_cosyn_400k",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_w8yi_tcga_wsi_uni2h_features",
       "match_type": "exact",
       "score": 1.0
@@ -162685,6 +162877,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_servicenow_workarena_instances",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "hf_ds_69109b3f0570b41ffe28a6ea",
       "match_type": "exact",
       "score": 1.0
@@ -164896,6 +165093,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_kodcode_kodcode_v1",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_kodcode_kodcode_v1_sft_r1",
       "match_type": "exact",
       "score": 1.0
@@ -167064,6 +167266,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_lingada_3dharnessbench",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_mlfoundations_mint_1t_arxiv",
       "match_type": "exact",
       "score": 1.0
@@ -168092,6 +168299,11 @@
     },
     {
       "entity_id": "alpaca_1937146742779588999",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_laion_academic_textbook_links",
       "match_type": "exact",
       "score": 1.0
     }
@@ -173917,6 +174129,11 @@
     },
     {
       "entity_id": "dataset_ropedia_ai_xperience_10m",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/business/customer-stories/netomi-2026",
       "match_type": "exact",
       "score": 1.0
     },
@@ -188410,6 +188627,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "rss_https://openai.com/business/customer-stories/netomi-2026",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/accelerating-biological-research-in-the-wet-lab",
       "match_type": "exact",
       "score": 1.0
@@ -192978,6 +193200,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_villanovaai_multi_cosyn_400k",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_xdof_abc_130k",
       "match_type": "exact",
       "score": 1.0
@@ -193311,6 +193538,11 @@
     },
     {
       "entity_id": "dataset_nvidia_nemotron_post_training_dataset_v2",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_villanovaai_multi_cosyn_400k",
       "match_type": "exact",
       "score": 1.0
     },
@@ -194625,6 +194857,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_nebius_swe_agent_trajectories",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_nebius_swe_rebench",
       "match_type": "exact",
       "score": 1.0
@@ -195427,6 +195664,11 @@
     },
     {
       "entity_id": "dataset_jacobbieker_hrrr_kerchunk",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_laion_academic_textbook_links",
       "match_type": "exact",
       "score": 1.0
     },

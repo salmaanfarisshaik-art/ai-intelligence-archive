@@ -1,17 +1,17 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 94297
+**Total Entities Tracked**: 94313
 
 ## Category Distribution
 
 - **skills**: 31000
 - **prompts**: 27178
 - **instruction_tuning**: 21000
-- **datasets**: 3032
-- **models**: 2152
+- **datasets**: 3033
+- **models**: 2161
 - **cs.CV**: 1872
-- **news**: 1464
-- **dataset**: 1273
+- **news**: 1467
+- **dataset**: 1276
 - **cs.CL**: 1174
 - **cs.AI**: 1166
 - **text-generation**: 1022
@@ -104,11 +104,11 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 32362
+- ****: 32372
 - **ArXiv**: 6008
 - **Hugging Face**: 2030
-- **OpenAI Blog**: 1449
-- **HuggingFace Datasets**: 273
+- **OpenAI Blog**: 1452
+- **HuggingFace Datasets**: 276
 - **GitHub Trending**: 60
 - **BAIR Blog**: 15
 - **Backend**: 10
@@ -148,53 +148,53 @@
 
 ## Top Tags
 
-- **region:us**: 371
-- **library:datasets**: 109
-- **library:mlcroissant**: 109
-- **modality:text**: 101
+- **region:us**: 374
+- **library:datasets**: 114
+- **library:mlcroissant**: 114
+- **modality:text**: 102
 - **text-generation**: 100
-- **language:en**: 92
+- **language:en**: 94
 - **license:apache-2.0**: 89
 - **endpoints_compatible**: 84
 - **conversational**: 81
 - **safetensors**: 80
+- **library:polars**: 78
 - **transformers**: 78
-- **library:polars**: 76
-- **format:parquet**: 61
+- **format:parquet**: 63
 - **license:mit**: 60
 - **modality:image**: 42
+- **library:dask**: 40
 - **text-generation-inference**: 40
-- **library:dask**: 39
+- **library:pandas**: 39
 - **deploy:azure**: 38
-- **library:pandas**: 38
 - **en**: 37
-- **task_categories:text-generation**: 36
+- **task_categories:text-generation**: 37
 - **license:other**: 35
-- **modality:tabular**: 32
+- **modality:tabular**: 33
 - **deploy:sagemaker**: 30
 - **size_categories:n<1K**: 30
 - **eval-results**: 29
+- **license:cc-by-4.0**: 28
 - **modality:video**: 27
+- **size_categories:100K<n<1M**: 27
 - **size_categories:10K<n<100K**: 27
-- **license:cc-by-4.0**: 26
 - **enterprise**: 25
-- **size_categories:100K<n<1M**: 25
 - **qwen3**: 23
-- **task_categories:robotics**: 22
+- **task_categories:robotics**: 23
 - **gguf**: 19
 - **size_categories:1M<n<10M**: 17
 - **api**: 16
 - **arxiv:2505.09388**: 15
 - **fp8**: 15
 - **license:odc-by**: 15
+- **robotics**: 15
 - **source_datasets:original**: 15
 - **language:zh**: 14
 - **multilinguality:monolingual**: 14
 - **pytorch**: 14
-- **robotics**: 14
 - **format:json**: 13
+- **size_categories:100M<n<1B**: 13
 - **size_categories:1K<n<10K**: 13
 - **custom_code**: 12
-- **size_categories:100M<n<1B**: 12
+- **format:imagefolder**: 12
 - **size_categories:10M<n<100M**: 12
-- **size_categories:n>1T**: 12

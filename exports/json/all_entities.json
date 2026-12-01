@@ -326825,6 +326825,16 @@
     "local_path": "datasets/unknown/dataset_introvoyz041_uspto_mol.json"
   },
   {
+    "id": "dataset_ipec_community_aerobrain",
+    "title": "",
+    "category": "datasets",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "datasets/unknown/dataset_ipec_community_aerobrain.json"
+  },
+  {
     "id": "dataset_ipec_community_bc_z_lerobot",
     "title": "",
     "category": "datasets",
@@ -355201,6 +355211,8 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
+      "library:datasets",
+      "library:mlcroissant",
       "license:gpl-3.0",
       "modality:document",
       "modality:image",
@@ -355654,9 +355666,13 @@
       "agibot",
       "dual-arm",
       "embodied-ai",
+      "format:imagefolder",
       "imitation-learning",
       "language:en",
       "lerobot",
+      "library:datasets",
+      "library:lerobot",
+      "library:mlcroissant",
       "license:cc-by-nc-sa-4.0",
       "modality:image",
       "modality:video",
@@ -356601,7 +356617,12 @@
       "benchmark",
       "blender",
       "code-generation",
+      "format:parquet",
       "language:en",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:pandas",
+      "library:polars",
       "license:mit",
       "modality:3d",
       "modality:image",
@@ -356796,6 +356817,28 @@
     },
     "source_url": "https://huggingface.co/datasets/MINT-SJTU/RW-RL-Dataset",
     "local_path": "datasets/mint-sjtu/hf_ds_6a2109cc17dad4ca26c80eb7.json"
+  },
+  {
+    "id": "hf_ds_6a2321975bd7fd24937fc050",
+    "title": "Rooftech650/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "license:cc-by-4.0",
+      "region:us",
+      "robotics",
+      "task_categories:robotics"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/Rooftech650"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/Rooftech650/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim",
+    "local_path": "datasets/rooftech650/hf_ds_6a2321975bd7fd24937fc050.json"
   },
   {
     "id": "hf_ds_6a252aa1e7f978cbccbe94ed",
@@ -357421,6 +357464,39 @@
     "local_path": "datasets/huggingfacecode/hf_ds_6a615c95fb10b1093e0ea9ed.json"
   },
   {
+    "id": "hf_ds_6a621659c3e05052122482a1",
+    "title": "trentmkelly/polymarket_historical_data",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "format:parquet",
+      "language:en",
+      "library:dask",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:polars",
+      "license:cc-by-4.0",
+      "modality:tabular",
+      "modality:text",
+      "order-books",
+      "polymarket",
+      "prediction-markets",
+      "region:us",
+      "size_categories:100M<n<1B",
+      "time-series"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/trentmkelly"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/trentmkelly/polymarket_historical_data",
+    "local_path": "datasets/trentmkelly/hf_ds_6a621659c3e05052122482a1.json"
+  },
+  {
     "id": "hf_ds_6a622c79b2821966cdd3c17a",
     "title": "zdbfv/M3_VOS",
     "category": "dataset",
@@ -357554,6 +357630,36 @@
     "local_path": "datasets/acerobotics/hf_ds_6a68e4ea0c35d2a3ed8c033e.json"
   },
   {
+    "id": "hf_ds_6a6941268f214bd8f2a1221a",
+    "title": "PNNL/NEPATEC3.0",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "environment",
+      "geoai",
+      "gis",
+      "language:en",
+      "license:cc0-1.0",
+      "nepa",
+      "permitting",
+      "region:us",
+      "size_categories:100K<n<1M",
+      "task_categories:image-classification",
+      "task_categories:text-classification",
+      "task_categories:text-generation"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/PNNL"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/PNNL/NEPATEC3.0",
+    "local_path": "datasets/pnnl/hf_ds_6a6941268f214bd8f2a1221a.json"
+  },
+  {
     "id": "hf_ds_6a702b9b89beb4ee925c3e28",
     "title": "anilili/anilili-apk",
     "category": "dataset",
@@ -357585,11 +357691,15 @@
       "language:en",
       "language:zh",
       "lerobot",
+      "library:datasets",
+      "library:lerobot",
+      "library:mlcroissant",
       "license:cc-by-sa-4.0",
       "manipulation",
       "modality:video",
       "region:us",
-      "robotics"
+      "robotics",
+      "size_categories:100K<n<1M"
     ],
     "links": {
       "related_models": [
@@ -376928,6 +377038,16 @@
     "local_path": "models/bartowski/model_bartowski_qwen2_5_coder_7b_instruct_gguf.json"
   },
   {
+    "id": "model_bartowski_qwen2_5_math_7b_instruct_gguf",
+    "title": "bartowski/Qwen2.5-Math-7B-Instruct-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/bartowski/model_bartowski_qwen2_5_math_7b_instruct_gguf.json"
+  },
+  {
     "id": "model_bartowski_qwen_qwen2_5_vl_32b_instruct_gguf",
     "title": "bartowski/Qwen_Qwen2.5-VL-32B-Instruct-GGUF",
     "category": "models",
@@ -377036,6 +377156,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/bartowski/model_bartowski_qwen_qwen3_next_80b_a3b_thinking_gguf.json"
+  },
+  {
+    "id": "model_bartowski_qwq_32b_preview_gguf",
+    "title": "bartowski/QwQ-32B-Preview-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/bartowski/model_bartowski_qwq_32b_preview_gguf.json"
   },
   {
     "id": "model_bartowski_smollm2_135m_instruct_gguf",
@@ -381448,6 +381578,16 @@
     "local_path": "models/ibm-granite/model_ibm_granite_granite_4_2_8b.json"
   },
   {
+    "id": "model_ibm_granite_granite_4_2_8b_fp8",
+    "title": "ibm-granite/granite-4.2-8b-fp8",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/ibm-granite/model_ibm_granite_granite_4_2_8b_fp8.json"
+  },
+  {
     "id": "model_ibm_granite_granite_docling_258m",
     "title": "ibm-granite/granite-docling-258M",
     "category": "models",
@@ -382458,6 +382598,16 @@
     "local_path": "models/kblueleaf/model_kblueleaf_tipo_v2_1_1b_a200m.json"
   },
   {
+    "id": "model_kelsey1337_ternary_bonsai_2_5_27b_uncensored_mtp_gguf",
+    "title": "kelsey1337/Ternary-Bonsai-2.5-27B-Uncensored-MTP-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/kelsey1337/model_kelsey1337_ternary_bonsai_2_5_27b_uncensored_mtp_gguf.json"
+  },
+  {
     "id": "model_kenpath_svara_tts_v1",
     "title": "kenpath/svara-tts-v1",
     "category": "models",
@@ -382716,6 +382866,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/leaderboardmodel1/model_leaderboardmodel1_zeta_2_1_autoround_w4a16.json"
+  },
+  {
+    "id": "model_lefromage_qwen3_next_80b_a3b_instruct_gguf",
+    "title": "lefromage/Qwen3-Next-80B-A3B-Instruct-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/lefromage/model_lefromage_qwen3_next_80b_a3b_instruct_gguf.json"
   },
   {
     "id": "model_legraphista_glm_4_9b_chat_imat_gguf",
@@ -387388,6 +387548,16 @@
     "local_path": "models/nytopop/model_nytopop_qwen3_8b_w8a8.json"
   },
   {
+    "id": "model_obliteratus_deepseek_v4_1_flash_1017_obliterated",
+    "title": "OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/obliteratus/model_obliteratus_deepseek_v4_1_flash_1017_obliterated.json"
+  },
+  {
     "id": "model_obliteratus_gemma_4_12b_obliterated",
     "title": "OBLITERATUS/Gemma-4-12B-OBLITERATED",
     "category": "models",
@@ -388486,6 +388656,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/pearl-ai/model_pearl_ai_llama_3_1_8b_instruct_pearl.json"
+  },
+  {
+    "id": "model_peasantsmith_cyber_frost_3_8_ps_guff",
+    "title": "peasantsmith/CYBER-FROST-3.8-PS-GUFF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/peasantsmith/model_peasantsmith_cyber_frost_3_8_ps_guff.json"
   },
   {
     "id": "model_peasantsmith_deepseek_v4_1_flash_1017_maya_gguf",
@@ -392048,6 +392228,16 @@
     "local_path": "models/sillytilly/model_sillytilly_mistralai_mistral_nemo_instruct_2407.json"
   },
   {
+    "id": "model_simplestories_simplestories_1_25m",
+    "title": "SimpleStories/SimpleStories-1.25M",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/simplestories/model_simplestories_simplestories_1_25m.json"
+  },
+  {
     "id": "model_skt_a_x_4_0_light",
     "title": "skt/A.X-4.0-Light",
     "category": "models",
@@ -392156,6 +392346,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/solidrust/model_solidrust_mistral_7b_instruct_v0_3_awq.json"
+  },
+  {
+    "id": "model_soofi_project_soofi_s_isar_preview",
+    "title": "Soofi-Project/Soofi-S-Isar-Preview",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/soofi-project/model_soofi_project_soofi_s_isar_preview.json"
   },
   {
     "id": "model_soyaakinohara_qwen3_8_27b_abliterated_3_69bpw_12gb_mtp_gguf",
@@ -669405,6 +669605,21 @@
     "local_path": "prompts/openai-blog/rss_https___openai.com_business_customer-stories_intentful-dots.json"
   },
   {
+    "id": "rss_https://openai.com/business/customer-stories/netomi-2026",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/business/customer-stories/netomi-2026",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_business_customer-stories_netomi-2026.json"
+  },
+  {
     "id": "rss_https://openai.com/business/customer-stories/revolut",
     "title": "",
     "category": "news",
@@ -669448,6 +669663,21 @@
     },
     "source_url": "https://openai.com/business/customer-stories/shield",
     "local_path": "prompts/openai-blog/rss_https___openai.com_business_customer-stories_shield.json"
+  },
+  {
+    "id": "rss_https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_business_customer-stories_smart-biz-it-dots.json"
   },
   {
     "id": "rss_https://openai.com/business/customer-stories/sumitomo-life",
@@ -685573,6 +685803,21 @@
     },
     "source_url": "https://openai.com/index/people-first-ai-fund-grantees",
     "local_path": "prompts/openai-blog/rss_https___openai.com_index_people-first-ai-fund-grantees.json"
+  },
+  {
+    "id": "rss_https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_index_people-must-remain-in-control-of-the-future.json"
   },
   {
     "id": "rss_https://openai.com/index/perplexity-and-intelligence",

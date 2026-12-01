@@ -9,7 +9,7 @@
   "private": false,
   "sha": "060fca96cf723b2ebab3181e9e59fafd273df3cb",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tCoderForge-Preview: SOTA Open Dataset for Training Efficient Agents\n\t\n\nCoderForge-Preview is the largest open test-verified coding agent dataset. \nFine-tuning Qwen-3 32B on it, we boost SWE-Bench Verified performance 23.0% → 59.4% pass@1 and rank #1 among open-data and #2 among open-weight models ≤32B parameters. \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tLimitations\n\t\n\n\nAdaptability to different scaffolds: We generated all trajectories using a single scaffold and fixed tool set (no permutations). Models… See the full description on the dataset page: https://huggingface.co/datasets/togethercomputer/CoderForge-Preview.",
-  "downloads": 49413,
+  "downloads": 90920,
   "tags": [
     "size_categories:100K<n<1M",
     "format:parquet",

@@ -896,6 +896,10 @@
 - **ID**: model_bartowski_qwen2_5_coder_7b_instruct_gguf
 - **Source**: 
 
+## bartowski/Qwen2.5-Math-7B-Instruct-GGUF
+- **ID**: model_bartowski_qwen2_5_math_7b_instruct_gguf
+- **Source**: 
+
 ## bartowski/Qwen_Qwen2.5-VL-32B-Instruct-GGUF
 - **ID**: model_bartowski_qwen_qwen2_5_vl_32b_instruct_gguf
 - **Source**: 
@@ -938,6 +942,10 @@
 
 ## bartowski/Qwen_Qwen3-Next-80B-A3B-Thinking-GGUF
 - **ID**: model_bartowski_qwen_qwen3_next_80b_a3b_thinking_gguf
+- **Source**: 
+
+## bartowski/QwQ-32B-Preview-GGUF
+- **ID**: model_bartowski_qwq_32b_preview_gguf
 - **Source**: 
 
 ## bartowski/SmolLM2-135M-Instruct-GGUF
@@ -2704,6 +2712,10 @@
 - **ID**: model_ibm_granite_granite_4_2_8b
 - **Source**: 
 
+## ibm-granite/granite-4.2-8b-fp8
+- **ID**: model_ibm_granite_granite_4_2_8b_fp8
+- **Source**: 
+
 ## ibm-granite/granite-docling-258M
 - **ID**: model_ibm_granite_granite_docling_258m
 - **Source**: 
@@ -3108,6 +3120,10 @@
 - **ID**: model_kblueleaf_tipo_v2_1_1b_a200m
 - **Source**: 
 
+## kelsey1337/Ternary-Bonsai-2.5-27B-Uncensored-MTP-GGUF
+- **ID**: model_kelsey1337_ternary_bonsai_2_5_27b_uncensored_mtp_gguf
+- **Source**: 
+
 ## kenpath/svara-tts-v1
 - **ID**: model_kenpath_svara_tts_v1
 - **Source**: 
@@ -3210,6 +3226,10 @@
 
 ## LeaderboardModel1/zeta-2.1-autoround-W4A16
 - **ID**: model_leaderboardmodel1_zeta_2_1_autoround_w4a16
+- **Source**: 
+
+## lefromage/Qwen3-Next-80B-A3B-Instruct-GGUF
+- **ID**: model_lefromage_qwen3_next_80b_a3b_instruct_gguf
 - **Source**: 
 
 ## legraphista/glm-4-9b-chat-IMat-GGUF
@@ -5080,6 +5100,10 @@
 - **ID**: model_nytopop_qwen3_8b_w8a8
 - **Source**: 
 
+## OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated
+- **ID**: model_obliteratus_deepseek_v4_1_flash_1017_obliterated
+- **Source**: 
+
 ## OBLITERATUS/Gemma-4-12B-OBLITERATED
 - **ID**: model_obliteratus_gemma_4_12b_obliterated
 - **Source**: 
@@ -5518,6 +5542,10 @@
 
 ## pearl-ai/Llama-3.1-8B-Instruct-pearl
 - **ID**: model_pearl_ai_llama_3_1_8b_instruct_pearl
+- **Source**: 
+
+## peasantsmith/CYBER-FROST-3.8-PS-GUFF
+- **ID**: model_peasantsmith_cyber_frost_3_8_ps_guff
 - **Source**: 
 
 ## peasantsmith/DeepSeek-V4.1-Flash-1017-Maya-GGUF
@@ -6944,6 +6972,10 @@
 - **ID**: model_sillytilly_mistralai_mistral_nemo_instruct_2407
 - **Source**: 
 
+## SimpleStories/SimpleStories-1.25M
+- **ID**: model_simplestories_simplestories_1_25m
+- **Source**: 
+
 ## skt/A.X-4.0-Light
 - **ID**: model_skt_a_x_4_0_light
 - **Source**: 
@@ -6986,6 +7018,10 @@
 
 ## solidrust/Mistral-7B-Instruct-v0.3-AWQ
 - **ID**: model_solidrust_mistral_7b_instruct_v0_3_awq
+- **Source**: 
+
+## Soofi-Project/Soofi-S-Isar-Preview
+- **ID**: model_soofi_project_soofi_s_isar_preview
 - **Source**: 
 
 ## soyaakinohara/qwen3.8-27b-abliterated-3.69bpw-12GB-MTP.gguf

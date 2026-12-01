@@ -1,0 +1,32 @@
+{
+  "_id": "67c248d12a6f7c1f2a448ee4",
+  "id": "KodCode/KodCode-V1",
+  "author": "KodCode",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2025-03-17T07:56:27.000Z",
+  "likes": 121,
+  "private": false,
+  "sha": "97d81f0695ddd7c5c02bfe16436db9a17a4a21e5",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\t🐱 KodCode: A Diverse, Challenging, and Verifiable Synthetic Dataset for Coding\n\t\n\nKodCode is the largest fully-synthetic open-source dataset providing verifiable solutions and tests for coding tasks. It contains 12 distinct subsets spanning various domains (from algorithmic to package-specific knowledge) and difficulty levels (from basic coding exercises to interview and competitive programming challenges). KodCode is designed for both supervised fine-tuning (SFT) and RL tuning.… See the full description on the dataset page: https://huggingface.co/datasets/KodCode/KodCode-V1.",
+  "downloads": 43057,
+  "tags": [
+    "language:en",
+    "license:cc-by-nc-4.0",
+    "size_categories:100K<n<1M",
+    "format:parquet",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:mlcroissant",
+    "library:polars",
+    "arxiv:2503.02951",
+    "region:us",
+    "code"
+  ],
+  "createdAt": "2025-02-28T23:37:53.000Z",
+  "key": "",
+  "unique_id": "dataset_kodcode_kodcode_v1",
+  "schema_version": "1.0"
+}
