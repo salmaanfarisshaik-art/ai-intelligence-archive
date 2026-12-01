@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.41813v1",
+  "schema_version": "1.0",
+  "name": "NoLBERT Calls It: What Managers Will Say, and When the Market Knows It",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.41813v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "q-fin.GN",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.41813v1",
+    "updated": "2026-11-30T18:25:55Z",
+    "published": "2026-11-30T18:25:55Z",
+    "title": "NoLBERT Calls It: What Managers Will Say, and When the Market Knows It",
+    "summary": "Kalshi sells contracts that pay a dollar if a company's executives say a given word on their next earnings call. We show that a language model with no view of the future can forecast these words, and that a week before the call it knows something the market does not. NoLBERT-Mentions reads a firm's two previous calls through NoLBERT-Calls, an encoder pretrained on text from 1976 to 1995 and adapted to calls up to 2023, and adds the word's mention history. On 70,231 contracts from 2025-26 calls it improves on a history-only model by 2.7% in Brier score, level with encoders pretrained on modern financial and web text. Added to the Kalshi price a week before the call, it cuts the price's Brier score by 2.3%; the price then moves a third of the way toward the model, as far as the outcomes justify, and has caught up by the hour of the call. Trading on the disagreement earns +5.4 cents per contract after fees on later calls (t = 3.7), against +0.3 cents for the same rule on the price alone. Backtests on the years an encoder has read flatter FinBERT-Calls 5.5 times as much as NoLBERT-Calls.",
+    "primary_category": "q-fin.GN"
+  },
+  "retrieval_timestamp": "2026-12-01T18:38:13Z",
+  "last_updated": "2026-11-30T18:25:55Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.41813v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.41825v1",
+  "schema_version": "1.0",
+  "name": "General-purpose Medical Dense Prediction via Visual In-context Learning",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.41825v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.41825v1",
+    "updated": "2026-11-30T18:29:14Z",
+    "published": "2026-11-30T18:29:14Z",
+    "title": "General-purpose Medical Dense Prediction via Visual In-context Learning",
+    "summary": "We explore how to make medical vision models generalizable across diverse tasks and scenarios by introducing a General-purpose Medical Dense Prediction (GMDP) task. Inspired by recent advances in in-context learning (ICL) from NLP, we propose a Generalist Registration-Aware In-context Learner (GRAIL), which leverages the spatial similarity of paired medical images to infer targets through visual context prompts. A Spatial Registration Transformer (SRT) is introduced to model the semantic deformation between images, enabling the transformation of context labels into the target. To establish a benchmark for GMDP evaluation, we also introduce Medical Generalist (MedGen), a comprehensive dataset covering five mainstream medical dense prediction tasks with over 77K labeled images, well-organized for developing GMDP algorithms. Extensive experiments demonstrate that our approach consistently surpasses existing baselines by large margins.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-01T18:38:13Z",
+  "last_updated": "2026-11-30T18:29:14Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.41825v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

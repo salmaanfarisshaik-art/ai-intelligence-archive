@@ -3430,6 +3430,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.37841v1](http://arxiv.org/abs/2611.37841v1)
 
+## Generalization, Explainability and Limitation of Weight-Space Programming
+- **ID**: arxiv_2611.37841v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37841v2](http://arxiv.org/abs/2611.37841v2)
+
 ## A Quantum Duality for Grokking Transformers
 - **ID**: arxiv_2611.37934v1
 - **Source**: ArXiv
@@ -3444,4 +3449,34 @@
 - **ID**: arxiv_2611.37942v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.37942v1](http://arxiv.org/abs/2611.37942v1)
+
+## ConceptBasis
+- **ID**: arxiv_2611.41772v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41772v1](http://arxiv.org/abs/2611.41772v1)
+
+## Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference
+- **ID**: arxiv_2611.41819v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41819v1](http://arxiv.org/abs/2611.41819v1)
+
+## Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards
+- **ID**: arxiv_2611.41862v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41862v1](http://arxiv.org/abs/2611.41862v1)
+
+## Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer
+- **ID**: arxiv_2611.41870v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41870v1](http://arxiv.org/abs/2611.41870v1)
+
+## The Emergence of Action Spaces in Reinforcement Learning
+- **ID**: arxiv_2611.41888v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41888v1](http://arxiv.org/abs/2611.41888v1)
+
+## When and Why Muon Wins: A Complexity-Theoretic Separation from SGD
+- **ID**: arxiv_2611.41906v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41906v1](http://arxiv.org/abs/2611.41906v1)
 

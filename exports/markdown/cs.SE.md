@@ -305,6 +305,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.17394v1](http://arxiv.org/abs/2609.17394v1)
 
+## ProgramDistill: From Interactive Web Apps to Verifiable Reference-Guided SWE Tasks
+- **ID**: arxiv_2609.18805v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.18805v2](http://arxiv.org/abs/2609.18805v2)
+
 ## AdaRepair-Mem: Adaptive Experience Orchestration for Repository-Level Program Repair
 - **ID**: arxiv_2609.20130v1
 - **Source**: ArXiv

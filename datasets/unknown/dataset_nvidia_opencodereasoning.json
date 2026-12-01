@@ -1,0 +1,31 @@
+{
+  "_id": "67ec47948647cfa17739af7a",
+  "id": "nvidia/OpenCodeReasoning",
+  "author": "nvidia",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2025-05-04T23:54:22.000Z",
+  "likes": 577,
+  "private": false,
+  "sha": "20a1ca19c0d050fe9057fc08339d6b370ec1c67a",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tOpenCodeReasoning: Advancing Data Distillation for Competitive Coding\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tData Overview\n\t\n\nOpenCodeReasoning is the largest reasoning-based synthetic dataset to date for coding, comprises 735,255 samples in Python across 28,319 unique competitive programming \nquestions. OpenCodeReasoning is designed for supervised fine-tuning (SFT).\n\nTechnical Report - Discover the methodology and technical details behind OpenCodeReasoning.\nGithub Repo - Access the complete pipeline used… See the full description on the dataset page: https://huggingface.co/datasets/nvidia/OpenCodeReasoning.",
+  "downloads": 43519,
+  "tags": [
+    "task_categories:text-generation",
+    "license:cc-by-4.0",
+    "size_categories:100K<n<1M",
+    "format:parquet",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2504.01943",
+    "region:us",
+    "synthetic"
+  ],
+  "createdAt": "2025-04-01T20:07:48.000Z",
+  "key": "",
+  "unique_id": "dataset_nvidia_opencodereasoning",
+  "schema_version": "1.0"
+}

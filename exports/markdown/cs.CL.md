@@ -5845,6 +5845,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.34938v1](http://arxiv.org/abs/2611.34938v1)
 
+## Looped Transformers: Architecture, Training, and Inference
+- **ID**: arxiv_2611.35712v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.35712v2](http://arxiv.org/abs/2611.35712v2)
+
 ## Rectifying Latent Dynamics inside Looped Transformers
 - **ID**: arxiv_2611.37814v1
 - **Source**: ArXiv
@@ -5869,4 +5874,29 @@
 - **ID**: arxiv_2611.37917v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.37917v1](http://arxiv.org/abs/2611.37917v1)
+
+## Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use
+- **ID**: arxiv_2611.41768v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41768v1](http://arxiv.org/abs/2611.41768v1)
+
+## Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?
+- **ID**: arxiv_2611.41807v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41807v1](http://arxiv.org/abs/2611.41807v1)
+
+## Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context
+- **ID**: arxiv_2611.41874v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41874v1](http://arxiv.org/abs/2611.41874v1)
+
+## Seen Is Set in Stone: Do LLM Agents Know When Not to Look?
+- **ID**: arxiv_2611.41883v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41883v1](http://arxiv.org/abs/2611.41883v1)
+
+## QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers
+- **ID**: arxiv_2611.41884v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41884v1](http://arxiv.org/abs/2611.41884v1)
 

@@ -1455,3 +1455,13 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.37948v1](http://arxiv.org/abs/2611.37948v1)
 
+## RoMA: VLM as Universal Robot Policy via Environment Scaling
+- **ID**: arxiv_2611.41797v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41797v1](http://arxiv.org/abs/2611.41797v1)
+
+## RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement
+- **ID**: arxiv_2611.41908v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41908v1](http://arxiv.org/abs/2611.41908v1)
+

@@ -326,7 +326,7 @@
 - **ID**: hf_ds_661fd64b78f1a52516055d33
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/nicoboou/IDRCell100k](https://huggingface.co/datasets/nicoboou/IDRCell100k)
-- **Tags**: biology, medical, modality:image, region:us, size_categories:100K<n<1M, task_categories:feature-extraction
+- **Tags**: biology, format:imagefolder, library:datasets, library:mlcroissant, medical, modality:image, region:us, size_categories:100K<n<1M, task_categories:feature-extraction
 
 ## HuggingFaceFW/fineweb
 - **ID**: hf_ds_66212f29fb07c3e05ad0432e
@@ -614,7 +614,7 @@
 - **ID**: hf_ds_67e58fa6625f0f6c8447f37c
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/tasl-lab/uniocc](https://huggingface.co/datasets/tasl-lab/uniocc)
-- **Tags**: 3d, 3d-occupancy, CARLA, OpenCOOD, Waymo, arxiv:2503.24381, autonomous-driving, benchmark, flow-estimation, license:mit, modality:3d, multi-modal, nuScenes, occupancy-forecasting, occupancy-prediction, region:us, task_categories:image-to-3d
+- **Tags**: 3d, 3d-occupancy, CARLA, OpenCOOD, Waymo, arxiv:2503.24381, autonomous-driving, benchmark, flow-estimation, license:mit, modality:3d, modality:image, multi-modal, nuScenes, occupancy-forecasting, occupancy-prediction, region:us, task_categories:image-to-3d
 
 ## updatebao/geonamebase_1
 - **ID**: hf_ds_67eb39ec9c3049765889d084
@@ -722,7 +722,7 @@
 - **ID**: hf_ds_6860e1f20ec2862c77415b90
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/YiboZhang2001/TexVerse](https://huggingface.co/datasets/YiboZhang2001/TexVerse)
-- **Tags**: 3D, arxiv:2508.10868, language:en, license:odc-by, region:us
+- **Tags**: 3D, arxiv:2508.10868, language:en, license:odc-by, modality:3d, region:us
 
 ## helenqu/GenPairs
 - **ID**: hf_ds_686743434bec712618e60217
@@ -1390,6 +1390,12 @@
 - **URL**: [https://huggingface.co/datasets/JoeLiu996/NatureBench](https://huggingface.co/datasets/JoeLiu996/NatureBench)
 - **Tags**: arxiv:2606.24530, benchmark, coding-agents, format:json, language:en, library:datasets, library:mlcroissant, library:pandas, library:polars, license:other, modality:image, modality:text, nature, region:us, scientific-machine-learning, size_categories:n<1K
 
+## linxy/USDT-M_Perpetual_Futures
+- **ID**: hf_ds_6a5057faeddbe6c98682ed1a
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/linxy/USDT-M_Perpetual_Futures](https://huggingface.co/datasets/linxy/USDT-M_Perpetual_Futures)
+- **Tags**: binance, cryptocurrency, finance, futures, language:en, language:zh, license:mit, perpetual, region:us, size_categories:10M<n<100M, task_categories:time-series-forecasting
+
 ## fujinchu/imgbed
 - **ID**: hf_ds_6a517a8032bfea14be5a68aa
 - **Source**: HuggingFace Datasets
@@ -1406,7 +1412,7 @@
 - **ID**: hf_ds_6a5485bf73e76a43b79498f6
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/axisrobotics/Franka-Datasets-v2](https://huggingface.co/datasets/axisrobotics/Franka-Datasets-v2)
-- **Tags**: arxiv:2607.21588, arxiv:2610.18869, franka, imitation-learning, language:en, lerobot, region:us, robot-manipulation, robotics, simulation, vision-language-action
+- **Tags**: arxiv:2607.21588, arxiv:2610.18869, franka, imitation-learning, language:en, lerobot, modality:video, region:us, robot-manipulation, robotics, simulation, vision-language-action
 
 ## willi19/autodex-gallery-video
 - **ID**: hf_ds_6a580014dab1978b184dc4a0
@@ -1574,7 +1580,7 @@
 - **ID**: hf_ds_6ac0e3e0aadad5e0492a39f0
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/roisincrtai/ptb-xl-1.0.3](https://huggingface.co/datasets/roisincrtai/ptb-xl-1.0.3)
-- **Tags**: modality:text, region:us, size_categories:10K<n<100K
+- **Tags**: format:text, library:datasets, library:mlcroissant, modality:text, region:us, size_categories:10K<n<100K
 
 ## carlotabronze/sm-stuff
 - **ID**: hf_ds_6ac6b608bd990480ebe6e800
@@ -1629,6 +1635,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/visionhdstream/data-vision-01](https://huggingface.co/datasets/visionhdstream/data-vision-01)
 - **Tags**: library:datasets, library:mlcroissant, modality:video, region:us, size_categories:n<1K
+
+## LingYu-Robotics/lingyu-realworld-robotics-dataset
+- **ID**: hf_ds_6adcd18137bf4e9e975fd5cd
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/LingYu-Robotics/lingyu-realworld-robotics-dataset](https://huggingface.co/datasets/LingYu-Robotics/lingyu-realworld-robotics-dataset)
+- **Tags**: LeRobot, bimanual, dual-arm, embodied-ai, first-person, imitation-learning, language:en, library:datasets, library:lerobot, library:mlcroissant, license:cc-by-nc-sa-4.0, long-horizon, modality:video, real-world, region:us, robotics, size_categories:10K<n<100K, teleoperation
 
 ## miniiohinkimsavol/copyright-detection-videos
 - **ID**: hf_ds_6adf714965d27a395f029c31

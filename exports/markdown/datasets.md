@@ -1469,6 +1469,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_bunqi_oanda_usdjpy_usdjpy
+- **Source**: 
+
+## 
 - **ID**: dataset_bunqi_oanda_xauusd_gold
 - **Source**: 
 
@@ -1705,6 +1709,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_choucsan_mimo_claude_code_traces_1k
+- **Source**: 
+
+## 
 - **ID**: dataset_chrise222_weathersynthetic
 - **Source**: 
 
@@ -1826,6 +1834,10 @@
 
 ## 
 - **ID**: dataset_codepawl_abo_glb
+- **Source**: 
+
+## 
+- **ID**: dataset_codepawl_objaverse_clean_glb
 - **Source**: 
 
 ## 
@@ -2569,7 +2581,15 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_espnet_yodas1_1
+- **Source**: 
+
+## 
 - **ID**: dataset_espnet_yodas2
+- **Source**: 
+
+## 
+- **ID**: dataset_espnet_yodas2_1
 - **Source**: 
 
 ## 
@@ -6025,6 +6045,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_jiaxuannn_llm_as_reviewer
+- **Source**: 
+
+## 
 - **ID**: dataset_jieyuz2_wrench
 - **Source**: 
 
@@ -6317,6 +6341,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_kodcode_kodcode_v1
+- **Source**: 
+
+## 
 - **ID**: dataset_kodcode_kodcode_v1_sft_r1
 - **Source**: 
 
@@ -6402,6 +6430,10 @@
 
 ## 
 - **ID**: dataset_labofsahil_pypi_packages_metadata_dataset
+- **Source**: 
+
+## 
+- **ID**: dataset_laion_academic_textbook_links
 - **Source**: 
 
 ## 
@@ -6670,6 +6702,10 @@
 
 ## 
 - **ID**: dataset_lindseylarson3372_images
+- **Source**: 
+
+## 
+- **ID**: dataset_lingada_3dharnessbench
 - **Source**: 
 
 ## 
@@ -6962,6 +6998,10 @@
 
 ## 
 - **ID**: dataset_lukaemon_bbh
+- **Source**: 
+
+## 
+- **ID**: dataset_lukakuma_web_trajectories_preference_raw
 - **Source**: 
 
 ## 
@@ -7849,11 +7889,19 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_nebius_swe_agent_trajectories
+- **Source**: 
+
+## 
 - **ID**: dataset_nebius_swe_bench_extra
 - **Source**: 
 
 ## 
 - **ID**: dataset_nebius_swe_rebench
+- **Source**: 
+
+## 
+- **ID**: dataset_nebius_swe_rebench_leaderboard_trajectories
 - **Source**: 
 
 ## 
@@ -8613,6 +8661,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_opencoder_llm_opc_sft_stage2
+- **Source**: 
+
+## 
 - **ID**: dataset_opencsg_chinese_fineweb_edu_v2
 - **Source**: 
 
@@ -9042,6 +9094,10 @@
 
 ## 
 - **ID**: dataset_pjpjq_blofin_oi_data
+- **Source**: 
+
+## 
+- **ID**: dataset_pjpjq_bybit_oi_ws_data
 - **Source**: 
 
 ## 
@@ -9926,6 +9982,10 @@
 
 ## 
 - **ID**: dataset_servicenow_groundcua
+- **Source**: 
+
+## 
+- **ID**: dataset_servicenow_workarena_instances
 - **Source**: 
 
 ## 
@@ -11169,6 +11229,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_villanovaai_multi_cosyn_400k
+- **Source**: 
+
+## 
 - **ID**: dataset_vinai_phost
 - **Source**: 
 
@@ -11402,6 +11466,10 @@
 
 ## 
 - **ID**: dataset_wegrthj_l36l5h_qi9l_data
+- **Source**: 
+
+## 
+- **ID**: dataset_wegrthj_l36l5h_qi9l_raw
 - **Source**: 
 
 ## 

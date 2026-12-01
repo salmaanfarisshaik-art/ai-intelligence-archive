@@ -5830,3 +5830,58 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.37957v1](http://arxiv.org/abs/2611.37957v1)
 
+## Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs
+- **ID**: arxiv_2611.41784v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41784v1](http://arxiv.org/abs/2611.41784v1)
+
+## Priced, not passed: what accounting agents actually lose in a SPED-native audit environment
+- **ID**: arxiv_2611.41804v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41804v1](http://arxiv.org/abs/2611.41804v1)
+
+## FormalGen: Agentic formalization and verification of physical mechanisms for compositional design
+- **ID**: arxiv_2611.41809v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41809v1](http://arxiv.org/abs/2611.41809v1)
+
+## A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model
+- **ID**: arxiv_2611.41820v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41820v1](http://arxiv.org/abs/2611.41820v1)
+
+## Shrink by the Tail, Cap by the Mean: Per-Crop Dosing for Few-Shot Denoiser Adaptation
+- **ID**: arxiv_2611.41823v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41823v1](http://arxiv.org/abs/2611.41823v1)
+
+## Reciprocal World Models: Mutual Refinement of Planning and Imagination
+- **ID**: arxiv_2611.41827v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41827v1](http://arxiv.org/abs/2611.41827v1)
+
+## In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models
+- **ID**: arxiv_2611.41836v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41836v1](http://arxiv.org/abs/2611.41836v1)
+
+## MExAS: Measuring Exhaustive Agentic Search
+- **ID**: arxiv_2611.41869v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41869v1](http://arxiv.org/abs/2611.41869v1)
+
+## Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models
+- **ID**: arxiv_2611.41871v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41871v1](http://arxiv.org/abs/2611.41871v1)
+
+## EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training
+- **ID**: arxiv_2611.41901v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41901v1](http://arxiv.org/abs/2611.41901v1)
+
+## SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection
+- **ID**: arxiv_2611.41910v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41910v1](http://arxiv.org/abs/2611.41910v1)
+

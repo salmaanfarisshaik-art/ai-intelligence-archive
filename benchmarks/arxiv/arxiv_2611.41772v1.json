@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.41772v1",
+  "schema_version": "1.0",
+  "name": "ConceptBasis",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.41772v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.41772v1",
+    "updated": "2026-11-30T18:09:20Z",
+    "published": "2026-11-30T18:09:20Z",
+    "title": "ConceptBasis",
+    "summary": "The linear representation hypothesis proposes that semantic concepts are encoded as directions in a model's embedding space. Directions estimated with linear probes or differences between group means already support useful concept readout, steering, and debiasing. However, directions that work individually need not form a separable, additive coordinate system. Such a coordinate system would make output embeddings natively interpretable and enable more precise test-time interventions. Group-mean-derived directions can be confounded by co-occurring concepts, while directions estimated after controlling for those co-occurrences can still overlap geometrically. We introduce ConceptBasis, which constructs a fixed concept dictionary and dense label matrix, uses joint ridge regression to estimate partial concept effects, and trains lightweight image and text adapters to reduce the remaining overlap while retaining contrastive retrieval. We evaluate direction overlap and class-disjoint compositional retrieval on the THINGS object dataset. Compared with orthogonality training on group-mean-derived directions, ConceptBasis reduces root-mean-square (RMS) overlap from .124 to .057 and raises ten-attribute compositional Recall@5 from .620 to .728, while bidirectional image-text Recall@5 remains virtually unchanged.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-01T18:38:13Z",
+  "last_updated": "2026-11-30T18:09:20Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.41772v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

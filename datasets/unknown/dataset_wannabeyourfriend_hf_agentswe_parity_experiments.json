@@ -1,0 +1,25 @@
+{
+  "_id": "6b0ca274d1fa6a6130eb08b4",
+  "id": "wannabeyourfriend-hf/agentswe-parity-experiments",
+  "author": "wannabeyourfriend-hf",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-11-29T22:22:47.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "b7902239de0879acdf6264446ac5d45c17166436",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tAgentSWE parity experiments\n\t\n\nHarbor adapter: harbor-index/adapters#60 (src/agentswe).\nOriginal benchmark: VectorSpaceLab/AgentSWE @ 6643c739.\n\n\t\n\t\t\n\t\n\t\n\t\tConfiguration (both sides)\n\t\n\n\nTasks: database-analytics, scientific-pdf-translation, evidence-grounded-document-qa (--split parity).\nBuilder: Codex 0.144.1 with the AgentSWE-Lite catalog, gpt-6.1-sol, effort max, 2 h session.\nRuntime and judge: deepseek-v4.1-flash-1017 (lite-v1.1 efforts: runtime high, judge max).\nFormal… See the full description on the dataset page: https://huggingface.co/datasets/wannabeyourfriend-hf/agentswe-parity-experiments.",
+  "downloads": 59742,
+  "tags": [
+    "size_categories:1K<n<10K",
+    "modality:text",
+    "library:datasets",
+    "library:harbor",
+    "library:mlcroissant",
+    "region:us"
+  ],
+  "createdAt": "2026-11-29T22:08:52.000Z",
+  "key": "",
+  "unique_id": "dataset_wannabeyourfriend_hf_agentswe_parity_experiments",
+  "schema_version": "1.0"
+}

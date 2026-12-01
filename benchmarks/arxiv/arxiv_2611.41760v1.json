@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.41760v1",
+  "schema_version": "1.0",
+  "name": "Anchor the Man, Move the Camera",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.41760v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.41760v1",
+    "updated": "2026-11-30T18:00:46Z",
+    "published": "2026-11-30T18:00:46Z",
+    "title": "Anchor the Man, Move the Camera",
+    "summary": "Existing camera-controlled video generation methods often fail when a person is the main subject. Due to the ambiguous implicit camera representation or inaccurate explicit geometry estimation, the generated video often displays incoherent camera changes between the\n  human and the background, as well as distorted human structure or motion. We introduce AnchorMan, a video-to-video method that uses the human body as a geometric anchor for camera control. Given a source video and a target camera trajectory, we reconstruct a body mesh\n  from the first frame and render it along the estimated source trajectory and the requested target trajectory. The paired renderings specify the viewpoint change relative to the subject, independent of the unknown scene scale, and supply body geometry for sides the\n  source never shows. Replacing the fixed mesh with a sequence of posed meshes extends the same condition to motion control. We train a bidirectional model on synthetic renderings and real captures, and distill a causal variant that accepts updated camera commands as it\n  generates successive chunks. On an extensive camera-control benchmark, AnchorMan achieves the highest joint success rate across camera, subject, and image-quality checks and the lowest body-orientation error on orbit trajectories. We plan to release the model weights\n  and source code. Project page: https://kytttt.github.io/AnchorMan/",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-01T18:38:13Z",
+  "last_updated": "2026-11-30T18:00:46Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.41760v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -2123,6 +2123,9 @@
     "source": "HuggingFace Datasets",
     "tags": [
       "biology",
+      "format:imagefolder",
+      "library:datasets",
+      "library:mlcroissant",
       "medical",
       "modality:image",
       "region:us",
@@ -3574,6 +3577,7 @@
       "flow-estimation",
       "license:mit",
       "modality:3d",
+      "modality:image",
       "multi-modal",
       "nuScenes",
       "occupancy-forecasting",
@@ -4018,6 +4022,7 @@
       "arxiv:2508.10868",
       "language:en",
       "license:odc-by",
+      "modality:3d",
       "region:us"
     ],
     "links": {
@@ -6957,6 +6962,35 @@
     "local_path": "datasets/joeliu996/hf_ds_6a4f0a92e633070a2d287ef9.json"
   },
   {
+    "id": "hf_ds_6a5057faeddbe6c98682ed1a",
+    "title": "linxy/USDT-M_Perpetual_Futures",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "binance",
+      "cryptocurrency",
+      "finance",
+      "futures",
+      "language:en",
+      "language:zh",
+      "license:mit",
+      "perpetual",
+      "region:us",
+      "size_categories:10M<n<100M",
+      "task_categories:time-series-forecasting"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/linxy"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/linxy/USDT-M_Perpetual_Futures",
+    "local_path": "datasets/linxy/hf_ds_6a5057faeddbe6c98682ed1a.json"
+  },
+  {
     "id": "hf_ds_6a517a8032bfea14be5a68aa",
     "title": "fujinchu/imgbed",
     "category": "dataset",
@@ -7021,6 +7055,7 @@
       "imitation-learning",
       "language:en",
       "lerobot",
+      "modality:video",
       "region:us",
       "robot-manipulation",
       "robotics",
@@ -7731,6 +7766,9 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
+      "format:text",
+      "library:datasets",
+      "library:mlcroissant",
       "modality:text",
       "region:us",
       "size_categories:10K<n<100K"
@@ -7952,6 +7990,42 @@
     },
     "source_url": "https://huggingface.co/datasets/visionhdstream/data-vision-01",
     "local_path": "datasets/visionhdstream/hf_ds_6ada2ff08f0f9c17f60ebac9.json"
+  },
+  {
+    "id": "hf_ds_6adcd18137bf4e9e975fd5cd",
+    "title": "LingYu-Robotics/lingyu-realworld-robotics-dataset",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "LeRobot",
+      "bimanual",
+      "dual-arm",
+      "embodied-ai",
+      "first-person",
+      "imitation-learning",
+      "language:en",
+      "library:datasets",
+      "library:lerobot",
+      "library:mlcroissant",
+      "license:cc-by-nc-sa-4.0",
+      "long-horizon",
+      "modality:video",
+      "real-world",
+      "region:us",
+      "robotics",
+      "size_categories:10K<n<100K",
+      "teleoperation"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/LingYu-Robotics"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/LingYu-Robotics/lingyu-realworld-robotics-dataset",
+    "local_path": "datasets/lingyu-robotics/hf_ds_6adcd18137bf4e9e975fd5cd.json"
   },
   {
     "id": "hf_ds_6adf714965d27a395f029c31",

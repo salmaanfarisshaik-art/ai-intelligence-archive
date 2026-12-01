@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.41819v1",
+  "schema_version": "1.0",
+  "name": "Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.41819v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.41819v1",
+    "updated": "2026-11-30T18:26:55Z",
+    "published": "2026-11-30T18:26:55Z",
+    "title": "Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference",
+    "summary": "LLMs require a significant amount of resources during autoregressive generation, but not all tokens are equal. Token prediction is a task of varying difficulty, but monolithic architectures allocate the same compute regardless of the difficulty of prediction. Progressive inference, where representations are incrementally computed and refined as needed, can address this challenge. This has traditionally been achieved through early-exiting methods that operate along the depth dimension of the network. Elastic networks that operate along the width dimension can select a different computational budget per input, but the resulting outputs cannot be progressively refined. We identify the missing property as prefix invariance: the intermediate representations of smaller submodels are prefixes of larger ones. To this end, we propose Prefix-LM: an architectural design that achieves prefix invariance by enforcing block-triangular maps, enabling KV cache sharing and full reuse of intermediate computations. We apply Prefix-LM at the 1B scale, demonstrating practical speedups and establishing prefix invariance as a useful foundation for adaptive computation.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-01T18:38:13Z",
+  "last_updated": "2026-11-30T18:26:55Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.41819v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

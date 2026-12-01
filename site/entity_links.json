@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:06:21Z",
+  "generated_at": "2026-12-01T18:39:25Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -1437,6 +1437,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_bartowski_deepseek_ai_deepseek_v3_0324_gguf",
+      "target_id": "hf_deepseek-ai_DeepSeek-V3-0324",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_bartowski_deepseek_r1_distill_llama_70b_gguf",
       "target_id": "hf_deepseek-ai_DeepSeek-R1-Distill-Llama-70B",
       "type": "derived_from"
@@ -1832,6 +1837,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_bartowski_primeintellect_intellect_3_gguf",
+      "target_id": "hf_PrimeIntellect_INTELLECT-3",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_bartowski_qwen2_5_0_5b_instruct_gguf",
       "target_id": "hf_Qwen_Qwen2.5-0.5B-Instruct",
       "type": "derived_from"
@@ -1974,6 +1984,11 @@
     {
       "source_id": "model_bartowski_spark_x2_6_4b_gguf",
       "target_id": "hf_XHToken_Spark-X2.6-4B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_bartowski_stepfun_ai_step_3_5_flash_gguf",
+      "target_id": "hf_stepfun-ai_Step-3.5-Flash",
       "type": "derived_from"
     },
     {
@@ -2339,6 +2354,21 @@
     {
       "source_id": "model_casperhansen_mistral_nemo_instruct_2407_awq",
       "target_id": "hf_mistralai_Mistral-Nemo-Instruct-2407",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_ccore_inkling_2_mini_3d_coder",
+      "target_id": "hf_ccore_ThreeJS-3D-Scenes",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_ccore_inkling_2_mini_3d_coder",
+      "target_id": "hf_ccore_ThreeJS-3D-Scenes-v2",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_ccore_inkling_2_mini_3d_coder",
+      "target_id": "hf_thinkingmachines_Inkling-2-Mini",
       "type": "derived_from"
     },
     {
@@ -2719,6 +2749,11 @@
     {
       "source_id": "model_davidau_openai_gpt_oss_20b_heretic_uncensored_neo_imatrix_gguf",
       "target_id": "hf_p-e-w_gpt-oss-20b-heretic",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_davidau_qwen3_128k_30b_a3b_neo_max_imatrix_gguf",
+      "target_id": "hf_Qwen_Qwen3-30B-A3B",
       "type": "derived_from"
     },
     {
@@ -9292,6 +9327,11 @@
       "type": "trained_on"
     },
     {
+      "source_id": "model_ryn1998_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
+      "target_id": "hf_Qwen_Qwen3.8-27B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_s4nfs_neeto_1_0_8b",
       "target_id": "hf_GBaker_MedQA-USMLE-4-options-hf",
       "type": "trained_on"
@@ -11029,6 +11069,11 @@
     {
       "source_id": "model_unsloth_qwen_agentworld_35b_a3b_gguf",
       "target_id": "hf_Qwen_Qwen-AgentWorld-35B-A3B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_unsloth_seed_oss_36b_instruct_gguf",
+      "target_id": "hf_ByteDance-Seed_Seed-OSS-36B-Instruct",
       "type": "derived_from"
     },
     {

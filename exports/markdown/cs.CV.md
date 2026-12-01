@@ -605,6 +605,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2601.09859v2](http://arxiv.org/abs/2601.09859v2)
 
+## MHA2MLA-VLM: Enabling DeepSeek's Economical Multi-Head Latent Attention across Vision-Language Models
+- **ID**: arxiv_2601.11464v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2601.11464v2](http://arxiv.org/abs/2601.11464v2)
+
 ## UAV-Based Infrastructure Inspections: A Literature Review and Proposed Framework for AEC+FM
 - **ID**: arxiv_2601.11665v3
 - **Source**: ArXiv
@@ -1699,6 +1704,11 @@
 - **ID**: arxiv_2606.19341v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.19341v1](http://arxiv.org/abs/2606.19341v1)
+
+## Learning When to Denoise: Asynchronous Schedules for Faster Multi-Representation Diffusion Training
+- **ID**: arxiv_2606.19662v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.19662v2](http://arxiv.org/abs/2606.19662v2)
 
 ## PCFootprint: A Large-Scale Dataset and Benchmark for Vectorized Building Footprint Extraction from Aerial LiDAR Point Clouds
 - **ID**: arxiv_2606.20455v1
@@ -4329,6 +4339,11 @@
 - **ID**: arxiv_2608.31113v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.31113v1](http://arxiv.org/abs/2608.31113v1)
+
+## BLARM: Animating 3D Objects from Video via Blending Latent Rigid Motion Primitives
+- **ID**: arxiv_2608.31113v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.31113v3](http://arxiv.org/abs/2608.31113v3)
 
 ## BRF-GS: Hyperspectral Bidirectional Reflectance Factor Modeling and Image Generation Based on 3D Gaussian Splatting
 - **ID**: arxiv_2608.31159v1
@@ -9275,6 +9290,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.34944v1](http://arxiv.org/abs/2611.34944v1)
 
+## Beyond Majority Vote: Judge-Guided Test-Time Reinforcement Learning for Vision-Language Models
+- **ID**: arxiv_2611.36766v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.36766v2](http://arxiv.org/abs/2611.36766v2)
+
 ## Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators
 - **ID**: arxiv_2611.37825v1
 - **Source**: ArXiv
@@ -9359,4 +9379,89 @@
 - **ID**: arxiv_2611.37956v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.37956v1](http://arxiv.org/abs/2611.37956v1)
+
+## StairDrop: Hierarchical Token Dropping for Diffusion Transformers
+- **ID**: arxiv_2611.41748v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41748v1](http://arxiv.org/abs/2611.41748v1)
+
+## Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography
+- **ID**: arxiv_2611.41753v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41753v1](http://arxiv.org/abs/2611.41753v1)
+
+## Anchor the Man, Move the Camera
+- **ID**: arxiv_2611.41760v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41760v1](http://arxiv.org/abs/2611.41760v1)
+
+## From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs
+- **ID**: arxiv_2611.41777v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41777v1](http://arxiv.org/abs/2611.41777v1)
+
+## Scaling Mixture-of-Experts Image Generators with Better Representations
+- **ID**: arxiv_2611.41781v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41781v1](http://arxiv.org/abs/2611.41781v1)
+
+## Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors
+- **ID**: arxiv_2611.41803v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41803v1](http://arxiv.org/abs/2611.41803v1)
+
+## General-purpose Medical Dense Prediction via Visual In-context Learning
+- **ID**: arxiv_2611.41825v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41825v1](http://arxiv.org/abs/2611.41825v1)
+
+## Direction-Aware Kinematics-Conditioned Graph Hypernetwork for Human Trajectory Prediction
+- **ID**: arxiv_2611.41838v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41838v1](http://arxiv.org/abs/2611.41838v1)
+
+## ABD-TDA:Attention-Based Deep and Topological Feature Fusion for Histopathological Cancer Classification
+- **ID**: arxiv_2611.41840v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41840v1](http://arxiv.org/abs/2611.41840v1)
+
+## It's Not Too Late to Boost Your Latents: Semantic-Aware Decoding for Latent Generative Models
+- **ID**: arxiv_2611.41864v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41864v1](http://arxiv.org/abs/2611.41864v1)
+
+## Vision in the Era of Agents: Toward Recursive Self-Improvement
+- **ID**: arxiv_2611.41879v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41879v1](http://arxiv.org/abs/2611.41879v1)
+
+## FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows
+- **ID**: arxiv_2611.41893v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41893v1](http://arxiv.org/abs/2611.41893v1)
+
+## LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control
+- **ID**: arxiv_2611.41903v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41903v1](http://arxiv.org/abs/2611.41903v1)
+
+## DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image
+- **ID**: arxiv_2611.41904v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41904v1](http://arxiv.org/abs/2611.41904v1)
+
+## Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction
+- **ID**: arxiv_2611.41905v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41905v1](http://arxiv.org/abs/2611.41905v1)
+
+## DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors
+- **ID**: arxiv_2611.41907v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41907v1](http://arxiv.org/abs/2611.41907v1)
+
+## Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation
+- **ID**: arxiv_2611.41909v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41909v1](http://arxiv.org/abs/2611.41909v1)
 

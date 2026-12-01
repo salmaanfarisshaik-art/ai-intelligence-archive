@@ -5186,6 +5186,11 @@
 - **URL**: [https://openai.com/index/openai-available-at-fedramp-moderate](https://openai.com/index/openai-available-at-fedramp-moderate)
 
 ## 
+- **ID**: rss_https://openai.com/index/openai-aws-reinvent-2026
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/openai-aws-reinvent-2026](https://openai.com/index/openai-aws-reinvent-2026)
+
+## 
 - **ID**: rss_https://openai.com/index/openai-baselines-acktr-a2c
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/openai-baselines-acktr-a2c](https://openai.com/index/openai-baselines-acktr-a2c)

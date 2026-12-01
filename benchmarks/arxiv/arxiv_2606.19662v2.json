@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2606.19662v2",
+  "schema_version": "1.0",
+  "name": "Learning When to Denoise: Asynchronous Schedules for Faster Multi-Representation Diffusion Training",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2606.19662v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2606.19662v2",
+    "updated": "2026-11-30T18:20:09Z",
+    "published": "2026-06-18T00:13:42Z",
+    "title": "Learning When to Denoise: Asynchronous Schedules for Faster Multi-Representation Diffusion Training",
+    "summary": "Multi-representation diffusion models can improve visual synthesis by denoising complementary views of an image, but their performance depends critically on the asynchronous schedule that determines when each representation is denoised. We propose to learn this schedule. Our method formulates asynchronous flow matching over multiple representation spaces and uses a schedule-corrected objective that keeps each representation's local noising-time weights fixed as the schedule changes. We instantiate the schedule with a flexible parametric class that is convex and monotone by construction, and learn it using a fast joint probe with less than 1% additional training compute. On ImageNet $256\\times256$, the learned schedule substantially improves both convergence speed and final quality under a matched 675M-parameter XL backbone. With AutoGuidance, our 200-epoch model reaches FID 1.05, matching the 800-epoch SFD-XL baseline with $4\\times$ less training. Training to 600 epochs achieves FID 1.02, below the 1.04 of the 1B-parameter SFD-XXL while using fewer parameters. In the unguided setting, our 200-epoch model reaches FID 2.37, already below the best 800-epoch SFD-XL result (2.54) at $4\\times$ less training, and improves to FID 2.14 at 600 epochs. Code is available at https://github.com/bsq532087/LWD.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-01T18:38:13Z",
+  "last_updated": "2026-11-30T18:20:09Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2606.19662v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -645,3 +645,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.37857v1](http://arxiv.org/abs/2611.37857v1)
 
+## LLMs Leak Secrets Through Unrelated Outputs
+- **ID**: arxiv_2611.41785v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41785v1](http://arxiv.org/abs/2611.41785v1)
+

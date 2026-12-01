@@ -1,0 +1,28 @@
+{
+  "_id": "6ae805af6feb43cbf9f98347",
+  "id": "yyoraa/vast3-mobilemanipbench-results",
+  "author": "yyoraa",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-11-18T04:22:23.000Z",
+  "likes": 1,
+  "private": false,
+  "sha": "2375f55cf0e140f0452691c86812fd5cdc89a31d",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tMobileManipBench: videos and progress\n\t\n\nUpdated 2026-11-18 04:22 UTC (generated, do not edit). 60 tasks × 3 robots (go2_arm, sawyer_umi, stretch3) = 180 cells.\n怎么重建这个页面、监控进度的脚本(给别的 agent 看):整个文件夹 rebuild_kit/,从 00_START_HERE.md 开始。\n\n\t\n\t\t\n\t\n\t\n\t\tProgress\n\t\n\n\n\t\n\t\t\n\n\n\n\n\t\t\nfinished tasks (Gate 3 ≥ 3/5 + new video + owner validation on all 3 robots)\n37 / 60\n\n\ncells finished (new video + owner validation)\n140 / 180\n\n\ncells with a new follow-camera video, waiting for the owner\n11 / 180… See the full description on the dataset page: https://huggingface.co/datasets/yyoraa/vast3-mobilemanipbench-results.",
+  "downloads": 53878,
+  "tags": [
+    "size_categories:n<1K",
+    "modality:image",
+    "modality:video",
+    "library:datasets",
+    "library:mlcroissant",
+    "region:us",
+    "robotics",
+    "mobile-manipulation",
+    "benchmark"
+  ],
+  "createdAt": "2026-11-02T03:38:23.000Z",
+  "key": "",
+  "unique_id": "dataset_yyoraa_vast3_mobilemanipbench_results",
+  "schema_version": "1.0"
+}

@@ -9,7 +9,7 @@
   "private": false,
   "sha": "21290f6d47ae765def3c799281e8cf6e4bc22a22",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tALE QEMU runner image\n\t\n\nagentslastexam/ale-qemu is the container-side runtime used by the ALE qemu\nprovider. It packages QEMU, KVM integration, NAT networking, noVNC, and process\nsupervision. The Ubuntu or Windows guest is supplied separately as\n/storage/data.qcow2.\nDocker is the container runtime. Dockur is the upstream QEMU-in-Docker project\nwhose startup and networking stack this image inherits. ALE adds a stable\nrunner contract around that upstream image.\nThe image is based on… See the full description on the dataset page: https://huggingface.co/datasets/agents-last-exam/ale-images-qcow2.",
-  "downloads": 43955,
+  "downloads": 45526,
   "tags": [
     "region:us"
   ],

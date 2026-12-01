@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.35712v2",
+  "schema_version": "1.0",
+  "name": "Looped Transformers: Architecture, Training, and Inference",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.35712v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.35712v2",
+    "updated": "2026-11-30T18:22:46Z",
+    "published": "2026-11-26T07:53:52Z",
+    "title": "Looped Transformers: Architecture, Training, and Inference",
+    "summary": "Looped Transformers repeatedly apply shared layers or blocks to evolving hidden representations, enabling deeper computation without a proportional increase in model size and, in some architectures, flexible inference depths. Despite growing interest in looped Transformers, understanding when recurrent computation improves model quality or computational efficiency remains challenging due to the diversity of design choices and evaluation settings. In this paper, we present a unified analysis of looped Transformers for language modeling and NLP along three complementary design axes: architecture, training, and inference. Beyond organizing existing approaches, we synthesize theoretical and empirical evidence to identify common patterns, characterize trade-offs, and examine the conditions under which recurrent computation is beneficial. Our analysis highlights that the benefits of parameter sharing depend on resource constraints and evaluation metrics, while reductions in recurrent computation do not necessarily translate into practical efficiency gains. Building on these findings, we propose a framework for selecting and evaluating looped Transformers under application-specific constraints and illustrate its use through two deployment scenarios. We further identify open challenges and future research directions.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-01T18:38:13Z",
+  "last_updated": "2026-11-30T18:22:46Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.35712v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}
