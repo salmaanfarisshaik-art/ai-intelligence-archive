@@ -76,6 +76,11 @@
 - **URL**: [http://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/](http://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/)
 
 ## 
+- **ID**: rss_http://bair.berkeley.edu/blog/2026/12/02/fcs2/
+- **Source**: BAIR Blog
+- **URL**: [http://bair.berkeley.edu/blog/2026/12/02/fcs2/](http://bair.berkeley.edu/blog/2026/12/02/fcs2/)
+
+## 
 - **ID**: rss_https://openai.com/academy/applications-of-ai
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/academy/applications-of-ai](https://openai.com/academy/applications-of-ai)
@@ -1354,6 +1359,11 @@
 - **ID**: rss_https://openai.com/index/bringing-chatgpt-to-genaimil
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/bringing-chatgpt-to-genaimil](https://openai.com/index/bringing-chatgpt-to-genaimil)
+
+## 
+- **ID**: rss_https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/bringing-dots-to-more-people-in-chatgpt](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
 
 ## 
 - **ID**: rss_https://openai.com/index/broad-access-through-consistent-standards

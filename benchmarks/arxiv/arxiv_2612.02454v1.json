@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.02454v1",
+  "schema_version": "1.0",
+  "name": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.02454v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.02454v1",
+    "updated": "2026-12-01T18:59:51Z",
+    "published": "2026-12-01T18:59:51Z",
+    "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+    "summary": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scope and fidelity. We present GaussianDiT, a framework for fast generation of indoor 3D Gaussian scenes via diffusion. We first learn a compact and structured full scene Gaussian encoder by leveraging a pretrained 3DGS foundation model in our generative architecture. We thus construct the GaussianVAE with a hierarchical adaptive decoder that can produce varying number of Gaussian primitives in hierarchically decoded cells. Consequently, the number of latents remains limited, and generation becomes tractable with a single flow transformer. Despite this simple design, we enable several generative applications with improved performance and a large speedup. On a corpus of more than 7,000 indoor scenes, GaussianDiT improves geometric coverage from 40.6% to 64.1% over the autoregressive baseline and yields better completions. Compared to the state-of-the-art GaussianGPT, sampling a scene takes roughly two seconds, which is 458x faster.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-02T15:26:48Z",
+  "last_updated": "2026-12-01T18:59:51Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.02454v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

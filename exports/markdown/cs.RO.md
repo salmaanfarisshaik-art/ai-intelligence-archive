@@ -1455,6 +1455,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.37948v1](http://arxiv.org/abs/2611.37948v1)
 
+## Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering
+- **ID**: arxiv_2611.41729v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41729v2](http://arxiv.org/abs/2611.41729v2)
+
 ## RoMA: VLM as Universal Robot Policy via Environment Scaling
 - **ID**: arxiv_2611.41797v1
 - **Source**: ArXiv
@@ -1464,4 +1469,19 @@
 - **ID**: arxiv_2611.41908v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.41908v1](http://arxiv.org/abs/2611.41908v1)
+
+## Image Robotic Auto-photographing System for Remote Visual Train Bogie Inspection: A Multi-Environment Gaze-Speed and 3D Clustering Approach
+- **ID**: arxiv_2612.02379v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02379v1](http://arxiv.org/abs/2612.02379v1)
+
+## Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations
+- **ID**: arxiv_2612.02385v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02385v1](http://arxiv.org/abs/2612.02385v1)
+
+## WASD: Writing Agents Steer Dreams
+- **ID**: arxiv_2612.02446v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02446v1](http://arxiv.org/abs/2612.02446v1)
 

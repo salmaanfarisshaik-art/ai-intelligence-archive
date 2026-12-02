@@ -315,3 +315,13 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.33649v1](http://arxiv.org/abs/2611.33649v1)
 
+## From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation
+- **ID**: arxiv_2611.41578v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41578v2](http://arxiv.org/abs/2611.41578v2)
+
+## VMFSTREAM: An Online Memory for Story Discovery That Adapts to the News Stream at Two Time Scales
+- **ID**: arxiv_2612.02360v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02360v1](http://arxiv.org/abs/2612.02360v1)
+

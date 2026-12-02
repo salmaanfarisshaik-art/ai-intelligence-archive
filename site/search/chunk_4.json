@@ -2350,14 +2350,16 @@
       "score": 1.0
     }
   ],
+  "452": [
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "454": [
     {
       "entity_id": "alpaca_1503229437830769336",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_battam_training_data_foundation",
       "match_type": "exact",
       "score": 1.0
     },
@@ -2498,11 +2500,6 @@
       "entity_id": "alpaca_-3687013879750240764",
       "match_type": "exact",
       "score": 1.0
-    },
-    {
-      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
-      "match_type": "exact",
-      "score": 1.0
     }
   ],
   "45k": [
@@ -2637,6 +2634,11 @@
   ],
   "462": [
     {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_ethnic_voices_tz_ethnic_voices_tanzania",
       "match_type": "exact",
       "score": 1.0
@@ -2671,6 +2673,11 @@
   "465": [
     {
       "entity_id": "alpaca_-5762300342219902306",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
       "match_type": "exact",
       "score": 1.0
     },
@@ -2787,16 +2794,16 @@
       "entity_id": "alpaca_8024959140431150952",
       "match_type": "exact",
       "score": 1.0
-    },
-    {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
     }
   ],
   "473": [
     {
       "entity_id": "dataset_1yunyi_weather",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
       "match_type": "exact",
       "score": 1.0
     },
@@ -2882,6 +2889,11 @@
     },
     {
       "entity_id": "alpaca_8434372758926175175",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "arxiv_2612.02409v1",
       "match_type": "exact",
       "score": 2.0
     },
@@ -3052,6 +3064,11 @@
     },
     {
       "entity_id": "hf_ds_66708709d5c5d8fd8db3a5cf",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
       "match_type": "exact",
       "score": 1.0
     }
@@ -3382,13 +3399,6 @@
     },
     {
       "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
-    }
-  ],
-  "490m": [
-    {
-      "entity_id": "dataset_tiagozip_bluesky",
       "match_type": "exact",
       "score": 1.0
     }
@@ -5532,6 +5542,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "arxiv_2612.02443v1",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "dataset_andaba_rt_pose",
       "match_type": "exact",
       "score": 2.0
@@ -5607,6 +5622,13 @@
   "4danyone": [
     {
       "entity_id": "arxiv_2608.20335v1",
+      "match_type": "exact",
+      "score": 2.0
+    }
+  ],
+  "4danything": [
+    {
+      "entity_id": "arxiv_2612.02443v1",
       "match_type": "exact",
       "score": 2.0
     }

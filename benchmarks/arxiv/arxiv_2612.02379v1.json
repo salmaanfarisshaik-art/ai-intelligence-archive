@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.02379v1",
+  "schema_version": "1.0",
+  "name": "Image Robotic Auto-photographing System for Remote Visual Train Bogie Inspection: A Multi-Environment Gaze-Speed and 3D Clustering Approach",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.02379v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.RO",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.02379v1",
+    "updated": "2026-12-01T18:30:20Z",
+    "published": "2026-12-01T18:30:20Z",
+    "title": "Image Robotic Auto-photographing System for Remote Visual Train Bogie Inspection: A Multi-Environment Gaze-Speed and 3D Clustering Approach",
+    "summary": "We propose a multi-environment motion-teaching approach for a robotic auto-photographing system designed to replicate an inspector's viewpoint during remote visual inspection of train bogies. The system utilizes a head-mounted device (HMD) to record the inspector's gaze points and head pose, and then determine the robot's camera pose based on them. Previous works extracted camera poses based on dense clusters of gaze points recorded by the HMD, assuming that the inspector's gaze points are concentrated. However, this approach fails to capture large components, where the gaze naturally moves along the surface. Additionally, these methods require the environments for HMD data collection and robot operation to be identical, limiting inspections in locations inaccessible to human inspectors. To address these limitations, we propose a method that leverages gaze speed information in addition to a 3D clustering method to identify both small and large components. The method also adjusts camera poses, enabling the robot to capture images in diverse environments. Experiments conducted in a mock-up environment replicating a real train bogie for HMD data collection, as well as simulations using robot and operational environment models, confirm that the proposed method allows the robot to successfully capture images of all the small and large components, even in environments different from the one where the HMD data was collected.",
+    "primary_category": "cs.RO"
+  },
+  "retrieval_timestamp": "2026-12-02T15:26:48Z",
+  "last_updated": "2026-12-01T18:30:20Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.02379v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

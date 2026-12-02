@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:39:25Z",
+  "generated_at": "2026-12-02T15:28:14Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -572,6 +572,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_6block_deepseek_v4_pro_0813_gguf",
+      "target_id": "hf_deepseek-ai_DeepSeek-V4-Pro-0813",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_aaditya_llama3_openbiollm_8b",
       "target_id": "hf_meta-llama_Meta-Llama-3-8B",
       "type": "derived_from"
@@ -594,6 +599,11 @@
     {
       "source_id": "model_abenzerps_apodex_1_1_mini_gguf",
       "target_id": "hf_apodex_Apodex-1.1-mini",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_abenzerps_inkling_2_mini_gsq_rco_gguf",
+      "target_id": "hf_thinkingmachines_Inkling-2-Mini",
       "type": "derived_from"
     },
     {
@@ -1874,11 +1884,6 @@
     {
       "source_id": "model_bartowski_qwen2_5_7b_instruct_gguf",
       "target_id": "hf_Qwen_Qwen2.5-7B-Instruct",
-      "type": "derived_from"
-    },
-    {
-      "source_id": "model_bartowski_qwen2_5_coder_14b_instruct_abliterated_gguf",
-      "target_id": "hf_huihui-ai_Qwen2.5-Coder-14B-Instruct-abliterated",
       "type": "derived_from"
     },
     {
@@ -4543,7 +4548,7 @@
     },
     {
       "source_id": "model_kujira_underdog_saluki_27b_1_0_mtp_gguf",
-      "target_id": "hf_ConwayResearch_Underdog-Saluki-27B-1.0",
+      "target_id": "hf_LoyalAI_Underdog-Saluki-27B-1.0",
       "type": "derived_from"
     },
     {
@@ -9423,7 +9428,7 @@
     },
     {
       "source_id": "model_satgeze_ornith_1_0_35b_1m_gguf",
-      "target_id": "hf_deepreinforce-ai_Ornith-1.0-35B",
+      "target_id": "hf_ornith-ai_Ornith-1.0-35B",
       "type": "derived_from"
     },
     {
@@ -9997,6 +10002,11 @@
       "type": "trained_on"
     },
     {
+      "source_id": "model_therickcain_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
+      "target_id": "hf_Qwen_Qwen3.8-27B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_thorodinson246_nl2sh_1_5b_q4_k_m",
       "target_id": "hf_Qwen_Qwen2.5-Coder-1.5B-Instruct",
       "type": "derived_from"
@@ -10222,6 +10232,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_turintech_nemotron_3_5_bolt_e4b_artemis_gguf",
+      "target_id": "hf_nvidia_NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_tvall43_qwen3_6_14b_a3b_fablevibes_gguf",
       "target_id": "hf_Glint-Research_Fable-5-traces",
       "type": "trained_on"
@@ -10338,6 +10353,11 @@
     },
     {
       "source_id": "model_unsloth_deepseek_r1_gguf",
+      "target_id": "hf_deepseek-ai_DeepSeek-R1",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_unsloth_deepseek_r1_gguf_ud",
       "target_id": "hf_deepseek-ai_DeepSeek-R1",
       "type": "derived_from"
     },

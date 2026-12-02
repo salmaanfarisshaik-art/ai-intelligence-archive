@@ -1,9 +1,9 @@
 {
   "_id": "66598d3cc3196fbd0f1d0efa",
   "id": "Qwen/Qwen2-1.5B",
-  "likes": 115,
+  "likes": 104,
   "private": false,
-  "downloads": 94225,
+  "downloads": 93929,
   "tags": [
     "transformers",
     "safetensors",
@@ -16,9 +16,9 @@
     "eval-results",
     "text-generation-inference",
     "endpoints_compatible",
-    "region:us",
     "deploy:azure",
-    "deploy:sagemaker"
+    "deploy:sagemaker",
+    "region:us"
   ],
   "pipeline_tag": "text-generation",
   "library_name": "transformers",

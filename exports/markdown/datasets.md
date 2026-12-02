@@ -381,6 +381,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_alkzar90_nih_chest_x_ray_dataset
+- **Source**: 
+
+## 
 - **ID**: dataset_allenai_ai2_arc
 - **Source**: 
 
@@ -2070,6 +2074,10 @@
 
 ## 
 - **ID**: dataset_databricks_databricks_dolly_15k
+- **Source**: 
+
+## 
+- **ID**: dataset_databricks_officeqa
 - **Source**: 
 
 ## 
@@ -3898,6 +3906,10 @@
 
 ## 
 - **ID**: dataset_huggingenvs_hf_ml_tasksmith
+- **Source**: 
+
+## 
+- **ID**: dataset_huggingface_amazon_berkeley_objects
 - **Source**: 
 
 ## 
@@ -7837,6 +7849,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_namhue_pt1c_trang_thai
+- **Source**: 
+
+## 
 - **ID**: dataset_nanaj_master_dataset_v2
 - **Source**: 
 
@@ -8229,6 +8245,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_nvidia_opencodereasoning
+- **Source**: 
+
+## 
 - **ID**: dataset_nvidia_openh_rf
 - **Source**: 
 
@@ -8338,6 +8358,10 @@
 
 ## 
 - **ID**: dataset_nvidia_video_to_data_robot_dexterity_task_library_and_dataset
+- **Source**: 
+
+## 
+- **ID**: dataset_nyanko_devs_gelbooru2026
 - **Source**: 
 
 ## 
@@ -9334,6 +9358,10 @@
 
 ## 
 - **ID**: dataset_qiwang98_videorft_data
+- **Source**: 
+
+## 
+- **ID**: dataset_qleap_teracomics
 - **Source**: 
 
 ## 
@@ -10901,6 +10929,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_timeseventeen_polymarket_v2
+- **Source**: 
+
+## 
 - **ID**: dataset_timm_imagenet_22k_wds
 - **Source**: 
 
@@ -11237,6 +11269,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_vinay_umrethe_trio_image_audio_text
+- **Source**: 
+
+## 
 - **ID**: dataset_vincent_hkustgz_padbench
 - **Source**: 
 
@@ -11406,6 +11442,10 @@
 
 ## 
 - **ID**: dataset_wangyz1999_x_ego_cs
+- **Source**: 
+
+## 
+- **ID**: dataset_wannabeyourfriend_hf_agentswe_parity_experiments
 - **Source**: 
 
 ## 
@@ -11961,6 +12001,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_yyoraa_vast3_mobilemanipbench_results
+- **Source**: 
+
+## 
 - **ID**: dataset_yyuanuw_hop2_logs_src_alf_react
 - **Source**: 
 
@@ -12078,6 +12122,10 @@
 
 ## 
 - **ID**: dataset_zhangxiaowei1_dreamzero_droid_data
+- **Source**: 
+
+## 
+- **ID**: dataset_zhanli_li_dataworld_bench
 - **Source**: 
 
 ## 

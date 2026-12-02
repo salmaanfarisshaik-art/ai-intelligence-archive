@@ -1,0 +1,28 @@
+{
+  "_id": "67f7836d8049a6f3b1149dac",
+  "id": "open-r1/DAPO-Math-17k-Processed",
+  "author": "open-r1",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2025-11-10T14:02:12.000Z",
+  "likes": 90,
+  "private": false,
+  "sha": "31dd309567e3da778038cc87d868b6097a3ccf68",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for DAPO-Math-17k-Processed\n\t\n\nThis is a processed version of BytedTsinghua-SIA/DAPO-Math-17k where we have:\n\nDeduplicated the prompts\nReformatted the prompts and ground truth answers to be compatible with TRL's GRPO trainer\n\nWe have also derived pure English and Chinese subsets. \nThe full dataset processing logic can be found in create_dataset.py.\nIf you find this dataset useful in your work, please cite the original source with:… See the full description on the dataset page: https://huggingface.co/datasets/open-r1/DAPO-Math-17k-Processed.",
+  "downloads": 43531,
+  "tags": [
+    "size_categories:10K<n<100K",
+    "format:parquet",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2503.14476",
+    "region:us"
+  ],
+  "createdAt": "2025-04-10T08:38:05.000Z",
+  "key": "",
+  "unique_id": "dataset_open_r1_dapo_math_17k_processed",
+  "schema_version": "1.0"
+}

@@ -2256,11 +2256,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_saghi776_detectai_dataset",
       "match_type": "exact",
       "score": 1.0
@@ -3177,13 +3172,6 @@
       "score": 1.0
     }
   ],
-  "550m": [
-    {
-      "entity_id": "dataset_tiagozip_bluesky",
-      "match_type": "exact",
-      "score": 1.0
-    }
-  ],
   "552": [
     {
       "entity_id": "alpaca_1350412632579793402",
@@ -3463,6 +3451,13 @@
   "561": [
     {
       "entity_id": "alpaca_-3067137077352004002",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
+  "562": [
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
       "match_type": "exact",
       "score": 1.0
     }
@@ -3796,6 +3791,11 @@
     },
     {
       "entity_id": "dataset_allenai_real_toxicity_prompts",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_allenai_reward_bench",
       "match_type": "exact",
       "score": 1.5
     },
@@ -5814,6 +5814,11 @@
     },
     {
       "entity_id": "dataset_syn4d_syn4d",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_tiagozip_bluesky",
       "match_type": "exact",
       "score": 1.0
     },

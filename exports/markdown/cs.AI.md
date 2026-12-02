@@ -5660,6 +5660,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.29989v2](http://arxiv.org/abs/2611.29989v2)
 
+## OWE-Bench: A long-horizon benchmark for measuring real-world engineering
+- **ID**: arxiv_2611.30017v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.30017v2](http://arxiv.org/abs/2611.30017v2)
+
 ## Self-Upgrading Embodied Agents
 - **ID**: arxiv_2611.31117v1
 - **Source**: ArXiv
@@ -5884,4 +5889,54 @@
 - **ID**: arxiv_2611.41910v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.41910v1](http://arxiv.org/abs/2611.41910v1)
+
+## AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training
+- **ID**: arxiv_2612.02354v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02354v1](http://arxiv.org/abs/2612.02354v1)
+
+## Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem
+- **ID**: arxiv_2612.02356v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02356v1](http://arxiv.org/abs/2612.02356v1)
+
+## Cognitive Map as Reference Path Measure: The Hippocampus as a Schrödinger Bridge Sampler
+- **ID**: arxiv_2612.02373v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02373v1](http://arxiv.org/abs/2612.02373v1)
+
+## Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent
+- **ID**: arxiv_2612.02376v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02376v1](http://arxiv.org/abs/2612.02376v1)
+
+## Explainable Modeling of Picture Description Behavior with Vision-Language Alignment for Alzheimer's Detection
+- **ID**: arxiv_2612.02381v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02381v1](http://arxiv.org/abs/2612.02381v1)
+
+## The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice
+- **ID**: arxiv_2612.02409v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02409v1](http://arxiv.org/abs/2612.02409v1)
+
+## EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback
+- **ID**: arxiv_2612.02431v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02431v1](http://arxiv.org/abs/2612.02431v1)
+
+## Evaluating Open-Ended Decision-Making with LLM-as-Environment
+- **ID**: arxiv_2612.02437v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02437v1](http://arxiv.org/abs/2612.02437v1)
+
+## Freehand: The Bitter Lesson Comes to Agent Harnesses
+- **ID**: arxiv_2612.02442v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02442v1](http://arxiv.org/abs/2612.02442v1)
+
+## Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents
+- **ID**: arxiv_2612.02456v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02456v1](http://arxiv.org/abs/2612.02456v1)
 

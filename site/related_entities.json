@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:39:25Z",
+  "generated_at": "2026-12-02T15:28:14Z",
   "related": {
     "hf_01-ai_Yi-1.5-34B": [
       "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
@@ -176,8 +176,7 @@
       "model_llmfan46_gemma_4_garnet_v2_31b_it_ultra_uncensored_heretic"
     ],
     "hf_ConwayResearch_Underdog-Saluki-27B-1.0": [
-      "model_kujira_underdog_saluki_27b_1_0_mtp_abliterated_gguf",
-      "model_kujira_underdog_saluki_27b_1_0_mtp_gguf"
+      "model_kujira_underdog_saluki_27b_1_0_mtp_abliterated_gguf"
     ],
     "hf_CrashOverrideX_QuillanTrainingdata": [
       "model_crashoverridex_quillan_ronin"
@@ -753,6 +752,9 @@
       "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
       "model_dphn_dolphin_2_9_1_llama_3_70b",
       "model_dphn_dolphin_2_9_1_yi_1_5_34b"
+    ],
+    "hf_LoyalAI_Underdog-Saluki-27B-1.0": [
+      "model_kujira_underdog_saluki_27b_1_0_mtp_gguf"
     ],
     "hf_Luni_Gemma-4-31B-Heretic": [
       "model_mradermacher_gemma_4_31b_heretic_i1_gguf"
@@ -1599,6 +1601,7 @@
       "model_sakamakismile_qwen3_8_27b_mtp_nvfp4",
       "model_sergiiob_qwen3_8_27b_gptq_int4_sym_g128_mtp_bf16",
       "model_sudoingx_ternary_bonsai_2_27b_ptq1_0_mtp_gguf",
+      "model_therickcain_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
       "model_tuanlai001_h3_image_pe_heretic_nvfp4_comfyui",
       "model_vishva007_qwen3_8_27b_w4a16_autoround_gptq",
       "model_youssofal_qwen3_8_27b_mtplx_optimized_speed",
@@ -2252,7 +2255,6 @@
       "model_cyankiwi_ornith_1_0_35b_awq_fp8",
       "model_protolabsai_ornith_1_0_35b_fp8",
       "model_s_batman_ornith_1_0_35b_nvfp4_mtp_gguf",
-      "model_satgeze_ornith_1_0_35b_1m_gguf",
       "model_sc117_ornith_1_0_35b_mtp_apex_gguf",
       "model_unsloth_ornith_1_0_35b_gguf"
     ],
@@ -2260,7 +2262,8 @@
       "model_protolabsai_ornith_1_0_9b_mtp_gguf"
     ],
     "hf_deepseek-ai_DeepSeek-R1": [
-      "model_unsloth_deepseek_r1_gguf"
+      "model_unsloth_deepseek_r1_gguf",
+      "model_unsloth_deepseek_r1_gguf_ud"
     ],
     "hf_deepseek-ai_DeepSeek-R1-0528": [
       "model_nvidia_deepseek_r1_0528_nvfp4_v2"
@@ -2351,6 +2354,9 @@
     "hf_deepseek-ai_DeepSeek-V4-Pro": [
       "model_nvidia_deepseek_v4_pro_nvfp4",
       "model_teamblobfish_deepseek_v4_pro_gguf"
+    ],
+    "hf_deepseek-ai_DeepSeek-V4-Pro-0813": [
+      "model_6block_deepseek_v4_pro_0813_gguf"
     ],
     "hf_deepseek-ai_DeepSeek-V4.1-Flash": [
       "model_dealignai_deepseek_v4_1_flash_uncensored_fp8",
@@ -2698,9 +2704,6 @@
     ],
     "hf_huihui-ai_Llama-3.3-70B-Instruct-abliterated": [
       "model_bartowski_llama_3_3_70b_instruct_abliterated_gguf"
-    ],
-    "hf_huihui-ai_Qwen2.5-Coder-14B-Instruct-abliterated": [
-      "model_bartowski_qwen2_5_coder_14b_instruct_abliterated_gguf"
     ],
     "hf_huihui-ai_Qwen2.5-Coder-32B-Instruct-abliterated": [
       "model_bartowski_qwen2_5_coder_32b_instruct_abliterated_gguf"
@@ -3367,6 +3370,7 @@
     ],
     "hf_nvidia_NVIDIA-Nemotron-3.5-Bolt-E4B-BF16": [
       "model_nvidia_nvidia_nemotron_3_5_bolt_e4b_4gb",
+      "model_turintech_nemotron_3_5_bolt_e4b_artemis_gguf",
       "model_unsloth_nvidia_nemotron_3_5_bolt_e4b_gguf"
     ],
     "hf_nvidia_NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16": [
@@ -3914,7 +3918,8 @@
       "model_org2ai_wald_4b_gguf"
     ],
     "hf_ornith-ai_Ornith-1.0-35B": [
-      "model_aeon_7_ornith_1_0_35b_aeon_ultimate_uncensored_bf16"
+      "model_aeon_7_ornith_1_0_35b_aeon_ultimate_uncensored_bf16",
+      "model_satgeze_ornith_1_0_35b_1m_gguf"
     ],
     "hf_ornith-ai_Ornith-1.0-9B": [
       "model_cyankiwi_ornith_1_0_9b_awq_int4",
@@ -4162,6 +4167,7 @@
       "model_mratsim_minimax_m2_5_bf16_int4_awq"
     ],
     "hf_thinkingmachines_Inkling-2-Mini": [
+      "model_abenzerps_inkling_2_mini_gsq_rco_gguf",
       "model_ccore_inkling_2_mini_3d_coder",
       "model_ista_daslab_inkling_2_mini_gsq_rco_gguf"
     ],
@@ -4455,6 +4461,9 @@
     "model_0xsero_deepseek_v4_flash_0731_spark": [
       "hf_deepseek-ai_DeepSeek-V4-Flash-0731"
     ],
+    "model_6block_deepseek_v4_pro_0813_gguf": [
+      "hf_deepseek-ai_DeepSeek-V4-Pro-0813"
+    ],
     "model_aaditya_llama3_openbiollm_8b": [
       "hf_meta-llama_Meta-Llama-3-8B"
     ],
@@ -4465,6 +4474,9 @@
     ],
     "model_abenzerps_apodex_1_1_mini_gguf": [
       "hf_apodex_Apodex-1.1-mini"
+    ],
+    "model_abenzerps_inkling_2_mini_gsq_rco_gguf": [
+      "hf_thinkingmachines_Inkling-2-Mini"
     ],
     "model_abenzerps_nex_n2_5_mini_gguf": [
       "hf_nex-agi_Nex-N2.5-mini"
@@ -5073,9 +5085,6 @@
     ],
     "model_bartowski_qwen2_5_7b_instruct_gguf": [
       "hf_Qwen_Qwen2.5-7B-Instruct"
-    ],
-    "model_bartowski_qwen2_5_coder_14b_instruct_abliterated_gguf": [
-      "hf_huihui-ai_Qwen2.5-Coder-14B-Instruct-abliterated"
     ],
     "model_bartowski_qwen2_5_coder_14b_instruct_gguf": [
       "hf_Qwen_Qwen2.5-Coder-14B-Instruct"
@@ -6370,7 +6379,7 @@
       "hf_ConwayResearch_Underdog-Saluki-27B-1.0"
     ],
     "model_kujira_underdog_saluki_27b_1_0_mtp_gguf": [
-      "hf_ConwayResearch_Underdog-Saluki-27B-1.0"
+      "hf_LoyalAI_Underdog-Saluki-27B-1.0"
     ],
     "model_kylehessling1_qwopus3_6_27b_fusion_gguf": [
       "hf_Qwen_Qwen3.6-27B"
@@ -8598,7 +8607,7 @@
       "hf_Qwen_Qwen3-Coder-Next"
     ],
     "model_satgeze_ornith_1_0_35b_1m_gguf": [
-      "hf_deepreinforce-ai_Ornith-1.0-35B"
+      "hf_ornith-ai_Ornith-1.0-35B"
     ],
     "model_sbintuitions_sarashina2_2_0_5b_instruct_v0_1": [
       "hf_sbintuitions_sarashina2.2-0.5b"
@@ -8846,6 +8855,9 @@
       "hf_bigcode_starcoderdata",
       "hf_cerebras_SlimPajama-627B"
     ],
+    "model_therickcain_qwen3_8_27b_heretic_abliterated_uncensored_gguf": [
+      "hf_Qwen_Qwen3.8-27B"
+    ],
     "model_thorodinson246_nl2sh_1_5b_q4_k_m": [
       "hf_Qwen_Qwen2.5-Coder-1.5B-Instruct"
     ],
@@ -8945,6 +8957,9 @@
     "model_tuanlai001_h3_image_pe_heretic_nvfp4_comfyui": [
       "hf_Qwen_Qwen3.8-27B"
     ],
+    "model_turintech_nemotron_3_5_bolt_e4b_artemis_gguf": [
+      "hf_nvidia_NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+    ],
     "model_tvall43_qwen3_6_14b_a3b_fablevibes_gguf": [
       "hf_Glint-Research_Fable-5-traces",
       "hf_angrygiraffe_claude-opus-4.6-4.7-reasoning-8.7k",
@@ -8993,6 +9008,9 @@
       "hf_deepseek-ai_DeepSeek-R1-Distill-Qwen-7B"
     ],
     "model_unsloth_deepseek_r1_gguf": [
+      "hf_deepseek-ai_DeepSeek-R1"
+    ],
+    "model_unsloth_deepseek_r1_gguf_ud": [
       "hf_deepseek-ai_DeepSeek-R1"
     ],
     "model_unsloth_deepseek_v3": [

@@ -1,9 +1,9 @@
 {
   "_id": "69ce9da280df2f332faf7588",
   "id": "nvidia/Gemma-4-31B-IT-NVFP4",
-  "likes": 596,
+  "likes": 585,
   "private": false,
-  "downloads": 573298,
+  "downloads": 571115,
   "tags": [
     "Model Optimizer",
     "safetensors",
@@ -19,6 +19,7 @@
     "base_model:google/gemma-4-31B-it",
     "base_model:quantized:google/gemma-4-31B-it",
     "license:other",
+    "8-bit",
     "modelopt",
     "deploy:azure",
     "deploy:sagemaker",

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.02457v1",
+  "schema_version": "1.0",
+  "name": "MARS: Segment Anything via Correspondence Matching",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.02457v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.02457v1",
+    "updated": "2026-12-01T18:59:58Z",
+    "published": "2026-12-01T18:59:58Z",
+    "title": "MARS: Segment Anything via Correspondence Matching",
+    "summary": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or leave holes. We recast the task as correspondence matching and introduce MARS: each positive point becomes a visual prompt pairing its position with the image feature sampled there, and a ViT matches these prompts against the whole image before a DPT head decodes the mask. Trained on MARSET, a new dataset of high-resolution renders with pixel-accurate masks, MARS outperforms SAM and HQ-SAM in most settings, keeps improving as prompts are added, and transfers to specialized domains and one-shot segmentation.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-02T15:26:48Z",
+  "last_updated": "2026-12-01T18:59:58Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.02457v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

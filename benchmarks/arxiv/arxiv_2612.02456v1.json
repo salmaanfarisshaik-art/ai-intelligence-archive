@@ -1,0 +1,31 @@
+{
+  "unique_id": "arxiv_2612.02456v1",
+  "schema_version": "1.0",
+  "name": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.02456v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.02456v1",
+    "updated": "2026-12-01T18:59:57Z",
+    "published": "2026-12-01T18:59:57Z",
+    "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+    "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a starting URL and source boundary for studying evidence acquisition within a site. We measure task success across representative large language models (LLMs) and agent harnesses and inspect selected trajectories for acquisition failures. Our analysis shows that agents can reach the right resource yet fail to inspect the views or moments needed to answer the question. These findings point to evidence selection and observation coverage as practical targets for improving search agents and motivate examining acquisition behavior alongside answer quality. We will open-source the evaluation code soon. The benchmark dataset is available at https://huggingface.co/datasets/John1208/InSite-Bench.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-02T15:26:48Z",
+  "last_updated": "2026-12-01T18:59:57Z",
+  "links": {
+    "related_models": [
+      "datasets/John1208"
+    ],
+    "related_papers": [
+      "2612.02456v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

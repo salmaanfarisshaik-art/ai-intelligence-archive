@@ -628,6 +628,10 @@
 - **ID**: model_bartowski_darkidol_llama_3_1_8b_instruct_1_2_uncensored_gguf
 - **Source**: 
 
+## bartowski/deepseek-ai_DeepSeek-V3-0324-GGUF
+- **ID**: model_bartowski_deepseek_ai_deepseek_v3_0324_gguf
+- **Source**: 
+
 ## bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF
 - **ID**: model_bartowski_deepseek_coder_v2_lite_instruct_gguf
 - **Source**: 
@@ -836,6 +840,10 @@
 - **ID**: model_bartowski_phi_3_5_mini_instruct_gguf
 - **Source**: 
 
+## bartowski/PrimeIntellect_INTELLECT-3-GGUF
+- **ID**: model_bartowski_primeintellect_intellect_3_gguf
+- **Source**: 
+
 ## bartowski/Qwen2.5-0.5B-Instruct-GGUF
 - **ID**: model_bartowski_qwen2_5_0_5b_instruct_gguf
 - **Source**: 
@@ -958,6 +966,10 @@
 
 ## bartowski/Spark-X2.6-4B-GGUF
 - **ID**: model_bartowski_spark_x2_6_4b_gguf
+- **Source**: 
+
+## bartowski/stepfun-ai_Step-3.5-Flash-GGUF
+- **ID**: model_bartowski_stepfun_ai_step_3_5_flash_gguf
 - **Source**: 
 
 ## bartowski/TheDrummer_Cydonia-24B-v4.2.0-GGUF
@@ -1224,6 +1236,10 @@
 - **ID**: model_cckevinn_seeclick
 - **Source**: 
 
+## ccore/Inkling-2-Mini-3D-Coder
+- **ID**: model_ccore_inkling_2_mini_3d_coder
+- **Source**: 
+
 ## ccore/Qwen3.5-4B-GLB-3D-Coder
 - **ID**: model_ccore_qwen3_5_4b_glb_3d_coder
 - **Source**: 
@@ -1450,6 +1466,10 @@
 
 ## DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf
 - **ID**: model_davidau_openai_gpt_oss_20b_heretic_uncensored_neo_imatrix_gguf
+- **Source**: 
+
+## DavidAU/Qwen3-128k-30B-A3B-NEO-MAX-Imatrix-gguf
+- **ID**: model_davidau_qwen3_128k_30b_a3b_neo_max_imatrix_gguf
 - **Source**: 
 
 ## DavidAU/Qwen3-8B-64k-Context-2X-Josiefied-Uncensored
@@ -6812,6 +6832,10 @@
 - **ID**: model_roneneldan_tinystories_8m
 - **Source**: 
 
+## Ryn1998/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
+- **ID**: model_ryn1998_qwen3_8_27b_heretic_abliterated_uncensored_gguf
+- **Source**: 
+
 ## S4nfs/Neeto-1.0-8b
 - **ID**: model_s4nfs_neeto_1_0_8b
 - **Source**: 
@@ -8122,6 +8146,10 @@
 
 ## unsloth/Qwen-AgentWorld-35B-A3B-GGUF
 - **ID**: model_unsloth_qwen_agentworld_35b_a3b_gguf
+- **Source**: 
+
+## unsloth/Seed-OSS-36B-Instruct-GGUF
+- **ID**: model_unsloth_seed_oss_36b_instruct_gguf
 - **Source**: 
 
 ## unsloth/tinyllama-bnb-4bit

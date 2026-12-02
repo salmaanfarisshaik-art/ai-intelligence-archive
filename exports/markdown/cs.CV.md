@@ -9465,3 +9465,118 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.41909v1](http://arxiv.org/abs/2611.41909v1)
 
+## Image Robustness Does Not Imply Video Robustness: The Limits of Single-Frame Evaluation
+- **ID**: arxiv_2612.02350v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02350v1](http://arxiv.org/abs/2612.02350v1)
+
+## Ocula: Active Sparse Perception Makes Better Visual Encoders
+- **ID**: arxiv_2612.02359v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02359v1](http://arxiv.org/abs/2612.02359v1)
+
+## Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs
+- **ID**: arxiv_2612.02370v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02370v1](http://arxiv.org/abs/2612.02370v1)
+
+## $\mathbf{D^4}$: Dense Depth from Differential Defocus
+- **ID**: arxiv_2612.02375v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02375v1](http://arxiv.org/abs/2612.02375v1)
+
+## Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call
+- **ID**: arxiv_2612.02382v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02382v1](http://arxiv.org/abs/2612.02382v1)
+
+## PelviSDF: Pelvic Bone Signed Distance Fields from CT for Real-Time Haptics and Surgical Planning
+- **ID**: arxiv_2612.02386v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02386v1](http://arxiv.org/abs/2612.02386v1)
+
+## DominoPlanner: Making Physical Dynamics Programmable in Video Generation
+- **ID**: arxiv_2612.02403v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02403v1](http://arxiv.org/abs/2612.02403v1)
+
+## Reason2Relight: Relighting Gaussian Scenes with VLM Priors
+- **ID**: arxiv_2612.02417v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02417v1](http://arxiv.org/abs/2612.02417v1)
+
+## Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond
+- **ID**: arxiv_2612.02428v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02428v1](http://arxiv.org/abs/2612.02428v1)
+
+## OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights
+- **ID**: arxiv_2612.02432v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02432v1](http://arxiv.org/abs/2612.02432v1)
+
+## Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards
+- **ID**: arxiv_2612.02434v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02434v1](http://arxiv.org/abs/2612.02434v1)
+
+## SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures
+- **ID**: arxiv_2612.02438v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02438v1](http://arxiv.org/abs/2612.02438v1)
+
+## Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors
+- **ID**: arxiv_2612.02439v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02439v1](http://arxiv.org/abs/2612.02439v1)
+
+## Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning
+- **ID**: arxiv_2612.02440v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02440v1](http://arxiv.org/abs/2612.02440v1)
+
+## 4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild
+- **ID**: arxiv_2612.02443v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02443v1](http://arxiv.org/abs/2612.02443v1)
+
+## What if ...? Interventional Resimulation of Physical Interactions from Video
+- **ID**: arxiv_2612.02444v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02444v1](http://arxiv.org/abs/2612.02444v1)
+
+## CoRest: Multi-View Image Restoration with Geometric Guidance
+- **ID**: arxiv_2612.02445v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02445v1](http://arxiv.org/abs/2612.02445v1)
+
+## SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents
+- **ID**: arxiv_2612.02447v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02447v1](http://arxiv.org/abs/2612.02447v1)
+
+## RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions
+- **ID**: arxiv_2612.02450v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02450v1](http://arxiv.org/abs/2612.02450v1)
+
+## Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers
+- **ID**: arxiv_2612.02451v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02451v1](http://arxiv.org/abs/2612.02451v1)
+
+## CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models
+- **ID**: arxiv_2612.02452v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02452v1](http://arxiv.org/abs/2612.02452v1)
+
+## GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion
+- **ID**: arxiv_2612.02454v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02454v1](http://arxiv.org/abs/2612.02454v1)
+
+## MARS: Segment Anything via Correspondence Matching
+- **ID**: arxiv_2612.02457v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02457v1](http://arxiv.org/abs/2612.02457v1)
+

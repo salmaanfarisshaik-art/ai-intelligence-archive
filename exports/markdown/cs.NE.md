@@ -50,3 +50,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.03675v1](http://arxiv.org/abs/2610.03675v1)
 
+## Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search
+- **ID**: arxiv_2612.02426v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02426v1](http://arxiv.org/abs/2612.02426v1)
+

@@ -600,6 +600,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.08144v3](http://arxiv.org/abs/2605.08144v3)
 
+## LaWM: Learning Physics from Real Video with Least Action World Models for Long-Horizon Consistency
+- **ID**: arxiv_2605.08279v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.08279v2](http://arxiv.org/abs/2605.08279v2)
+
 ## Unmasking On-Policy Distillation: Where It Helps, Where It Hurts, and Why
 - **ID**: arxiv_2605.10889v2
 - **Source**: ArXiv
@@ -3479,4 +3484,24 @@
 - **ID**: arxiv_2611.41906v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.41906v1](http://arxiv.org/abs/2611.41906v1)
+
+## Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference
+- **ID**: arxiv_2612.02368v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02368v1](http://arxiv.org/abs/2612.02368v1)
+
+## Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes
+- **ID**: arxiv_2612.02380v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02380v1](http://arxiv.org/abs/2612.02380v1)
+
+## TextPredOpt: A Testbed for LLM Predict-then-Optimize with Textual Information
+- **ID**: arxiv_2612.02419v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02419v1](http://arxiv.org/abs/2612.02419v1)
+
+## Characterizing Latent Reasoning Dynamics in LLMs
+- **ID**: arxiv_2612.02425v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02425v1](http://arxiv.org/abs/2612.02425v1)
 

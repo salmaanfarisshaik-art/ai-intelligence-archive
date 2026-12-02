@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.02350v1",
+  "schema_version": "1.0",
+  "name": "Image Robustness Does Not Imply Video Robustness: The Limits of Single-Frame Evaluation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.02350v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.02350v1",
+    "updated": "2026-12-01T18:10:46Z",
+    "published": "2026-12-01T18:10:46Z",
+    "title": "Image Robustness Does Not Imply Video Robustness: The Limits of Single-Frame Evaluation",
+    "summary": "Single-image corruption benchmarks such as ImageNet-C are a cheap way to choose a robust backbone for a video system, but this shortcut works only if image and video corruptions rank the models the same way. We test how well a model's robustness to single-image corruptions actually predicts its robustness to video corruptions. We evaluate models on image and video corruptions under identical conditions and check whether the single-image robustness ranking predicts the video robustness ranking, using a rank-correlation threshold for reliable prediction. Our central finding is that image robustness transfers to video only under certain corruption conditions. Specifically, we observed that the single-image ranking transfers to video to the extent that a single frame shows the corruption. When a corruption realization is shared across a video clip, the single-image ranking is preserved almost perfectly across seven settings. By contrast, when a corruption disrupts the temporal structure of a clip, the single-image ranking does not reliably predict the video ranking in any setting. These temporal-structure corruptions include frame drop, repetition, and reordering, which damage the frame sequence even though every delivered frame stays clean. Corruptions that a single frame shows only in part give mixed results, for example when the corruption strength drifts over time or the camera shakes. Single-image robustness had essentially no rank correlation with video robustness to temporal-structure corruptions among 37 video-pretrained 3D backbones. The same pattern was observed in codec and transport pipelines: Single-image robustness predicts robustness to codec compression well, but poorly predicts robustness to packet loss or variable-frame-rate judder.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-02T15:26:48Z",
+  "last_updated": "2026-12-01T18:10:46Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.02350v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

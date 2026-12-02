@@ -105,3 +105,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.29793v1](http://arxiv.org/abs/2611.29793v1)
 
+## Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations
+- **ID**: arxiv_2612.02353v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02353v1](http://arxiv.org/abs/2612.02353v1)
+

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.02375v1",
+  "schema_version": "1.0",
+  "name": "$\\mathbf{D^4}$: Dense Depth from Differential Defocus",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.02375v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.02375v1",
+    "updated": "2026-12-01T18:27:13Z",
+    "published": "2026-12-01T18:27:13Z",
+    "title": "$\\mathbf{D^4}$: Dense Depth from Differential Defocus",
+    "summary": "Depth from differential defocus (DfDD) is a physics-based depth estimation technique featuring high efficiency and simple optics. However, depth from defocus relies on scene texture, and existing DfDD methods produce sparse, noisy metric depth maps that lead to low accuracy when directly combined with existing depth refinement methods. In this work, we present Dense Depth from Differential Defocus ($\\mathbf{D^4}$), a novel framework producing SOTA dense metric depth from a physics-based initialization and a data-driven depth prior. We combine an improved DfDD confidence equation with a physics-augmented lightweight network. Specifically, our network embeds DfDD's confidence-weighted depth map, augments a compressed ViT encoder with optics-conditioned frame-pair attention, and decodes depth with a DfDD-prompted head. We train for robustness to novel optics via on-the-fly approximate rendering and demonstrate zero-shot generalization across simulated and real-world datasets, including top-ranked performance on the real-world ZEDD benchmark.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-02T15:26:48Z",
+  "last_updated": "2026-12-01T18:27:13Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.02375v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -5900,3 +5900,13 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.41884v1](http://arxiv.org/abs/2611.41884v1)
 
+## Tagging Accuracy Analysis on Part-of-Speech Taggers
+- **ID**: arxiv_2612.02391v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02391v1](http://arxiv.org/abs/2612.02391v1)
+
+## When Budget Forcing Fails: Forced "Wait" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise
+- **ID**: arxiv_2612.02436v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02436v1](http://arxiv.org/abs/2612.02436v1)
+

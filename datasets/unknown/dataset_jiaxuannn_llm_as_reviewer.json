@@ -9,7 +9,7 @@
   "private": false,
   "sha": "82ec8108e5bb439424a8a83012a5012899ebbc55",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tLLM-as-Reviewer 审稿数据\n\t\n\n公开论文、评审意见和会议或期刊决定。PDF、解析正文、评审评分与回复按来源可取得的内容收录。每轮保留原有归档路径和版本。\n\n\t\n\t\t\n\t\n\t\n\t\t审稿数据\n\t\n\n\n第二轮归档 按来源、会议或期刊、年份存放。批次索引 提供固定版本与归档路径。\n第一轮 NeurIPS 2023 按录用与拒稿整理，另有原始评审表。\n第一轮 ICLR 2023–2025 按年保留。结构化资料与解析归档各有用途。\n\n\n\t\n\t\t\n年份\n结构化资料\n解析归档\n\n\n\t\t\nICLR 2023\n元数据和 PDF\n逐篇解析 · 压缩归档\n\n\nICLR 2024\n元数据和 PDF\n压缩归档\n\n\nICLR 2025\n元数据和 PDF\n压缩归档\n\n\n\t\n\n审稿数据按 incremental/<来源>/<会议或期刊与年份>/batches/<批次> 定位，旧归档沿用原路径。\n\n\t\n\t\t\n\t\n\t\n\t\t独立研究数据\n\t\n\nEGRA（研究） 核对发表版作者机构、机构历史指标与预印本署名时间，并提供身份可见性对照所用的数据。通过 paper_id… See the full description on the dataset page: https://huggingface.co/datasets/Jiaxuannn/LLM-as-Reviewer.",
-  "downloads": 65352,
+  "downloads": 78107,
   "tags": [
     "region:us"
   ],

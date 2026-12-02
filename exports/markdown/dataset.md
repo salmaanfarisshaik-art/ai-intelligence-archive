@@ -92,7 +92,7 @@
 - **ID**: hf_ds_621ffdd236468d709f1835cf
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/huggingface/documentation-images](https://huggingface.co/datasets/huggingface/documentation-images)
-- **Tags**: format:imagefolder, library:datasets, library:mlcroissant, license:cc-by-nc-sa-4.0, modality:image, region:us, size_categories:n<1K
+- **Tags**: license:cc-by-nc-sa-4.0, modality:image, region:us
 
 ## huggingface-course/documentation-images
 - **ID**: hf_ds_621ffdd236468d709f1835d5
@@ -608,7 +608,7 @@
 - **ID**: hf_ds_67e193c71ac8060c365af303
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/OPR-Project/OxfordRobotCar_OpenPlaceRecognition](https://huggingface.co/datasets/OPR-Project/OxfordRobotCar_OpenPlaceRecognition)
-- **Tags**: arxiv:2002.10152, license:cc-by-nc-sa-4.0, region:us
+- **Tags**: arxiv:2002.10152, license:cc-by-nc-sa-4.0, modality:image, region:us
 
 ## tasl-lab/uniocc
 - **ID**: hf_ds_67e58fa6625f0f6c8447f37c
@@ -1449,6 +1449,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/zdbfv/M3_VOS](https://huggingface.co/datasets/zdbfv/M3_VOS)
 - **Tags**: CVPR2025, M3-VOS, arxiv:2412.13803, computer-vision, language:en, language:zh, license:apache-2.0, modality:image, modality:video, physical, region:us, segmentation, size_categories:n<1K, task_categories:video-classification, video
+
+## xlangai/osworld_v2_assets
+- **ID**: hf_ds_6a625419fe2cfbf10faf98ec
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/xlangai/osworld_v2_assets](https://huggingface.co/datasets/xlangai/osworld_v2_assets)
+- **Tags**: format:imagefolder, library:datasets, library:mlcroissant, modality:image, region:us, size_categories:n<1K
 
 ## gfdg34fsd/sh
 - **ID**: hf_ds_6a67b67edd8543ddc375d370

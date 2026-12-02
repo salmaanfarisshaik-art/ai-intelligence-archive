@@ -581,13 +581,9 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "format:imagefolder",
-      "library:datasets",
-      "library:mlcroissant",
       "license:cc-by-nc-sa-4.0",
       "modality:image",
-      "region:us",
-      "size_categories:n<1K"
+      "region:us"
     ],
     "links": {
       "related_models": [],
@@ -3547,6 +3543,7 @@
     "tags": [
       "arxiv:2002.10152",
       "license:cc-by-nc-sa-4.0",
+      "modality:image",
       "region:us"
     ],
     "links": {
@@ -7242,6 +7239,28 @@
     },
     "source_url": "https://huggingface.co/datasets/zdbfv/M3_VOS",
     "local_path": "datasets/zdbfv/hf_ds_6a622c79b2821966cdd3c17a.json"
+  },
+  {
+    "id": "hf_ds_6a625419fe2cfbf10faf98ec",
+    "title": "xlangai/osworld_v2_assets",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "format:imagefolder",
+      "library:datasets",
+      "library:mlcroissant",
+      "modality:image",
+      "region:us",
+      "size_categories:n<1K"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/xlangai/osworld_v2_assets",
+    "local_path": "datasets/xlangai/hf_ds_6a625419fe2cfbf10faf98ec.json"
   },
   {
     "id": "hf_ds_6a67b67edd8543ddc375d370",
