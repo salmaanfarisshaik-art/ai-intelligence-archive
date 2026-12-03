@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.04261v1",
+  "schema_version": "1.0",
+  "name": "OrthoSLAM: Aerial Localization and Mapping without a Surface Model",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.04261v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.04261v1",
+    "updated": "2026-12-02T18:02:56Z",
+    "published": "2026-12-02T18:02:56Z",
+    "title": "OrthoSLAM: Aerial Localization and Mapping without a Surface Model",
+    "summary": "Accurate six-degree-of-freedom localization is essential for unmanned aerial vehicle navigation when satellite positioning is unreliable. Prior work has addressed this problem by matching live images against geographically referenced orthophotos. Co-registered digital surface models (DSMs) provide height-aligned 3D anchor positions that enable perspective-n-point camera localization. Misaligned, coarse, inaccurate, or out-of-date DSM data can corrupt this camera localization. We propose OrthoBA, a sliding-window bundle adjustment estimator that jointly estimates georeferenced camera poses and landmark heights without a DSM. We examine weak tilt constraints on flat ground and show how inertial and relative altitude measurements can constrain both orientation and vertical drift. We then build OrthoSLAM on top of this back end and sensor constraints to enable online localization and sparse mapping, using the orthophoto as the sole reference map. With an approximate initial pose, the system achieves near-meter horizontal accuracy and higher joint pose recall than all baselines without a DSM input across 10 synthetic and 26 real flights. With OrthoSLAM, we extend aerial localization and sparse mapping to areas without a high-resolution surface model.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-03T17:50:15Z",
+  "last_updated": "2026-12-02T18:02:56Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.04261v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

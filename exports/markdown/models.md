@@ -20,6 +20,10 @@
 - **ID**: model_0xsero_deepseek_v4_flash_0731_spark
 - **Source**: 
 
+## 6block/DeepSeek-V4-Pro-0813-GGUF
+- **ID**: model_6block_deepseek_v4_pro_0813_gguf
+- **Source**: 
+
 ## aaditya/Llama3-OpenBioLLM-8B
 - **ID**: model_aaditya_llama3_openbiollm_8b
 - **Source**: 
@@ -30,6 +34,10 @@
 
 ## abenzerps/Apodex-1.1-mini-GGUF
 - **ID**: model_abenzerps_apodex_1_1_mini_gguf
+- **Source**: 
+
+## abenzerps/Inkling-2-Mini-GSQ-RCO-GGUF
+- **ID**: model_abenzerps_inkling_2_mini_gsq_rco_gguf
 - **Source**: 
 
 ## abenzerps/Nex-N2.5-mini-GGUF
@@ -7320,6 +7328,10 @@
 - **ID**: model_thebloke_wizardlm_7b_hf
 - **Source**: 
 
+## therickcain/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
+- **ID**: model_therickcain_qwen3_8_27b_heretic_abliterated_uncensored_gguf
+- **Source**: 
+
 ## ThorOdinson246/nl2sh-1.5b-Q4_K_M
 - **ID**: model_thorodinson246_nl2sh_1_5b_q4_k_m
 - **Source**: 
@@ -7604,6 +7616,10 @@
 - **ID**: model_tuanlai001_h3_image_pe_heretic_nvfp4_comfyui
 - **Source**: 
 
+## turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF
+- **ID**: model_turintech_nemotron_3_5_bolt_e4b_artemis_gguf
+- **Source**: 
+
 ## tvall43/Qwen3.6-14B-A3B-FableVibes-GGUF
 - **ID**: model_tvall43_qwen3_6_14b_a3b_fablevibes_gguf
 - **Source**: 
@@ -7678,6 +7694,10 @@
 
 ## unsloth/DeepSeek-R1-GGUF
 - **ID**: model_unsloth_deepseek_r1_gguf
+- **Source**: 
+
+## unsloth/DeepSeek-R1-GGUF-UD
+- **ID**: model_unsloth_deepseek_r1_gguf_ud
 - **Source**: 
 
 ## unsloth/DeepSeek-V3

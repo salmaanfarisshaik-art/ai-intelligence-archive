@@ -92,7 +92,7 @@
 - **ID**: hf_ds_621ffdd236468d709f1835cf
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/huggingface/documentation-images](https://huggingface.co/datasets/huggingface/documentation-images)
-- **Tags**: license:cc-by-nc-sa-4.0, modality:image, region:us
+- **Tags**: format:imagefolder, library:datasets, library:mlcroissant, license:cc-by-nc-sa-4.0, modality:image, region:us, size_categories:n<1K
 
 ## huggingface-course/documentation-images
 - **ID**: hf_ds_621ffdd236468d709f1835d5
@@ -201,6 +201,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/KakologArchives/KakologArchives](https://huggingface.co/datasets/KakologArchives/KakologArchives)
 - **Tags**: language:ja, license:mit, region:us, task_categories:text-classification
+
+## roneneldan/TinyStories
+- **ID**: hf_ds_645e8da96320b0efe40ade7a
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/roneneldan/TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories)
+- **Tags**: arxiv:2305.07759, format:parquet, language:en, library:dask, library:datasets, library:mlcroissant, library:polars, license:cdla-sharing-1.0, modality:text, region:us, size_categories:1M<n<10M, task_categories:text-generation
 
 ## CohereLabs/xP3x
 - **ID**: hf_ds_6469bc7cf51b56a285b7797b
@@ -950,7 +956,7 @@
 - **ID**: hf_ds_698c9e10c98ef9ef0a6f27b3
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/evaleval/EEE_datastore](https://huggingface.co/datasets/evaleval/EEE_datastore)
-- **Tags**: annotations_creators:found, annotations_creators:machine-generated, arxiv:2606.14516, benchmarks, evalevalai, evaluation, format:parquet, leaderboards, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, meta-evaluation, modality:text, model-evaluation, multilingual, region:us, size_categories:1K<n<10K, source_datasets:original, task_categories:other
+- **Tags**: annotations_creators:found, annotations_creators:machine-generated, arxiv:2606.14516, benchmarks, evalevalai, evaluation, format:parquet, leaderboards, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, meta-evaluation, modality:text, model-evaluation, multilingual, region:us, size_categories:n<1K, source_datasets:original, task_categories:other
 
 ## sjkhfuk/rdp
 - **ID**: hf_ds_6990e1d8b5d312712696ef21
@@ -1118,7 +1124,7 @@
 - **ID**: hf_ds_69cec888d6ad2ec885b60a97
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset)
-- **Tags**: format:parquet, library:datasets, library:mlcroissant, library:pandas, library:polars, license:cc-by-4.0, modality:tabular, modality:text, region:us, size_categories:1M<n<10M
+- **Tags**: format:parquet, library:datasets, library:mlcroissant, library:pandas, library:polars, license:cc-by-4.0, modality:tabular, modality:text, region:us, size_categories:1K<n<10K
 
 ## Williamsanderson/MedQA-Darija-MultiLingual
 - **ID**: hf_ds_69cf1925c61c6c0fbb866b5d
@@ -1202,6 +1208,12 @@
 - **ID**: hf_ds_69f623ac1072ff2a21b45f84
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/wegrthj/e94fjt-qi9l-raw](https://huggingface.co/datasets/wegrthj/e94fjt-qi9l-raw)
+- **Tags**: region:us
+
+## wegrthj/l36l5h-qi9l-data
+- **ID**: hf_ds_69f623ae6a72b9d03d010ab1
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/wegrthj/l36l5h-qi9l-data](https://huggingface.co/datasets/wegrthj/l36l5h-qi9l-data)
 - **Tags**: region:us
 
 ## GokuScraper/seedance-2-prompts-datasets
@@ -1682,7 +1694,7 @@
 - **ID**: hf_ds_6af5ee05f9e1e18cb55478eb
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/HubLabs/HubEgo-100K](https://huggingface.co/datasets/HubLabs/HubEgo-100K)
-- **Tags**: LeRobot, arxiv:2611.21938, datasets, dexterous-manipulation, egocentric, egocentric-video, embodied-ai, first-person, format:parquet, hand-object-interaction, human-demonstrations, imitation-learning, imu, language:en, lerobot, library:dask, library:datasets, library:lerobot, library:mlcroissant, library:polars, license:cc-by-4.0, manipulation, manual-work, modality:tabular, modality:text, modality:timeseries, modality:video, physical-ai, region:eu, robot-learning, robotics, size_categories:1B<n<10B, skilled-work, source_datasets:original, task_categories:robotics, task_categories:video-classification, task_categories:video-text-to-text, video, vla, world-model
+- **Tags**: LeRobot, arxiv:2611.21938, datasets, dexterous-manipulation, egocentric, egocentric-video, embodied-ai, first-person, format:parquet, hand-object-interaction, human-demonstrations, imitation-learning, imu, language:en, lerobot, library:dask, library:datasets, library:lerobot, library:mlcroissant, library:polars, license:cc-by-4.0, manipulation, manual-work, modality:tabular, modality:text, modality:video, physical-ai, region:eu, robot-learning, robotics, size_categories:100K<n<1M, skilled-work, source_datasets:original, task_categories:robotics, task_categories:video-classification, task_categories:video-text-to-text, video, vla, world-model
 
 ## ACCC1380/private-model
 - **ID**: hf_ds_ACCC1380_private-model

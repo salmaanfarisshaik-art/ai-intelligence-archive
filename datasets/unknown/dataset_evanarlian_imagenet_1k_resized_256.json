@@ -9,7 +9,7 @@
   "private": false,
   "sha": "8de107e08d1f61884d5a4ec2dea8740667264a60",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for \"imagenet_1k_resized_256\"\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset summary\n\t\n\nThe same ImageNet dataset but all the smaller side resized to 256. \nA lot of pretraining workflows contain resizing images to 256 and random cropping to 224x224, this is why 256 is chosen. \nThe resized dataset can also be downloaded much faster and consume less space than the original one.\nSee here for detailed readme.\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Structure\n\t\n\nBelow is the example of one row of data. Note that the… See the full description on the dataset page: https://huggingface.co/datasets/evanarlian/imagenet_1k_resized_256.",
-  "downloads": 44603,
+  "downloads": 43809,
   "paperswithcode_id": "imagenet",
   "tags": [
     "task_categories:image-classification",
@@ -25,8 +25,8 @@
     "modality:image",
     "library:datasets",
     "library:dask",
-    "library:mlcroissant",
     "library:polars",
+    "library:mlcroissant",
     "region:us"
   ],
   "createdAt": "2023-07-30T17:27:40.000Z",

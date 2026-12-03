@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.04234v1",
+  "schema_version": "1.0",
+  "name": "Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.04234v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.SE",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.04234v1",
+    "updated": "2026-12-02T17:48:11Z",
+    "published": "2026-12-02T17:48:11Z",
+    "title": "Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System",
+    "summary": "AI coding agents can produce code that passes tests but still contains defects found during human testing. We examine these defects in a deployed software system by tracing agent written code to subsequent human directed corrections through a blame linkage procedure. We identify 95 defects across 57 agent commits and compare them with Tambon et al.'s taxonomy of function level error. Interestingly, many defects fell outside the taxonomy, particularly those involving inconsistent sources of truth and incomplete change propagation. Only a minority of defects were caught by automated tests. These findings highlight gaps in existing approaches to assessing agent written code. This paper provides an initial dataset for benchmarking defect detection using human directed corrections as reference.",
+    "primary_category": "cs.SE"
+  },
+  "retrieval_timestamp": "2026-12-03T17:50:15Z",
+  "last_updated": "2026-12-02T17:48:11Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.04234v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

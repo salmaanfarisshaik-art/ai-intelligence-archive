@@ -3,7 +3,7 @@
   "schema_version": "1.0",
   "name": "lmarena-ai/leaderboard-dataset",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tArena Leaderboard Dataset\n\t\n\nHistorical snapshots of the Arena leaderboard.\n\n\t\n\t\t\n\t\n\t\n\t\tUsage\n\t\n\nfrom datasets import load_dataset\n\n# Load all historical text style control data\nds = load_dataset(\"lmarena-ai/leaderboard-dataset\", \"text_style_control\", split=\"full\")\n\n# Load the current text style control leaderboard\nds = load_dataset(\"lmarena-ai/leaderboard-dataset\", \"text_style_control\", split=\"latest\")\n\n# Filter to overall category\nds =… See the full description on the dataset page: https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset.",
-  "size": "453606",
+  "size": "454070",
   "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
   "source_name": "HuggingFace Datasets",
   "source_type": "api",
@@ -14,15 +14,15 @@
     "author": "lmarena-ai",
     "disabled": false,
     "gated": false,
-    "lastModified": "2026-12-01T04:02:53.000Z",
+    "lastModified": "2026-12-03T04:03:59.000Z",
     "likes": 43,
     "private": false,
-    "sha": "57ee062ff482e3c3ab14c3edad4e39e506e886da",
+    "sha": "a70793be84e2ac2978833ed41e0a70e3e89174ff",
     "description": "\n\t\n\t\t\n\t\n\t\n\t\tArena Leaderboard Dataset\n\t\n\nHistorical snapshots of the Arena leaderboard.\n\n\t\n\t\t\n\t\n\t\n\t\tUsage\n\t\n\nfrom datasets import load_dataset\n\n# Load all historical text style control data\nds = load_dataset(\"lmarena-ai/leaderboard-dataset\", \"text_style_control\", split=\"full\")\n\n# Load the current text style control leaderboard\nds = load_dataset(\"lmarena-ai/leaderboard-dataset\", \"text_style_control\", split=\"latest\")\n\n# Filter to overall category\nds =… See the full description on the dataset page: https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset.",
-    "downloads": 453606,
+    "downloads": 454070,
     "tags": [
       "license:cc-by-4.0",
-      "size_categories:1M<n<10M",
+      "size_categories:1K<n<10K",
       "format:parquet",
       "modality:tabular",
       "modality:text",
@@ -35,8 +35,8 @@
     "createdAt": "2026-04-02T19:50:32.000Z",
     "key": ""
   },
-  "retrieval_timestamp": "2026-12-02T15:26:53.589331+00:00",
-  "last_updated": "2026-12-01T04:02:53.000Z",
+  "retrieval_timestamp": "2026-12-03T17:50:21.232972+00:00",
+  "last_updated": "2026-12-03T04:03:59.000Z",
   "links": {
     "related_models": [
       "datasets/lmarena-ai"

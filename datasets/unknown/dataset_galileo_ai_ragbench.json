@@ -1,0 +1,29 @@
+{
+  "_id": "6660dbf108494e3899d4acb0",
+  "id": "galileo-ai/ragbench",
+  "author": "galileo-ai",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2024-06-11T22:05:30.000Z",
+  "likes": 136,
+  "private": false,
+  "sha": "97808f3e5fd16ede40bbff6c2949af8139b2eb7b",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tRAGBench\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Overview\n\t\n\nRAGBEnch is a large-scale RAG benchmark dataset of 100k RAG examples.\nIt covers five unique industry-specific domains and various RAG task types.\nRAGBench examples are sourced from industry corpora such as user manuals, making it particularly relevant for industry applications.\nRAGBench comrises 12 sub-component datasets, each one split into train/validation/test splits\n\n\t\n\t\t\n\t\n\t\n\t\tUsage\n\t\n\nfrom datasets import load_dataset\n\n# load… See the full description on the dataset page: https://huggingface.co/datasets/galileo-ai/ragbench.",
+  "downloads": 45539,
+  "tags": [
+    "license:cc-by-4.0",
+    "size_categories:10K<n<100K",
+    "format:parquet",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:mlcroissant",
+    "library:polars",
+    "region:us"
+  ],
+  "createdAt": "2024-06-05T21:43:13.000Z",
+  "key": "",
+  "unique_id": "dataset_galileo_ai_ragbench",
+  "schema_version": "1.0"
+}

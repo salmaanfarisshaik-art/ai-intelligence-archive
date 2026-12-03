@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.40641v2",
+  "schema_version": "1.0",
+  "name": "From extreme weather to agricultural consequences with agentic AI",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.40641v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "physics.ao-ph",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.40641v2",
+    "updated": "2026-12-02T18:18:34Z",
+    "published": "2026-10-29T17:58:53Z",
+    "title": "From extreme weather to agricultural consequences with agentic AI",
+    "summary": "Extreme weather is forecast days ahead, yet its consequences for agriculture remain hard to predict: a forecast says where a storm will strike, not which crops will suffer or how much is at risk, and the records that could tell span many sources. We present WxCrop, the first agent that judges agricultural hazards from physically interpretable weather indices examined by causal analysis, and the first that combines weather and agricultural information to predict crop loss reliably for past and forecast dates. The workflow applies to any region and hazard from that region's weather, crop and loss records. Florida is the demonstration, with hurricanes, freezes and dry heat each given an index and a loss model fitted to insurance records. Three checks show reliability: the hurricane index detects recorded cyclone days with an AUC of 0.98, the total recorded loss of held-out years is reproduced to within 2%, and within hurricane seasons the counties in the top third of predicted citrus loss lost 48% of their production and those in the bottom third 15%. Users ask the agent for each crop group's loss as a fraction of expected season value, every number sourced, so that governments, growers and scientists respond to agricultural disasters quickly.",
+    "primary_category": "physics.ao-ph"
+  },
+  "retrieval_timestamp": "2026-12-03T17:50:15Z",
+  "last_updated": "2026-12-02T18:18:34Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.40641v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

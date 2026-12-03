@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:28:14Z",
+  "generated_at": "2026-12-03T17:51:11Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -787,8 +787,18 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_aj9o9_qwen3_8_27b_dspine_b16_gguf",
+      "target_id": "hf_tencent_Qwen3.8-27B-DSpine-b16",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_alennnndy_qwen3_6_27b_awq_4bit",
       "target_id": "hf_Qwen_Qwen3.6-27B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_aleph_alpha_bienenelfe_1_1_gguf",
+      "target_id": "hf_Aleph-Alpha_Bienenelfe-1.1",
       "type": "derived_from"
     },
     {
@@ -2387,6 +2397,11 @@
       "type": "trained_on"
     },
     {
+      "source_id": "model_cdfee_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
+      "target_id": "hf_Qwen_Qwen3.8-27B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_chantalpellegrini_radialog_interactive_radiology_report_generation",
       "target_id": "hf_mimic-cxr",
       "type": "trained_on"
@@ -3509,6 +3524,11 @@
     {
       "source_id": "model_ggml_org_flint_gguf",
       "target_id": "hf_RecursiveSI_flint",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_ggml_org_flint_v1_1_gguf",
+      "target_id": "hf_RecursiveSI_flint-v1.1",
       "type": "derived_from"
     },
     {
@@ -4800,6 +4820,11 @@
       "source_id": "model_llmfan46_gemma_4_garnet_v2_31b_it_ultra_uncensored_heretic",
       "target_id": "hf_ConicCat_Gutenberg-SFT",
       "type": "trained_on"
+    },
+    {
+      "source_id": "model_llmfan46_laguna_s_2_1_uncensored_heretic_vision_gguf",
+      "target_id": "hf_llmfan46_Laguna-S-2.1-Uncensored-Heretic",
+      "type": "derived_from"
     },
     {
       "source_id": "model_llmfan46_longcat_flash_lite_sparse_ultra_uncensored_heretic_native_mtp_and_lsa_preserved_gguf",
@@ -9847,6 +9872,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_tablinum_moon_beam_2_8b_a1b_gguf_research",
+      "target_id": "hf_tablinum_Moon-Beam-2-8B-A1B-Research",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_taobao_mnn_qwen3_4b_mnn",
       "target_id": "hf_Qwen_Qwen3-4B",
       "type": "derived_from"
@@ -11052,6 +11082,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_unsloth_qwen3_coder_480b_a35b_instruct_1m_gguf",
+      "target_id": "hf_Qwen_Qwen3-Coder-480B-A35B-Instruct",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_unsloth_qwen3_coder_next_fp8",
       "target_id": "hf_Qwen_Qwen3-Coder-Next",
       "type": "derived_from"
@@ -11283,6 +11318,21 @@
     },
     {
       "source_id": "model_vxtzq_crowd_v1",
+      "target_id": "hf_openbmb_Ultra-FineWeb-L3",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_vxtzq_crowd_v1_5",
+      "target_id": "hf_HuggingFaceFW_fineweb",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_vxtzq_crowd_v1_5",
+      "target_id": "hf_Vxtzq_CrowdGPT",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_vxtzq_crowd_v1_5",
       "target_id": "hf_openbmb_Ultra-FineWeb-L3",
       "type": "trained_on"
     },

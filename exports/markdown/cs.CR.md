@@ -530,6 +530,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.35835v2](http://arxiv.org/abs/2610.35835v2)
 
+## I-HITL: Inalienable Human-in-the-Loop
+- **ID**: arxiv_2610.35835v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.35835v4](http://arxiv.org/abs/2610.35835v4)
+
 ## TextSeal2: Distortion-Free LLM Watermarking with Copula Mixing and Memoryless Races
 - **ID**: arxiv_2610.40613v1
 - **Source**: ArXiv
@@ -645,8 +650,18 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.37857v1](http://arxiv.org/abs/2611.37857v1)
 
+## AdaptiveDeltaXAI: Adaptive Online Explanation for Continuous Datacenter Telemetry Monitoring
+- **ID**: arxiv_2611.40027v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.40027v2](http://arxiv.org/abs/2611.40027v2)
+
 ## LLMs Leak Secrets Through Unrelated Outputs
 - **ID**: arxiv_2611.41785v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.41785v1](http://arxiv.org/abs/2611.41785v1)
+
+## Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface
+- **ID**: arxiv_2612.04309v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04309v1](http://arxiv.org/abs/2612.04309v1)
 

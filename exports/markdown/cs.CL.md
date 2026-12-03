@@ -5890,6 +5890,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.41874v1](http://arxiv.org/abs/2611.41874v1)
 
+## Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context
+- **ID**: arxiv_2611.41874v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41874v2](http://arxiv.org/abs/2611.41874v2)
+
 ## Seen Is Set in Stone: Do LLM Agents Know When Not to Look?
 - **ID**: arxiv_2611.41883v1
 - **Source**: ArXiv
@@ -5909,4 +5914,19 @@
 - **ID**: arxiv_2612.02436v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02436v1](http://arxiv.org/abs/2612.02436v1)
+
+## This Is Not a Competition: Modeling Interactions Between Word Senses in a Diachronic Polysemy Dataset Using Replicator Dynamics
+- **ID**: arxiv_2612.04264v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04264v1](http://arxiv.org/abs/2612.04264v1)
+
+## Catalytic P systems with one catalyst are computationally complete
+- **ID**: arxiv_2612.04280v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04280v1](http://arxiv.org/abs/2612.04280v1)
+
+## What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA
+- **ID**: arxiv_2612.04322v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04322v1](http://arxiv.org/abs/2612.04322v1)
 

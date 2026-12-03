@@ -9,7 +9,7 @@
   "private": false,
   "sha": "d8434afae9bce0592df10ae245e9850ac5182d59",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tA Multimodal Product Reviews Dataset Collected from Lazada (2024)\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDescription\n\t\n\nThis dataset comprises:\n\nProduct Information: including both product images and textual descriptions  \nUser-Generated Reviews: including review images and textual reviews\n\nLanguage: Vietnamese\nThe data was collected from the Lazada e-commerce platform in 2024.  \n\n\t\n\t\t\n\t\n\t\n\t\tExample\n\t\n\n {\n        \"product_id\": \"1086202\",\n        \"product_information\": {\n            \"product_images\": [… See the full description on the dataset page: https://huggingface.co/datasets/trucmtnguyen/multimodal-product-reviews-lazada.",
-  "downloads": 44844,
+  "downloads": 46934,
   "tags": [
     "task_categories:text-retrieval",
     "task_categories:image-text-to-text",

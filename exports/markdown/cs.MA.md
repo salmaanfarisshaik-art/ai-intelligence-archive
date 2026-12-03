@@ -70,6 +70,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.09150v1](http://arxiv.org/abs/2609.09150v1)
 
+## Tapes Together Strong: The Co-evolution of Computation and Cooperation
+- **ID**: arxiv_2609.10817v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.10817v2](http://arxiv.org/abs/2609.10817v2)
+
 ## Loop-Back Authority in LLM Agent Teams: A Paired Experiment on Flat and Hierarchical Coordination
 - **ID**: arxiv_2609.14767v2
 - **Source**: ArXiv
@@ -134,6 +139,11 @@
 - **ID**: arxiv_2611.06914v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.06914v1](http://arxiv.org/abs/2611.06914v1)
+
+## s$^3$: Simple Scaling of Swarms via Cooperative Multi-agent RL
+- **ID**: arxiv_2611.08615v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.08615v2](http://arxiv.org/abs/2611.08615v2)
 
 ## TradeGauntlet: Evaluating Compliance Controls for Autonomous Trading Agents
 - **ID**: arxiv_2611.18493v1

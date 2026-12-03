@@ -65,3 +65,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.30114v1](http://arxiv.org/abs/2610.30114v1)
 
+## Cadence: Regulating the Speculation Externality in LLM Serving
+- **ID**: arxiv_2612.04294v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04294v1](http://arxiv.org/abs/2612.04294v1)
+

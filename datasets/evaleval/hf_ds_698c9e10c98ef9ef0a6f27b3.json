@@ -3,7 +3,7 @@
   "schema_version": "1.0",
   "name": "evaleval/EEE_datastore",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tEvery Eval Ever Datastore\n\t\n\nA community database of AI evaluation results in one schema. Scores scraped from\nleaderboards, read out of papers, and produced by local evaluation runs all land in the same\nrecord format, so a number can be reused with its provenance attached instead of re-scraped.\nThis repository is the data itself: one JSON record per model per evaluation run, each\ncarrying one or more scored results, with optional per-sample companion files.\nGitHub ·\npaper ·… See the full description on the dataset page: https://huggingface.co/datasets/evaleval/EEE_datastore.",
-  "size": "336907",
+  "size": "317171",
   "source_url": "https://huggingface.co/datasets/evaleval/EEE_datastore",
   "source_name": "HuggingFace Datasets",
   "source_type": "api",
@@ -14,19 +14,19 @@
     "author": "evaleval",
     "disabled": false,
     "gated": false,
-    "lastModified": "2026-12-01T21:37:52.000Z",
+    "lastModified": "2026-12-03T02:57:24.000Z",
     "likes": 48,
     "private": false,
-    "sha": "c4ad6cfa1eebf0fd17aebe0c24b63e2e03b162de",
+    "sha": "0337090c95406ef3eaaf376c689887d38de2b9b0",
     "description": "\n\t\n\t\t\n\t\n\t\n\t\tEvery Eval Ever Datastore\n\t\n\nA community database of AI evaluation results in one schema. Scores scraped from\nleaderboards, read out of papers, and produced by local evaluation runs all land in the same\nrecord format, so a number can be reused with its provenance attached instead of re-scraped.\nThis repository is the data itself: one JSON record per model per evaluation run, each\ncarrying one or more scored results, with optional per-sample companion files.\nGitHub ·\npaper ·… See the full description on the dataset page: https://huggingface.co/datasets/evaleval/EEE_datastore.",
-    "downloads": 336907,
+    "downloads": 317171,
     "tags": [
       "task_categories:other",
       "annotations_creators:found",
       "annotations_creators:machine-generated",
       "source_datasets:original",
       "license:mit",
-      "size_categories:1K<n<10K",
+      "size_categories:n<1K",
       "format:parquet",
       "modality:text",
       "library:datasets",
@@ -46,8 +46,8 @@
     "createdAt": "2026-02-11T15:19:44.000Z",
     "key": ""
   },
-  "retrieval_timestamp": "2026-12-02T15:26:53.589331+00:00",
-  "last_updated": "2026-12-01T21:37:52.000Z",
+  "retrieval_timestamp": "2026-12-03T17:50:21.232972+00:00",
+  "last_updated": "2026-12-03T02:57:24.000Z",
   "links": {
     "related_models": [
       "datasets/evaleval"

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2604.20816v2",
+  "schema_version": "1.0",
+  "name": "ParetoSlider: Diffusion Models Post-Training for Continuous Reward Control",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2604.20816v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2604.20816v2",
+    "updated": "2026-12-02T18:46:19Z",
+    "published": "2026-04-22T17:44:56Z",
+    "title": "ParetoSlider: Diffusion Models Post-Training for Continuous Reward Control",
+    "summary": "Reinforcement Learning (RL) post-training has become the standard for aligning generative models with human preferences, yet most methods rely on a single scalar reward. When multiple criteria matter, the prevailing practice of ``early scalarization'' collapses rewards into a fixed weighted sum. This commits the model to a single trade-off point at training time, providing no inference-time control over inherently conflicting goals -- such as prompt adherence versus source fidelity in image editing. We introduce ParetoSlider, a multi-objective RL (MORL) framework that trains a single diffusion model to approximate the entire Pareto front. By training the model with continuously varying preference weights as a conditioning signal, we enable users to navigate optimal trade-offs at inference time without retraining or maintaining multiple checkpoints. We evaluate ParetoSlider across three state-of-the-art flow-matching backbones: SD3.5, FluxKontext, and LTX-2. Our single preference-conditioned model matches or exceeds the performance of baselines trained separately for fixed reward trade-offs, while uniquely providing fine-grained control over competing generative goals.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-03T17:50:15Z",
+  "last_updated": "2026-12-02T18:46:19Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2604.20816v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

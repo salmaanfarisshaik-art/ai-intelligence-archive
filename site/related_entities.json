@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:28:14Z",
+  "generated_at": "2026-12-03T17:51:11Z",
   "related": {
     "hf_01-ai_Yi-1.5-34B": [
       "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
@@ -69,6 +69,9 @@
     ],
     "hf_Aeala_ShareGPT_Vicuna_unfiltered": [
       "model_mtgv_mobilellama_1_4b_chat"
+    ],
+    "hf_Aleph-Alpha_Bienenelfe-1.1": [
+      "model_aleph_alpha_bienenelfe_1_1_gguf"
     ],
     "hf_Aleph-Alpha_Kolibri-1": [
       "model_hob_forge_kolibri_1_gguf"
@@ -393,7 +396,8 @@
     ],
     "hf_HuggingFaceFW_fineweb": [
       "model_arnir0_tiny_llm",
-      "model_vxtzq_crowd_v1"
+      "model_vxtzq_crowd_v1",
+      "model_vxtzq_crowd_v1_5"
     ],
     "hf_HuggingFaceFW_fineweb-2": [
       "model_nvidia_nvidia_nemotron_nano_9b_v2_japanese",
@@ -1410,6 +1414,9 @@
       "model_stelterlab_qwen3_coder_30b_a3b_instruct_awq",
       "model_unsloth_qwen3_coder_30b_a3b_instruct_gguf"
     ],
+    "hf_Qwen_Qwen3-Coder-480B-A35B-Instruct": [
+      "model_unsloth_qwen3_coder_480b_a35b_instruct_1m_gguf"
+    ],
     "hf_Qwen_Qwen3-Coder-Next": [
       "hf_unsloth_Qwen3-Coder-Next-GGUF",
       "model_bartowski_qwen_qwen3_coder_next_gguf",
@@ -1576,6 +1583,7 @@
       "model_autotrust_qwen3_8_27b_nvfp4_dgx_spark",
       "model_azukivc_qwen3_8_27b_uncensored_gguf",
       "model_bytkim_qwen3_8_27b_pi_gguf",
+      "model_cdfee_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
       "model_codemastercody3d_taardis_27b_full_ternary",
       "model_dealignai_bonsai_2_27b_1bit_crack_gguf",
       "model_dealignai_bonsai_2_27b_ternary_crack_gguf",
@@ -1640,6 +1648,9 @@
     "hf_RecursiveSI_flint": [
       "model_ggml_org_flint_gguf",
       "model_unsloth_flint_gguf"
+    ],
+    "hf_RecursiveSI_flint-v1.1": [
+      "model_ggml_org_flint_v1_1_gguf"
     ],
     "hf_RedHatAI_gemma-4-26B-A4B-it-speculator.eagle3": [
       "model_williamliao_gemma_4_26b_a4b_it_speculator_eagle3_f16_gguf"
@@ -1783,7 +1794,8 @@
       "model_vikhrmodels_vikhr_nemo_12b_instruct_r_21_09_24"
     ],
     "hf_Vxtzq_CrowdGPT": [
-      "model_vxtzq_crowd_v1"
+      "model_vxtzq_crowd_v1",
+      "model_vxtzq_crowd_v1_5"
     ],
     "hf_WeiboAI_VibeThinker-3B": [
       "model_prithivmlmods_vibethinker_3b_gguf",
@@ -2862,6 +2874,9 @@
     "hf_lianghsun_tw-reasoning-instruct": [
       "model_twinkle_ai_gemma_3_4b_t1_it"
     ],
+    "hf_llmfan46_Laguna-S-2.1-Uncensored-Heretic": [
+      "model_llmfan46_laguna_s_2_1_uncensored_heretic_vision_gguf"
+    ],
     "hf_llmfan46_LongCat-Flash-Lite-Sparse-Ultra-Uncensored-Heretic-Native-MTP-And-LSA-Preserved": [
       "model_llmfan46_longcat_flash_lite_sparse_ultra_uncensored_heretic_native_mtp_and_lsa_preserved_gguf"
     ],
@@ -3844,7 +3859,8 @@
       "model_openbmb_minicpm5_2b_dspark",
       "model_openbmb_minicpm5_2b_gguf",
       "model_openbmb_minicpm5_2b_mlx",
-      "model_vxtzq_crowd_v1"
+      "model_vxtzq_crowd_v1",
+      "model_vxtzq_crowd_v1_5"
     ],
     "hf_openbmb_UltraData-Code": [
       "model_openbmb_minicpm5_2b",
@@ -4115,6 +4131,9 @@
     "hf_swiss-ai_Apertus-8B-2509": [
       "model_swiss_ai_apertus_8b_instruct_2509"
     ],
+    "hf_tablinum_Moon-Beam-2-8B-A1B-Research": [
+      "model_tablinum_moon_beam_2_8b_a1b_gguf_research"
+    ],
     "hf_tahrirchi_uz-crawl": [
       "model_uzlm_alloma_3b_instruct"
     ],
@@ -4153,6 +4172,9 @@
       "model_bartowski_hy3_gguf",
       "model_vcruz305_hy3_gguf",
       "model_yanissamz_hy3_295b_a21b_gguf"
+    ],
+    "hf_tencent_Qwen3.8-27B-DSpine-b16": [
+      "model_aj9o9_qwen3_8_27b_dspine_b16_gguf"
     ],
     "hf_the_pile": [
       "model_blinkdl_rwkv_4_pile_14b",
@@ -4584,8 +4606,14 @@
     "model_aisingapore_gemma_sea_lion_v3_9b_it": [
       "hf_aisingapore_Gemma-SEA-LION-v3-9B"
     ],
+    "model_aj9o9_qwen3_8_27b_dspine_b16_gguf": [
+      "hf_tencent_Qwen3.8-27B-DSpine-b16"
+    ],
     "model_alennnndy_qwen3_6_27b_awq_4bit": [
       "hf_Qwen_Qwen3.6-27B"
+    ],
+    "model_aleph_alpha_bienenelfe_1_1_gguf": [
+      "hf_Aleph-Alpha_Bienenelfe-1.1"
     ],
     "model_aleph_alpha_kolibri_1_1_gguf": [
       "hf_Aleph-Alpha_Kolibri-1.1"
@@ -5322,6 +5350,9 @@
       "hf_Qwen_Qwen3.5-4B",
       "hf_ccore_ThreeJS-3D-GLB-Assets"
     ],
+    "model_cdfee_qwen3_8_27b_heretic_abliterated_uncensored_gguf": [
+      "hf_Qwen_Qwen3.8-27B"
+    ],
     "model_chantalpellegrini_radialog_interactive_radiology_report_generation": [
       "hf_mimic-cxr"
     ],
@@ -5870,6 +5901,9 @@
     ],
     "model_ggml_org_flint_gguf": [
       "hf_RecursiveSI_flint"
+    ],
+    "model_ggml_org_flint_v1_1_gguf": [
+      "hf_RecursiveSI_flint-v1.1"
     ],
     "model_ggml_org_gpt_oss_120b_gguf": [
       "hf_openai_gpt-oss-120b"
@@ -6524,6 +6558,9 @@
       "hf_ConicCat_Condor-SFT-Filtered",
       "hf_ConicCat_Gemma4-GarnetV2-31B",
       "hf_ConicCat_Gutenberg-SFT"
+    ],
+    "model_llmfan46_laguna_s_2_1_uncensored_heretic_vision_gguf": [
+      "hf_llmfan46_Laguna-S-2.1-Uncensored-Heretic"
     ],
     "model_llmfan46_longcat_flash_lite_sparse_ultra_uncensored_heretic_native_mtp_and_lsa_preserved_gguf": [
       "hf_llmfan46_LongCat-Flash-Lite-Sparse-Ultra-Uncensored-Heretic-Native-MTP-And-LSA-Preserved"
@@ -8780,6 +8817,9 @@
     "model_t_tech_t_lite_it_2_1": [
       "hf_Qwen_Qwen3-8B"
     ],
+    "model_tablinum_moon_beam_2_8b_a1b_gguf_research": [
+      "hf_tablinum_Moon-Beam-2-8B-A1B-Research"
+    ],
     "model_taobao_mnn_qwen3_4b_mnn": [
       "hf_Qwen_Qwen3-4B"
     ],
@@ -9355,6 +9395,9 @@
     "model_unsloth_qwen3_coder_30b_a3b_instruct_gguf": [
       "hf_Qwen_Qwen3-Coder-30B-A3B-Instruct"
     ],
+    "model_unsloth_qwen3_coder_480b_a35b_instruct_1m_gguf": [
+      "hf_Qwen_Qwen3-Coder-480B-A35B-Instruct"
+    ],
     "model_unsloth_qwen3_coder_next_fp8": [
       "hf_Qwen_Qwen3-Coder-Next"
     ],
@@ -9456,6 +9499,11 @@
       "hf_Qwen_Qwen3.8-27B"
     ],
     "model_vxtzq_crowd_v1": [
+      "hf_HuggingFaceFW_fineweb",
+      "hf_Vxtzq_CrowdGPT",
+      "hf_openbmb_Ultra-FineWeb-L3"
+    ],
+    "model_vxtzq_crowd_v1_5": [
       "hf_HuggingFaceFW_fineweb",
       "hf_Vxtzq_CrowdGPT",
       "hf_openbmb_Ultra-FineWeb-L3"

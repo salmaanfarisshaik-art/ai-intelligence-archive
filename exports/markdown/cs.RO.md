@@ -1470,6 +1470,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.41908v1](http://arxiv.org/abs/2611.41908v1)
 
+## Contact-WAM: Unifying Geometry and Touch in World Action Models
+- **ID**: arxiv_2612.01086v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.01086v2](http://arxiv.org/abs/2612.01086v2)
+
 ## Image Robotic Auto-photographing System for Remote Visual Train Bogie Inspection: A Multi-Environment Gaze-Speed and 3D Clustering Approach
 - **ID**: arxiv_2612.02379v1
 - **Source**: ArXiv
@@ -1484,4 +1489,14 @@
 - **ID**: arxiv_2612.02446v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02446v1](http://arxiv.org/abs/2612.02446v1)
+
+## Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks
+- **ID**: arxiv_2612.04327v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04327v1](http://arxiv.org/abs/2612.04327v1)
+
+## EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying
+- **ID**: arxiv_2612.04361v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04361v1](http://arxiv.org/abs/2612.04361v1)
 

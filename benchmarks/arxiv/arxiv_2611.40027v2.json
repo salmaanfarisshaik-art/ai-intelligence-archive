@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.40027v2",
+  "schema_version": "1.0",
+  "name": "AdaptiveDeltaXAI: Adaptive Online Explanation for Continuous Datacenter Telemetry Monitoring",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.40027v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CR",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.40027v2",
+    "updated": "2026-12-02T18:56:35Z",
+    "published": "2026-11-29T20:00:54Z",
+    "title": "AdaptiveDeltaXAI: Adaptive Online Explanation for Continuous Datacenter Telemetry Monitoring",
+    "summary": "Continuous monitoring repeatedly raises a prediction-change question: why did the anomaly score change since the previous observation? Delta-XAI [1] answers it with Full-SWING, a fresh prediction-change attribution, but recomputing it at every step is costly for continuous datacenter telemetry. We build on Delta-XAI and do not propose a new attribution method. AdaptiveDeltaXAI places an adaptive refresh controller around fresh Full-SWING attribution and labels reused maps as cached event context. The controller combines an EMA score-residual trigger, input-drift and maximum-age safeguards, and display-only temporal discounting; predefined feature groups are produced separately. On a controlled 48-hour synthetic stream, three-seed full-stream refresh rates are 8.09% +/- 0.02% for temperature and 4.63% +/- 0.25% for power. A repeated T4 batched probe reduces measured explanation-stage latency from 62.59 +/- 6.49 to 9.75 +/- 0.24 ms per decision, a 6.42-fold ratio of means; routine detector scoring and grouping are excluded. At retrospectively matched public refresh counts, adaptive event-refresh coverage is 100% across three named SMD units and 75.0% on PSM, compared with 82.8%/52.8% for periodic and 86.1%/40.3% for random controls. A direct prediction-difference perturbation test on 50 common temperature targets does not support Full-SWING superiority. These results support workload-specific scheduling savings while separating fresh-map completeness, event coverage, and attribution faithfulness. Code, tests and results tables: github.com/AdaptiveDeltaXAI (release v1.9).",
+    "primary_category": "cs.CR"
+  },
+  "retrieval_timestamp": "2026-12-03T17:50:15Z",
+  "last_updated": "2026-12-02T18:56:35Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.40027v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -215,3 +215,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.24927v1](http://arxiv.org/abs/2611.24927v1)
 
+## Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind
+- **ID**: arxiv_2612.04312v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04312v1](http://arxiv.org/abs/2612.04312v1)
+

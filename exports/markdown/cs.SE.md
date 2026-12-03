@@ -380,6 +380,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.17197v2](http://arxiv.org/abs/2610.17197v2)
 
+## Regenerative Coding: Deleting Code Without Losing Knowledge? A Case Study with babregen and Local Small Language Models
+- **ID**: arxiv_2610.17197v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.17197v3](http://arxiv.org/abs/2610.17197v3)
+
 ## When LLM-Generated Refactorings Ripple: An Empirical Study of Repository Adoption Readiness
 - **ID**: arxiv_2610.24790v1
 - **Source**: ArXiv
@@ -514,4 +519,9 @@
 - **ID**: arxiv_2612.02421v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02421v1](http://arxiv.org/abs/2612.02421v1)
+
+## Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System
+- **ID**: arxiv_2612.04234v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04234v1](http://arxiv.org/abs/2612.04234v1)
 

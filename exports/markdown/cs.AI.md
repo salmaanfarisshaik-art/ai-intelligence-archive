@@ -405,6 +405,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.07709v6](http://arxiv.org/abs/2604.07709v6)
 
+## Strategic Algorithmic Monoculture: Experimental Evidence from Coordination Games
+- **ID**: arxiv_2604.09502v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.09502v3](http://arxiv.org/abs/2604.09502v3)
+
 ## Debate as Reward: A Multi-Agent Reward System for Scientific Ideation via RL Post-Training
 - **ID**: arxiv_2604.16723v2
 - **Source**: ArXiv
@@ -1179,6 +1184,11 @@
 - **ID**: arxiv_2607.18228v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.18228v1](http://arxiv.org/abs/2607.18228v1)
+
+## From Dependency to Compositionality: A Neurosymbolic Lifting of LLM Outputs via Combinatory Categorial Grammar
+- **ID**: arxiv_2607.18961v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.18961v3](http://arxiv.org/abs/2607.18961v3)
 
 ## Sequential Learner Modeling Using Multi-Relational Graph Convolutional Networks
 - **ID**: arxiv_2607.19253v1
@@ -3184,6 +3194,11 @@
 - **ID**: arxiv_2609.13800v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.13800v2](http://arxiv.org/abs/2609.13800v2)
+
+## Enabling Creative Exploration for Vibe Design Agents
+- **ID**: arxiv_2609.15078v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.15078v4](http://arxiv.org/abs/2609.15078v4)
 
 ## Are LLMs Good Financial User Simulators? Multi-view Investor Logic Alignment (MILA)
 - **ID**: arxiv_2609.15727v2
@@ -5800,6 +5815,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.33748v1](http://arxiv.org/abs/2611.33748v1)
 
+## Do We Really Need an LLM for Weight-Space Programming? A Unified Forward-Only Optimization Framework and Its Capability Boundaries
+- **ID**: arxiv_2611.34612v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.34612v3](http://arxiv.org/abs/2611.34612v3)
+
 ## Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering
 - **ID**: arxiv_2611.34841v1
 - **Source**: ArXiv
@@ -5939,4 +5959,24 @@
 - **ID**: arxiv_2612.02456v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02456v1](http://arxiv.org/abs/2612.02456v1)
+
+## What Survives Preregistered Testing in Multi-Agent Handoffs?
+- **ID**: arxiv_2612.04274v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04274v1](http://arxiv.org/abs/2612.04274v1)
+
+## Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction
+- **ID**: arxiv_2612.04304v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04304v1](http://arxiv.org/abs/2612.04304v1)
+
+## Inferring cognitive profiles with cognition-conditioned deep inverse planning
+- **ID**: arxiv_2612.04336v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04336v1](http://arxiv.org/abs/2612.04336v1)
+
+## Grounded Policy Learning for Computer Use Agents
+- **ID**: arxiv_2612.04357v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04357v1](http://arxiv.org/abs/2612.04357v1)
 

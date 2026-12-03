@@ -830,6 +830,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2603.15553v2](http://arxiv.org/abs/2603.15553v2)
 
+## Self-Distillation of Hidden Layers for Masked Self-Supervised Representation Learning
+- **ID**: arxiv_2603.15553v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2603.15553v3](http://arxiv.org/abs/2603.15553v3)
+
 ## Sparse but Not Simpler: Pruning Makes a Vision Transformer's Weights More Modular, but Not Its Computation
 - **ID**: arxiv_2603.15919v3
 - **Source**: ArXiv
@@ -3179,6 +3184,11 @@
 - **ID**: arxiv_2608.07463v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.07463v1](http://arxiv.org/abs/2608.07463v1)
+
+## MirrorWorld: Taming Video Diffusion Models for Mirror Reflection Generation
+- **ID**: arxiv_2608.07463v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.07463v2](http://arxiv.org/abs/2608.07463v2)
 
 ## SimWAM: A Simple World Action Model for End-to-End Autonomous Driving
 - **ID**: arxiv_2608.07468v1
@@ -8030,6 +8040,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.06890v1](http://arxiv.org/abs/2611.06890v1)
 
+## Procedural Adversarial Learning
+- **ID**: arxiv_2611.06890v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.06890v2](http://arxiv.org/abs/2611.06890v2)
+
 ## Occlusion for Free: Detecting Occlusion from the Disagreement Between Two Monocular Distance Cues
 - **ID**: arxiv_2611.06899v1
 - **Source**: ArXiv
@@ -9290,6 +9305,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.34944v1](http://arxiv.org/abs/2611.34944v1)
 
+## A 360 Vision Dataset for Two-Wheeler-Centric Autonomous Driving in Mixed Traffic
+- **ID**: arxiv_2611.35802v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.35802v2](http://arxiv.org/abs/2611.35802v2)
+
 ## Beyond Majority Vote: Judge-Guided Test-Time Reinforcement Learning for Vision-Language Models
 - **ID**: arxiv_2611.36766v2
 - **Source**: ArXiv
@@ -9579,4 +9599,69 @@
 - **ID**: arxiv_2612.02457v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02457v1](http://arxiv.org/abs/2612.02457v1)
+
+## Beyond Text Scripts: MMScript for Evidence-Grounded Video-to-Multimodal-Script Generation
+- **ID**: arxiv_2612.04244v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04244v1](http://arxiv.org/abs/2612.04244v1)
+
+## OrthoSLAM: Aerial Localization and Mapping without a Surface Model
+- **ID**: arxiv_2612.04261v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04261v1](http://arxiv.org/abs/2612.04261v1)
+
+## SparkStreamer: A unified acceleration framework for streaming audio-visual generation
+- **ID**: arxiv_2612.04263v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04263v1](http://arxiv.org/abs/2612.04263v1)
+
+## Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization
+- **ID**: arxiv_2612.04275v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04275v1](http://arxiv.org/abs/2612.04275v1)
+
+## AfterMath: Predicting 3D World Motion from Human and Robot Actions
+- **ID**: arxiv_2612.04328v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04328v1](http://arxiv.org/abs/2612.04328v1)
+
+## Native Autoregressive Few-step Video Diffusion Model
+- **ID**: arxiv_2612.04334v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04334v1](http://arxiv.org/abs/2612.04334v1)
+
+## SpatialDarwin: Harness Evolution for Spatial Reasoning
+- **ID**: arxiv_2612.04338v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04338v1](http://arxiv.org/abs/2612.04338v1)
+
+## TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction
+- **ID**: arxiv_2612.04347v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04347v1](http://arxiv.org/abs/2612.04347v1)
+
+## Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding
+- **ID**: arxiv_2612.04349v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04349v1](http://arxiv.org/abs/2612.04349v1)
+
+## ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait
+- **ID**: arxiv_2612.04350v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04350v1](http://arxiv.org/abs/2612.04350v1)
+
+## Rover: Interaction-Preserving Video Reshooting
+- **ID**: arxiv_2612.04354v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04354v1](http://arxiv.org/abs/2612.04354v1)
+
+## LoP3R: Long Sequence Panoramic 3D Reconstruction
+- **ID**: arxiv_2612.04356v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04356v1](http://arxiv.org/abs/2612.04356v1)
+
+## WAMderer: Spatially Grounded World-Action Model for Coherent Traversals
+- **ID**: arxiv_2612.04359v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04359v1](http://arxiv.org/abs/2612.04359v1)
 

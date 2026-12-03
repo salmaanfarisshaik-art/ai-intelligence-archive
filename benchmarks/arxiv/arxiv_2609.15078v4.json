@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2609.15078v4",
+  "schema_version": "1.0",
+  "name": "Enabling Creative Exploration for Vibe Design Agents",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2609.15078v4",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2609.15078v4",
+    "updated": "2026-12-02T18:11:02Z",
+    "published": "2026-09-14T05:49:45Z",
+    "title": "Enabling Creative Exploration for Vibe Design Agents",
+    "summary": "Vibe design agents turn natural-language prompts into rendered interfaces, yet repeated runs of the same request often collapse onto nearly identical palettes, fonts, and styling. Raising token temperature adds randomness directly to code generation and can hurt layout coherence. We separate visual exploration from coding by adding a lightweight planning step before implementation. Drawing on Verbalized Sampling, the agent proposes three structured design options (coordinated UI themes or image prompts) along with weights reflecting how conventional each option is. A sampler draws one option at a tunable temperature, and the downstream generator builds the UI under fixed decoding settings. Across 168 benchmark prompts, theme sampling expands repeated runs from one chosen option to nearly three and substantially increases visual variety across rendered screens. Image-prompt sampling barely changes whole-screen similarity, yet reaches a 1.32 win/loss ratio under an LLM judge, showing that localized imagery strongly shapes perceived appeal even when the rest of the layout stays similar. Finally, we evaluate joint theme and image sampling in a 54-day production A/B study (3.39 million tasks, 87,416 labeled conversations) spanning a generator upgrade, documenting steady correction rates, fewer thumbs-down ratings with wide uncertainty, and measurable latency and server-error costs.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-03T17:50:15Z",
+  "last_updated": "2026-12-02T18:11:02Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2609.15078v4"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

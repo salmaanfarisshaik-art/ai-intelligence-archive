@@ -9,7 +9,7 @@
   "private": false,
   "sha": "6a24d271559ed378f8f0649fc6652a37e323c405",
   "description": "This is the official dataset of VisTa3D.\nComponents\n\ndata\ndepth (raw sensor depth maps; scale is 1000.0)\ngt_depth (groundtruth depth maps; scale is 256.0)\nimage (RGB images)\npcd_mask (object masks)\nintrinsics.npy (camera intrinsics)\n\n\naccelerometer.csv (timestamped accelerometer measurements)\ngyroscope.csv (timestamped gyroscope measurements)\nframes.csv (synchronization between timestamps, realworld time, and frames)\nCameraTrajectory.txt (camera extrinsics, see 'Usage' section for more… See the full description on the dataset page: https://huggingface.co/datasets/shaniaguo/VisTa3D.",
-  "downloads": 43031,
+  "downloads": 43540,
   "tags": [
     "license:mit",
     "region:us"

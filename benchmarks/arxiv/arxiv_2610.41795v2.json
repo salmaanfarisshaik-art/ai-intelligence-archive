@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.41795v2",
+  "schema_version": "1.0",
+  "name": "Accurate and Auditable ECG Classification via Visibility Graph Neural Networks",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.41795v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.41795v2",
+    "updated": "2026-12-02T18:48:07Z",
+    "published": "2026-10-30T14:24:47Z",
+    "title": "Accurate and Auditable ECG Classification via Visibility Graph Neural Networks",
+    "summary": "Physicians read electrocardiograms (ECGs) from waveform shape and timing, yet accurate deep-learning classifiers rarely show which waveform regions drive their predictions. We introduce LYNX-ECG, a graph neural network that represents each heartbeat as a sparse visibility graph of timestamped turning points. On CODE-Test, LYNX-ECG reaches a macro F1 score of 0.889, outperforming five baselines including the ECGFounder foundation model, while its graphs need about 14% of the storage of graphs built from every sample. Because each node maps to a specific ECG time, we can delete clinically defined waveform regions and alter beat timing to audit predictions. For conduction disorders, the clinically expected region was the strongest evidence in more than 90% of correct predictions. Bradycardia and tachycardia calls follow heart rate with conduction intervals held fixed, and atrial fibrillation calls vanish when beat-to-beat variation is removed. Sparse visibility graphs thus pair accurate ECG classification with clinically grounded, testable explanations.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-03T17:50:15Z",
+  "last_updated": "2026-12-02T18:48:07Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.41795v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

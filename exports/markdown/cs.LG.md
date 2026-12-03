@@ -520,6 +520,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.18419v5](http://arxiv.org/abs/2604.18419v5)
 
+## ParetoSlider: Diffusion Models Post-Training for Continuous Reward Control
+- **ID**: arxiv_2604.20816v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.20816v2](http://arxiv.org/abs/2604.20816v2)
+
 ## Sub-Token Routing for KV Cache Compression
 - **ID**: arxiv_2604.21335v3
 - **Source**: ArXiv
@@ -2950,6 +2955,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.40649v1](http://arxiv.org/abs/2610.40649v1)
 
+## Accurate and Auditable ECG Classification via Visibility Graph Neural Networks
+- **ID**: arxiv_2610.41795v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.41795v2](http://arxiv.org/abs/2610.41795v2)
+
 ## Know When the Equation Is Wrong: Structural Uncertainty for LLM-Guided Symbolic Regression under Extrapolation
 - **ID**: arxiv_2610.42024v1
 - **Source**: ArXiv
@@ -3504,4 +3514,29 @@
 - **ID**: arxiv_2612.02425v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02425v1](http://arxiv.org/abs/2612.02425v1)
+
+## PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks
+- **ID**: arxiv_2612.04273v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04273v1](http://arxiv.org/abs/2612.04273v1)
+
+## Generative Curriculum Learning
+- **ID**: arxiv_2612.04319v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04319v1](http://arxiv.org/abs/2612.04319v1)
+
+## Unwrite: Deleting Records from Linear Attention Memory without Replay
+- **ID**: arxiv_2612.04321v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04321v1](http://arxiv.org/abs/2612.04321v1)
+
+## Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts
+- **ID**: arxiv_2612.04348v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04348v1](http://arxiv.org/abs/2612.04348v1)
+
+## FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks
+- **ID**: arxiv_2612.04353v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04353v1](http://arxiv.org/abs/2612.04353v1)
 

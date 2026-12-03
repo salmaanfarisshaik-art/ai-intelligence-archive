@@ -9,7 +9,7 @@
   "private": false,
   "sha": "56e901fe03dbc975ed166d8898680505b16ab0be",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tAgentSWE parity experiments\n\t\n\nHarbor adapter: harbor-index/adapters#60 (src/agentswe).\nOriginal benchmark: VectorSpaceLab/AgentSWE @ 6643c739.\n\n\t\n\t\t\n\t\n\t\n\t\tConfiguration (both sides)\n\t\n\n\nTasks (--split parity): database-analytics, scientific-pdf-translation, formal-theorem-proving,\nschema-guided-web-extraction, web-research-report.\nBuilder: Codex 0.144.1, gpt-5.6-sol, reasoning effort xhigh, 2 h session.\nRuntime and judge: deepseek-v4.1-flash-1017 (profile lite-v1.1).\nFormal… See the full description on the dataset page: https://huggingface.co/datasets/wannabeyourfriend-hf/agentswe-parity-experiments.",
-  "downloads": 59762,
+  "downloads": 59769,
   "tags": [
     "size_categories:1K<n<10K",
     "modality:text",

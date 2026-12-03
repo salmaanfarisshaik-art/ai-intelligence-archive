@@ -45,3 +45,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.35816v1](http://arxiv.org/abs/2610.35816v1)
 
+## Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching
+- **ID**: arxiv_2612.04324v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04324v1](http://arxiv.org/abs/2612.04324v1)
+
