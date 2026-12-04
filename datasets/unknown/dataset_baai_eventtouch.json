@@ -11,6 +11,11 @@
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tEventTouch Dataset\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\t1. Overview\n\t\n\nThe EventTouch dataset belongs to Haptic Sensing Lab at the School of Advanced Manufacturing and Robotics, Peking University. The EventTouch dataset contains data from tactile-sensor contact experiments and finite element method (FEM) simulations. It includes sensor outputs, contact forces, nodal displacements, and experimental parameters collected for different objects, contact poses, and press depths.\nThe dataset can be used for:… See the full description on the dataset page: https://huggingface.co/datasets/BAAI/EventTouch.",
   "downloads": 53284,
   "tags": [
+    "size_categories:100K<n<1M",
+    "format:imagefolder",
+    "modality:image",
+    "library:datasets",
+    "library:mlcroissant",
     "region:us"
   ],
   "createdAt": "2026-10-14T12:44:43.000Z",

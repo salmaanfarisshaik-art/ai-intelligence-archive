@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.06274v1",
+  "schema_version": "1.0",
+  "name": "Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.06274v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.06274v1",
+    "updated": "2026-12-03T18:51:26Z",
+    "published": "2026-12-03T18:51:26Z",
+    "title": "Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay",
+    "summary": "Reconstructing pottery making requires tracking the potter's whole-body and hand movements alongside the changing shape of the clay. This is challenging because the hands occlude the very regions of clay being deformed, while the clay's continuous deformation makes it difficult to attach markers that remain fixed relative to the material without interfering with the shaping process. Developing and evaluating reconstruction methods therefore requires data that jointly capture body motion, detailed hand movements, and evolving clay geometry, which no existing dataset provides. To address this gap, we introduce Clay4D, a multi-view ego-exo dataset of wheel-thrown pottery, together with a markerless annotation pipeline that reconstructs the body, both hands, and clay in a shared metric frame. Clay4D contains 8 complete shaping sessions (165 sequences, 2.2 hours), recorded by 17 synchronized, calibrated exo cameras and Aria glasses, with SMPL-X body and hand annotations and time-varying clay surfaces. Our pipeline first fits SMPL-X across views and refines hand geometry through multi-view triangulation. We then leverage the reconstructed hands to guide clay reconstruction through multi-view volumetric fusion, which recovers clay occupancy across views while excluding hand-occupied regions. Finally, we aggregate occupancy across time and exploit the rotational symmetry of wheel-thrown clay to fit parametric surfaces of revolution, yielding complete and temporally consistent clay geometry. We benchmark existing monocular hand, object, and hand-object reconstruction methods on Clay4D, highlighting their limitations in reconstructing hand motion and clay deformation during shaping.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-04T09:29:34Z",
+  "last_updated": "2026-12-03T18:51:26Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.06274v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

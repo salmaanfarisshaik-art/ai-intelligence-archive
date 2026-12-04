@@ -1,23 +1,23 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 94537
+**Total Entities Tracked**: 94609
 
 ## Category Distribution
 
 - **skills**: 31000
 - **prompts**: 27178
 - **instruction_tuning**: 21000
-- **datasets**: 3080
-- **models**: 2173
-- **cs.CV**: 1933
-- **news**: 1477
+- **datasets**: 3092
+- **models**: 2181
+- **cs.CV**: 1961
+- **news**: 1479
 - **dataset**: 1281
-- **cs.AI**: 1196
-- **cs.CL**: 1186
+- **cs.AI**: 1200
+- **cs.CL**: 1194
 - **text-generation**: 1022
-- **cs.LG**: 708
-- **cs.RO**: 300
-- **cs.CR**: 133
+- **cs.LG**: 712
+- **cs.RO**: 304
+- **cs.CR**: 134
 - **cs.SE**: 105
 - **cs.IR**: 65
 - **tool**: 60
@@ -68,6 +68,7 @@
 - **physics.flu-dyn**: 3
 - **physics.med-ph**: 3
 - **q-bio.QM**: 3
+- **astro-ph.IM**: 2
 - **cs.CC**: 2
 - **cs.DS**: 2
 - **cs.SI**: 2
@@ -77,7 +78,6 @@
 - **text-ranking**: 2
 - **astro-ph.EP**: 1
 - **astro-ph.HE**: 1
-- **astro-ph.IM**: 1
 - **astro-ph.SR**: 1
 - **cond-mat.soft**: 1
 - **cs.DM**: 1
@@ -105,10 +105,10 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 32431
-- **ArXiv**: 6158
+- ****: 32451
+- **ArXiv**: 6208
 - **Hugging Face**: 2030
-- **OpenAI Blog**: 1461
+- **OpenAI Blog**: 1463
 - **HuggingFace Datasets**: 281
 - **GitHub Trending**: 60
 - **BAIR Blog**: 16
@@ -150,8 +150,8 @@
 ## Top Tags
 
 - **region:us**: 379
-- **library:datasets**: 119
-- **library:mlcroissant**: 119
+- **library:datasets**: 120
+- **library:mlcroissant**: 120
 - **modality:text**: 103
 - **text-generation**: 100
 - **language:en**: 97
@@ -176,26 +176,26 @@
 - **deploy:sagemaker**: 30
 - **eval-results**: 29
 - **modality:video**: 29
+- **size_categories:100K<n<1M**: 29
 - **license:cc-by-4.0**: 28
-- **size_categories:100K<n<1M**: 28
 - **size_categories:10K<n<100K**: 28
 - **enterprise**: 25
 - **qwen3**: 23
 - **task_categories:robotics**: 23
 - **gguf**: 19
-- **size_categories:1M<n<10M**: 17
+- **size_categories:1M<n<10M**: 18
 - **api**: 16
 - **robotics**: 16
 - **arxiv:2505.09388**: 15
+- **format:imagefolder**: 15
 - **fp8**: 15
 - **language:zh**: 15
 - **license:odc-by**: 15
 - **source_datasets:original**: 15
-- **format:imagefolder**: 14
 - **multilinguality:monolingual**: 14
 - **pytorch**: 14
 - **format:json**: 13
 - **size_categories:100M<n<1B**: 13
 - **size_categories:10M<n<100M**: 13
-- **size_categories:1K<n<10K**: 13
 - **custom_code**: 12
+- **size_categories:1K<n<10K**: 12

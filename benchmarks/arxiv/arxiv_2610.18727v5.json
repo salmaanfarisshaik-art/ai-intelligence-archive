@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.18727v5",
+  "schema_version": "1.0",
+  "name": "On the Monitorability of Natural Language Autoencoders through the Lens of Emergent Communication",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.18727v5",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.18727v5",
+    "updated": "2026-12-03T18:59:51Z",
+    "published": "2026-10-13T17:05:28Z",
+    "title": "On the Monitorability of Natural Language Autoencoders through the Lens of Emergent Communication",
+    "summary": "Natural Language Autoencoders (NLAs) pair an Activation Verbaliser (AV), which writes an English explanation of a monitored language model's activation, with an Activation Reconstructor (AR), which maps the explanation back. Their value for oversight depends on whether a monitor reading the explanations can tell a true account of the monitored model from a false one, yet NLAs are evaluated by how well explanations reconstruct the activations. We prove that no reconstruction score can certify this: reconstruction is blind to the convention that assigns meanings to words, whereas monitorability depends on it. We therefore evaluate monitorability directly: monitors reading the activation, a reader's text or the transcript rank a true account against closely matched false ones, and each is scored by its gain over a shuffled-evidence floor. Framing NLA training as a generative referential game and oversight as a discriminative one, we predict that explanations let a listener identify which activation they describe but not discriminate its true account from closely matched false ones. On two monitored models, Qwen2.5-7B and Gemma-3-12B, and for truths that the conversation settles, monitors reading NLA explanations pick out the right conversation but barely separate the true account from fluent rivals, while a monitor reading the transcript almost always does, and private conventions between AV and AR do not explain the gap. For a truth about the model's own processing, whether a hint in the prompt caused its answer, a linear probe finds the information in the activation, but monitors reading the explanations recover little of it. Replacing the explanation by the logit lens or an Activation Oracle does not close either gap, which makes our protocol a first step towards a benchmark of the monitorability of readers of activations.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-04T09:29:34Z",
+  "last_updated": "2026-12-03T18:59:51Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.18727v5"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

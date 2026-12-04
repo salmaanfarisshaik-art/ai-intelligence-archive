@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.36559v2",
+  "schema_version": "1.0",
+  "name": "Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.36559v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CR",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.36559v2",
+    "updated": "2026-12-03T18:57:11Z",
+    "published": "2026-11-26T18:55:06Z",
+    "title": "Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
+    "summary": "Large language model (LLM) agents have become capable of discovering and exploiting vulnerabilities in real-world software with limited human intervention, which widens an asymmetry that already favors attackers. Defenders therefore need markedly better repair agents to keep up with the growing number of discovered vulnerabilities. Specialized multi-agent harnesses have been shown to improve repair agents, but they are often crafted for a specific model and do not necessarily transfer to other models. Given the pace at which new models are released, rebuilding a harness by hand for each of them appears impractical.\n  We present Reinforcement Building (RB), a framework that automatically builds the harness of a defensive agent for a given model. In each round, RB runs the current harness on training vulnerabilities and grades every patch with an execution oracle. An optimizer model then proposes edits to its agents, tools, delegation edges and memory, and a validation gate keeps them only if they strictly improve the harness. Without updating any weights, RB improves the repair success rate of three open-weight models on three held-out benchmarks by a median of 77% relative to the base harness. On SEC-bench, it outperforms ContraFix, the state-of-the-art harness builder for vulnerability repair, by 21% relative on both Gemma-4 models. Compared with reinforcement learning with verifiable rewards (RLVR) on the same data, RB needs 7.4 times fewer training episodes to reach the same success rate on Gemma-4-31B.",
+    "primary_category": "cs.CR"
+  },
+  "retrieval_timestamp": "2026-12-04T09:29:34Z",
+  "last_updated": "2026-12-03T18:57:11Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.36559v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

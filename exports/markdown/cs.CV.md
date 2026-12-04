@@ -1335,6 +1335,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.08133v2](http://arxiv.org/abs/2606.08133v2)
 
+## SegmentAnyTreeV2: Scaling Transformer-Based Tree Instance Segmentation Across Sensors, Platforms, and Forests
+- **ID**: arxiv_2606.08206v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.08206v3](http://arxiv.org/abs/2606.08206v3)
+
 ## G2G: Exploiting Intra-Group Geometry for Inter-Group Pose Estimation
 - **ID**: arxiv_2606.08284v3
 - **Source**: ArXiv
@@ -8770,6 +8775,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.24941v1](http://arxiv.org/abs/2611.24941v1)
 
+## Interpreting DeepStack-Style Vision-Language Models: Do Input or Deeper-Layer Visual Tokens Drive Answers?
+- **ID**: arxiv_2611.25713v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.25713v2](http://arxiv.org/abs/2611.25713v2)
+
 ## Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain
 - **ID**: arxiv_2611.26511v1
 - **Source**: ArXiv
@@ -9600,6 +9610,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02457v1](http://arxiv.org/abs/2612.02457v1)
 
+## Skip Now, Correct Later: Hindsight Integration for Step-Skipping Diffusion Caching
+- **ID**: arxiv_2612.02624v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02624v2](http://arxiv.org/abs/2612.02624v2)
+
 ## Beyond Text Scripts: MMScript for Evidence-Grounded Video-to-Multimodal-Script Generation
 - **ID**: arxiv_2612.04244v1
 - **Source**: ArXiv
@@ -9609,6 +9624,11 @@
 - **ID**: arxiv_2612.04261v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.04261v1](http://arxiv.org/abs/2612.04261v1)
+
+## OrthoSLAM: Aerial Localization and Mapping without a Surface Model
+- **ID**: arxiv_2612.04261v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04261v2](http://arxiv.org/abs/2612.04261v2)
 
 ## SparkStreamer: A unified acceleration framework for streaming audio-visual generation
 - **ID**: arxiv_2612.04263v1
@@ -9664,4 +9684,124 @@
 - **ID**: arxiv_2612.04359v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.04359v1](http://arxiv.org/abs/2612.04359v1)
+
+## RealRecon: Learning 3D Reconstruction on Real-World Data
+- **ID**: arxiv_2612.06201v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06201v1](http://arxiv.org/abs/2612.06201v1)
+
+## Diffusion-Based View Synthesis Revisited
+- **ID**: arxiv_2612.06207v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06207v1](http://arxiv.org/abs/2612.06207v1)
+
+## CADRoom3D: One Image, Shared Geometry, Structured Rooms
+- **ID**: arxiv_2612.06233v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06233v1](http://arxiv.org/abs/2612.06233v1)
+
+## QAPT: Question-Aware Path Tracing for Vision-Language Models
+- **ID**: arxiv_2612.06237v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06237v1](http://arxiv.org/abs/2612.06237v1)
+
+## Dr. SAM3: Towards Generalizable Text-Prompted 3D Medical Segmentation
+- **ID**: arxiv_2612.06248v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06248v1](http://arxiv.org/abs/2612.06248v1)
+
+## GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations
+- **ID**: arxiv_2612.06251v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06251v1](http://arxiv.org/abs/2612.06251v1)
+
+## Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes
+- **ID**: arxiv_2612.06255v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06255v1](http://arxiv.org/abs/2612.06255v1)
+
+## Freedom to Group: Gaussian Object Representations for Volumetric Instance Segmentation
+- **ID**: arxiv_2612.06273v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06273v1](http://arxiv.org/abs/2612.06273v1)
+
+## Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay
+- **ID**: arxiv_2612.06274v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06274v1](http://arxiv.org/abs/2612.06274v1)
+
+## HeSIV: Heterogeneous System Identification from Videos
+- **ID**: arxiv_2612.06279v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06279v1](http://arxiv.org/abs/2612.06279v1)
+
+## IPE: Inverse Physics Engine for Video
+- **ID**: arxiv_2612.06280v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06280v1](http://arxiv.org/abs/2612.06280v1)
+
+## RulerEdit: Quantitative Image Editing via 3D Rulers
+- **ID**: arxiv_2612.06292v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06292v1](http://arxiv.org/abs/2612.06292v1)
+
+## Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning
+- **ID**: arxiv_2612.06293v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06293v1](http://arxiv.org/abs/2612.06293v1)
+
+## Self-Reinforcing Creativity in Diffusion Generative Models
+- **ID**: arxiv_2612.06302v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06302v1](http://arxiv.org/abs/2612.06302v1)
+
+## MINDI: The Missing Instance Dimension in Visual Foundation Models
+- **ID**: arxiv_2612.06304v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06304v1](http://arxiv.org/abs/2612.06304v1)
+
+## Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing
+- **ID**: arxiv_2612.06310v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06310v1](http://arxiv.org/abs/2612.06310v1)
+
+## Sphere Encoders for One-Step Text-to-Image Generation
+- **ID**: arxiv_2612.06311v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06311v1](http://arxiv.org/abs/2612.06311v1)
+
+## Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours
+- **ID**: arxiv_2612.06312v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06312v1](http://arxiv.org/abs/2612.06312v1)
+
+## ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?
+- **ID**: arxiv_2612.06314v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06314v1](http://arxiv.org/abs/2612.06314v1)
+
+## ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation
+- **ID**: arxiv_2612.06315v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06315v1](http://arxiv.org/abs/2612.06315v1)
+
+## LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers
+- **ID**: arxiv_2612.06316v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06316v1](http://arxiv.org/abs/2612.06316v1)
+
+## LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration
+- **ID**: arxiv_2612.06318v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06318v1](http://arxiv.org/abs/2612.06318v1)
+
+## EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture
+- **ID**: arxiv_2612.06320v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06320v1](http://arxiv.org/abs/2612.06320v1)
+
+## Agentic Geometric Perception
+- **ID**: arxiv_2612.06322v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06322v1](http://arxiv.org/abs/2612.06322v1)
 

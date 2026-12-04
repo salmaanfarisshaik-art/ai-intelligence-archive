@@ -1140,9 +1140,6 @@
   "base_model:finetune:nvidia/NVIDIA-Nemotron-Nano-9B-v2": [
     "hf_nvidia_NVIDIA-Nemotron-3-Nano-4B-BF16"
   ],
-  "base_model:finetune:zai-org/GLM-5.3-BF16": [
-    "hf_kindlingai_glm-5.3-exlr8-k2-k3-k4"
-  ],
   "base_model:google/gemma-3-1b-it": [
     "hf_Andycurrent_Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_GGUF"
   ],
@@ -1231,6 +1228,9 @@
   ],
   "base_model:quantized:ukisai/Swift-1.5-Qwen3.8-27b": [
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF"
+  ],
+  "base_model:quantized:zai-org/GLM-5.3-BF16": [
+    "hf_kindlingai_glm-5.3-exlr8-k2-k3-k4"
   ],
   "base_model:quantized:zai-org/GLM-5.3-Flash": [
     "hf_peasantsmith_GLM-5.3-Flash-Maya-GGUF"
@@ -2265,6 +2265,7 @@
     "hf_ds_661fd64b78f1a52516055d33",
     "hf_ds_679255cc5a8e868cbe62569f",
     "hf_ds_67a9e0d357ebdf85feb590c1",
+    "hf_ds_67e58fa6625f0f6c8447f37c",
     "hf_ds_67eb39ec9c3049765889d084",
     "hf_ds_6826807a875b575a7ab09a99",
     "hf_ds_696dc1fee7a76925b95bba1d",
@@ -4855,6 +4856,7 @@
     "hf_ds_67a9e0d357ebdf85feb590c1",
     "hf_ds_67ab2149bc76a9aab3ff90ed",
     "hf_ds_67d0465e363941e3a07ed1bb",
+    "hf_ds_67e58fa6625f0f6c8447f37c",
     "hf_ds_67eb39ec9c3049765889d084",
     "hf_ds_680f523123b95edd6987db29",
     "hf_ds_68101f6210b86ba322aabec8",
@@ -4992,6 +4994,7 @@
     "hf_ds_67a9e0d357ebdf85feb590c1",
     "hf_ds_67ab2149bc76a9aab3ff90ed",
     "hf_ds_67d0465e363941e3a07ed1bb",
+    "hf_ds_67e58fa6625f0f6c8447f37c",
     "hf_ds_67eb39ec9c3049765889d084",
     "hf_ds_680f523123b95edd6987db29",
     "hf_ds_68101f6210b86ba322aabec8",
@@ -7068,6 +7071,7 @@
     "hf_ds_6695831f2d25bd04e969b0a2",
     "hf_ds_67a9e0d357ebdf85feb590c1",
     "hf_ds_67d6c9b5ba56e14eeb14fab6",
+    "hf_ds_67e58fa6625f0f6c8447f37c",
     "hf_ds_6804d9b810dede0a63020b0a",
     "hf_ds_6826807a875b575a7ab09a99",
     "hf_ds_6859a511dbd17c5bad610ad2",
@@ -7173,7 +7177,6 @@
     "hf_ds_68251f06823e816aeea2d9dc",
     "hf_ds_68b39036631546df1cfe0cba",
     "hf_ds_699243aa8be5bf8321adfd86",
-    "hf_ds_69cec888d6ad2ec885b60a97",
     "hf_ds_69f638c8ebff1de2d6753093",
     "hf_ds_69f7105853a9164999100b0b",
     "hf_ds_6ab65a7f909092518dca860f",
@@ -7191,6 +7194,7 @@
     "hf_ds_6931046ceb0ce6e2002af81b",
     "hf_ds_6947232e01886522f0154ff9",
     "hf_ds_69c2419dda894d8e5757461f",
+    "hf_ds_69cec888d6ad2ec885b60a97",
     "hf_ds_6a1f3e49aa35c86b3f108f05",
     "hf_ds_6a34c6065edc6bacb0b36213",
     "hf_ds_6a409561222ffbb14f69924c",

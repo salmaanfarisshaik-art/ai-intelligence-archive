@@ -202,6 +202,7 @@
 | [Atomic Units of X: The Compression Layer of Intelligence](http://arxiv.org/abs/2607.12634v2) | ArXiv |  | 1 |
 | [Atria Dawn: The Dawn of Agentic Superintelligence](http://arxiv.org/abs/2609.15818v1) | ArXiv |  | 1 |
 | [Atria Dawn: The Dawn of Agentic Superintelligence](http://arxiv.org/abs/2609.15818v2) | ArXiv |  | 1 |
+| [Attention-Limited Reward Learning: Information-Theoretic Limits of Human Comparisons](http://arxiv.org/abs/2607.04590v2) | ArXiv |  | 1 |
 | [AtumAI: A Principled Framework for Agentic Generation of Datacenter Control-Plane Policies](http://arxiv.org/abs/2608.02569v1) | ArXiv |  | 1 |
 | [Auditing the Judge: Human-Derived Bias Discovery, Quantification, and Mitigation in LLM Judges](http://arxiv.org/abs/2611.33065v1) | ArXiv |  | 1 |
 | [AUSO: Action-Level Unified Skill Optimization from Internalization to Utilization](http://arxiv.org/abs/2608.21292v1) | ArXiv |  | 1 |
@@ -426,6 +427,7 @@
 | [Evaluating and Understanding Scheming Propensity in LLM Agents](http://arxiv.org/abs/2603.01608v3) | ArXiv |  | 1 |
 | [Evaluating LLM-Generated World Models for Neuro-Symbolic Reasoning](http://arxiv.org/abs/2611.14419v1) | ArXiv |  | 1 |
 | [Evaluating Open-Ended Decision-Making with LLM-as-Environment](http://arxiv.org/abs/2612.02437v1) | ArXiv |  | 1 |
+| [Evaluating Open-Ended Decision-Making with LLM-as-Environment](http://arxiv.org/abs/2612.02437v2) | ArXiv |  | 1 |
 | [Evaluating Rational Contracting in Natural Language](http://arxiv.org/abs/2608.10475v2) | ArXiv |  | 1 |
 | [Evaluation Awareness Beyond English: Do LLMs Act Differently When Tested in Indic Languages?](http://arxiv.org/abs/2610.22333v1) | ArXiv |  | 1 |
 | [Evaluation of pre-trained models for pedagogical assessment of novel AI-assisted educational questions](http://arxiv.org/abs/2609.27749v1) | ArXiv |  | 1 |
@@ -468,6 +470,7 @@
 | [FinAutoRubric: Expert-Guided Automatic Rubric Generation for Evaluating Financial Research Agents](http://arxiv.org/abs/2609.35744v3) | ArXiv |  | 1 |
 | [Fine-Grained Japanese Clinical Named Entity Recognition: A Controlled Comparison of BERT and Open-Weight Large Language Models](http://arxiv.org/abs/2611.22219v1) | ArXiv |  | 1 |
 | [FinRank: An Evidence-Grounded Benchmark for Financial Question Answering and Retrieval over SEC Filings](http://arxiv.org/abs/2608.07400v1) | ArXiv |  | 1 |
+| [FireAnt: Efficient on-device agentic phone control](http://arxiv.org/abs/2612.06285v1) | ArXiv |  | 1 |
 | [First-Order Efficiency for Probabilistic Value Estimation via A Statistical Viewpoint](http://arxiv.org/abs/2605.02827v2) | ArXiv |  | 1 |
 | [Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing](http://arxiv.org/abs/2608.07437v1) | ArXiv |  | 1 |
 | [FitAQA: A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language Models](http://arxiv.org/abs/2608.08736v2) | ArXiv |  | 2 |
@@ -529,6 +532,7 @@
 | [GeoReform: Reflective Formalization Evolution for Multimodal Geometry Problem Solving](http://arxiv.org/abs/2610.12391v1) | ArXiv |  | 1 |
 | [Gibson Env: Real-World Perception for Embodied Agents](http://arxiv.org/abs/1808.10654v2) | ArXiv |  | 1 |
 | [GIST: Gibbs-Targeted Hierarchical Data Selection for Offline RLVR](http://arxiv.org/abs/2611.06395v1) | ArXiv |  | 1 |
+| [GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval](http://arxiv.org/abs/2612.06225v1) | ArXiv |  | 1 |
 | [Global Consistency Repair for Natural-Language Claim Sets](http://arxiv.org/abs/2601.13600v2) | ArXiv |  | 1 |
 | [Governance Records as Supervision: Verifier-Selected Self-Training for Structured Workflow Repair](http://arxiv.org/abs/2608.18324v2) | ArXiv |  | 1 |
 | [GPT4o-Receipt: A Dataset and Human Study for AI-Generated Document Forensics](http://arxiv.org/abs/2603.11442v3) | ArXiv |  | 1 |

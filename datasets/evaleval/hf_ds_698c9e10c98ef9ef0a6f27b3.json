@@ -14,10 +14,10 @@
     "author": "evaleval",
     "disabled": false,
     "gated": false,
-    "lastModified": "2026-12-03T02:57:24.000Z",
+    "lastModified": "2026-12-04T04:22:55.000Z",
     "likes": 48,
     "private": false,
-    "sha": "0337090c95406ef3eaaf376c689887d38de2b9b0",
+    "sha": "f4905603e42baa47442cadb306ac803a801c77aa",
     "description": "\n\t\n\t\t\n\t\n\t\n\t\tEvery Eval Ever Datastore\n\t\n\nA community database of AI evaluation results in one schema. Scores scraped from\nleaderboards, read out of papers, and produced by local evaluation runs all land in the same\nrecord format, so a number can be reused with its provenance attached instead of re-scraped.\nThis repository is the data itself: one JSON record per model per evaluation run, each\ncarrying one or more scored results, with optional per-sample companion files.\nGitHub ·\npaper ·… See the full description on the dataset page: https://huggingface.co/datasets/evaleval/EEE_datastore.",
     "downloads": 317171,
     "tags": [
@@ -46,8 +46,8 @@
     "createdAt": "2026-02-11T15:19:44.000Z",
     "key": ""
   },
-  "retrieval_timestamp": "2026-12-03T17:50:21.232972+00:00",
-  "last_updated": "2026-12-03T02:57:24.000Z",
+  "retrieval_timestamp": "2026-12-04T09:29:39.856272+00:00",
+  "last_updated": "2026-12-04T04:22:55.000Z",
   "links": {
     "related_models": [
       "datasets/evaleval"

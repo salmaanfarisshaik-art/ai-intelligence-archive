@@ -1500,3 +1500,23 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.04361v1](http://arxiv.org/abs/2612.04361v1)
 
+## Language to Co-Design (L2D): Towards Self Evolving Robots
+- **ID**: arxiv_2612.06259v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06259v1](http://arxiv.org/abs/2612.06259v1)
+
+## RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos
+- **ID**: arxiv_2612.06297v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06297v1](http://arxiv.org/abs/2612.06297v1)
+
+## DexNDF: Object-Aware Geometric Dexterous Hand Priors
+- **ID**: arxiv_2612.06306v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06306v1](http://arxiv.org/abs/2612.06306v1)
+
+## Introspective Features for Failure Prediction in Vision-Language-Action Models
+- **ID**: arxiv_2612.06308v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06308v1](http://arxiv.org/abs/2612.06308v1)
+

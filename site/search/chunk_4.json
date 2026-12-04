@@ -1476,11 +1476,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_worldbenchmark_intuitivephysics",
       "match_type": "exact",
       "score": 1.0
@@ -1908,6 +1903,11 @@
       "entity_id": "dataset_major_tom_core_s2l2a",
       "match_type": "exact",
       "score": 2.0
+    },
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
     },
     {
       "entity_id": "dataset_manhcuong2005_vietnam_medical_noise_dataset",
@@ -2351,6 +2351,11 @@
       "entity_id": "dataset_anamnesis_data_clinical_trials_history",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "4513": [
@@ -2787,11 +2792,6 @@
       "entity_id": "alpaca_8024959140431150952",
       "match_type": "exact",
       "score": 1.0
-    },
-    {
-      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
-      "match_type": "exact",
-      "score": 1.0
     }
   ],
   "473": [
@@ -2838,6 +2838,13 @@
   "47613574": [
     {
       "entity_id": "dataset_cadene_agibot_alpha_v30",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
+  "477": [
+    {
+      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
       "match_type": "exact",
       "score": 1.0
     }
@@ -3155,11 +3162,6 @@
   "481": [
     {
       "entity_id": "dataset_anamnesis_data_clinical_trials_history",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_battam_training_data_foundation",
       "match_type": "exact",
       "score": 1.0
     },
@@ -5308,6 +5310,11 @@
     },
     {
       "entity_id": "model_legraphista_glm_4_9b_chat_imat_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_legraphista_k2_ckpt_360_imat_gguf",
       "match_type": "exact",
       "score": 1.5
     },

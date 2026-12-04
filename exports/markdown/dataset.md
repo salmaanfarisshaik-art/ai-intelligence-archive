@@ -620,7 +620,7 @@
 - **ID**: hf_ds_67e58fa6625f0f6c8447f37c
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/tasl-lab/uniocc](https://huggingface.co/datasets/tasl-lab/uniocc)
-- **Tags**: 3d, 3d-occupancy, CARLA, OpenCOOD, Waymo, arxiv:2503.24381, autonomous-driving, benchmark, flow-estimation, license:mit, modality:3d, modality:image, multi-modal, nuScenes, occupancy-forecasting, occupancy-prediction, region:us, task_categories:image-to-3d
+- **Tags**: 3d, 3d-occupancy, CARLA, OpenCOOD, Waymo, arxiv:2503.24381, autonomous-driving, benchmark, flow-estimation, format:imagefolder, library:datasets, library:mlcroissant, license:mit, modality:3d, modality:image, multi-modal, nuScenes, occupancy-forecasting, occupancy-prediction, region:us, size_categories:100K<n<1M, task_categories:image-to-3d
 
 ## updatebao/geonamebase_1
 - **ID**: hf_ds_67eb39ec9c3049765889d084
@@ -1124,7 +1124,7 @@
 - **ID**: hf_ds_69cec888d6ad2ec885b60a97
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset)
-- **Tags**: format:parquet, library:datasets, library:mlcroissant, library:pandas, library:polars, license:cc-by-4.0, modality:tabular, modality:text, region:us, size_categories:1K<n<10K
+- **Tags**: format:parquet, library:datasets, library:mlcroissant, library:pandas, library:polars, license:cc-by-4.0, modality:tabular, modality:text, region:us, size_categories:1M<n<10M
 
 ## Williamsanderson/MedQA-Darija-MultiLingual
 - **ID**: hf_ds_69cf1925c61c6c0fbb866b5d

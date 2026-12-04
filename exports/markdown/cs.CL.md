@@ -110,6 +110,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2503.21934v6](http://arxiv.org/abs/2503.21934v6)
 
+## Explainable Multilingual Sentiment Analysis for Sinhala, English and Code-Mixed Banking Reviews
+- **ID**: arxiv_2504.13545v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2504.13545v2](http://arxiv.org/abs/2504.13545v2)
+
 ## ASyMOB: Algebraic Symbolic Mathematical Operations Benchmark
 - **ID**: arxiv_2505.23851v3
 - **Source**: ArXiv
@@ -5929,4 +5934,39 @@
 - **ID**: arxiv_2612.04322v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.04322v1](http://arxiv.org/abs/2612.04322v1)
+
+## On the use and limitations of large language models in historical scholarship
+- **ID**: arxiv_2612.06215v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06215v1](http://arxiv.org/abs/2612.06215v1)
+
+## Path Grammars: Separating Surface Order from Structure in Incremental Syntax
+- **ID**: arxiv_2612.06231v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06231v1](http://arxiv.org/abs/2612.06231v1)
+
+## Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs
+- **ID**: arxiv_2612.06243v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06243v1](http://arxiv.org/abs/2612.06243v1)
+
+## Rethinking Text Simplification Evaluation as Preference Learning
+- **ID**: arxiv_2612.06254v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06254v1](http://arxiv.org/abs/2612.06254v1)
+
+## PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers
+- **ID**: arxiv_2612.06258v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06258v1](http://arxiv.org/abs/2612.06258v1)
+
+## Learning to Learn Experiential Knowledge
+- **ID**: arxiv_2612.06319v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06319v1](http://arxiv.org/abs/2612.06319v1)
+
+## Linear? Representation? Hypothesis?
+- **ID**: arxiv_2612.06321v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06321v1](http://arxiv.org/abs/2612.06321v1)
 

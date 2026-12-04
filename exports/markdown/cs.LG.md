@@ -2540,6 +2540,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.18727v3](http://arxiv.org/abs/2610.18727v3)
 
+## On the Monitorability of Natural Language Autoencoders through the Lens of Emergent Communication
+- **ID**: arxiv_2610.18727v5
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.18727v5](http://arxiv.org/abs/2610.18727v5)
+
 ## SkillScaffold: Scaffolding Agentic Reinforcement Learning with Policy-Adaptive Skill Credit Assignment and Selective Injection
 - **ID**: arxiv_2610.18807v1
 - **Source**: ArXiv
@@ -3539,4 +3544,19 @@
 - **ID**: arxiv_2612.04353v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.04353v1](http://arxiv.org/abs/2612.04353v1)
+
+## What a Full Patch Can Tell Us About a Sparse Transcoder: Native readout responses from local slopes to donor replacement
+- **ID**: arxiv_2612.06206v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06206v1](http://arxiv.org/abs/2612.06206v1)
+
+## Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning
+- **ID**: arxiv_2612.06223v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06223v1](http://arxiv.org/abs/2612.06223v1)
+
+## DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator
+- **ID**: arxiv_2612.06298v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06298v1](http://arxiv.org/abs/2612.06298v1)
 

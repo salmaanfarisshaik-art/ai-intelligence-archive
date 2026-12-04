@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.06233v1",
+  "schema_version": "1.0",
+  "name": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.06233v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.06233v1",
+    "updated": "2026-12-03T18:34:32Z",
+    "published": "2026-12-03T18:34:32Z",
+    "title": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
+    "summary": "CADRoom3D recovers CAD objects and room structure from a single image in a feed-forward manner. The result is a compact 3D representation of the scene in the image. Using shared scene-wide geometric features, CADRoom3D performs object-normalized pose regression and produces CAD retrieval embeddings and plane sets. Lightweight heads sit on top of a feed-forward geometry transformer that serves as the image-level backbone. To exploit retrieved shape information while accommodating imperfect matches, we combine CAD-free and CAD-conditioned pose hypotheses at little additional cost. On ScanNet, CADRoom3D improves the state of the art from 21.0% to 35.4% in retrieval-aware alignment accuracy and from 50.5% to 69.6% in camera-frustum plane AP. Our CAD alignment generalizes zero-shot, and our pose regression heads outperform state-of-the-art CAD-free and CAD-conditioned pose estimators. CADRoom3D is fast, running in 63 ms (excluding segmentation) for an image containing 8 objects.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-04T09:29:34Z",
+  "last_updated": "2026-12-03T18:34:32Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.06233v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

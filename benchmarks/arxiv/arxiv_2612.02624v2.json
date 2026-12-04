@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.02624v2",
+  "schema_version": "1.0",
+  "name": "Skip Now, Correct Later: Hindsight Integration for Step-Skipping Diffusion Caching",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.02624v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.02624v2",
+    "updated": "2026-12-03T18:26:53Z",
+    "published": "2026-12-01T19:06:51Z",
+    "title": "Skip Now, Correct Later: Hindsight Integration for Step-Skipping Diffusion Caching",
+    "summary": "Diffusion models underpin state-of-the-art image and video generation, but their iterative sampling remains expensive. Many caching methods offset the cost of repeated network evaluations by reusing or skipping network outputs, at the price of error that accumulates and samples that drift from their uncached counterparts. We show that the network outputs already computed during sampling can also correct much of this drift, by re-integrating the skipped steps once the next output arrives. We call this hindsight integration (HINT), a training-free correction that plugs into any step-skipping caching method and adds at most 1.4% to generation time. Building on HINT, we introduce HintCache, a caching method that uses the correction to skip more network evaluations, with one tunable hyperparameter and no per-model calibration. On eight image and video models under Euler and multistep solvers, HINT improves each of seven existing caching methods on LPIPS, PSNR and SSIM, reducing LPIPS distance to uncached outputs by up to 77%. HintCache outperforms all seven, with a median 1.5 to 7.2x lower LPIPS at the same speed-up, and runs up to 7x faster than uncached sampling.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-04T09:29:34Z",
+  "last_updated": "2026-12-03T18:26:53Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.02624v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

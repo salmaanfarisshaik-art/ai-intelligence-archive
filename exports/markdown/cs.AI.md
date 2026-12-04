@@ -1040,6 +1040,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.04528v2](http://arxiv.org/abs/2607.04528v2)
 
+## Attention-Limited Reward Learning: Information-Theoretic Limits of Human Comparisons
+- **ID**: arxiv_2607.04590v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.04590v2](http://arxiv.org/abs/2607.04590v2)
+
 ## Doomed from the Start: Early Abort of LLM Agent Episodes via a Recall-Controlled Probe Cascade
 - **ID**: arxiv_2607.06503v2
 - **Source**: ArXiv
@@ -5950,6 +5955,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02437v1](http://arxiv.org/abs/2612.02437v1)
 
+## Evaluating Open-Ended Decision-Making with LLM-as-Environment
+- **ID**: arxiv_2612.02437v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02437v2](http://arxiv.org/abs/2612.02437v2)
+
 ## Freehand: The Bitter Lesson Comes to Agent Harnesses
 - **ID**: arxiv_2612.02442v1
 - **Source**: ArXiv
@@ -5979,4 +5989,14 @@
 - **ID**: arxiv_2612.04357v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.04357v1](http://arxiv.org/abs/2612.04357v1)
+
+## GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval
+- **ID**: arxiv_2612.06225v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06225v1](http://arxiv.org/abs/2612.06225v1)
+
+## FireAnt: Efficient on-device agentic phone control
+- **ID**: arxiv_2612.06285v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06285v1](http://arxiv.org/abs/2612.06285v1)
 

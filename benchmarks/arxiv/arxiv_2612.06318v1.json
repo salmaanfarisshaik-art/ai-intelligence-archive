@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.06318v1",
+  "schema_version": "1.0",
+  "name": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.06318v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.06318v1",
+    "updated": "2026-12-03T18:59:52Z",
+    "published": "2026-12-03T18:59:52Z",
+    "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+    "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framework. We observe that the Adaptive Layer Normalization (AdaLN) modulation parameters exhibit a low-rank structure, enabling LiteCa to build a more compact cache representation with an adjustable rank for different memory budgets. We further introduce Test-Time Correction to improve generation quality without changing the original forecasting method. Experiments on recent DiT models show that LiteCa reduces feature-cache memory by 90-99% compared with module-level caching, while improving both inference speed and generation quality and achieving state-of-the-art performance. Project page: https://samynhn.github.io/LiteCa/",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-04T09:29:34Z",
+  "last_updated": "2026-12-03T18:59:52Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.06318v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

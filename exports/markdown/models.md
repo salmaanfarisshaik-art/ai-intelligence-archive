@@ -204,8 +204,16 @@
 - **ID**: model_aisingapore_gemma_sea_lion_v3_9b_it
 - **Source**: 
 
+## aj9o9/Qwen3.8-27B-DSpine-b16-GGUF
+- **ID**: model_aj9o9_qwen3_8_27b_dspine_b16_gguf
+- **Source**: 
+
 ## Alennnndy/Qwen3.6-27B-AWQ-4bit
 - **ID**: model_alennnndy_qwen3_6_27b_awq_4bit
+- **Source**: 
+
+## Aleph-Alpha/Bienenelfe-1.1-GGUF
+- **ID**: model_aleph_alpha_bienenelfe_1_1_gguf
 - **Source**: 
 
 ## Aleph-Alpha/Kolibri-1.1-GGUF
@@ -1252,6 +1260,10 @@
 - **ID**: model_ccore_qwen3_5_4b_glb_3d_coder
 - **Source**: 
 
+## Cdfee/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
+- **ID**: model_cdfee_qwen3_8_27b_heretic_abliterated_uncensored_gguf
+- **Source**: 
+
 ## ChantalPellegrini/RaDialog-interactive-radiology-report-generation
 - **ID**: model_chantalpellegrini_radialog_interactive_radiology_report_generation
 - **Source**: 
@@ -2234,6 +2246,10 @@
 
 ## ggml-org/Flint-GGUF
 - **ID**: model_ggml_org_flint_gguf
+- **Source**: 
+
+## ggml-org/Flint-v1.1-GGUF
+- **ID**: model_ggml_org_flint_v1_1_gguf
 - **Source**: 
 
 ## ggml-org/gpt-oss-120b-GGUF
@@ -3522,6 +3538,10 @@
 
 ## llmfan46/Gemma-4-Garnet-V2-31B-it-ultra-uncensored-heretic
 - **ID**: model_llmfan46_gemma_4_garnet_v2_31b_it_ultra_uncensored_heretic
+- **Source**: 
+
+## llmfan46/Laguna-S-2.1-Uncensored-Heretic-Vision-GGUF
+- **ID**: model_llmfan46_laguna_s_2_1_uncensored_heretic_vision_gguf
 - **Source**: 
 
 ## llmfan46/LongCat-Flash-Lite-Sparse-Ultra-Uncensored-Heretic-Native-MTP-And-LSA-Preserved-GGUF
@@ -7188,6 +7208,10 @@
 - **ID**: model_t_tech_t_lite_it_2_1
 - **Source**: 
 
+## tablinum/Moon-Beam-2-8B-A1B-GGUF-Research
+- **ID**: model_tablinum_moon_beam_2_8b_a1b_gguf_research
+- **Source**: 
+
 ## taobao-mnn/Qwen3-4B-MNN
 - **ID**: model_taobao_mnn_qwen3_4b_mnn
 - **Source**: 
@@ -8140,6 +8164,10 @@
 - **ID**: model_unsloth_qwen3_coder_30b_a3b_instruct_gguf
 - **Source**: 
 
+## unsloth/Qwen3-Coder-480B-A35B-Instruct-1M-GGUF
+- **ID**: model_unsloth_qwen3_coder_480b_a35b_instruct_1m_gguf
+- **Source**: 
+
 ## unsloth/Qwen3-Coder-Next-FP8
 - **ID**: model_unsloth_qwen3_coder_next_fp8
 - **Source**: 
@@ -8310,6 +8338,10 @@
 
 ## Vxtzq/Crowd-v1
 - **ID**: model_vxtzq_crowd_v1
+- **Source**: 
+
+## Vxtzq/Crowd-v1.5
+- **ID**: model_vxtzq_crowd_v1_5
 - **Source**: 
 
 ## w-ahmad/LFM2.5-8B-A1B-GGUF-MoQ

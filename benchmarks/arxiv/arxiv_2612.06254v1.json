@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.06254v1",
+  "schema_version": "1.0",
+  "name": "Rethinking Text Simplification Evaluation as Preference Learning",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.06254v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.06254v1",
+    "updated": "2026-12-03T18:44:13Z",
+    "published": "2026-12-03T18:44:13Z",
+    "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+    "summary": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality. We instead formulate simplification evaluation as a preference learning problem and introduce the SIMPLE Score (SImplicity Metric via Preference LEarning), a reference-free learned metric that jointly predicts an interpretable quality score and its uncertainty. Experiments across multiple evaluation benchmarks show that SIMPLE consistently outperforms previous metrics, achieving the strongest agreement with human judgments, better capturing human perceptions of simplicity, and generalizing to outof-domain scenarios.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-04T09:29:34Z",
+  "last_updated": "2026-12-03T18:44:13Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.06254v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -381,6 +381,11 @@
 - **URL**: [https://openai.com/business/customer-stories/netomi-2026](https://openai.com/business/customer-stories/netomi-2026)
 
 ## 
+- **ID**: rss_https://openai.com/business/customer-stories/pillsbury
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/customer-stories/pillsbury](https://openai.com/business/customer-stories/pillsbury)
+
+## 
 - **ID**: rss_https://openai.com/business/customer-stories/revolut
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/customer-stories/revolut](https://openai.com/business/customer-stories/revolut)
@@ -3574,6 +3579,11 @@
 - **ID**: rss_https://openai.com/index/how-we-detect-frontier-model-misalignment
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/how-we-detect-frontier-model-misalignment](https://openai.com/index/how-we-detect-frontier-model-misalignment)
+
+## 
+- **ID**: rss_https://openai.com/index/how-we-measure-alignment
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/how-we-measure-alignment](https://openai.com/index/how-we-measure-alignment)
 
 ## 
 - **ID**: rss_https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment

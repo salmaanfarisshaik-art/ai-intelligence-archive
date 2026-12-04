@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:51:11Z",
+  "generated_at": "2026-12-04T09:30:46Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -4632,6 +4632,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_legraphista_k2_ckpt_360_imat_gguf",
+      "target_id": "hf_LLM360_K2",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_legraphista_meta_llama_3_70b_instruct_abliterated_v3_5_imat_gguf",
       "target_id": "hf_failspy_Meta-Llama-3-70B-Instruct-abliterated-v3.5",
       "type": "derived_from"
@@ -8399,6 +8404,11 @@
     {
       "source_id": "model_qcri_fanar_2_27b_instruct",
       "target_id": "hf_google_gemma-3-27b-pt",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_quant_cartel_sorcererlm_8x22b_imat_gguf",
+      "target_id": "hf_rAIfle_SorcererLM-8x22b-bf16",
       "type": "derived_from"
     },
     {

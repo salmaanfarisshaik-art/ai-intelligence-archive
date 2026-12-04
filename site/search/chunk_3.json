@@ -1521,6 +1521,13 @@
       "score": 1.0
     }
   ],
+  "305": [
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "30537": [
     {
       "entity_id": "dataset_google_physical_engineerings_last_exam",
@@ -2620,6 +2627,11 @@
   "311": [
     {
       "entity_id": "dataset_alonsoapp_tablet_large",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
       "match_type": "exact",
       "score": 1.0
     },
@@ -4566,11 +4578,6 @@
   ],
   "342": [
     {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_scenario_labs_3d_collection",
       "match_type": "exact",
       "score": 1.0
@@ -5286,6 +5293,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_formospeech_ilrdf_dicts",
       "match_type": "exact",
       "score": 1.0
@@ -5913,6 +5925,11 @@
     },
     {
       "entity_id": "dataset_klingteam_360motion_dataset",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "model_legraphista_k2_ckpt_360_imat_gguf",
       "match_type": "exact",
       "score": 2.0
     },
@@ -7186,11 +7203,6 @@
       "entity_id": "alpaca_5951803881797136504",
       "match_type": "exact",
       "score": 1.0
-    },
-    {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
     }
   ],
   "397b": [
@@ -7280,11 +7292,6 @@
     },
     {
       "entity_id": "dataset_anonymousflare_flare",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_battam_training_data_foundation",
       "match_type": "exact",
       "score": 1.0
     }
@@ -7948,6 +7955,11 @@
   "3bit": [
     {
       "entity_id": "model_legraphista_glm_4_9b_chat_imat_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_legraphista_k2_ckpt_360_imat_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -9769,6 +9781,26 @@
     },
     {
       "entity_id": "arxiv_2612.04356v1",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "arxiv_2612.06201v1",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "arxiv_2612.06248v1",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "arxiv_2612.06292v1",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "arxiv_2612.06320v1",
       "match_type": "exact",
       "score": 2.0
     },

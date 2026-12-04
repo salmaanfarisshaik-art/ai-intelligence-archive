@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.06201v1",
+  "schema_version": "1.0",
+  "name": "RealRecon: Learning 3D Reconstruction on Real-World Data",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.06201v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.06201v1",
+    "updated": "2026-12-03T18:17:37Z",
+    "published": "2026-12-03T18:17:37Z",
+    "title": "RealRecon: Learning 3D Reconstruction on Real-World Data",
+    "summary": "3D generative models reconstruct complete and detailed geometry from a handful of images, yet they learn almost exclusively from synthetic data, since real-world captures are incomplete and cannot trivially serve as targets for denoising-based training. We present RealRecon, which facilitates training a scene-level generative 3D reconstruction model on real-world data. A teacher trained on synthetic scenes with simulated scans completes real-world scans. A student is then trained on the completed scenes for 3D reconstruction from posed images, exposing it to real-world images and geometry. RealRecon outperforms state-of-the-art baselines for scene reconstruction on real-world datasets, and its teacher those for scan completion. For appearance, a single texture model generates physically based materials together with an RGB texture that bakes the lighting of the capture. Unlike materials, this texture can be supervised from real images, so that appearance is trained on real-world data too, and it matches the captures more closely than relit materials.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-04T09:29:34Z",
+  "last_updated": "2026-12-03T18:17:37Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.06201v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}
