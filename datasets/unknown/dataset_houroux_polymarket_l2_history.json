@@ -4,10 +4,10 @@
   "author": "Houroux",
   "disabled": false,
   "gated": false,
-  "lastModified": "2026-12-04T09:15:52.000Z",
+  "lastModified": "2026-12-04T18:40:20.000Z",
   "likes": 4,
   "private": false,
-  "sha": "a0f89b1ef8c1a642a5cdf2687074b8521b3d6540",
+  "sha": "4f049c81b1a233ebf866f8ad221450e7e85a99cf",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tPolymarket rewarded-market L2 history\n\t\n\nAppend-only archives of public Polymarket CLOB WebSocket messages for markets\neligible for liquidity rewards. The dataset is intended for market\nmicrostructure research, backtests and machine-learning experiments.\nNo wallet data, private keys or authenticated trading information is collected.\nFiles are gzip-compressed JSON Lines and grouped by source and UTC date.\nThe source data comes from Polymarket's public CLOB interfaces and remains… See the full description on the dataset page: https://huggingface.co/datasets/Houroux/polymarket-l2-history.",
   "downloads": 188743,
   "tags": [

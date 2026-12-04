@@ -387141,6 +387141,16 @@
     "local_path": "models/legraphista/model_legraphista_glm_4_9b_chat_imat_gguf.json"
   },
   {
+    "id": "model_legraphista_k2_ckpt_360_imat_gguf",
+    "title": "legraphista/K2-ckpt_360-IMat-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/legraphista/model_legraphista_k2_ckpt_360_imat_gguf.json"
+  },
+  {
     "id": "model_legraphista_meta_llama_3_70b_instruct_abliterated_v3_5_imat_gguf",
     "title": "legraphista/Meta-Llama-3-70B-Instruct-abliterated-v3.5-IMat-GGUF",
     "category": "models",
@@ -393559,6 +393569,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/qihoo360/model_qihoo360_fg_clip_base.json"
+  },
+  {
+    "id": "model_quant_cartel_sorcererlm_8x22b_imat_gguf",
+    "title": "Quant-Cartel/SorcererLM-8x22b-iMat-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/quant-cartel/model_quant_cartel_sorcererlm_8x22b_imat_gguf.json"
   },
   {
     "id": "model_quantfactory_meta_llama_3_8b_instruct_gguf",
@@ -680955,6 +680975,21 @@
     },
     "source_url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
     "local_path": "prompts/openai-blog/rss_https___openai.com_index_expanding-access-to-ai-with-chatgpt-ads.json"
+  },
+  {
+    "id": "rss_https://openai.com/index/expanding-ai-access-california-government",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_index_expanding-ai-access-california-government.json"
   },
   {
     "id": "rss_https://openai.com/index/expanding-ai-access-us-government",

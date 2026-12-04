@@ -3280,6 +3280,10 @@
 - **ID**: model_legraphista_glm_4_9b_chat_imat_gguf
 - **Source**: 
 
+## legraphista/K2-ckpt_360-IMat-GGUF
+- **ID**: model_legraphista_k2_ckpt_360_imat_gguf
+- **Source**: 
+
 ## legraphista/Meta-Llama-3-70B-Instruct-abliterated-v3.5-IMat-GGUF
 - **ID**: model_legraphista_meta_llama_3_70b_instruct_abliterated_v3_5_imat_gguf
 - **Source**: 
@@ -5846,6 +5850,10 @@
 
 ## qihoo360/fg-clip-base
 - **ID**: model_qihoo360_fg_clip_base
+- **Source**: 
+
+## Quant-Cartel/SorcererLM-8x22b-iMat-GGUF
+- **ID**: model_quant_cartel_sorcererlm_8x22b_imat_gguf
 - **Source**: 
 
 ## QuantFactory/Meta-Llama-3-8B-Instruct-GGUF

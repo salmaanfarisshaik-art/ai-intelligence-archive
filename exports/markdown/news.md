@@ -2686,6 +2686,11 @@
 - **URL**: [https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads](https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads)
 
 ## 
+- **ID**: rss_https://openai.com/index/expanding-ai-access-california-government
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/expanding-ai-access-california-government](https://openai.com/index/expanding-ai-access-california-government)
+
+## 
 - **ID**: rss_https://openai.com/index/expanding-ai-access-us-government
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/expanding-ai-access-us-government](https://openai.com/index/expanding-ai-access-us-government)
