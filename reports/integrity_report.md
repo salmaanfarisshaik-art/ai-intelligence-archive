@@ -2,8 +2,8 @@
 # Repository Integrity Report
 
 **Status:** unhealthy
-**Generated:** 2026-12-04T18:44:22.027784+00:00
-**Warnings:** 6498
+**Generated:** 2026-12-05T01:33:44.881995+00:00
+**Warnings:** 6499
 **Errors:** 331
 
 ## Issues
@@ -6625,6 +6625,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2305.07759
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/roneneldan
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/CohereLabs
+- **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/hssd
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/isaacus
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/Symato
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/jat-project

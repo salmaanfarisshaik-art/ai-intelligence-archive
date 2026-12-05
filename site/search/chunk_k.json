@@ -13475,6 +13475,20 @@
       "score": 1.0
     }
   ],
+  "kitani": [
+    {
+      "entity_id": "model_kitaniai_qwen4_35b_a3b_uncensored_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
+  "kitaniai": [
+    {
+      "entity_id": "model_kitaniai_qwen4_35b_a3b_uncensored_gguf",
+      "match_type": "exact",
+      "score": 5.0
+    }
+  ],
   "kitchen": [
     {
       "entity_id": "alpaca_-5418784640227908801",
@@ -22156,6 +22170,11 @@
     },
     {
       "entity_id": "model_tencent_hy_mt2_7b",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_timteh673_mistral_small_4_119b_uncensored_gguf",
       "match_type": "exact",
       "score": 1.5
     },

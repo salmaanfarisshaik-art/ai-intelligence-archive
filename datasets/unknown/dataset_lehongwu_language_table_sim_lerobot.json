@@ -1,0 +1,27 @@
+{
+  "_id": "6a90484175b920e857da26cf",
+  "id": "LehongWu/language_table_sim-lerobot",
+  "author": "LehongWu",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-08-28T09:41:57.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "07b214f89812fba1cfac9bb5e56feea4dfdf1c63",
+  "description": "This dataset was created using LeRobot.\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Structure\n\t\n\nmeta/info.json:\n{\n    \"codebase_version\": \"v2.1\",\n    \"robot_type\": \"language_table_xarm\",\n    \"total_episodes\": 1000,\n    \"total_frames\": 24891,\n    \"total_tasks\": 962,\n    \"total_videos\": 1000,\n    \"total_chunks\": 1,\n    \"chunks_size\": 1000,\n    \"fps\": 10,\n    \"splits\": {\n        \"train\": \"0:1000\"\n    },\n    \"data_path\": \"data/chunk-{episode_chunk:03d}/episode_{episode_index:06d}.parquet\",\n    \"video_path\":… See the full description on the dataset page: https://huggingface.co/datasets/LehongWu/language_table_sim-lerobot.",
+  "downloads": 65887,
+  "tags": [
+    "task_categories:robotics",
+    "license:apache-2.0",
+    "region:us",
+    "LeRobot",
+    "language-table",
+    "robotics",
+    "rlds",
+    "openpi"
+  ],
+  "createdAt": "2026-08-27T14:22:57.000Z",
+  "key": "",
+  "unique_id": "dataset_lehongwu_language_table_sim_lerobot",
+  "schema_version": "1.0"
+}

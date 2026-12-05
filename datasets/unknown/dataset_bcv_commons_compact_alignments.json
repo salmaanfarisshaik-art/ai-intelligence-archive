@@ -1,0 +1,28 @@
+{
+  "_id": "6a64e0619e225460ba73064c",
+  "id": "bcv-commons/compact-alignments",
+  "author": "bcv-commons",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-11-10T02:00:03.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "115830822e155b5cce71f902481aa9092fa9670e",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tcompact-alignments — per-verse, per-book, content-addressed\n\t\n\nThe token-position companion to lexeme-alignments (which is\naggregated/type-level and can't tell you what happened in any one verse). This dataset restores\nposition: for a given edition's Bible book, which Hebrew/Greek content word aligned to which\ntarget-text token, verse by verse.\n\nThe authoritative list of what's published is always manifest.json, not this file.\n\n\n\t\n\t\t\n\t\n\t\n\t\tOriginal-language source editions (needed… See the full description on the dataset page: https://huggingface.co/datasets/bcv-commons/compact-alignments.",
+  "downloads": 51135,
+  "tags": [
+    "task_categories:translation",
+    "task_categories:token-classification",
+    "license:cc0-1.0",
+    "size_categories:10K<n<100K",
+    "modality:text",
+    "region:us",
+    "bible",
+    "word-alignment",
+    "interlinear"
+  ],
+  "createdAt": "2026-07-25T16:12:17.000Z",
+  "key": "",
+  "unique_id": "dataset_bcv_commons_compact_alignments",
+  "schema_version": "1.0"
+}

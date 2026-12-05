@@ -401,6 +401,11 @@
 - **URL**: [https://openai.com/business/customer-stories/shield](https://openai.com/business/customer-stories/shield)
 
 ## 
+- **ID**: rss_https://openai.com/business/customer-stories/sierra-internal-ai-codex
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/customer-stories/sierra-internal-ai-codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
+
+## 
 - **ID**: rss_https://openai.com/business/customer-stories/smart-biz-it-dots
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/customer-stories/smart-biz-it-dots](https://openai.com/business/customer-stories/smart-biz-it-dots)

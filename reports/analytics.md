@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 94612
+**Total Entities Tracked**: 94615
 
 ## Category Distribution
 
@@ -10,8 +10,8 @@
 - **datasets**: 3092
 - **models**: 2183
 - **cs.CV**: 1961
-- **news**: 1480
-- **dataset**: 1281
+- **news**: 1481
+- **dataset**: 1283
 - **cs.AI**: 1200
 - **cs.CL**: 1194
 - **text-generation**: 1022
@@ -108,8 +108,8 @@
 - ****: 32453
 - **ArXiv**: 6208
 - **Hugging Face**: 2030
-- **OpenAI Blog**: 1464
-- **HuggingFace Datasets**: 281
+- **OpenAI Blog**: 1465
+- **HuggingFace Datasets**: 283
 - **GitHub Trending**: 60
 - **BAIR Blog**: 16
 - **Backend**: 10
@@ -149,12 +149,12 @@
 
 ## Top Tags
 
-- **region:us**: 379
-- **library:datasets**: 120
-- **library:mlcroissant**: 120
+- **region:us**: 381
+- **library:datasets**: 121
+- **library:mlcroissant**: 121
 - **modality:text**: 103
 - **text-generation**: 100
-- **language:en**: 97
+- **language:en**: 98
 - **license:apache-2.0**: 89
 - **endpoints_compatible**: 84
 - **conversational**: 81
@@ -174,8 +174,8 @@
 - **modality:tabular**: 33
 - **size_categories:n<1K**: 32
 - **deploy:sagemaker**: 30
+- **modality:video**: 30
 - **eval-results**: 29
-- **modality:video**: 29
 - **size_categories:100K<n<1M**: 29
 - **license:cc-by-4.0**: 28
 - **size_categories:10K<n<100K**: 28
@@ -197,5 +197,5 @@
 - **format:json**: 13
 - **size_categories:100M<n<1B**: 13
 - **size_categories:10M<n<100M**: 13
+- **size_categories:1K<n<10K**: 13
 - **custom_code**: 12
-- **size_categories:1K<n<10K**: 12

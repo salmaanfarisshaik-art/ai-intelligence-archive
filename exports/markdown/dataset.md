@@ -220,6 +220,12 @@
 - **URL**: [https://huggingface.co/datasets/Tuxifan/UbuntuIRC](https://huggingface.co/datasets/Tuxifan/UbuntuIRC)
 - **Tags**: format:text, library:datasets, library:mlcroissant, license:cc0-1.0, modality:text, region:us, size_categories:1M<n<10M, task_categories:text-generation
 
+## hssd/hssd-hab
+- **ID**: hf_ds_647cdf261c0644de8d2fc307
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/hssd/hssd-hab](https://huggingface.co/datasets/hssd/hssd-hab)
+- **Tags**: 3D scenes, Embodied AI, language:en, license:cc-by-nc-4.0, region:us
+
 ## isaacus/open-australian-legal-corpus
 - **ID**: hf_ds_64980085fa9591cb3dc4d378
 - **Source**: HuggingFace Datasets
@@ -956,7 +962,7 @@
 - **ID**: hf_ds_698c9e10c98ef9ef0a6f27b3
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/evaleval/EEE_datastore](https://huggingface.co/datasets/evaleval/EEE_datastore)
-- **Tags**: annotations_creators:found, annotations_creators:machine-generated, arxiv:2606.14516, benchmarks, evalevalai, evaluation, format:parquet, leaderboards, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, meta-evaluation, modality:text, model-evaluation, multilingual, region:us, size_categories:n<1K, source_datasets:original, task_categories:other
+- **Tags**: annotations_creators:found, annotations_creators:machine-generated, arxiv:2606.14516, benchmarks, evalevalai, evaluation, format:parquet, leaderboards, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, meta-evaluation, modality:text, model-evaluation, multilingual, region:us, size_categories:1K<n<10K, source_datasets:original, task_categories:other
 
 ## sjkhfuk/rdp
 - **ID**: hf_ds_6990e1d8b5d312712696ef21
@@ -1683,6 +1689,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/OpenFinMind/stock_dataset](https://huggingface.co/datasets/OpenFinMind/stock_dataset)
 - **Tags**: language:en, language:zh, region:us
+
+## visionhdstream/data-vision-02
+- **ID**: hf_ds_6af1e6a49048846d4ddb0578
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/visionhdstream/data-vision-02](https://huggingface.co/datasets/visionhdstream/data-vision-02)
+- **Tags**: library:datasets, library:mlcroissant, modality:video, region:us, size_categories:n<1K
 
 ## IaLoverSpaghetti/LocaIAinHTML
 - **ID**: hf_ds_6af4258a4d4515274af21b61

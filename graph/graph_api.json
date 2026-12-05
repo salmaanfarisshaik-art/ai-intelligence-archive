@@ -31432,6 +31432,11 @@
     },
     {
       "relationship": "related_models",
+      "source": "hf_ds_647cdf261c0644de8d2fc307",
+      "target": "datasets/hssd"
+    },
+    {
+      "relationship": "related_models",
       "source": "hf_ds_64980085fa9591cb3dc4d378",
       "target": "datasets/isaacus"
     },
@@ -32491,7 +32496,7 @@
       "target": "datasets/FrontierCS2"
     }
   ],
-  "generated_at": "2026-12-04T18:44:19.924788+00:00",
+  "generated_at": "2026-12-05T01:33:43.150944+00:00",
   "generated_by": "AI Intelligence Archive",
   "generator_phase": "phase_5",
   "nodes": [
@@ -187297,6 +187302,11 @@
     },
     {
       "category": "dataset",
+      "id": "hf_ds_647cdf261c0644de8d2fc307",
+      "label": "hssd/hssd-hab"
+    },
+    {
+      "category": "dataset",
       "id": "hf_ds_64980085fa9591cb3dc4d378",
       "label": "isaacus/open-australian-legal-corpus"
     },
@@ -188514,6 +188524,11 @@
       "category": "dataset",
       "id": "hf_ds_6aed4ceaf1e7b1fa855ce572",
       "label": "OpenFinMind/stock_dataset"
+    },
+    {
+      "category": "dataset",
+      "id": "hf_ds_6af1e6a49048846d4ddb0578",
+      "label": "visionhdstream/data-vision-02"
     },
     {
       "category": "dataset",
@@ -343443,6 +343458,11 @@
     {
       "category": "news",
       "id": "rss_https://openai.com/business/customer-stories/shield",
+      "label": ""
+    },
+    {
+      "category": "news",
+      "id": "rss_https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "label": ""
     },
     {
@@ -505557,6 +505577,6 @@
     }
   ],
   "schema_version": "1.0",
-  "total_edges": 6498,
-  "total_nodes": 94612
+  "total_edges": 6499,
+  "total_nodes": 94615
 }

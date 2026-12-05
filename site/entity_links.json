@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:45:15Z",
+  "generated_at": "2026-12-05T01:34:25Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -1082,6 +1082,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_antirez_ergo_gguf",
+      "target_id": "hf_Amazon-FMR_Ergo",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_antirez_qwen3_8_flash_next_gguf",
       "target_id": "hf_Qwen_Qwen3.8-Flash-Next",
       "type": "derived_from"
@@ -1737,6 +1742,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_bartowski_ling_3_1_flash_gguf",
+      "target_id": "hf_inclusionAI_Ling-3.1-flash",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_bartowski_liquidai_lfm2_5_1_2b_instruct_gguf",
       "target_id": "hf_LiquidAI_LFM2.5-1.2B-Instruct",
       "type": "derived_from"
@@ -1824,6 +1834,11 @@
     {
       "source_id": "model_bartowski_nemomix_unleashed_12b_gguf",
       "target_id": "hf_MarinaraSpaghetti_NemoMix-Unleashed-12B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_bartowski_nex_n2_5_pro_gguf",
+      "target_id": "hf_nex-agi_Nex-N2.5-Pro",
       "type": "derived_from"
     },
     {
@@ -2007,6 +2022,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_bartowski_thedrummer_behemoth_128b_v3_gguf",
+      "target_id": "hf_TheDrummer_Behemoth-128B-v3",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_bartowski_thedrummer_cydonia_24b_v4_2_0_gguf",
       "target_id": "hf_TheDrummer_Cydonia-24B-v4.2.0",
       "type": "derived_from"
@@ -2080,6 +2100,11 @@
       "source_id": "model_bigcode_tiny_starcoder_py",
       "target_id": "hf_bigcode_the-stack-dedup",
       "type": "trained_on"
+    },
+    {
+      "source_id": "model_bigfat_deepseek_v4_1_flash_abliterated_gguf",
+      "target_id": "hf_s-zaizen_DeepSeek-V4.1-Flash-Abliterated",
+      "type": "derived_from"
     },
     {
       "source_id": "model_bigscience_bloomz_560m",
@@ -2310,6 +2335,11 @@
       "source_id": "model_bsc_lt_salamandra_7b_instruct",
       "target_id": "hf_togethercomputer_RedPajama-Data-1T",
       "type": "trained_on"
+    },
+    {
+      "source_id": "model_bullerwins_deepseek_v4_flash_0731_gguf",
+      "target_id": "hf_deepseek-ai_DeepSeek-V4-Flash-0731",
+      "type": "derived_from"
     },
     {
       "source_id": "model_bullpoint_qwen3_coder_next_awq_4bit",
@@ -4162,6 +4192,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_interchained_muse_spark_open_816b_a42b_gguf",
+      "target_id": "hf_meta-models_Muse-Spark-Open-816B-A42B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_internlm_internlm2_5_step_prover_critic",
       "target_id": "hf_internlm_Lean-Github",
       "type": "trained_on"
@@ -4539,6 +4574,11 @@
     {
       "source_id": "model_kingjones777_qwen3_8_flash_next_uncensored_rocmfp4_fast_gguf",
       "target_id": "hf_Qwen_Qwen3.8-Flash-Next",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_kitaniai_qwen4_35b_a3b_uncensored_gguf",
+      "target_id": "hf_kitaniai_Qwen4-35B-A3B-Uncensored",
       "type": "derived_from"
     },
     {
@@ -6112,6 +6152,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_mradermacher_gpt_oss_120b_uncensored_i1_gguf",
+      "target_id": "hf_ccharnkij_gpt-oss-120b-Uncensored",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_mratsim_glm_4_32b_0414_w4a16_gptq",
       "target_id": "hf_mit-han-lab_pile-val-backup",
       "type": "trained_on"
@@ -6392,8 +6437,18 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_mungert_dmind_3_gguf",
+      "target_id": "hf_openai_gpt-oss-20b",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_muxodious_gpt_oss_20b_richarderkhov_heresy",
       "target_id": "hf_openai_gpt-oss-20b",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_muyuxiao_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
+      "target_id": "hf_Qwen_Qwen3.8-27B",
       "type": "derived_from"
     },
     {
@@ -7602,6 +7657,46 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_gguf",
+      "target_id": "hf_openbmb_Ultra-FineWeb",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_gguf",
+      "target_id": "hf_openbmb_Ultra-FineWeb-L3",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_gguf",
+      "target_id": "hf_openbmb_UltraData-Code",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_gguf",
+      "target_id": "hf_openbmb_UltraData-Math",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_gguf",
+      "target_id": "hf_openbmb_UltraData-RL-2609",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_gguf",
+      "target_id": "hf_openbmb_UltraData-SFT-2605",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_gguf",
+      "target_id": "hf_openbmb_UltraData-SFT-Agent-2609",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_gguf",
+      "target_id": "hf_openbmb_UltraX-Preview",
+      "type": "trained_on"
+    },
+    {
       "source_id": "model_openbmb_minicpm5_1b",
       "target_id": "hf_openbmb_Ultra-FineWeb",
       "type": "trained_on"
@@ -7964,6 +8059,11 @@
     {
       "source_id": "model_orcarouter_hy4_flash_abliterated_gguf",
       "target_id": "hf_orcarouter_Hy4-flash-abliterated",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_orcarouter_qwen4_35b_a3b_abliterated_gguf",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
       "type": "derived_from"
     },
     {
@@ -8404,6 +8504,11 @@
     {
       "source_id": "model_qcri_fanar_2_27b_instruct",
       "target_id": "hf_google_gemma-3-27b-pt",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_qtum_qwen3_coder_next_awq",
+      "target_id": "hf_Qwen_Qwen3-Coder-Next",
       "type": "derived_from"
     },
     {
@@ -9357,6 +9462,11 @@
       "type": "trained_on"
     },
     {
+      "source_id": "model_riyan200324200324_qwen3_coder_next_abliterated_gguf",
+      "target_id": "hf_huihui-ai_Huihui-Qwen3-Coder-Next-abliterated",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_roadtonowhere_qwen3_32b_abliterated_q4_k_m_gguf",
       "target_id": "hf_huihui-ai_Qwen3-32B-abliterated",
       "type": "derived_from"
@@ -9589,6 +9699,11 @@
     {
       "source_id": "model_skt_a_x_k2_nvfp4",
       "target_id": "hf_skt_A.X-K2",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_slevinw_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
+      "target_id": "hf_Qwen_Qwen3.8-27B",
       "type": "derived_from"
     },
     {
@@ -10404,6 +10519,11 @@
     {
       "source_id": "model_unsloth_deepseek_v3",
       "target_id": "hf_deepseek-ai_DeepSeek-V3",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_unsloth_deepseek_v3_0324_gguf_ud",
+      "target_id": "hf_deepseek-ai_DeepSeek-V3-0324",
       "type": "derived_from"
     },
     {
@@ -11382,6 +11502,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_whiskyakm_ling_3_0_flash_gguf",
+      "target_id": "hf_inclusionAI_Ling-3.0-flash",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_williamliao_gemma_4_26b_a4b_it_speculator_eagle3_f16_gguf",
       "target_id": "hf_RedHatAI_gemma-4-26B-A4B-it-speculator.eagle3",
       "type": "derived_from"
@@ -11405,6 +11530,11 @@
       "source_id": "model_wraps_moondream_caption",
       "target_id": "hf_wraps_flux1_dev-small",
       "type": "trained_on"
+    },
+    {
+      "source_id": "model_xannie1_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
+      "target_id": "hf_Qwen_Qwen3.8-27B",
+      "type": "derived_from"
     },
     {
       "source_id": "model_xcloudinfo_xgemable_12b_coder_v1_5_gguf",

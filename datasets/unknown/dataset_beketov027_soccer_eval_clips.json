@@ -1,0 +1,32 @@
+{
+  "_id": "6af5a356e74357660576b236",
+  "id": "beketov027/soccer-eval-clips",
+  "author": "beketov027",
+  "disabled": false,
+  "gated": "manual",
+  "lastModified": "2026-12-05T01:20:34.000Z",
+  "likes": 1,
+  "private": false,
+  "sha": "2b6b1876e39fe2fc83f3f263958a2cf91a3dd475",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tFootball evaluation clips\n\t\n\n5730 clips of amateur and youth football, each 30 s (750 frames at 25 fps, 1920×1080, H.264, no audio; 51 clips are shorter final chunks), collected on 2026-11-13 from publicly accessible evaluation URLs (scoredata.me/chunks/…) used between 2026-04-03 and 2026-12-05.\n\nclips/<block>.mp4: the video files, named by the 9-digit zero-padded block number at which each clip was served (e.g. 009484200.mp4), byte-identical to the source (SHA-256 verified).… See the full description on the dataset page: https://huggingface.co/datasets/beketov027/soccer-eval-clips.",
+  "downloads": 44738,
+  "tags": [
+    "task_categories:video-classification",
+    "license:other",
+    "size_categories:1K<n<10K",
+    "modality:tabular",
+    "modality:text",
+    "modality:video",
+    "library:datasets",
+    "library:mlcroissant",
+    "region:us",
+    "football",
+    "soccer",
+    "action-spotting",
+    "event-detection"
+  ],
+  "createdAt": "2026-11-12T11:30:30.000Z",
+  "key": "",
+  "unique_id": "dataset_beketov027_soccer_eval_clips",
+  "schema_version": "1.0"
+}
