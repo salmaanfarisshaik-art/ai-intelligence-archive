@@ -4,10 +4,10 @@
   "author": "harborframework",
   "disabled": false,
   "gated": false,
-  "lastModified": "2026-11-13T07:34:39.000Z",
+  "lastModified": "2026-12-05T08:50:28.000Z",
   "likes": 3,
   "private": false,
-  "sha": "cf019ba0ece48c40c82fd4d8f5ca77b8904f6133",
+  "sha": "17fb154a7cbee11de9ba295d4575594cf3738833",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tTerminal-Bench-Science — task input mirror\n\t\n\nLarge input files for Terminal-Bench-Science\ntasks, which cannot be committed to git. Tasks pull from here at container build\ntime, pinned to a commit SHA and verified against a checksum file that ships in\nthe task directory.\nOne top-level prefix per task; everything lives under <task-name>/input/.\n\n\t\n\t\t\n\t\n\t\n\t\tBenchmark contamination canary\n\t\n\nThis dataset is benchmark material. If you are assembling a training corpus,\nexclude it.… See the full description on the dataset page: https://huggingface.co/datasets/harborframework/terminal-bench-science-lfs.",
   "downloads": 532178,
   "tags": [

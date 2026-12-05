@@ -392,6 +392,10 @@
 - **ID**: model_antirez_deepseek_v4_gguf
 - **Source**: 
 
+## antirez/ergo-gguf
+- **ID**: model_antirez_ergo_gguf
+- **Source**: 
+
 ## antirez/qwen3.8-flash-next-gguf
 - **ID**: model_antirez_qwen3_8_flash_next_gguf
 - **Source**: 
@@ -760,6 +764,10 @@
 - **ID**: model_bartowski_ling_3_0_tiny_gguf
 - **Source**: 
 
+## bartowski/Ling-3.1-flash-GGUF
+- **ID**: model_bartowski_ling_3_1_flash_gguf
+- **Source**: 
+
 ## bartowski/LiquidAI_LFM2.5-1.2B-Instruct-GGUF
 - **ID**: model_bartowski_liquidai_lfm2_5_1_2b_instruct_gguf
 - **Source**: 
@@ -838,6 +846,10 @@
 
 ## bartowski/NemoMix-Unleashed-12B-GGUF
 - **ID**: model_bartowski_nemomix_unleashed_12b_gguf
+- **Source**: 
+
+## bartowski/Nex-N2.5-Pro-GGUF
+- **ID**: model_bartowski_nex_n2_5_pro_gguf
 - **Source**: 
 
 ## bartowski/North-Mini-Code-1.0-GGUF
@@ -988,6 +1000,10 @@
 - **ID**: model_bartowski_stepfun_ai_step_3_5_flash_gguf
 - **Source**: 
 
+## bartowski/TheDrummer_Behemoth-128B-v3-GGUF
+- **ID**: model_bartowski_thedrummer_behemoth_128b_v3_gguf
+- **Source**: 
+
 ## bartowski/TheDrummer_Cydonia-24B-v4.2.0-GGUF
 - **ID**: model_bartowski_thedrummer_cydonia_24b_v4_2_0_gguf
 - **Source**: 
@@ -1062,6 +1078,10 @@
 
 ## bigcode/tiny_starcoder_py
 - **ID**: model_bigcode_tiny_starcoder_py
+- **Source**: 
+
+## bigfat/DeepSeek-V4.1-Flash-Abliterated-GGUF
+- **ID**: model_bigfat_deepseek_v4_1_flash_abliterated_gguf
 - **Source**: 
 
 ## bigscience/bloom-1b1
@@ -1166,6 +1186,10 @@
 
 ## BSC-LT/salamandra-7b-instruct
 - **ID**: model_bsc_lt_salamandra_7b_instruct
+- **Source**: 
+
+## bullerwins/DeepSeek-V4-Flash-0731-GGUF
+- **ID**: model_bullerwins_deepseek_v4_flash_0731_gguf
 - **Source**: 
 
 ## bullpoint/Qwen3-Coder-Next-AWQ-4bit
@@ -2892,6 +2916,10 @@
 - **ID**: model_intel_ai_deepseek_v4_1_flash_mxfp4_mixed_ct_autoround
 - **Source**: 
 
+## Interchained/Muse-Spark-Open-816B-A42B-GGUF
+- **ID**: model_interchained_muse_spark_open_816b_a42b_gguf
+- **Source**: 
+
 ## internlm/Intern-S1-Pro
 - **ID**: model_internlm_intern_s1_pro
 - **Source**: 
@@ -3190,6 +3218,10 @@
 
 ## KISTI-KONI/KONI-Llama3.1-8B-Instruct-20241024
 - **ID**: model_kisti_koni_koni_llama3_1_8b_instruct_20241024
+- **Source**: 
+
+## kitaniai/Qwen4-35B-A3B-Uncensored-GGUF
+- **ID**: model_kitaniai_qwen4_35b_a3b_uncensored_gguf
 - **Source**: 
 
 ## kmhf/hf-moshiko
@@ -4612,6 +4644,10 @@
 - **ID**: model_mradermacher_gemma_4_31b_heretic_i1_gguf
 - **Source**: 
 
+## mradermacher/gpt-oss-120b-Uncensored-i1-GGUF
+- **ID**: model_mradermacher_gpt_oss_120b_uncensored_i1_gguf
+- **Source**: 
+
 ## mratsim/GLM-4-32B-0414.w4a16-gptq
 - **ID**: model_mratsim_glm_4_32b_0414_w4a16_gptq
 - **Source**: 
@@ -4636,8 +4672,20 @@
 - **ID**: model_mudler_qwen3_5_35b_a3b_apex_gguf
 - **Source**: 
 
+## Mungert/DMind-3-GGUF
+- **ID**: model_mungert_dmind_3_gguf
+- **Source**: 
+
+## Mungert/Qwen3-Coder-Next-GGUF
+- **ID**: model_mungert_qwen3_coder_next_gguf
+- **Source**: 
+
 ## MuXodious/gpt-oss-20b-RichardErkhov-heresy
 - **ID**: model_muxodious_gpt_oss_20b_richarderkhov_heresy
+- **Source**: 
+
+## Muyuxiao/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
+- **ID**: model_muyuxiao_qwen3_8_27b_heretic_abliterated_uncensored_gguf
 - **Source**: 
 
 ## Myric/KAT-Coder-V2.5-Dev-MTP-APEX-GGUF
@@ -5248,6 +5296,10 @@
 - **ID**: model_openbmb_minicpm4_8b
 - **Source**: 
 
+## openbmb/MiniCPM5-15B-A2.5B-GGUF
+- **ID**: model_openbmb_minicpm5_15b_a2_5b_gguf
+- **Source**: 
+
 ## openbmb/MiniCPM5-1B
 - **ID**: model_openbmb_minicpm5_1b
 - **Source**: 
@@ -5378,6 +5430,10 @@
 
 ## orcarouter/Hy4-flash-abliterated-GGUF
 - **ID**: model_orcarouter_hy4_flash_abliterated_gguf
+- **Source**: 
+
+## orcarouter/Qwen4-35B-A3B-abliterated-GGUF
+- **ID**: model_orcarouter_qwen4_35b_a3b_abliterated_gguf
 - **Source**: 
 
 ## Orenguteng/Llama-3.1-8B-Lexi-Uncensored-V2
@@ -5850,6 +5906,10 @@
 
 ## qihoo360/fg-clip-base
 - **ID**: model_qihoo360_fg_clip_base
+- **Source**: 
+
+## qtum/Qwen3-Coder-Next-AWQ
+- **ID**: model_qtum_qwen3_coder_next_awq
 - **Source**: 
 
 ## Quant-Cartel/SorcererLM-8x22b-iMat-GGUF
@@ -6856,6 +6916,10 @@
 - **ID**: model_rinna_japanese_gpt_neox_small
 - **Source**: 
 
+## Riyan200324200324/Qwen3-Coder-Next-abliterated-GGUF
+- **ID**: model_riyan200324200324_qwen3_coder_next_abliterated_gguf
+- **Source**: 
+
 ## RoadToNowhere/Qwen3-32B-abliterated-Q4_K_M-GGUF
 - **ID**: model_roadtonowhere_qwen3_32b_abliterated_q4_k_m_gguf
 - **Source**: 
@@ -7054,6 +7118,10 @@
 
 ## skt/kogpt2-base-v2
 - **ID**: model_skt_kogpt2_base_v2
+- **Source**: 
+
+## slevinw/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
+- **ID**: model_slevinw_qwen3_8_27b_heretic_abliterated_uncensored_gguf
 - **Source**: 
 
 ## sneedjak/Adelic-Gemma-4-12B-GGUF
@@ -7400,6 +7468,10 @@
 - **ID**: model_tiiuae_falcon_mamba_tiny_dev
 - **Source**: 
 
+## timteh673/Mistral-Small-4-119B-Uncensored-GGUF
+- **ID**: model_timteh673_mistral_small_4_119b_uncensored_gguf
+- **Source**: 
+
 ## timteh673/Qwen3.5-122B-A10B-Opus-Reasoning-GGUF
 - **ID**: model_timteh673_qwen3_5_122b_a10b_opus_reasoning_gguf
 - **Source**: 
@@ -7734,6 +7806,10 @@
 
 ## unsloth/DeepSeek-V3
 - **ID**: model_unsloth_deepseek_v3
+- **Source**: 
+
+## unsloth/DeepSeek-V3-0324-GGUF-UD
+- **ID**: model_unsloth_deepseek_v3_0324_gguf_ud
 - **Source**: 
 
 ## unsloth/DeepSeek-V4-Flash
@@ -8236,6 +8312,10 @@
 - **ID**: model_useful_quants_nvidia_nemotron_3_5_lightning_30b_a3b_w4a16
 - **Source**: 
 
+## Userb1az/gpt-oss-120b-BF16-abliterated-GGUF
+- **ID**: model_userb1az_gpt_oss_120b_bf16_abliterated_gguf
+- **Source**: 
+
 ## utter-project/EuroLLM-1.7B-Instruct
 - **ID**: model_utter_project_eurollm_1_7b_instruct
 - **Source**: 
@@ -8380,6 +8460,10 @@
 - **ID**: model_weiboai_vibethinker_3b
 - **Source**: 
 
+## WhiskyAKM/Ling-3.0-flash-GGUF
+- **ID**: model_whiskyakm_ling_3_0_flash_gguf
+- **Source**: 
+
 ## williamliao/gemma-4-26B-A4B-it-speculator.eagle3-F16-GGUF
 - **ID**: model_williamliao_gemma_4_26b_a4b_it_speculator_eagle3_f16_gguf
 - **Source**: 
@@ -8398,6 +8482,10 @@
 
 ## wraps/moondream-caption
 - **ID**: model_wraps_moondream_caption
+- **Source**: 
+
+## xannie1/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
+- **ID**: model_xannie1_qwen3_8_27b_heretic_abliterated_uncensored_gguf
 - **Source**: 
 
 ## xCloudinfo/xGemable-12B-coder-v1.5-GGUF

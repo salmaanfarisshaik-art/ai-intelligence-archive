@@ -1,16 +1,16 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 94615
+**Total Entities Tracked**: 94662
 
 ## Category Distribution
 
 - **skills**: 31000
 - **prompts**: 27178
 - **instruction_tuning**: 21000
-- **datasets**: 3092
-- **models**: 2183
+- **datasets**: 3107
+- **models**: 2205
 - **cs.CV**: 1961
-- **news**: 1481
+- **news**: 1491
 - **dataset**: 1283
 - **cs.AI**: 1200
 - **cs.CL**: 1194
@@ -105,13 +105,13 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 32453
+- ****: 32490
 - **ArXiv**: 6208
 - **Hugging Face**: 2030
 - **OpenAI Blog**: 1465
 - **HuggingFace Datasets**: 283
 - **GitHub Trending**: 60
-- **BAIR Blog**: 16
+- **BAIR Blog**: 26
 - **Backend**: 10
 - **Database**: 10
 - **DevOps**: 10
@@ -172,7 +172,7 @@
 - **en**: 37
 - **license:other**: 35
 - **modality:tabular**: 33
-- **size_categories:n<1K**: 32
+- **size_categories:n<1K**: 33
 - **deploy:sagemaker**: 30
 - **modality:video**: 30
 - **eval-results**: 29
@@ -197,5 +197,5 @@
 - **format:json**: 13
 - **size_categories:100M<n<1B**: 13
 - **size_categories:10M<n<100M**: 13
-- **size_categories:1K<n<10K**: 13
 - **custom_code**: 12
+- **size_categories:1K<n<10K**: 12

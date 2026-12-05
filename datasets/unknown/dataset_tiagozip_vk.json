@@ -4,10 +4,10 @@
   "author": "tiagozip",
   "disabled": false,
   "gated": "auto",
-  "lastModified": "2026-12-04T23:49:00.000Z",
+  "lastModified": "2026-12-05T06:43:34.000Z",
   "likes": 2,
   "private": false,
-  "sha": "3c914a3c63738107d8a3b1e303a4df24fee74d42",
+  "sha": "6301f274addc1ce90ac4469e135f873acac06c2f",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tVK scrape\n\t\n\npublic wall posts, comments, discussion boards, photos, videos, communities and profiles from VK. posts, comments, topics, photos and videos are exported every day, communities and users every Monday. tiago.zip/datasets\nfrom datasets import load_dataset\n\nposts = load_dataset(\"tiagozip/vk\", \"posts\", split=\"train\", streaming=True)\ncommunities = load_dataset(\"tiagozip/vk\", \"communities\", split=\"train\")\n\n\n\t\n\t\t\n\t\n\t\n\t\tformat\n\t\n\n\n\t\n\t\t\nconfig\nnotes\n\n\n\t\t\nposts\nsplit by scrape… See the full description on the dataset page: https://huggingface.co/datasets/tiagozip/vk.",
   "downloads": 55807,
   "tags": [

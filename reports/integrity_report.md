@@ -2,8 +2,8 @@
 # Repository Integrity Report
 
 **Status:** unhealthy
-**Generated:** 2026-12-05T01:33:44.881995+00:00
-**Warnings:** 6499
+**Generated:** 2026-12-05T10:12:57.839549+00:00
+**Warnings:** 6530
 **Errors:** 331
 
 ## Issues
@@ -6837,4 +6837,35 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.09117
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.28480
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.29932
+- **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/FrontierCS2
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2502.13016
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2506.13131
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2509.00997
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2602.13521
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2603.02001
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2603.02081
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2605.23109
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2605.24096
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2207.06881
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2305.14788
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2310.06839
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2310.08560
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2407.16741
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2502.12110
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2503.15478
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2504.01848
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2506.06266
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2506.15841
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2510.19732
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2512.20111
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2512.24601
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2602.03773
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2604.02721
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2604.09852
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2602.19128
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2602.13476
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2604.25050
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.40134
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.09117
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.28480
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/FrontierCS2

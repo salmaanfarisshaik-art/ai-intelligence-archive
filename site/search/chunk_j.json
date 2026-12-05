@@ -1487,6 +1487,11 @@
   ],
   "jackfram": [
     {
+      "entity_id": "model_felladrin_llama_160m_chat_v1",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "hf_JackFram_llama-160m",
       "match_type": "exact",
       "score": 2.0
@@ -12321,6 +12326,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025",
       "match_type": "exact",
       "score": 1.0
@@ -16862,6 +16872,16 @@
       "score": 2.0
     },
     {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "alpaca_-2081484346540966157",
       "match_type": "exact",
       "score": 1.0
@@ -16968,6 +16988,16 @@
     },
     {
       "entity_id": "dataset_yinhuankuang_rl_game_traces_rise_of_the_tomb_raider",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/02/peel/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
       "match_type": "exact",
       "score": 1.0
     }
@@ -17724,6 +17754,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_doxi_ai_neoworld_10k",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_dronefreak_uavid_2020",
       "match_type": "exact",
       "score": 1.5
@@ -18255,6 +18290,11 @@
     },
     {
       "entity_id": "dataset_svfsearch_svfsearchdata",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_szlholdings_killinchu_osint_corpus",
       "match_type": "exact",
       "score": 1.5
     },

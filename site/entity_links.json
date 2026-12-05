@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:34:25Z",
+  "generated_at": "2026-12-05T10:13:38Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -750,6 +750,11 @@
       "source_id": "model_ai4bharat_indic_parler_tts",
       "target_id": "hf_ai4b-hf_GLOBE-annotated",
       "type": "trained_on"
+    },
+    {
+      "source_id": "model_ai_sage_gigachat3_1_10b_a1_8b_gguf",
+      "target_id": "hf_ai-sage_GigaChat3-10B-A1.8B-base",
+      "type": "derived_from"
     },
     {
       "source_id": "model_ai_sage_gigachat3_1_audio_10b_a1_8b",
@@ -3352,6 +3357,16 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_enosys_gigachat3_1_10b_a1_8b_750_v1_gguf",
+      "target_id": "hf_ai-sage_GigaChat3.1-10B-A1.8B-bf16",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_enosys_gigachat3_1_10b_a1_8b_750_v1_gguf",
+      "target_id": "hf_eaddario_imatrix-calibration",
+      "type": "trained_on"
+    },
+    {
       "source_id": "model_entrick_security_slm_gemma_4_e2b_it_gguf",
       "target_id": "hf_entrick_security-slm-dataset",
       "type": "trained_on"
@@ -3470,6 +3485,36 @@
       "source_id": "model_fdtn_ai_foundation_sec_8b_instruct",
       "target_id": "hf_fdtn-ai_Foundation-Sec-8B",
       "type": "derived_from"
+    },
+    {
+      "source_id": "model_felladrin_llama_160m_chat_v1",
+      "target_id": "hf_JackFram_llama-160m",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_felladrin_llama_160m_chat_v1",
+      "target_id": "hf_Open-Orca_SlimOrca-Dedup",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_felladrin_llama_160m_chat_v1",
+      "target_id": "hf_THUDM_webglm-qa",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_felladrin_llama_160m_chat_v1",
+      "target_id": "hf_databricks_databricks-dolly-15k",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_felladrin_llama_160m_chat_v1",
+      "target_id": "hf_ehartford_wizard_vicuna_70k_unfiltered",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_felladrin_llama_160m_chat_v1",
+      "target_id": "hf_totally-not-an-llm_EverythingLM-data-V3",
+      "type": "trained_on"
     },
     {
       "source_id": "model_final_bench_pocket_26b_gguf",

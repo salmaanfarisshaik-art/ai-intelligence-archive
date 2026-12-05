@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:34:25Z",
+  "generated_at": "2026-12-05T10:13:38Z",
   "related": {
     "hf_01-ai_Yi-1.5-34B": [
       "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
@@ -571,6 +571,9 @@
     "hf_IntervitensInc_Mistral-Nemo-Base-2407-chatml": [
       "model_inflatebot_mn_12b_mag_mell_r1"
     ],
+    "hf_JackFram_llama-160m": [
+      "model_felladrin_llama_160m_chat_v1"
+    ],
     "hf_Jackrong_DeepSeek-V4-Pro-Qwen3.5-9B": [
       "model_xtools_at_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic"
     ],
@@ -849,6 +852,9 @@
     ],
     "hf_Open-Orca_OpenOrca": [
       "model_upstage_solar_10_7b_instruct_v1_0"
+    ],
+    "hf_Open-Orca_SlimOrca-Dedup": [
+      "model_felladrin_llama_160m_chat_v1"
     ],
     "hf_OpenAssistant_oasst_top1_2023-08-25": [
       "model_openchat_openchat_3_5_1210",
@@ -1742,6 +1748,9 @@
     "hf_SupraLabs_SupraThink-Dataset-500x": [
       "model_supralabs_supra_50m_reasoning"
     ],
+    "hf_THUDM_webglm-qa": [
+      "model_felladrin_llama_160m_chat_v1"
+    ],
     "hf_TIGER-Lab_MMEB-train": [
       "model_tiger_lab_vlm2vec_full"
     ],
@@ -1859,8 +1868,14 @@
     "hf_Zyphra_Zamba2-7B": [
       "model_zyphra_zamba2_7b_instruct"
     ],
+    "hf_ai-sage_GigaChat3-10B-A1.8B-base": [
+      "model_ai_sage_gigachat3_1_10b_a1_8b_gguf"
+    ],
     "hf_ai-sage_GigaChat3.1-10B-A1.8B": [
       "model_ai_sage_gigachat3_1_audio_10b_a1_8b"
+    ],
+    "hf_ai-sage_GigaChat3.1-10B-A1.8B-bf16": [
+      "model_enosys_gigachat3_1_10b_a1_8b_750_v1_gguf"
     ],
     "hf_ai-sage_GigaChat4-37B-A4B-bf16": [
       "model_ai_sage_gigachat4_37b_a4b_gguf"
@@ -2211,6 +2226,7 @@
       "model_hyrelabs_homura_30b_gguf"
     ],
     "hf_databricks_databricks-dolly-15k": [
+      "model_felladrin_llama_160m_chat_v1",
       "model_mratsim_minimax_m2_5_bf16_int4_awq"
     ],
     "hf_datajuicer_redpajama-arxiv-refined-by-data-juicer": [
@@ -2470,8 +2486,14 @@
     "hf_ds4sd_SynthFormulaNet": [
       "model_ibm_granite_granite_docling_258m"
     ],
+    "hf_eaddario_imatrix-calibration": [
+      "model_enosys_gigachat3_1_10b_a1_8b_750_v1_gguf"
+    ],
     "hf_ealvaradob_phishing-dataset": [
       "model_acuteshrewdsecurity_llama_phishsense_1b"
+    ],
+    "hf_ehartford_wizard_vicuna_70k_unfiltered": [
+      "model_felladrin_llama_160m_chat_v1"
     ],
     "hf_elinas_Chronos-Gold-12B-1.0": [
       "model_inflatebot_mn_12b_mag_mell_r1"
@@ -4280,6 +4302,9 @@
     "hf_tokyotech-llm_swallow-math-v2": [
       "model_tokyotech_llm_qwen3_swallow_32b_rl_v0_2_awq_int4"
     ],
+    "hf_totally-not-an-llm_EverythingLM-data-V3": [
+      "model_felladrin_llama_160m_chat_v1"
+    ],
     "hf_tvall43_Qwen3.6-14B-A3B-FableVibes": [
       "model_tvall43_qwen3_6_14b_a3b_fablevibes_gguf"
     ],
@@ -4634,6 +4659,9 @@
     ],
     "model_ai4bharat_indic_parler_tts": [
       "hf_ai4b-hf_GLOBE-annotated"
+    ],
+    "model_ai_sage_gigachat3_1_10b_a1_8b_gguf": [
+      "hf_ai-sage_GigaChat3-10B-A1.8B-base"
     ],
     "model_ai_sage_gigachat3_1_audio_10b_a1_8b": [
       "hf_ai-sage_GigaChat3.1-10B-A1.8B"
@@ -5863,6 +5891,10 @@
     "model_enfuse_smol_tools_4b_32k": [
       "hf_Jackrong_Qwen3.5-4B-Claude-4.6-Opus-Reasoning-Distilled"
     ],
+    "model_enosys_gigachat3_1_10b_a1_8b_750_v1_gguf": [
+      "hf_ai-sage_GigaChat3.1-10B-A1.8B-bf16",
+      "hf_eaddario_imatrix-calibration"
+    ],
     "model_entrick_security_slm_gemma_4_e2b_it_gguf": [
       "hf_entrick_security-slm-dataset",
       "hf_unsloth_gemma-4-E2B-it-unsloth-bnb-4bit"
@@ -5924,6 +5956,14 @@
     ],
     "model_fdtn_ai_foundation_sec_8b_instruct": [
       "hf_fdtn-ai_Foundation-Sec-8B"
+    ],
+    "model_felladrin_llama_160m_chat_v1": [
+      "hf_JackFram_llama-160m",
+      "hf_Open-Orca_SlimOrca-Dedup",
+      "hf_THUDM_webglm-qa",
+      "hf_databricks_databricks-dolly-15k",
+      "hf_ehartford_wizard_vicuna_70k_unfiltered",
+      "hf_totally-not-an-llm_EverythingLM-data-V3"
     ],
     "model_final_bench_pocket_26b_gguf": [
       "hf_google_gemma-4-26B-A4B-it"

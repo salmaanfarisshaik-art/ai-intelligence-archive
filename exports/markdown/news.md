@@ -81,6 +81,56 @@
 - **URL**: [http://bair.berkeley.edu/blog/2026/12/02/fcs2/](http://bair.berkeley.edu/blog/2026/12/02/fcs2/)
 
 ## 
+- **ID**: rss_https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/
+- **Source**: BAIR Blog
+- **URL**: [https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/](https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/)
+
+## 
+- **ID**: rss_https://bair.berkeley.edu/blog/2026/07/01/grads-2026/
+- **Source**: BAIR Blog
+- **URL**: [https://bair.berkeley.edu/blog/2026/07/01/grads-2026/](https://bair.berkeley.edu/blog/2026/07/01/grads-2026/)
+
+## 
+- **ID**: rss_https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/
+- **Source**: BAIR Blog
+- **URL**: [https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/](https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/)
+
+## 
+- **ID**: rss_https://bair.berkeley.edu/blog/2026/07/26/abbel/
+- **Source**: BAIR Blog
+- **URL**: [https://bair.berkeley.edu/blog/2026/07/26/abbel/](https://bair.berkeley.edu/blog/2026/07/26/abbel/)
+
+## 
+- **ID**: rss_https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/
+- **Source**: BAIR Blog
+- **URL**: [https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/](https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/)
+
+## 
+- **ID**: rss_https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/
+- **Source**: BAIR Blog
+- **URL**: [https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/](https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/)
+
+## 
+- **ID**: rss_https://bair.berkeley.edu/blog/2026/12/02/peel/
+- **Source**: BAIR Blog
+- **URL**: [https://bair.berkeley.edu/blog/2026/12/02/peel/](https://bair.berkeley.edu/blog/2026/12/02/peel/)
+
+## 
+- **ID**: rss_https://bair.berkeley.edu/blog/2026/12/03/fcs2/
+- **Source**: BAIR Blog
+- **URL**: [https://bair.berkeley.edu/blog/2026/12/03/fcs2/](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)
+
+## 
+- **ID**: rss_https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/
+- **Source**: BAIR Blog
+- **URL**: [https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)
+
+## 
+- **ID**: rss_https://bair.berkeley.edu/blog/2026/12/05/fantasticml/
+- **Source**: BAIR Blog
+- **URL**: [https://bair.berkeley.edu/blog/2026/12/05/fantasticml/](https://bair.berkeley.edu/blog/2026/12/05/fantasticml/)
+
+## 
 - **ID**: rss_https://openai.com/academy/applications-of-ai
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/academy/applications-of-ai](https://openai.com/academy/applications-of-ai)

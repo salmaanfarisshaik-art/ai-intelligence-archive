@@ -5312,6 +5312,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_felladrin_llama_160m_chat_v1",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_fenomai_ornith_1_5_35b_a3b_nvfp4",
       "match_type": "exact",
       "score": 1.5
@@ -13121,6 +13126,11 @@
       "score": 5.0
     },
     {
+      "entity_id": "model_ai_sage_gigachat3_1_10b_a1_8b_gguf",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
       "entity_id": "model_ai_sage_gigachat3_1_audio_10b_a1_8b",
       "match_type": "exact",
       "score": 5.0
@@ -13157,6 +13167,11 @@
     },
     {
       "entity_id": "hf_ds_nvidia_SAGE-10k",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
+      "entity_id": "model_enosys_gigachat3_1_10b_a1_8b_750_v1_gguf",
       "match_type": "exact",
       "score": 3.0
     },
@@ -33210,6 +33225,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_doxi_ai_neoworld_10k",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_drt_kqa_pro",
       "match_type": "exact",
       "score": 1.0
@@ -34714,6 +34734,11 @@
     },
     {
       "entity_id": "rss_http://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
       "match_type": "exact",
       "score": 3.0
     },
@@ -38976,6 +39001,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_doxi_ai_neoworld_10k",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_facebook_ego_1k",
       "match_type": "exact",
       "score": 1.0
@@ -39249,6 +39279,11 @@
     },
     {
       "entity_id": "dataset_allenai_molmospaces",
+      "match_type": "exact",
+      "score": 3.5
+    },
+    {
+      "entity_id": "dataset_inception3d_habi_12k",
       "match_type": "exact",
       "score": 3.5
     },
@@ -40262,6 +40297,16 @@
     },
     {
       "entity_id": "alpaca_9098809899660127647",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
       "match_type": "exact",
       "score": 1.0
     }
@@ -44196,6 +44241,16 @@
     },
     {
       "entity_id": "rss_http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
       "match_type": "exact",
       "score": 1.0
     },
@@ -53762,6 +53817,11 @@
     },
     {
       "entity_id": "rss_http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+      "match_type": "exact",
+      "score": 6.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
       "match_type": "exact",
       "score": 6.0
     },
@@ -66688,6 +66748,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_doxi_ai_neoworld_10k",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_dragonegg2026_banned_historical_archives",
       "match_type": "exact",
       "score": 1.0
@@ -68174,6 +68239,11 @@
     },
     {
       "entity_id": "dataset_inaesh_joshi_mosaic_refactoring_copy",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_inception3d_habi_12k",
       "match_type": "exact",
       "score": 1.0
     },
@@ -124644,6 +124714,11 @@
       "entity_id": "alpaca_6473497114168518446",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "setup": [
@@ -128197,6 +128272,11 @@
     },
     {
       "entity_id": "alpaca_8391781592230326003",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_inception3d_habi_12k",
       "match_type": "exact",
       "score": 1.0
     }
@@ -153164,6 +153244,11 @@
       "score": 4.0
     },
     {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/07/01/grads-2026/",
+      "match_type": "exact",
+      "score": 4.0
+    },
+    {
       "entity_id": "alpaca_1861266765441896186",
       "match_type": "exact",
       "score": 3.0
@@ -161980,6 +162065,11 @@
       "score": 4.0
     },
     {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+      "match_type": "exact",
+      "score": 4.0
+    },
+    {
       "entity_id": "dataset_alexmkwizu_gaussian_training_datasets",
       "match_type": "exact",
       "score": 2.5
@@ -166925,6 +167015,11 @@
       "score": 3.5
     },
     {
+      "entity_id": "dataset_doxi_ai_neoworld_10k",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_nvidia_usdcraft_10k",
       "match_type": "exact",
       "score": 1.5
@@ -167432,6 +167527,11 @@
     },
     {
       "entity_id": "dataset_deepguess_wrf_250m_severe_weather",
+      "match_type": "exact",
+      "score": 2.5
+    },
+    {
+      "entity_id": "dataset_doxi_ai_neoworld_10k",
       "match_type": "exact",
       "score": 2.5
     },
@@ -178110,6 +178210,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_doxi_ai_neoworld_10k",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_dragonegg2026_banned_historical_archives",
       "match_type": "exact",
       "score": 1.5
@@ -181436,6 +181541,11 @@
     },
     {
       "entity_id": "dataset_inception3d_genfusion_training_data",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_inception3d_habi_12k",
       "match_type": "exact",
       "score": 1.5
     },
@@ -185470,6 +185580,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_szlholdings_killinchu_osint_corpus",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_tacverse_opendata",
       "match_type": "exact",
       "score": 1.5
@@ -186056,6 +186171,11 @@
     },
     {
       "entity_id": "dataset_visionhdstream_data_vision_02",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_visionhdstream_data_vision_03",
       "match_type": "exact",
       "score": 1.5
     },
@@ -351967,6 +352087,13 @@
       "score": 1.0
     }
   ],
+  "slimorca": [
+    {
+      "entity_id": "model_felladrin_llama_160m_chat_v1",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
   "slimorcadedupcleaned": [
     {
       "entity_id": "model_bartowski_eva_qwen2_5_14b_v0_2_gguf",
@@ -372035,6 +372162,16 @@
     },
     {
       "entity_id": "hf_ds_621ffdd236468d709f181e5e",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
       "match_type": "exact",
       "score": 1.0
     },
@@ -405558,6 +405695,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_inception3d_habi_12k",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_lamsheeper_data_attribution_route_attribution_baselines",
       "match_type": "exact",
       "score": 1.0
@@ -405624,6 +405766,11 @@
     },
     {
       "entity_id": "rss_http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
       "match_type": "exact",
       "score": 1.0
     },
@@ -435254,6 +435401,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/02/peel/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/openai-grove",
       "match_type": "exact",
       "score": 1.0
@@ -445953,6 +446105,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/global-affairs/letter-to-governor-newsom-on-harmonized-regulation",
       "match_type": "exact",
       "score": 1.0
@@ -451010,6 +451167,21 @@
       "score": 2.0
     },
     {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/07/26/abbel/",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "dataset_originlab_game_recordings_free_camera_v2",
       "match_type": "exact",
       "score": 1.5
@@ -451226,6 +451398,36 @@
     },
     {
       "entity_id": "rss_http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/02/peel/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
       "match_type": "exact",
       "score": 1.0
     },
@@ -503622,6 +503824,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_doxi_ai_neoworld_10k",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_dronefreak_rain13k",
       "match_type": "exact",
       "score": 1.0
@@ -527446,6 +527653,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/07/26/abbel/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/better-language-models",
       "match_type": "exact",
       "score": 1.0
@@ -532136,6 +532348,56 @@
     },
     {
       "entity_id": "rss_http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/07/01/grads-2026/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/07/26/abbel/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/02/peel/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
       "match_type": "exact",
       "score": 1.0
     },
@@ -536981,6 +537243,11 @@
     },
     {
       "entity_id": "alpaca_5102326236829164812",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
       "match_type": "exact",
       "score": 1.0
     },
@@ -552436,6 +552703,11 @@
       "entity_id": "rss_http://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "swarmworld": [
@@ -559326,6 +559598,11 @@
       "score": 2.5
     },
     {
+      "entity_id": "dataset_inception3d_habi_12k",
+      "match_type": "exact",
+      "score": 2.5
+    },
+    {
       "entity_id": "dataset_laion_rts_1k_rootless_apptainer",
       "match_type": "exact",
       "score": 2.5
@@ -560320,6 +560597,11 @@
       "score": 2.5
     },
     {
+      "entity_id": "dataset_doxi_ai_neoworld_10k",
+      "match_type": "exact",
+      "score": 2.5
+    },
+    {
       "entity_id": "dataset_greennode_greenocr_dataset",
       "match_type": "exact",
       "score": 2.5
@@ -560341,6 +560623,11 @@
     },
     {
       "entity_id": "dataset_idegen_csts",
+      "match_type": "exact",
+      "score": 2.5
+    },
+    {
+      "entity_id": "dataset_inception3d_habi_12k",
       "match_type": "exact",
       "score": 2.5
     },
@@ -565802,6 +566089,11 @@
     },
     {
       "entity_id": "rss_http://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
       "match_type": "exact",
       "score": 5.0
     },
