@@ -321819,6 +321819,16 @@
     "local_path": "datasets/unknown/dataset_dothilan2005_dothilan2005.json"
   },
   {
+    "id": "dataset_doxi_ai_neoworld_10k",
+    "title": "",
+    "category": "datasets",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "datasets/unknown/dataset_doxi_ai_neoworld_10k.json"
+  },
+  {
     "id": "dataset_dragonegg2026_banned_historical_archives",
     "title": "",
     "category": "datasets",
@@ -330277,6 +330287,16 @@
     "links": {},
     "source_url": "",
     "local_path": "datasets/unknown/dataset_inception3d_genfusion_training_data.json"
+  },
+  {
+    "id": "dataset_inception3d_habi_12k",
+    "title": "",
+    "category": "datasets",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "datasets/unknown/dataset_inception3d_habi_12k.json"
   },
   {
     "id": "dataset_inclusionai_conceptedit_12m",
@@ -344489,6 +344509,16 @@
     "local_path": "datasets/unknown/dataset_visionhdstream_data_vision_02.json"
   },
   {
+    "id": "dataset_visionhdstream_data_vision_03",
+    "title": "",
+    "category": "datasets",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "datasets/unknown/dataset_visionhdstream_data_vision_03.json"
+  },
+  {
     "id": "dataset_visualprior_disrqad",
     "title": "",
     "category": "datasets",
@@ -355561,6 +355591,35 @@
     },
     "source_url": "https://huggingface.co/datasets/hf-doc-build/doc-build",
     "local_path": "datasets/hf-doc-build/hf_ds_6356b19985da6f13863228bd.json"
+  },
+  {
+    "id": "hf_ds_635a7af27c648d4ee2e5df19",
+    "title": "inria-soda/tabular-benchmark",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "format:csv",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:pandas",
+      "library:polars",
+      "modality:tabular",
+      "modality:text",
+      "region:us",
+      "size_categories:10M<n<100M",
+      "task_categories:tabular-classification",
+      "task_categories:tabular-regression"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/inria-soda"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/inria-soda/tabular-benchmark",
+    "local_path": "datasets/inria-soda/hf_ds_635a7af27c648d4ee2e5df19.json"
   },
   {
     "id": "hf_ds_636a1b69f2f9ec4289c4c19e",
@@ -379575,6 +379634,16 @@
     "local_path": "models/ai-forever/model_ai_forever_rugpt3small_based_on_gpt2.json"
   },
   {
+    "id": "model_ai_sage_gigachat3_1_10b_a1_8b_gguf",
+    "title": "ai-sage/GigaChat3.1-10B-A1.8B-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/ai-sage/model_ai_sage_gigachat3_1_10b_a1_8b_gguf.json"
+  },
+  {
     "id": "model_ai_sage_gigachat3_1_audio_10b_a1_8b",
     "title": "ai-sage/GigaChat3.1-Audio-10B-A1.8B",
     "category": "models",
@@ -384315,6 +384384,16 @@
     "local_path": "models/enfuse/model_enfuse_smol_tools_4b_32k.json"
   },
   {
+    "id": "model_enosys_gigachat3_1_10b_a1_8b_750_v1_gguf",
+    "title": "ENOSYS/GigaChat3.1-10B-A1.8B-750-v1-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/enosys/model_enosys_gigachat3_1_10b_a1_8b_750_v1_gguf.json"
+  },
+  {
     "id": "model_entrick_security_slm_gemma_4_e2b_it_gguf",
     "title": "entrick/Security-SLM-Gemma-4-E2B-it-GGUF",
     "category": "models",
@@ -384653,6 +384732,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/featherless-chat-models/model_featherless_chat_models_llama2_13b_chat_hf.json"
+  },
+  {
+    "id": "model_felladrin_llama_160m_chat_v1",
+    "title": "Felladrin/Llama-160M-Chat-v1",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/felladrin/model_felladrin_llama_160m_chat_v1.json"
   },
   {
     "id": "model_fenomai_ornith_1_5_35b_a3b_nvfp4",
@@ -686705,6 +686794,21 @@
     },
     "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
     "local_path": "prompts/openai-blog/rss_https___openai.com_index_joint-statement-post-quantum-cryptography.json"
+  },
+  {
+    "id": "rss_https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_index_joint-statement-recent-advances-cryptography.json"
   },
   {
     "id": "rss_https://openai.com/index/jukebox",

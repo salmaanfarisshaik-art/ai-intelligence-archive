@@ -2,8 +2,8 @@
 # Repository Integrity Report
 
 **Status:** unhealthy
-**Generated:** 2026-12-05T10:12:57.839549+00:00
-**Warnings:** 6530
+**Generated:** 2026-12-05T19:05:51.755431+00:00
+**Warnings:** 6531
 **Errors:** 331
 
 ## Issues
@@ -6616,6 +6616,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/allenai
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/wikimedia
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/openai
+- **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/inria-soda
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/WINGNUS
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/allenai
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/bigcode

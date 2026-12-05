@@ -1,0 +1,28 @@
+{
+  "_id": "6afac41595c64cce97143b2f",
+  "id": "formospeech/hakkaradio_news_cleaned",
+  "author": "formospeech",
+  "disabled": false,
+  "gated": "manual",
+  "lastModified": "2026-11-26T16:35:09.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "a1fb4e01636168a5419b39cc4aa855a828855700",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Information\n\t\n\n\nCorpus: hakkaradio_news\nStatus: Public (Gated)\nSplit Policy: train only (in_ood_test column preserved for traceability without injecting noisy pseudo-labels into eval/test metrics)\n\n\n\t\n\t\t\n\t\n\t\n\t\tSubset Stats\n\t\n\n\n\t\n\t\t\nSubset\nTrain (Samples / Hours)\nCER Before -> After\nEval (Samples / Hours)\nDescription\n\n\n\t\t\nclean_asr\n84,187 / 271.93\n1.71% -> 1.66%\n0 / 0.00\nRecommended ASR training pool (clean + clean_colloquial, zero overlapping intervals)\n\n\nclean\n90,540 /… See the full description on the dataset page: https://huggingface.co/datasets/formospeech/hakkaradio_news_cleaned.",
+  "downloads": 43791,
+  "tags": [
+    "size_categories:100K<n<1M",
+    "format:parquet",
+    "modality:audio",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us"
+  ],
+  "createdAt": "2026-11-16T08:51:33.000Z",
+  "key": "",
+  "unique_id": "dataset_formospeech_hakkaradio_news_cleaned",
+  "schema_version": "1.0"
+}

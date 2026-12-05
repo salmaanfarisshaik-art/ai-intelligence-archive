@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:13:38Z",
+  "generated_at": "2026-12-05T19:06:59Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -1192,6 +1192,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_atomicchat_deepseek_v4_flash_0731_gguf",
+      "target_id": "hf_deepseek-ai_DeepSeek-V4-Flash-0731",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_atomicchat_lfm2_5_24b_a2b_uncensored_gguf",
       "target_id": "hf_LiquidAI_LFM2.5-24B-A2B",
       "type": "derived_from"
@@ -1944,6 +1949,11 @@
     {
       "source_id": "model_bartowski_qwen2_5_math_7b_instruct_gguf",
       "target_id": "hf_Qwen_Qwen2.5-Math-7B-Instruct",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_bartowski_qwen4_35b_a3b_gguf",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
       "type": "derived_from"
     },
     {
@@ -2945,6 +2955,11 @@
       "source_id": "model_distilbert_distilgpt2",
       "target_id": "hf_openwebtext",
       "type": "trained_on"
+    },
+    {
+      "source_id": "model_dmognie_qwen4_35b_a3b_obliterated_gguf",
+      "target_id": "hf_OBLITERATUS_Qwen4-35B-A3B-OBLITERATED",
+      "type": "derived_from"
     },
     {
       "source_id": "model_do0rmamu_sarvam_105b_1711_gguf",
@@ -4644,6 +4659,11 @@
     {
       "source_id": "model_kridgedookie_qwen3_8_27b_abliterated_uncensored_philadelphia_class",
       "target_id": "hf_Qwen_Qwen3.8-27B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_kujira_qwen4_35b_a3b_chips_abliterated_gguf",
+      "target_id": "hf_unsloth_Qwen4-35B-A3B-GGUF",
       "type": "derived_from"
     },
     {
@@ -8107,6 +8127,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_orcarouter_inkling_2_mini_abliterated_gguf",
+      "target_id": "hf_thinkingmachines_Inkling-2-Mini",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_orcarouter_qwen4_35b_a3b_abliterated_gguf",
       "target_id": "hf_Qwen_Qwen4-35B-A3B",
       "type": "derived_from"
@@ -9984,6 +10009,11 @@
     {
       "source_id": "model_stelterlab_qwen3_coder_30b_a3b_instruct_awq",
       "target_id": "hf_Qwen_Qwen3-Coder-30B-A3B-Instruct",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_strata_engine_qwen4_35b_a3b_strata",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
       "type": "derived_from"
     },
     {

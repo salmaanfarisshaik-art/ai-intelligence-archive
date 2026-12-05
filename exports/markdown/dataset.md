@@ -136,6 +136,12 @@
 - **URL**: [https://huggingface.co/datasets/hf-doc-build/doc-build](https://huggingface.co/datasets/hf-doc-build/doc-build)
 - **Tags**: license:mit, region:us
 
+## inria-soda/tabular-benchmark
+- **ID**: hf_ds_635a7af27c648d4ee2e5df19
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/inria-soda/tabular-benchmark](https://huggingface.co/datasets/inria-soda/tabular-benchmark)
+- **Tags**: format:csv, library:datasets, library:mlcroissant, library:pandas, library:polars, modality:tabular, modality:text, region:us, size_categories:10M<n<100M, task_categories:tabular-classification, task_categories:tabular-regression
+
 ## hf-doc-build/doc-build-dev
 - **ID**: hf_ds_636a1b69f2f9ec4289c4c19e
 - **Source**: HuggingFace Datasets

@@ -139106,6 +139106,11 @@
       "category": "datasets"
     },
     {
+      "id": "dataset_doxi_ai_neoworld_10k",
+      "label": "",
+      "category": "datasets"
+    },
+    {
       "id": "dataset_dragonegg2026_banned_historical_archives",
       "label": "",
       "category": "datasets"
@@ -143332,6 +143337,11 @@
     },
     {
       "id": "dataset_inception3d_genfusion_training_data",
+      "label": "",
+      "category": "datasets"
+    },
+    {
+      "id": "dataset_inception3d_habi_12k",
       "label": "",
       "category": "datasets"
     },
@@ -150441,6 +150451,11 @@
       "category": "datasets"
     },
     {
+      "id": "dataset_visionhdstream_data_vision_03",
+      "label": "",
+      "category": "datasets"
+    },
+    {
       "id": "dataset_visualprior_disrqad",
       "label": "",
       "category": "datasets"
@@ -154803,6 +154818,11 @@
     {
       "id": "hf_ds_6356b19985da6f13863228bd",
       "label": "hf-doc-build/doc-build",
+      "category": "dataset"
+    },
+    {
+      "id": "hf_ds_635a7af27c648d4ee2e5df19",
+      "label": "inria-soda/tabular-benchmark",
       "category": "dataset"
     },
     {
@@ -163931,6 +163951,11 @@
       "category": "models"
     },
     {
+      "id": "model_ai_sage_gigachat3_1_10b_a1_8b_gguf",
+      "label": "ai-sage/GigaChat3.1-10B-A1.8B-GGUF",
+      "category": "models"
+    },
+    {
       "id": "model_ai_sage_gigachat3_1_audio_10b_a1_8b",
       "label": "ai-sage/GigaChat3.1-Audio-10B-A1.8B",
       "category": "models"
@@ -166301,6 +166326,11 @@
       "category": "models"
     },
     {
+      "id": "model_enosys_gigachat3_1_10b_a1_8b_750_v1_gguf",
+      "label": "ENOSYS/GigaChat3.1-10B-A1.8B-750-v1-GGUF",
+      "category": "models"
+    },
+    {
       "id": "model_entrick_security_slm_gemma_4_e2b_it_gguf",
       "label": "entrick/Security-SLM-Gemma-4-E2B-it-GGUF",
       "category": "models"
@@ -166468,6 +166498,11 @@
     {
       "id": "model_featherless_chat_models_llama2_13b_chat_hf",
       "label": "Featherless-Chat-Models/llama2-13b-chat-hf",
+      "category": "models"
+    },
+    {
+      "id": "model_felladrin_llama_160m_chat_v1",
+      "label": "Felladrin/Llama-160M-Chat-v1",
       "category": "models"
     },
     {
@@ -315187,6 +315222,11 @@
     },
     {
       "id": "rss_https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "label": "",
+      "category": "news"
+    },
+    {
+      "id": "rss_https://openai.com/index/joint-statement-recent-advances-cryptography",
       "label": "",
       "category": "news"
     },
@@ -504695,6 +504735,11 @@
     {
       "source": "hf_ds_625552d2b339bb03abe3432d",
       "target": "datasets/openai",
+      "relationship": "related_models"
+    },
+    {
+      "source": "hf_ds_635a7af27c648d4ee2e5df19",
+      "target": "datasets/inria-soda",
       "relationship": "related_models"
     },
     {

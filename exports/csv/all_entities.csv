@@ -27820,6 +27820,7 @@ dataset_dnarnaproteins_ctc_cell_cycle_hela,,datasets,,,
 dataset_docling_project_deskforge_1m,,datasets,,,
 dataset_dodon_plotqa_dataset,,datasets,,,
 dataset_dothilan2005_dothilan2005,,datasets,,,
+dataset_doxi_ai_neoworld_10k,,datasets,,,
 dataset_dragonegg2026_banned_historical_archives,,datasets,,,
 dataset_drakesuper_rodridre,,datasets,,,
 dataset_dreammr_hr_bench,,datasets,,,
@@ -28666,6 +28667,7 @@ dataset_imageomics_treeoflife_10m,,datasets,,,
 dataset_imdb_tt_d,,datasets,,,
 dataset_inaesh_joshi_mosaic_refactoring_copy,,datasets,,,
 dataset_inception3d_genfusion_training_data,,datasets,,,
+dataset_inception3d_habi_12k,,datasets,,,
 dataset_inclusionai_conceptedit_12m,,datasets,,,
 dataset_inclusionai_openaoe_2000h,,datasets,,,
 dataset_inductionlabs_frontier_ml_tasks,,datasets,,,
@@ -30087,6 +30089,7 @@ dataset_vincewin_crest_fleet,,datasets,,,
 dataset_viscompfy_openroomsplusplus,,datasets,,,
 dataset_visionhdstream_data_vision_01,,datasets,,,
 dataset_visionhdstream_data_vision_02,,datasets,,,
+dataset_visionhdstream_data_vision_03,,datasets,,,
 dataset_visualprior_disrqad,,datasets,,,
 dataset_vityavitalich_persona_jailbreaks_data,,datasets,,,
 dataset_vlabench_vlabench_primitive_pretrain_lerobot,,datasets,,,
@@ -30960,6 +30963,7 @@ hf_ds_625552d2b339bb03abe3432d,openai/gsm8k,dataset,HuggingFace Datasets,annotat
 hf_ds_629661ec4f4c1e9d06ef0503,angie-chen55/python-github-code,dataset,HuggingFace Datasets,format:parquet|library:dask|library:datasets|library:mlcroissant|library:polars|modality:text|region:us|size_categories:1M<n<10M,https://huggingface.co/datasets/angie-chen55/python-github-code
 hf_ds_62e81d0e55744b69f18e254c,bigscience/evaluation-results,dataset,HuggingFace Datasets,region:us|size_categories:100M<n<1B|task_categories:other,https://huggingface.co/datasets/bigscience/evaluation-results
 hf_ds_6356b19985da6f13863228bd,hf-doc-build/doc-build,dataset,HuggingFace Datasets,license:mit|region:us,https://huggingface.co/datasets/hf-doc-build/doc-build
+hf_ds_635a7af27c648d4ee2e5df19,inria-soda/tabular-benchmark,dataset,HuggingFace Datasets,format:csv|library:datasets|library:mlcroissant|library:pandas|library:polars|modality:tabular|modality:text|region:us|size_categories:10M<n<100M|task_categories:tabular-classification|task_categories:tabular-regression,https://huggingface.co/datasets/inria-soda/tabular-benchmark
 hf_ds_636a1b69f2f9ec4289c4c19e,hf-doc-build/doc-build-dev,dataset,HuggingFace Datasets,documentation|license:mit|region:us,https://huggingface.co/datasets/hf-doc-build/doc-build-dev
 hf_ds_6374015cc3b104ef17a000f2,WINGNUS/ACL-OCL,dataset,HuggingFace Datasets,acl|language:en|language_creators:found|license:mit|multilinguality:monolingual|region:us|research papers|size_categories:10K<n<100K|source_datasets:original|task_categories:token-classification,https://huggingface.co/datasets/WINGNUS/ACL-OCL
 hf_ds_63977bb96bdef8095268ded0,allenai/objaverse,dataset,HuggingFace Datasets,3d|arxiv:2212.08051|language:en|library:datasets|library:mlcroissant|license:odc-by|modality:3d|region:us|size_categories:100K<n<1M,https://huggingface.co/datasets/allenai/objaverse
@@ -32785,6 +32789,7 @@ model_agnuxo_cajal_4b,Agnuxo/CAJAL-4B,models,,,
 model_ai21labs_ai21_jamba_reasoning_3b,ai21labs/AI21-Jamba-Reasoning-3B,models,,,
 model_ai4bharat_indic_parler_tts,ai4bharat/indic-parler-tts,models,,,
 model_ai_forever_rugpt3small_based_on_gpt2,ai-forever/rugpt3small_based_on_gpt2,models,,,
+model_ai_sage_gigachat3_1_10b_a1_8b_gguf,ai-sage/GigaChat3.1-10B-A1.8B-GGUF,models,,,
 model_ai_sage_gigachat3_1_audio_10b_a1_8b,ai-sage/GigaChat3.1-Audio-10B-A1.8B,models,,,
 model_ai_sage_gigachat4_37b_a4b_gguf,ai-sage/GigaChat4-37B-A4B-GGUF,models,,,
 model_aidc_ai_ovis1_6_gemma2_9b,AIDC-AI/Ovis1.6-Gemma2-9B,models,,,
@@ -33259,6 +33264,7 @@ model_empero_ai_qwen3_8_9b_distill_gguf,empero-ai/Qwen3.8-9B-Distill-GGUF,models
 model_empero_ai_qwen3_8_9b_gguf,empero-ai/Qwen3.8-9B-GGUF,models,,,
 model_empero_ai_qwythos_9b_claude_mythos_5_1m,empero-ai/Qwythos-9B-Claude-Mythos-5-1M,models,,,
 model_enfuse_smol_tools_4b_32k,enfuse/smol-tools-4b-32k,models,,,
+model_enosys_gigachat3_1_10b_a1_8b_750_v1_gguf,ENOSYS/GigaChat3.1-10B-A1.8B-750-v1-GGUF,models,,,
 model_entrick_security_slm_gemma_4_e2b_it_gguf,entrick/Security-SLM-Gemma-4-E2B-it-GGUF,models,,,
 model_ertasai_medertas_v0_1_31b_ls,ErtasAI/MedErtas-v0.1-31B-LS,models,,,
 model_erwanf_gpt2_mini,erwanf/gpt2-mini,models,,,
@@ -33293,6 +33299,7 @@ model_fastflowlm_gpt_oss_20b_npu2,FastFlowLM/GPT-OSS-20B-NPU2,models,,,
 model_fdtn_ai_foundation_sec_1_1_8b_instruct,fdtn-ai/Foundation-Sec-1.1-8B-Instruct,models,,,
 model_fdtn_ai_foundation_sec_8b_instruct,fdtn-ai/Foundation-Sec-8B-Instruct,models,,,
 model_featherless_chat_models_llama2_13b_chat_hf,Featherless-Chat-Models/llama2-13b-chat-hf,models,,,
+model_felladrin_llama_160m_chat_v1,Felladrin/Llama-160M-Chat-v1,models,,,
 model_fenomai_ornith_1_5_35b_a3b_nvfp4,FenomAI/Ornith-1.5-35B-A3B-NVFP4,models,,,
 model_final_bench_pocket_26b_gguf,FINAL-Bench/POCKET-26B-GGUF,models,,,
 model_final_bench_pocket_35b_gguf,FINAL-Bench/POCKET-35B-GGUF,models,,,
@@ -63037,6 +63044,7 @@ rss_https://openai.com/index/jiostar-vijay-seshadri,,news,OpenAI Blog,,https://o
 rss_https://openai.com/index/john-deere-justin-rose,,news,OpenAI Blog,,https://openai.com/index/john-deere-justin-rose
 rss_https://openai.com/index/joint-statement-from-openai-and-microsoft,,news,OpenAI Blog,,https://openai.com/index/joint-statement-from-openai-and-microsoft
 rss_https://openai.com/index/joint-statement-post-quantum-cryptography,,news,OpenAI Blog,,https://openai.com/index/joint-statement-post-quantum-cryptography
+rss_https://openai.com/index/joint-statement-recent-advances-cryptography,,news,OpenAI Blog,,https://openai.com/index/joint-statement-recent-advances-cryptography
 rss_https://openai.com/index/jukebox,,news,OpenAI Blog,,https://openai.com/index/jukebox
 rss_https://openai.com/index/jump-trading,,news,OpenAI Blog,,https://openai.com/index/jump-trading
 rss_https://openai.com/index/k-12-educators-practical-skills,,news,OpenAI Blog,,https://openai.com/index/k-12-educators-practical-skills

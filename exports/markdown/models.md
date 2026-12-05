@@ -176,6 +176,10 @@
 - **ID**: model_ai_forever_rugpt3small_based_on_gpt2
 - **Source**: 
 
+## ai-sage/GigaChat3.1-10B-A1.8B-GGUF
+- **ID**: model_ai_sage_gigachat3_1_10b_a1_8b_gguf
+- **Source**: 
+
 ## ai-sage/GigaChat3.1-Audio-10B-A1.8B
 - **ID**: model_ai_sage_gigachat3_1_audio_10b_a1_8b
 - **Source**: 
@@ -2072,6 +2076,10 @@
 - **ID**: model_enfuse_smol_tools_4b_32k
 - **Source**: 
 
+## ENOSYS/GigaChat3.1-10B-A1.8B-750-v1-GGUF
+- **ID**: model_enosys_gigachat3_1_10b_a1_8b_750_v1_gguf
+- **Source**: 
+
 ## entrick/Security-SLM-Gemma-4-E2B-it-GGUF
 - **ID**: model_entrick_security_slm_gemma_4_e2b_it_gguf
 - **Source**: 
@@ -2206,6 +2214,10 @@
 
 ## Featherless-Chat-Models/llama2-13b-chat-hf
 - **ID**: model_featherless_chat_models_llama2_13b_chat_hf
+- **Source**: 
+
+## Felladrin/Llama-160M-Chat-v1
+- **ID**: model_felladrin_llama_160m_chat_v1
 - **Source**: 
 
 ## FenomAI/Ornith-1.5-35B-A3B-NVFP4

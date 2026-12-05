@@ -2393,6 +2393,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_doxi_ai_neoworld_10k
+- **Source**: 
+
+## 
 - **ID**: dataset_dragonegg2026_banned_historical_archives
 - **Source**: 
 
@@ -5774,6 +5778,10 @@
 
 ## 
 - **ID**: dataset_inception3d_genfusion_training_data
+- **Source**: 
+
+## 
+- **ID**: dataset_inception3d_habi_12k
 - **Source**: 
 
 ## 
@@ -11458,6 +11466,10 @@
 
 ## 
 - **ID**: dataset_visionhdstream_data_vision_02
+- **Source**: 
+
+## 
+- **ID**: dataset_visionhdstream_data_vision_03
 - **Source**: 
 
 ## 

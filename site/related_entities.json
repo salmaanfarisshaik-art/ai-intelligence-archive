@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:13:38Z",
+  "generated_at": "2026-12-05T19:06:59Z",
   "related": {
     "hf_01-ai_Yi-1.5-34B": [
       "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
@@ -844,6 +844,9 @@
     "hf_NovachronoAI_Nova-Synapse-Function-Calling": [
       "model_novachronoai_lfm2_5_1_2b_nova_function_calling_gguf"
     ],
+    "hf_OBLITERATUS_Qwen4-35B-A3B-OBLITERATED": [
+      "model_dmognie_qwen4_35b_a3b_obliterated_gguf"
+    ],
     "hf_OVHaiLLM_Olala-v1.0-mini-7A1B-SFT": [
       "model_ovhaillm_olala_v1_0_mini_7a1b"
     ],
@@ -1650,7 +1653,9 @@
       "model_sh0wie_qwen3_8_flash_next_reap_288_gguf"
     ],
     "hf_Qwen_Qwen4-35B-A3B": [
-      "model_orcarouter_qwen4_35b_a3b_abliterated_gguf"
+      "model_bartowski_qwen4_35b_a3b_gguf",
+      "model_orcarouter_qwen4_35b_a3b_abliterated_gguf",
+      "model_strata_engine_qwen4_35b_a3b_strata"
     ],
     "hf_RASA": [
       "model_kenpath_svara_tts_v1"
@@ -2392,6 +2397,7 @@
     ],
     "hf_deepseek-ai_DeepSeek-V4-Flash-0731": [
       "model_0xsero_deepseek_v4_flash_0731_spark",
+      "model_atomicchat_deepseek_v4_flash_0731_gguf",
       "model_bartowski_deepseek_v4_flash_0731_gguf",
       "model_bullerwins_deepseek_v4_flash_0731_gguf",
       "model_drowzeys_keys_deepseekv4_flash_ga_0731_dspark_abliterated_anchored_tensors",
@@ -4263,7 +4269,8 @@
     "hf_thinkingmachines_Inkling-2-Mini": [
       "model_abenzerps_inkling_2_mini_gsq_rco_gguf",
       "model_ccore_inkling_2_mini_3d_coder",
-      "model_ista_daslab_inkling_2_mini_gsq_rco_gguf"
+      "model_ista_daslab_inkling_2_mini_gsq_rco_gguf",
+      "model_orcarouter_inkling_2_mini_abliterated_gguf"
     ],
     "hf_thuml_UTSD": [
       "model_thuml_sundial_base_128m"
@@ -4335,6 +4342,9 @@
     ],
     "hf_unsloth_Qwen3.8-27B-NVFP4": [
       "model_esatapedico_qwen3_8_27b_nvfp4_mtp_gguf"
+    ],
+    "hf_unsloth_Qwen4-35B-A3B-GGUF": [
+      "model_kujira_qwen4_35b_a3b_chips_abliterated_gguf"
     ],
     "hf_unsloth_gemma-4-E2B-it-unsloth-bnb-4bit": [
       "model_entrick_security_slm_gemma_4_e2b_it_gguf"
@@ -4870,6 +4880,9 @@
     "model_atomicchat_deepseek_v4_1_flash_1017_uncensored_gsq_rco_gguf": [
       "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF"
     ],
+    "model_atomicchat_deepseek_v4_flash_0731_gguf": [
+      "hf_deepseek-ai_DeepSeek-V4-Flash-0731"
+    ],
     "model_atomicchat_lfm2_5_24b_a2b_uncensored_gguf": [
       "hf_LiquidAI_LFM2.5-24B-A2B"
     ],
@@ -5218,6 +5231,9 @@
     ],
     "model_bartowski_qwen2_5_math_7b_instruct_gguf": [
       "hf_Qwen_Qwen2.5-Math-7B-Instruct"
+    ],
+    "model_bartowski_qwen4_35b_a3b_gguf": [
+      "hf_Qwen_Qwen4-35B-A3B"
     ],
     "model_bartowski_qwen_qwen2_5_vl_32b_instruct_gguf": [
       "hf_Qwen_Qwen2.5-VL-32B-Instruct"
@@ -5692,6 +5708,9 @@
     ],
     "model_distilbert_distilgpt2": [
       "hf_openwebtext"
+    ],
+    "model_dmognie_qwen4_35b_a3b_obliterated_gguf": [
+      "hf_OBLITERATUS_Qwen4-35B-A3B-OBLITERATED"
     ],
     "model_do0rmamu_sarvam_105b_1711_gguf": [
       "hf_sarvamai_sarvam-105b-1711-bf16"
@@ -6522,6 +6541,9 @@
     ],
     "model_kridgedookie_qwen3_8_27b_abliterated_uncensored_philadelphia_class": [
       "hf_Qwen_Qwen3.8-27B"
+    ],
+    "model_kujira_qwen4_35b_a3b_chips_abliterated_gguf": [
+      "hf_unsloth_Qwen4-35B-A3B-GGUF"
     ],
     "model_kujira_underdog_saluki_27b_1_0_mtp_abliterated_gguf": [
       "hf_ConwayResearch_Underdog-Saluki-27B-1.0"
@@ -7957,6 +7979,9 @@
     "model_orcarouter_hy4_flash_abliterated_gguf": [
       "hf_orcarouter_Hy4-flash-abliterated"
     ],
+    "model_orcarouter_inkling_2_mini_abliterated_gguf": [
+      "hf_thinkingmachines_Inkling-2-Mini"
+    ],
     "model_orcarouter_qwen4_35b_a3b_abliterated_gguf": [
       "hf_Qwen_Qwen4-35B-A3B"
     ],
@@ -8942,6 +8967,9 @@
     ],
     "model_stelterlab_qwen3_coder_30b_a3b_instruct_awq": [
       "hf_Qwen_Qwen3-Coder-30B-A3B-Instruct"
+    ],
+    "model_strata_engine_qwen4_35b_a3b_strata": [
+      "hf_Qwen_Qwen4-35B-A3B"
     ],
     "model_sudoingx_ternary_bonsai_2_27b_ptq1_0_mtp_gguf": [
       "hf_Qwen_Qwen3.8-27B"

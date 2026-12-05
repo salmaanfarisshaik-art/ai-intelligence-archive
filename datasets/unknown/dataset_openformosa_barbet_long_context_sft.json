@@ -9,7 +9,7 @@
   "private": false,
   "sha": "a5a7ba51e3d8b857668501ec67ca5d63a30728b5",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tBarbet long-context SFT v4：完整資料、GPU 評量與使用報告\n\t\n\n本資料集的 main 已採用完整驗收的 v4。本頁集中收錄資料規模、內容、來源、品質範圍、全量處理方式、凍結 Barbet v26 的 GPU 結果、語義弱項、使用契約、文獻與可重現證據。\n全部 10,018,967 筆 active parents、1,504 個來源分片已處理完成。匯出 10,018,961 筆，新增隔離 6 筆；全部 1,643 個 tokenized 分片均完成 GPU 評分、逐筆來源與唯一 ID 對帳。\n資料處理與發布已完成；training_ready=false。 這是一個依驗證範圍分層的資料池。低 loss、來源 gold、大量列數及合法格式，各自都不能證明學生能學會、能遷移或能保住一般能力。\n\n\t\n\t\t\n\t\n\t\n\t\t版本與主分支\n\t\n\n\n\t\n\t\t\n項目\n固定版本或位置\n\n\n\t\t\n目前主要入口\nmain\n\n\n完整驗收的 v4 資料版本\n7103d1b1bc1fb4cda1298c084a66bda542d61151\n\n\n保留的 v4… See the full description on the dataset page: https://huggingface.co/datasets/OpenFormosa/barbet-long-context-sft.",
-  "downloads": 76074,
+  "downloads": 77156,
   "tags": [
     "task_categories:text-generation",
     "language:zh",
