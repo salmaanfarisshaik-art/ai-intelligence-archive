@@ -472,6 +472,10 @@
 - **ID**: model_atomicchat_deepseek_v4_1_flash_1017_uncensored_gsq_rco_gguf
 - **Source**: 
 
+## AtomicChat/DeepSeek-V4-Flash-0731-GGUF
+- **ID**: model_atomicchat_deepseek_v4_flash_0731_gguf
+- **Source**: 
+
 ## AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF
 - **ID**: model_atomicchat_lfm2_5_24b_a2b_uncensored_gguf
 - **Source**: 
@@ -938,6 +942,10 @@
 
 ## bartowski/Qwen2.5-Math-7B-Instruct-GGUF
 - **ID**: model_bartowski_qwen2_5_math_7b_instruct_gguf
+- **Source**: 
+
+## bartowski/Qwen4-35B-A3B-GGUF
+- **ID**: model_bartowski_qwen4_35b_a3b_gguf
 - **Source**: 
 
 ## bartowski/Qwen_Qwen2.5-VL-32B-Instruct-GGUF
@@ -1790,6 +1798,10 @@
 
 ## distilbert/distilgpt2
 - **ID**: model_distilbert_distilgpt2
+- **Source**: 
+
+## dmognie/Qwen4-35B-A3B-OBLITERATED-GGUF
+- **ID**: model_dmognie_qwen4_35b_a3b_obliterated_gguf
 - **Source**: 
 
 ## Do0rMaMu/sarvam-105b-1711-GGUF
@@ -3256,6 +3268,10 @@
 - **ID**: model_kridgedookie_qwen3_8_27b_abliterated_uncensored_philadelphia_class
 - **Source**: 
 
+## Kujira/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF
+- **ID**: model_kujira_qwen4_35b_a3b_chips_abliterated_gguf
+- **Source**: 
+
 ## Kujira/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF
 - **ID**: model_kujira_underdog_saluki_27b_1_0_mtp_abliterated_gguf
 - **Source**: 
@@ -3550,6 +3566,10 @@
 
 ## llm-jp/llm-jp-3-150m
 - **ID**: model_llm_jp_llm_jp_3_150m
+- **Source**: 
+
+## llm-jp/llm-jp-4.1-33b-thinking
+- **ID**: model_llm_jp_llm_jp_4_1_33b_thinking
 - **Source**: 
 
 ## llm-jp/llm-jp-4.1-8b-thinking
@@ -5444,6 +5464,10 @@
 - **ID**: model_orcarouter_hy4_flash_abliterated_gguf
 - **Source**: 
 
+## orcarouter/Inkling-2-Mini-abliterated-GGUF
+- **ID**: model_orcarouter_inkling_2_mini_abliterated_gguf
+- **Source**: 
+
 ## orcarouter/Qwen4-35B-A3B-abliterated-GGUF
 - **ID**: model_orcarouter_qwen4_35b_a3b_abliterated_gguf
 - **Source**: 
@@ -7250,6 +7274,10 @@
 
 ## stepfun-ai/Step-3.7-Flash-NVFP4
 - **ID**: model_stepfun_ai_step_3_7_flash_nvfp4
+- **Source**: 
+
+## strata-engine/Qwen4-35B-A3B-Strata
+- **ID**: model_strata_engine_qwen4_35b_a3b_strata
 - **Source**: 
 
 ## sudoingx/Ternary-Bonsai-2-27B-PTQ1_0-MTP-GGUF

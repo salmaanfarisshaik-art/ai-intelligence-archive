@@ -1725,6 +1725,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_chennzi_agentic_forecasting_results
+- **Source**: 
+
+## 
 - **ID**: dataset_chfrank_earth_tensors
 - **Source**: 
 
@@ -1794,6 +1798,10 @@
 
 ## 
 - **ID**: dataset_ciroc0_dmi_aarhus_predictions
+- **Source**: 
+
+## 
+- **ID**: dataset_cirquar_tech_wm_imagined
 - **Source**: 
 
 ## 
@@ -2465,6 +2473,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_earakely_scale_cuadriverbench_agentenv
+- **Source**: 
+
+## 
 - **ID**: dataset_earthspeciesproject_naturelm_audio_training
 - **Source**: 
 
@@ -2837,6 +2849,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_fatunc6969_lexi_borderland_data
+- **Source**: 
+
+## 
 - **ID**: dataset_fedric95_umbra
 - **Source**: 
 
@@ -2998,6 +3014,10 @@
 
 ## 
 - **ID**: dataset_forithmus_mr_rate_coreg
+- **Source**: 
+
+## 
+- **ID**: dataset_formospeech_hakkaradio_news_cleaned
 - **Source**: 
 
 ## 
@@ -3506,6 +3526,10 @@
 
 ## 
 - **ID**: dataset_hanhnp87z_storage2
+- **Source**: 
+
+## 
+- **ID**: dataset_hanhutdev_up_fall_dataset
 - **Source**: 
 
 ## 
@@ -8497,6 +8521,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_nvidia_usdcraft_daily_10k
+- **Source**: 
+
+## 
 - **ID**: dataset_nvidia_video_to_data_robot_dexterity_task_library_and_dataset
 - **Source**: 
 
@@ -10597,6 +10625,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_sulabhkatiyar_tinyasr_syn_domain
+- **Source**: 
+
+## 
 - **ID**: dataset_sunblaze_ucb_cybergym
 - **Source**: 
 
@@ -10774,6 +10806,10 @@
 
 ## 
 - **ID**: dataset_szfspc_buyservices_backup
+- **Source**: 
+
+## 
+- **ID**: dataset_szfspc_techidaily_resources
 - **Source**: 
 
 ## 
@@ -11478,6 +11514,10 @@
 
 ## 
 - **ID**: dataset_vityavitalich_persona_jailbreaks_data
+- **Source**: 
+
+## 
+- **ID**: dataset_viuai_viu_mini_raw_pretrain
 - **Source**: 
 
 ## 
