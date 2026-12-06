@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:30:12Z",
+  "generated_at": "2026-12-06T09:55:12Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -11050,6 +11050,11 @@
       "source_id": "model_unsloth_nvidia_nemotron_3_5_lightning_30b_a3b_gguf",
       "target_id": "hf_nvidia_nemotron-pre-training-datasets",
       "type": "trained_on"
+    },
+    {
+      "source_id": "model_unsloth_nvidia_nemotron_3_nano_4b_gguf",
+      "target_id": "hf_nvidia_NVIDIA-Nemotron-3-Nano-4B-BF16",
+      "type": "derived_from"
     },
     {
       "source_id": "model_unsloth_ornith_1_0_35b_gguf",
