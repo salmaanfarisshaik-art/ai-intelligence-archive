@@ -1,0 +1,30 @@
+{
+  "_id": "66e36b66021730e4eaccda66",
+  "id": "epfl-dlab/JSONSchemaBench",
+  "author": "epfl-dlab",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2025-03-31T12:59:07.000Z",
+  "likes": 12,
+  "private": false,
+  "sha": "5bd0f4640badc6f3f02df796421d21cb0ca0b141",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tJSONSchemaBench\n\t\n\n\n\nJSONSchemaBench is a benchmark of real-world JSON schemas designed to evaluate structured output generation for Large Language Models (LLMs). It contains approximately 10,000 JSON schemas, capturing diverse constraints and complexities.\nimport datasets\nfrom datasets import load_dataset\n\ndef main():\n    # Inspect the available subsets of the dataset\n    all_subsets = datasets.get_dataset_config_names(\"epfl-dlab/JSONSchemaBench\")\n    print(\"Available subsets:\"… See the full description on the dataset page: https://huggingface.co/datasets/epfl-dlab/JSONSchemaBench.",
+  "downloads": 46304,
+  "tags": [
+    "task_categories:text-generation",
+    "license:mit",
+    "size_categories:10K<n<100K",
+    "format:parquet",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2501.10868",
+    "region:us"
+  ],
+  "createdAt": "2024-09-12T22:29:58.000Z",
+  "key": "",
+  "unique_id": "dataset_epfl_dlab_jsonschemabench",
+  "schema_version": "1.0"
+}

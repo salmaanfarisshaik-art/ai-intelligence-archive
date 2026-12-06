@@ -8100,6 +8100,10 @@
 - **ID**: model_unsloth_nvidia_nemotron_3_5_lightning_30b_a3b_gguf
 - **Source**: 
 
+## unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF
+- **ID**: model_unsloth_nvidia_nemotron_3_nano_4b_gguf
+- **Source**: 
+
 ## unsloth/Ornith-1.0-35B-GGUF
 - **ID**: model_unsloth_ornith_1_0_35b_gguf
 - **Source**: 

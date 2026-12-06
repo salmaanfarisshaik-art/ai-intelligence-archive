@@ -9,7 +9,7 @@
   "private": false,
   "sha": "1e83f87f9ff5b9a319322ce99ddc0627783663c9",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tFrontier ML tasks\n\t\n\n🌐 Website | ⚓ Harbor Hub\nData for the tasks in induction-labs/frontier-ml.\nEach task has one folder:\n<slug>/public/     given to the coding agent verbatim, at /task/public\n<slug>/private/    held-out data for the trusted verifier, at /tests/private\n<slug>/artifacts/  optional starting files for the agent, at /artifacts\n<slug>/manifest.json  optional provenance summary\n\nTasks pin this repository by commit in tasks/<slug>/task.yaml. Starting model weights are… See the full description on the dataset page: https://huggingface.co/datasets/inductionlabs/frontier-ml-tasks.",
-  "downloads": 44023,
+  "downloads": 44420,
   "tags": [
     "license:other",
     "size_categories:n<1K",

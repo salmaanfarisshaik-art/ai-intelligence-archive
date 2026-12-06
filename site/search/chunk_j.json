@@ -506,6 +506,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_diablomike20_command_a_plus_05_2026_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_edge0_audio8_asr_0_1b",
       "match_type": "exact",
       "score": 1.5
@@ -952,6 +957,11 @@
     },
     {
       "entity_id": "model_orionstarai_orion_14b_chat",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_os_software_qwen4_35b_a3b_uncensored_heretic_v2_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -2175,6 +2185,13 @@
       "entity_id": "alpaca_244335715583804840",
       "match_type": "exact",
       "score": 1.0
+    }
+  ],
+  "jais": [
+    {
+      "entity_id": "model_ifm_jais_asr_w4a16_awq",
+      "match_type": "exact",
+      "score": 8.0
     }
   ],
   "jake": [
@@ -17564,6 +17581,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "dataset_epfl_dlab_jsonschemabench",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "dataset_gnucleus_ai_cad_gen_freecad_bench_v3",
       "match_type": "exact",
       "score": 2.0
@@ -17890,6 +17912,11 @@
     },
     {
       "entity_id": "dataset_ifm_txt360",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_inception3d_habi_12k",
       "match_type": "exact",
       "score": 1.5
     },
@@ -19166,6 +19193,13 @@
       "entity_id": "dataset_lmms_lab_llava_onevision_data",
       "match_type": "exact",
       "score": 1.0
+    }
+  ],
+  "jsonschemabench": [
+    {
+      "entity_id": "dataset_epfl_dlab_jsonschemabench",
+      "match_type": "exact",
+      "score": 4.0
     }
   ],
   "jst": [
@@ -20623,6 +20657,13 @@
       "entity_id": "alpaca_-1252831730372586405",
       "match_type": "exact",
       "score": 1.0
+    }
+  ],
+  "juliensimon": [
+    {
+      "entity_id": "dataset_juliensimon_space_track_tle_history",
+      "match_type": "exact",
+      "score": 2.0
     }
   ],
   "juliet": [

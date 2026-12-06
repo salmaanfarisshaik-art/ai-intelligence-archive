@@ -1,0 +1,31 @@
+{
+  "_id": "6820fb77b82e61bb50999662",
+  "id": "open-r1/Mixture-of-Thoughts",
+  "author": "open-r1",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2025-05-26T15:25:56.000Z",
+  "likes": 344,
+  "private": false,
+  "sha": "e55fa28006c0d0ec60fb3547520f775dd42d02cd",
+  "description": "\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset summary\n\t\n\nMixture-of-Thoughts is a curated dataset of 350k verified reasoning traces distilled from DeepSeek-R1. The dataset spans tasks in mathematics, coding, and science, and is designed to teach language models to reason step-by-step. It was used in the Open R1 project to train OpenR1-Distill-7B, an SFT model that replicates the reasoning capabilities of deepseek-ai/DeepSeek-R1-Distill-Qwen-7B from the same base model.\nTo load the dataset, run:\nfrom datasets import… See the full description on the dataset page: https://huggingface.co/datasets/open-r1/Mixture-of-Thoughts.",
+  "downloads": 44592,
+  "tags": [
+    "task_categories:text-generation",
+    "language:en",
+    "size_categories:100K<n<1M",
+    "format:parquet",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2504.21318",
+    "arxiv:2505.00949",
+    "region:us"
+  ],
+  "createdAt": "2025-05-11T19:33:11.000Z",
+  "key": "",
+  "unique_id": "dataset_open_r1_mixture_of_thoughts",
+  "schema_version": "1.0"
+}

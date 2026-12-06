@@ -8097,6 +8097,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_epfl_dlab_jsonschemabench",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_eriktks_conll2003",
       "match_type": "exact",
       "score": 1.0
@@ -21182,6 +21187,11 @@
   ],
   "nearest": [
     {
+      "entity_id": "dataset_spcl_arxiv_for_fanns_large",
+      "match_type": "exact",
+      "score": 7.5
+    },
+    {
       "entity_id": "dataset_spcl_arxiv_for_fanns_medium",
       "match_type": "exact",
       "score": 7.5
@@ -30559,6 +30569,11 @@
     }
   ],
   "neighbor": [
+    {
+      "entity_id": "dataset_spcl_arxiv_for_fanns_large",
+      "match_type": "exact",
+      "score": 7.5
+    },
     {
       "entity_id": "dataset_spcl_arxiv_for_fanns_medium",
       "match_type": "exact",
@@ -60806,6 +60821,13 @@
       "score": 1.0
     }
   ],
+  "ngquocvinh": [
+    {
+      "entity_id": "model_ngquocvinh_qwen4_35b_a3b_gguf",
+      "match_type": "exact",
+      "score": 2.0
+    }
+  ],
   "ngramrl": [
     {
       "entity_id": "arxiv_2610.32881v1",
@@ -64958,6 +64980,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_diablomike20_command_a_plus_05_2026_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_gronlp_gpt2_small_dutch",
       "match_type": "exact",
       "score": 1.5
@@ -67305,6 +67332,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_tinybenchmarks_tinymmlu",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_unimelb_nlp_wikiann",
       "match_type": "exact",
       "score": 1.5
@@ -67346,6 +67378,11 @@
     },
     {
       "entity_id": "model_bosonai_higgs_tts_3_4b",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_diablomike20_command_a_plus_05_2026_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -74732,12 +74769,12 @@
       "score": 2.5
     },
     {
-      "entity_id": "dataset_inception3d_habi_12k",
+      "entity_id": "arxiv_2607.21592v1",
       "match_type": "exact",
-      "score": 2.0
+      "score": 1.0
     },
     {
-      "entity_id": "arxiv_2607.21592v1",
+      "entity_id": "dataset_inception3d_habi_12k",
       "match_type": "exact",
       "score": 1.0
     },
@@ -87537,6 +87574,11 @@
     },
     {
       "entity_id": "dataset_allenai_olmo_mix_1124",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_paperswithbacktest_predictionmarkets_daily_trades",
       "match_type": "exact",
       "score": 1.0
     },
