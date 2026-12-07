@@ -9,7 +9,7 @@
   "private": false,
   "sha": "e845ed0e8709041af18e1116ca521ffa4c7639aa",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tSpace-Track TLE History\n\t\n\n\nComplete archive of Two-Line Element (TLE) orbital data for every tracked object in Earth orbit, from 1959 to 2026. Sourced from Space-Track.org bulk exports.\n\n\t\n\t\t\n\t\n\t\n\t\tQuick Start\n\t\n\nfrom datasets import load_dataset\n\n# Load a specific year\nds = load_dataset(\"juliensimon/space-track-tle-history\", data_files=\"data/tle_2024.parquet\")\n\n# Load everything (238M rows — use streaming for large-scale analysis)\nds =… See the full description on the dataset page: https://huggingface.co/datasets/juliensimon/space-track-tle-history.",
-  "downloads": 45267,
+  "downloads": 48094,
   "tags": [
     "task_categories:time-series-forecasting",
     "task_categories:tabular-regression",

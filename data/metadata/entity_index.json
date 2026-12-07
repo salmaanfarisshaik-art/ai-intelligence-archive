@@ -352759,8 +352759,27 @@
     "title": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
     "category": "text-generation",
     "source": "Hugging Face",
-    "tags": [],
-    "links": {},
+    "tags": [
+      "arxiv:2505.09388",
+      "base_model:Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "base_model:quantized:Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "conversational",
+      "deploy:azure",
+      "endpoints_compatible",
+      "fp8",
+      "license:apache-2.0",
+      "qwen3_moe",
+      "region:us",
+      "safetensors",
+      "text-generation",
+      "transformers"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
     "source_url": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
     "local_path": "models/qwen/hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8.json"
   },
@@ -357910,6 +357929,7 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
+      "modality:audio",
       "region:us"
     ],
     "links": {
@@ -361882,6 +361902,23 @@
     "local_path": "datasets/stanford-vision-lab/hf_ds_69f7b3cc62d65c8f39fe7270.json"
   },
   {
+    "id": "hf_ds_69fa3acb0ae8758250435f0b",
+    "title": "i998979/TransitApp",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "region:us"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/i998979/TransitApp",
+    "local_path": "datasets/i998979/hf_ds_69fa3acb0ae8758250435f0b.json"
+  },
+  {
     "id": "hf_ds_6a000179f854441c31227673",
     "title": "james-ra-henry/Rosetta-Activations",
     "category": "dataset",
@@ -362339,6 +362376,29 @@
     },
     "source_url": "https://huggingface.co/datasets/wei82/precancer-omics-data",
     "local_path": "datasets/wei82/hf_ds_6a2ec08ae425e2822f53fef3.json"
+  },
+  {
+    "id": "hf_ds_6a2fb97ad4e2a69aadcc1fe2",
+    "title": "CCTV-Vision-Team/pipeline-cctv-analytics",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "format:imagefolder",
+      "library:datasets",
+      "library:mlcroissant",
+      "modality:image",
+      "modality:text",
+      "region:us",
+      "size_categories:100K<n<1M"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/CCTV-Vision-Team/pipeline-cctv-analytics",
+    "local_path": "datasets/cctv-vision-team/hf_ds_6a2fb97ad4e2a69aadcc1fe2.json"
   },
   {
     "id": "hf_ds_6a307dae8e258cbed418ec58",

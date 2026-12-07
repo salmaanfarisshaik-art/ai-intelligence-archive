@@ -9,7 +9,7 @@
   "private": false,
   "sha": "7ba0599f678a9fefb6dfffb4a8d7b6c16fb76144",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tForecast News\n\t\n\nDeduplicated daily news corpus used by forecast-sim and future-sim.\n\n\t\n\t\t\n\t\n\t\n\t\tSnapshot\n\t\n\n\n31,947,019 articles in Parquet\n3,493 daily Parquet partitions\nCoverage: 2016-08-26 through 2026-09-30\nSnapshot published: 2026-11-27 (UTC)\nStored data size: approximately 158.9 GiB\n\nThe Parquet files contain full article text. Daily JSONL files also contain full\narticle text where available. March 10, 2026 is available as JSONL only.\nApril 2–4, 2026 are absent from the… See the full description on the dataset page: https://huggingface.co/datasets/shash42/forecast-news.",
-  "downloads": 298199,
+  "downloads": 287435,
   "tags": [
     "license:apache-2.0",
     "size_categories:10M<n<100M",

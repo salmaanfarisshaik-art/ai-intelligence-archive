@@ -1,0 +1,33 @@
+{
+  "_id": "64b839b825e5f8a3e0de5e3d",
+  "id": "AlienKevin/cantone",
+  "author": "AlienKevin",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2024-02-09T17:56:01.000Z",
+  "likes": 4,
+  "private": false,
+  "sha": "9ae2dec425f472255c1e146cd6b3f428e7c21e80",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tCantone\n\t\n\nA dataset of 34,489 recordings of Cantonese syllables by 10 speakers.\nThose syllables are generated through the Cantonese speech synthesis engines of Amazon, Apple, Google, and Microsoft.\nAll recordings are stored as WAV files with the following format\n\nChannel: mono\nSample rate: 16 kHz\nBits per sample: 16\n\nHere's a breakdown of the number of recordings under each speaker:\n\n\t\n\t\t\nCompany\nSpeaker\n# Syllables\n\n\n\t\t\nAmazon\nHiujin\n3,885\n\n\nApple\nAasing\n2,977\n\n\nApple\nSinji\n2,977… See the full description on the dataset page: https://huggingface.co/datasets/AlienKevin/cantone.",
+  "downloads": 51678,
+  "tags": [
+    "task_categories:audio-classification",
+    "language:yue",
+    "license:mit",
+    "size_categories:10K<n<100K",
+    "format:audiofolder",
+    "modality:audio",
+    "library:datasets",
+    "library:mlcroissant",
+    "region:us",
+    "speech",
+    "cantonese",
+    "yue",
+    "syllable",
+    "pronunciation"
+  ],
+  "createdAt": "2023-07-19T19:30:00.000Z",
+  "key": "",
+  "unique_id": "dataset_alienkevin_cantone",
+  "schema_version": "1.0"
+}

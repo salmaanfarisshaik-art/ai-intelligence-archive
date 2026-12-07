@@ -229,6 +229,11 @@
   ],
   "nacim": [
     {
+      "entity_id": "dataset_osv5m_osv5m",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "hf_ds_6582e9185b0dec368695b712",
       "match_type": "exact",
       "score": 1.0
@@ -6827,6 +6832,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_codepawl_quaternius_glb",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_coherelabs_aya_collection",
       "match_type": "exact",
       "score": 1.0
@@ -8568,11 +8578,6 @@
       "score": 3.0
     },
     {
-      "entity_id": "dataset_nvidia_nemotron_cc_v2",
-      "match_type": "exact",
-      "score": 3.0
-    },
-    {
       "entity_id": "dataset_nvidia_nemotron_post_training_dataset_v2",
       "match_type": "exact",
       "score": 3.0
@@ -8586,6 +8591,11 @@
       "entity_id": "rss_https://openai.com/index/introducing-gpt-5-4-mini-and-nano",
       "match_type": "exact",
       "score": 3.0
+    },
+    {
+      "entity_id": "dataset_nvidia_nemotron_cc_v2",
+      "match_type": "exact",
+      "score": 2.0
     },
     {
       "entity_id": "hf_MaziyarPanahi_NVIDIA-Nemotron-Nano-12B-v2-GGUF",
@@ -8734,6 +8744,11 @@
     },
     {
       "entity_id": "dataset_inclusionai_openaoe_2000h",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_nvidia_nemotron_cc_code_v1",
       "match_type": "exact",
       "score": 1.0
     },
@@ -16423,6 +16438,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_codepawl_quaternius_glb",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_open_r1_codeforces",
       "match_type": "exact",
       "score": 1.0
@@ -19251,6 +19271,11 @@
     },
     {
       "entity_id": "dataset_tierkun_indonesian_running_photos",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_timjasperstue_atlas_120k",
       "match_type": "exact",
       "score": 1.5
     },
@@ -27046,11 +27071,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_bcv_commons_compact_alignments",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_believe0029_scannetv2",
       "match_type": "exact",
       "score": 1.0
@@ -27062,6 +27082,11 @@
     },
     {
       "entity_id": "dataset_chaohuangcs_muddy_mix",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_codepawl_quaternius_glb",
       "match_type": "exact",
       "score": 1.0
     },
@@ -27269,6 +27294,11 @@
     }
   ],
   "needle": [
+    {
+      "entity_id": "dataset_keenable_ai_needle_results",
+      "match_type": "exact",
+      "score": 4.0
+    },
     {
       "entity_id": "model_cactus_compute_needle2",
       "match_type": "exact",
@@ -31359,6 +31389,16 @@
       "score": 9.5
     },
     {
+      "entity_id": "dataset_nvidia_nemotron_cc_code_v1",
+      "match_type": "exact",
+      "score": 9.0
+    },
+    {
+      "entity_id": "dataset_nvidia_nemotron_cc_v2",
+      "match_type": "exact",
+      "score": 8.0
+    },
+    {
       "entity_id": "model_nvidia_nvidia_nemotron_3_5_lightning_30b_a3b_bf16",
       "match_type": "exact",
       "score": 8.0
@@ -31437,16 +31477,6 @@
       "entity_id": "model_pipecat_ai_phonellm_alpha_1",
       "match_type": "exact",
       "score": 6.0
-    },
-    {
-      "entity_id": "dataset_nvidia_nemotron_cc_code_v1",
-      "match_type": "exact",
-      "score": 5.0
-    },
-    {
-      "entity_id": "dataset_nvidia_nemotron_cc_v2",
-      "match_type": "exact",
-      "score": 5.0
     },
     {
       "entity_id": "dataset_nvidia_nemotron_post_training_dataset_v1",
@@ -43361,11 +43391,6 @@
     },
     {
       "entity_id": "dataset_m_a_p_pin_200m",
-      "match_type": "exact",
-      "score": 2.0
-    },
-    {
-      "entity_id": "dataset_nvidia_nemotron_cc_code_v1",
       "match_type": "exact",
       "score": 2.0
     },
@@ -58095,6 +58120,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_li_lab_mmlu_prox",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_lingada_3dharnessbench",
       "match_type": "exact",
       "score": 1.0
@@ -58640,6 +58670,11 @@
   "next": [
     {
       "entity_id": "model_bullpoint_qwen3_coder_next_awq_4bit",
+      "match_type": "exact",
+      "score": 8.0
+    },
+    {
+      "entity_id": "model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v2_gguf",
       "match_type": "exact",
       "score": 8.0
     },
@@ -60917,6 +60952,11 @@
   ],
   "nguyen": [
     {
+      "entity_id": "dataset_osv5m_osv5m",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "hf_ds_6582e9185b0dec368695b712",
       "match_type": "exact",
       "score": 2.0
@@ -61669,6 +61709,11 @@
     }
   ],
   "nicolas": [
+    {
+      "entity_id": "dataset_osv5m_osv5m",
+      "match_type": "exact",
+      "score": 1.0
+    },
     {
       "entity_id": "hf_ds_6582e9185b0dec368695b712",
       "match_type": "exact",
@@ -67417,6 +67462,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v2_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_microsoft_phi_4_mini_instruct",
       "match_type": "exact",
       "score": 1.5
@@ -69617,12 +69667,22 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_bcv_commons_compact_alignments",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_beketov027_soccer_eval_clips",
       "match_type": "exact",
       "score": 1.0
     },
     {
       "entity_id": "dataset_bvra_animal_clef_2026",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_codepawl_quaternius_glb",
       "match_type": "exact",
       "score": 1.0
     },
@@ -70207,6 +70267,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "hf_ds_69fa3acb0ae8758250435f0b",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "hf_ds_6a04fe32c08e541d106bc6fe",
       "match_type": "exact",
       "score": 1.0
@@ -70233,6 +70298,11 @@
     },
     {
       "entity_id": "hf_ds_6a2ec08ae425e2822f53fef3",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6a2fb97ad4e2a69aadcc1fe2",
       "match_type": "exact",
       "score": 1.0
     },
@@ -70481,6 +70551,11 @@
     },
     {
       "entity_id": "dataset_deepseekoracle_lygo_public_witness_feed",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_yx21e_fire_eye_forecasts_preview",
       "match_type": "exact",
       "score": 1.0
     }
@@ -73261,6 +73336,11 @@
     },
     {
       "entity_id": "dataset_sraimund_mappool",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_szlholdings_frontier_54_runs",
       "match_type": "exact",
       "score": 1.0
     },
@@ -81976,11 +82056,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_bcv_commons_compact_alignments",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_bebhuvan1_sansad_corpus",
       "match_type": "exact",
       "score": 1.0
@@ -82417,6 +82492,11 @@
     },
     {
       "entity_id": "dataset_pablovela5620_assembly101_720p",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_paperswithbacktest_predictionmarkets_daily_markets",
       "match_type": "exact",
       "score": 1.0
     },
@@ -84389,6 +84469,11 @@
     },
     {
       "entity_id": "dataset_allenai_dolma3_pool",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_bcv_commons_compact_alignments",
       "match_type": "exact",
       "score": 1.0
     },
@@ -87613,6 +87698,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_paperswithbacktest_predictionmarkets_daily_markets",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_paperswithbacktest_predictionmarkets_daily_trades",
       "match_type": "exact",
       "score": 1.0
@@ -87792,6 +87882,11 @@
     },
     {
       "entity_id": "arxiv_2612.02624v2",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "dataset_li_lab_mmlu_prox",
       "match_type": "exact",
       "score": 2.0
     },
@@ -90661,6 +90756,11 @@
     },
     {
       "entity_id": "dataset_jordangong_the_stack_v2_smollm3",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_paperswithbacktest_predictionmarkets_daily_markets",
       "match_type": "exact",
       "score": 1.0
     }
@@ -94347,6 +94447,11 @@
     },
     {
       "entity_id": "dataset_airtrain_ai_fineweb_edu_fortified",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_alienkevin_cantone",
       "match_type": "exact",
       "score": 1.0
     },
@@ -100335,11 +100440,6 @@
       "score": 4.5
     },
     {
-      "entity_id": "dataset_nvidia_nemotron_cc_v2",
-      "match_type": "exact",
-      "score": 4.0
-    },
-    {
       "entity_id": "hf_nvidia_NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
       "match_type": "exact",
       "score": 4.0
@@ -100810,7 +100910,7 @@
       "score": 2.5
     },
     {
-      "entity_id": "dataset_nvidia_nemotron_cc_code_v1",
+      "entity_id": "dataset_nvidia_nemotron_cc_v2",
       "match_type": "exact",
       "score": 2.0
     },
@@ -101226,6 +101326,11 @@
     },
     {
       "entity_id": "dataset_nvidia_hiliftaeroml",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_nvidia_nemotron_cc_code_v1",
       "match_type": "exact",
       "score": 1.0
     },

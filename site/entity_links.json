@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:36:04Z",
+  "generated_at": "2026-12-07T23:37:15Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -94,6 +94,11 @@
     {
       "source_id": "hf_Qwen_Qwen3-30B-A3B",
       "target_id": "hf_Qwen_Qwen3-30B-A3B-Base",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8",
+      "target_id": "hf_Qwen_Qwen3-30B-A3B-Instruct-2507",
       "type": "derived_from"
     },
     {
@@ -2532,6 +2537,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_cudecnik_qwen4_35b_a3b_steering_matrix",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_culturerevolt_gemma_4_12b_heretic_abliterated_gguf",
       "target_id": "hf_culturerevolt_gemma-4-12b-heretic-abliterated",
       "type": "derived_from"
@@ -3427,6 +3437,16 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v2_gguf",
+      "target_id": "hf_Qwen_Qwen3.8-Flash-Next",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v2_gguf",
+      "target_id": "hf_huihui-ai_Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_farbodtavakkoli_otel_2_0_decision_26b_a4b_4bit",
       "target_id": "hf_google_gemma-4-26B-A4B-it",
       "type": "derived_from"
@@ -3574,6 +3594,11 @@
     {
       "source_id": "model_frostwolfai_frost_cyber_mini_uncensored_v1_1_gguf",
       "target_id": "hf_FrostWolfAI_Frost-Cyber-Mini-Uncensored-v1.1",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_gabriellarson_ernie_4_5_300b_a47b_pt_gguf",
+      "target_id": "hf_baidu_ERNIE-4.5-300B-A47B-PT",
       "type": "derived_from"
     },
     {
@@ -9277,6 +9302,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_radixark_qwen4_35b_a3b_dflash2",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_rapatsky_hy_memory_30b_a3b_gguf",
       "target_id": "hf_tencent_Hy-Memory-30B-A3B",
       "type": "derived_from"
@@ -10152,6 +10182,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_thaurock_deepseek_r1_distill_llama_70b_abliterated_gguf",
+      "target_id": "hf_huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_thaurock_qwen3_5_122b_a10b_abliterated_gguf",
       "target_id": "hf_wangzhang_Qwen3.5-122B-A10B-abliterix",
       "type": "derived_from"
@@ -10639,6 +10674,11 @@
     {
       "source_id": "model_unsloth_flint_gguf",
       "target_id": "hf_RecursiveSI_flint",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_unsloth_flint_v1_1_gguf",
+      "target_id": "hf_RecursiveSI_flint-v1.1",
       "type": "derived_from"
     },
     {
@@ -11704,6 +11744,11 @@
     {
       "source_id": "model_xtools_at_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic",
       "target_id": "hf_Jackrong_DeepSeek-V4-Pro-Qwen3.5-9B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_xylolabs_ernie_5_5_flash_preview_gguf",
+      "target_id": "hf_baidu_ERNIE-5.5-Flash-Preview",
       "type": "derived_from"
     },
     {

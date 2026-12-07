@@ -368,7 +368,7 @@
 - **ID**: hf_ds_6653391015e4f1cd0c0733b3
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/AquaV/genshin-voices-separated](https://huggingface.co/datasets/AquaV/genshin-voices-separated)
-- **Tags**: region:us
+- **Tags**: modality:audio, region:us
 
 ## HuggingFaceFW/fineweb-edu
 - **ID**: hf_ds_6655eb19d17e141dcb546ed5
@@ -1246,6 +1246,12 @@
 - **URL**: [https://huggingface.co/datasets/stanford-vision-lab/gpic](https://huggingface.co/datasets/stanford-vision-lab/gpic)
 - **Tags**: arxiv:2605.30341, language:en, license:mit, region:us
 
+## i998979/TransitApp
+- **ID**: hf_ds_69fa3acb0ae8758250435f0b
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/i998979/TransitApp](https://huggingface.co/datasets/i998979/TransitApp)
+- **Tags**: region:us
+
 ## james-ra-henry/Rosetta-Activations
 - **ID**: hf_ds_6a000179f854441c31227673
 - **Source**: HuggingFace Datasets
@@ -1341,6 +1347,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/wei82/precancer-omics-data](https://huggingface.co/datasets/wei82/precancer-omics-data)
 - **Tags**: biology, cancer, genomics, language:en, license:other, medical, multiomics, oncology, precancer, region:us, scRNA-seq, single-cell, size_categories:n>1T, spatial-transcriptomics, tumor-progression
+
+## CCTV-Vision-Team/pipeline-cctv-analytics
+- **ID**: hf_ds_6a2fb97ad4e2a69aadcc1fe2
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/CCTV-Vision-Team/pipeline-cctv-analytics](https://huggingface.co/datasets/CCTV-Vision-Team/pipeline-cctv-analytics)
+- **Tags**: format:imagefolder, library:datasets, library:mlcroissant, modality:image, modality:text, region:us, size_categories:100K<n<1M
 
 ## XDOF/ABC-130k
 - **ID**: hf_ds_6a307dae8e258cbed418ec58

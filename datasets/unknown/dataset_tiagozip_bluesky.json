@@ -9,7 +9,7 @@
   "private": false,
   "sha": "8e7eef2d90319520fb1758537695fe22d544c87d",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tBluesky scrape\n\t\n\npublic posts from almost 6 million Bluesky accounts since November 2022. exported every 5th of each month. tiago.zip/datasets\nfrom datasets import load_dataset\n\nposts = load_dataset(\"tiagozip/bluesky\", \"posts\", split=\"train\", streaming=True)\nprofiles = load_dataset(\"tiagozip/bluesky\", \"profiles\", split=\"train\")\n\n\n\t\n\t\t\n\t\n\t\n\t\tformat\n\t\n\n\n\t\n\t\t\nconfig\nrows\nnotes\n\n\n\t\t\nposts\n300M+\none file per month, data/posts/YYYY-MM.parquet\n\n\nfollows\n95M+\nfollow and unfollow events… See the full description on the dataset page: https://huggingface.co/datasets/tiagozip/bluesky.",
-  "downloads": 57705,
+  "downloads": 57968,
   "tags": [
     "task_categories:text-classification",
     "license:other",

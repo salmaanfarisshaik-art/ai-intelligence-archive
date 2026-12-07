@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:36:04Z",
+  "generated_at": "2026-12-07T23:37:15Z",
   "related": {
     "hf_01-ai_Yi-1.5-34B": [
       "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
@@ -1294,6 +1294,7 @@
       "model_qwen_qwen3_30b_a3b"
     ],
     "hf_Qwen_Qwen3-30B-A3B-Instruct-2507": [
+      "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8",
       "model_applied_innovation_center_karnak_40b_v1_0",
       "model_bartowski_qwen_qwen3_30b_a3b_instruct_2507_gguf",
       "model_bineric_lynx_instruct_30b",
@@ -1303,6 +1304,9 @@
       "model_qwen_qwen3_30b_a3b_instruct_2507_fp8",
       "model_redhatai_qwen3_30b_a3b_instruct_2507_quantized_w4a16",
       "model_stelterlab_qwen3_30b_a3b_instruct_2507_awq"
+    ],
+    "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8": [
+      "hf_Qwen_Qwen3-30B-A3B-Instruct-2507"
     ],
     "hf_Qwen_Qwen3-30B-A3B-Thinking-2507": [
       "model_cyankiwi_qwen3_30b_a3b_thinking_2507_awq_4bit",
@@ -1652,6 +1656,7 @@
       "model_edge0_edge0_120b_q3k",
       "model_edge0_edge0_145b_nvfp4",
       "model_edge0_edge0_145b_q3k",
+      "model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v2_gguf",
       "model_incoai_qwen3_8_flash_next_dflash2",
       "model_kingjones777_qwen3_8_flash_next_uncensored_rocmfp4_fast_gguf",
       "model_maximilian228_qwen3_8_flash_next_nvfp4_gptq_strata",
@@ -1660,9 +1665,11 @@
     ],
     "hf_Qwen_Qwen4-35B-A3B": [
       "model_bartowski_qwen4_35b_a3b_gguf",
+      "model_cudecnik_qwen4_35b_a3b_steering_matrix",
       "model_ngquocvinh_qwen4_35b_a3b_gguf",
       "model_orcarouter_qwen4_35b_a3b_abliterated_gguf",
       "model_os_software_qwen4_35b_a3b_uncensored_heretic_v2_gguf",
+      "model_radixark_qwen4_35b_a3b_dflash2",
       "model_strata_engine_qwen4_35b_a3b_strata"
     ],
     "hf_RASA": [
@@ -1682,7 +1689,8 @@
       "model_unsloth_flint_gguf"
     ],
     "hf_RecursiveSI_flint-v1.1": [
-      "model_ggml_org_flint_v1_1_gguf"
+      "model_ggml_org_flint_v1_1_gguf",
+      "model_unsloth_flint_v1_1_gguf"
     ],
     "hf_RedHatAI_gemma-4-26B-A4B-it-speculator.eagle3": [
       "model_williamliao_gemma_4_26b_a4b_it_speculator_eagle3_f16_gguf"
@@ -2068,8 +2076,12 @@
     "hf_baidu_ERNIE-4.5-21B-A3B-Thinking": [
       "model_cyankiwi_ernie_4_5_21b_a3b_thinking_awq_4bit"
     ],
+    "hf_baidu_ERNIE-4.5-300B-A47B-PT": [
+      "model_gabriellarson_ernie_4_5_300b_a47b_pt_gguf"
+    ],
     "hf_baidu_ERNIE-5.5-Flash-Preview": [
-      "model_florian862_art_ernie_5_5_flash_preview_basalt"
+      "model_florian862_art_ernie_5_5_flash_preview_basalt",
+      "model_xylolabs_ernie_5_5_flash_preview_gguf"
     ],
     "hf_behbudiy_alpaca-cleaned-uz": [
       "model_uzlm_alloma_3b_instruct"
@@ -2747,7 +2759,8 @@
       "model_bsc_lt_salamandra_7b_instruct"
     ],
     "hf_huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated": [
-      "model_bartowski_huihui_ai_deepseek_r1_distill_llama_70b_abliterated_gguf"
+      "model_bartowski_huihui_ai_deepseek_r1_distill_llama_70b_abliterated_gguf",
+      "model_thaurock_deepseek_r1_distill_llama_70b_abliterated_gguf"
     ],
     "hf_huihui-ai_DeepSeek-R1-Distill-Qwen-32B-abliterated": [
       "model_bartowski_deepseek_r1_distill_qwen_32b_abliterated_gguf"
@@ -2765,6 +2778,9 @@
     "hf_huihui-ai_Huihui-Qwen3.8-27B-abliterated": [
       "model_lessthanthreeai_qwen3_8_27b_humanlike_chat_gguf",
       "model_sakamakismile_huihui_qwen3_8_27b_abliterated_nvfp4"
+    ],
+    "hf_huihui-ai_Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF": [
+      "model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v2_gguf"
     ],
     "hf_huihui-ai_Huihui-gpt-oss-20b-BF16-abliterated": [
       "model_davidau_openai_gpt_oss_20b_abliterated_uncensored_neo_imatrix_gguf"
@@ -5520,6 +5536,9 @@
     "model_crusoeai_deepseek_v4_flash_bf16": [
       "hf_deepseek-ai_DeepSeek-V4-Flash"
     ],
+    "model_cudecnik_qwen4_35b_a3b_steering_matrix": [
+      "hf_Qwen_Qwen4-35B-A3B"
+    ],
     "model_culturerevolt_gemma_4_12b_heretic_abliterated_gguf": [
       "hf_culturerevolt_gemma-4-12b-heretic-abliterated"
     ],
@@ -5955,6 +5974,10 @@
     "model_facebook_mobilellm_r1_360m": [
       "hf_facebook_MobileLLM-R1-360M-base"
     ],
+    "model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v2_gguf": [
+      "hf_Qwen_Qwen3.8-Flash-Next",
+      "hf_huihui-ai_Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF"
+    ],
     "model_farbodtavakkoli_otel_2_0_decision_26b_a4b_4bit": [
       "hf_google_gemma-4-26B-A4B-it"
     ],
@@ -6026,6 +6049,9 @@
     ],
     "model_frostwolfai_frost_cyber_mini_uncensored_v1_1_gguf": [
       "hf_FrostWolfAI_Frost-Cyber-Mini-Uncensored-v1.1"
+    ],
+    "model_gabriellarson_ernie_4_5_300b_a47b_pt_gguf": [
+      "hf_baidu_ERNIE-4.5-300B-A47B-PT"
     ],
     "model_gadflyii_glm_4_7_flash_nvfp4": [
       "hf_zai-org_GLM-4.7-Flash"
@@ -8635,6 +8661,9 @@
     "model_radixark_qwen3_8_27b_dspark": [
       "hf_RadixArk_Qwen3.8-27B-NVFP4"
     ],
+    "model_radixark_qwen4_35b_a3b_dflash2": [
+      "hf_Qwen_Qwen4-35B-A3B"
+    ],
     "model_rapatsky_hy_memory_30b_a3b_gguf": [
       "hf_tencent_Hy-Memory-30B-A3B"
     ],
@@ -9060,6 +9089,9 @@
     "model_tensorfold_nvidia_nemotron_3_5_lightning_30b_a3b_mlx_4bit": [
       "hf_nvidia_NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
     ],
+    "model_thaurock_deepseek_r1_distill_llama_70b_abliterated_gguf": [
+      "hf_huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated"
+    ],
     "model_thaurock_qwen3_5_122b_a10b_abliterated_gguf": [
       "hf_wangzhang_Qwen3.5-122B-A10B-abliterix"
     ],
@@ -9277,6 +9309,9 @@
     ],
     "model_unsloth_flint_gguf": [
       "hf_RecursiveSI_flint"
+    ],
+    "model_unsloth_flint_v1_1_gguf": [
+      "hf_RecursiveSI_flint-v1.1"
     ],
     "model_unsloth_gemma_3_1b_it": [
       "hf_google_gemma-3-1b-it"
@@ -9800,6 +9835,9 @@
     ],
     "model_xtools_at_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic": [
       "hf_Jackrong_DeepSeek-V4-Pro-Qwen3.5-9B"
+    ],
+    "model_xylolabs_ernie_5_5_flash_preview_gguf": [
+      "hf_baidu_ERNIE-5.5-Flash-Preview"
     ],
     "model_yanissamz_hy3_295b_a21b_gguf": [
       "hf_tencent_Hy3"

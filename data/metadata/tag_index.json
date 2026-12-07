@@ -753,6 +753,7 @@
     "hf_Qwen_Qwen3-14B-AWQ",
     "hf_Qwen_Qwen3-14B-FP8",
     "hf_Qwen_Qwen3-30B-A3B",
+    "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Base",
@@ -1037,6 +1038,9 @@
   "base_model:Qwen/Qwen3-30B-A3B-Base": [
     "hf_Qwen_Qwen3-30B-A3B"
   ],
+  "base_model:Qwen/Qwen3-30B-A3B-Instruct-2507": [
+    "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8"
+  ],
   "base_model:Qwen/Qwen3-4B-Base": [
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-Embedding-4B",
@@ -1186,6 +1190,9 @@
   "base_model:quantized:Qwen/Qwen3-14B": [
     "hf_Qwen_Qwen3-14B-AWQ",
     "hf_Qwen_Qwen3-14B-FP8"
+  ],
+  "base_model:quantized:Qwen/Qwen3-30B-A3B-Instruct-2507": [
+    "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8"
   ],
   "base_model:quantized:Qwen/Qwen3-4B-Instruct-2507": [
     "hf_Qwen_Qwen3-4B-Instruct-2507-FP8"
@@ -1438,6 +1445,7 @@
     "hf_Qwen_Qwen3-14B-AWQ",
     "hf_Qwen_Qwen3-14B-FP8",
     "hf_Qwen_Qwen3-30B-A3B",
+    "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Base",
@@ -1769,6 +1777,7 @@
     "hf_Qwen_Qwen3-0.6B",
     "hf_Qwen_Qwen3-1.7B",
     "hf_Qwen_Qwen3-14B",
+    "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Instruct-2507",
@@ -2050,6 +2059,7 @@
     "hf_Qwen_Qwen3-14B-AWQ",
     "hf_Qwen_Qwen3-14B-FP8",
     "hf_Qwen_Qwen3-30B-A3B",
+    "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Base",
@@ -2277,6 +2287,7 @@
     "hf_ds_6826807a875b575a7ab09a99",
     "hf_ds_696dc1fee7a76925b95bba1d",
     "hf_ds_69b0d60653fc22f5d5d3c07f",
+    "hf_ds_6a2fb97ad4e2a69aadcc1fe2",
     "hf_ds_6a517a8032bfea14be5a68aa",
     "hf_ds_6a625419fe2cfbf10faf98ec",
     "hf_ds_6a96f1b1177b511ec1b92935",
@@ -2394,6 +2405,7 @@
   "fp8": [
     "hf_MiniMaxAI_MiniMax-M2.7",
     "hf_Qwen_Qwen3-14B-FP8",
+    "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-4B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-Coder-Next-FP8",
     "hf_deepseek-ai_DeepSeek-R1",
@@ -4913,6 +4925,7 @@
     "hf_ds_6a2109cc17dad4ca26c80eb7",
     "hf_ds_6a2a5f5f2ef38e1f849a8ebf",
     "hf_ds_6a2afbce4ee2fe1cd5f3a6bd",
+    "hf_ds_6a2fb97ad4e2a69aadcc1fe2",
     "hf_ds_6a34c6065edc6bacb0b36213",
     "hf_ds_6a4f0a92e633070a2d287ef9",
     "hf_ds_6a517a8032bfea14be5a68aa",
@@ -5053,6 +5066,7 @@
     "hf_ds_6a2109cc17dad4ca26c80eb7",
     "hf_ds_6a2a5f5f2ef38e1f849a8ebf",
     "hf_ds_6a2afbce4ee2fe1cd5f3a6bd",
+    "hf_ds_6a2fb97ad4e2a69aadcc1fe2",
     "hf_ds_6a34c6065edc6bacb0b36213",
     "hf_ds_6a4f0a92e633070a2d287ef9",
     "hf_ds_6a517a8032bfea14be5a68aa",
@@ -5223,6 +5237,7 @@
     "hf_Qwen_Qwen3-14B-AWQ",
     "hf_Qwen_Qwen3-14B-FP8",
     "hf_Qwen_Qwen3-30B-A3B",
+    "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Base",
@@ -5698,6 +5713,7 @@
   ],
   "modality:audio": [
     "hf_ds_621ffdd236468d709f1825d5",
+    "hf_ds_6653391015e4f1cd0c0733b3",
     "hf_ds_66dc4e6348cb97a720daea22",
     "hf_ds_67866986e864fd4dee936901",
     "hf_ds_67d6c9b5ba56e14eeb14fab6",
@@ -5756,6 +5772,7 @@
     "hf_ds_69f7105853a9164999100b0b",
     "hf_ds_6a12a89c37f564db4d5c51d1",
     "hf_ds_6a18ded575c463d5aecfcf4d",
+    "hf_ds_6a2fb97ad4e2a69aadcc1fe2",
     "hf_ds_6a409561222ffbb14f69924c",
     "hf_ds_6a4cbc564cdc8fc41b0f1b93",
     "hf_ds_6a4f0a92e633070a2d287ef9",
@@ -5892,6 +5909,7 @@
     "hf_ds_6a18ded575c463d5aecfcf4d",
     "hf_ds_6a1f3e49aa35c86b3f108f05",
     "hf_ds_6a2a5f5f2ef38e1f849a8ebf",
+    "hf_ds_6a2fb97ad4e2a69aadcc1fe2",
     "hf_ds_6a34c6065edc6bacb0b36213",
     "hf_ds_6a409561222ffbb14f69924c",
     "hf_ds_6a4f0a92e633070a2d287ef9",
@@ -6433,6 +6451,7 @@
   ],
   "qwen3_moe": [
     "hf_Qwen_Qwen3-30B-A3B",
+    "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-Coder-30B-A3B-Instruct"
   ],
   "qwen3_next": [
@@ -6507,6 +6526,7 @@
     "hf_Qwen_Qwen3-14B-AWQ",
     "hf_Qwen_Qwen3-14B-FP8",
     "hf_Qwen_Qwen3-30B-A3B",
+    "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Base",
@@ -6741,6 +6761,7 @@
     "hf_ds_69f638c8ebff1de2d6753093",
     "hf_ds_69f7105853a9164999100b0b",
     "hf_ds_69f7b3cc62d65c8f39fe7270",
+    "hf_ds_69fa3acb0ae8758250435f0b",
     "hf_ds_6a000179f854441c31227673",
     "hf_ds_6a041befe1a5a3103b518efb",
     "hf_ds_6a04fe32c08e541d106bc6fe",
@@ -6757,6 +6778,7 @@
     "hf_ds_6a2a5f5f2ef38e1f849a8ebf",
     "hf_ds_6a2afbce4ee2fe1cd5f3a6bd",
     "hf_ds_6a2ec08ae425e2822f53fef3",
+    "hf_ds_6a2fb97ad4e2a69aadcc1fe2",
     "hf_ds_6a307dae8e258cbed418ec58",
     "hf_ds_6a34c6065edc6bacb0b36213",
     "hf_ds_6a3519d6ceabed997ec9ea1e",
@@ -6954,6 +6976,7 @@
     "hf_Qwen_Qwen3-14B-AWQ",
     "hf_Qwen_Qwen3-14B-FP8",
     "hf_Qwen_Qwen3-30B-A3B",
+    "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Base",
@@ -7106,6 +7129,7 @@
     "hf_ds_69e7409e244b695efe87097a",
     "hf_ds_6a18ded575c463d5aecfcf4d",
     "hf_ds_6a2109cc17dad4ca26c80eb7",
+    "hf_ds_6a2fb97ad4e2a69aadcc1fe2",
     "hf_ds_6a6941268f214bd8f2a1221a",
     "hf_ds_6a7460ebf3031d8573c2fe30",
     "hf_ds_6a7609d6663f80dd30d388fc",
@@ -7821,6 +7845,7 @@
     "hf_Qwen_Qwen3-14B-AWQ",
     "hf_Qwen_Qwen3-14B-FP8",
     "hf_Qwen_Qwen3-30B-A3B",
+    "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Base",
@@ -8019,6 +8044,7 @@
     "hf_Qwen_Qwen3-14B-AWQ",
     "hf_Qwen_Qwen3-14B-FP8",
     "hf_Qwen_Qwen3-30B-A3B",
+    "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Base",

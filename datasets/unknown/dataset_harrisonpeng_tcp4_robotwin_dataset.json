@@ -9,7 +9,7 @@
   "private": false,
   "sha": "b21c96b58b3b04c9f77ff3cec696964cb3956420",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tRoboTwin archive layout\n\t\n\nThis directory contains the RoboTwin data used by 4RC.\nEach task is stored as one uncompressed tar archive:\nRoboTwin/<task>.tar\n\nEvery archive contains:\n<task>/<episode>/images/...\n<task>/<episode>/depths/...\n<task>/<episode>/intrinsics/...\n<task>/<episode>/extrinsics/...\n\nDownload and reconstruct the original RoboTwin directory:\nfrom huggingface_hub import snapshot_download\n\nlocal_dir = snapshot_download(\n    repo_id=\"HarrisonPENG/4RC-Action\"… See the full description on the dataset page: https://huggingface.co/datasets/HarrisonPENG/TCP4-RoboTwin-Dataset.",
-  "downloads": 121213,
+  "downloads": 122735,
   "tags": [
     "size_categories:100K<n<1M",
     "format:imagefolder",
