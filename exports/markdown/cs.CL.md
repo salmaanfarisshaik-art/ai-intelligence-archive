@@ -430,6 +430,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2601.19827v5](http://arxiv.org/abs/2601.19827v5)
 
+## Leviathan: Decoupling Input and Output Representations in Language Models
+- **ID**: arxiv_2601.22040v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2601.22040v3](http://arxiv.org/abs/2601.22040v3)
+
 ## Semantic Calibration Prevails Where Token Confidence Fails: Benchmarking Long-Form Scientific QA
 - **ID**: arxiv_2602.00279v2
 - **Source**: ArXiv
@@ -524,6 +529,11 @@
 - **ID**: arxiv_2602.17655v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2602.17655v3](http://arxiv.org/abs/2602.17655v3)
+
+## Suffix-Constrained Greedy Search Algorithms for Causal Language Models
+- **ID**: arxiv_2603.01243v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2603.01243v4](http://arxiv.org/abs/2603.01243v4)
 
 ## ClinConsensus: A Physician-Calibrated Benchmark for Evaluating Clinical Rubric Coverage in Chinese Medical LLMs
 - **ID**: arxiv_2603.02097v6
@@ -5760,6 +5770,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.31198v1](http://arxiv.org/abs/2611.31198v1)
 
+## Decision Models: An Introduction and Capability Evaluation
+- **ID**: arxiv_2611.32368v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.32368v2](http://arxiv.org/abs/2611.32368v2)
+
 ## SALSA: Sampling Adversarial Suffixes from Learned Distributions for LLM Safety Assessment
 - **ID**: arxiv_2611.33030v1
 - **Source**: ArXiv
@@ -5969,4 +5984,24 @@
 - **ID**: arxiv_2612.06321v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.06321v1](http://arxiv.org/abs/2612.06321v1)
+
+## Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X
+- **ID**: arxiv_2612.07862v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07862v1](http://arxiv.org/abs/2612.07862v1)
+
+## LLMs for Reliable and Robust Emotion Annotations in Financial Corpora
+- **ID**: arxiv_2612.07863v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07863v1](http://arxiv.org/abs/2612.07863v1)
+
+## gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries
+- **ID**: arxiv_2612.07866v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07866v1](http://arxiv.org/abs/2612.07866v1)
+
+## Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality
+- **ID**: arxiv_2612.07921v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07921v1](http://arxiv.org/abs/2612.07921v1)
 

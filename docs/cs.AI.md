@@ -157,6 +157,7 @@
 | [Agents' Last Exam](http://arxiv.org/abs/2606.05405v4) | ArXiv |  | 1 |
 | [Agents-K1: Towards Agent-native Knowledge Orchestration](http://arxiv.org/abs/2606.13669v1) | ArXiv |  | 1 |
 | [AgentSSL: Can MLE Agents Leverage Unlabeled Data?](http://arxiv.org/abs/2611.17323v1) | ArXiv |  | 1 |
+| [AI Agents Can Self-Govern](http://arxiv.org/abs/2612.07908v1) | ArXiv |  | 1 |
 | [AI Assistance Reduces Persistence and Hurts Independent Performance](http://arxiv.org/abs/2604.04721v3) | ArXiv |  | 1 |
 | [AI Contextual Measurement for Recovering Individual and Group-Level Effects: Validation Against Survey Measures and an Occupational Application](http://arxiv.org/abs/2609.02821v1) | ArXiv |  | 1 |
 | [AI for Auto-Research: Roadmap & User Guide](http://arxiv.org/abs/2605.18661v2) | ArXiv |  | 1 |
@@ -383,6 +384,7 @@
 | [Does Context Compression Preserve Refusal Alignment?](http://arxiv.org/abs/2611.06380v1) | ArXiv |  | 1 |
 | [Does Your Agent's Memory Survive a Model Upgrade? A Controlled Study of Memory Portability](http://arxiv.org/abs/2609.05339v1) | ArXiv |  | 1 |
 | [Doomed from the Start: Early Abort of LLM Agent Episodes via a Recall-Controlled Probe Cascade](http://arxiv.org/abs/2607.06503v2) | ArXiv |  | 1 |
+| [Door-in-the-Face Requests and Refusal Behaviour in Large Language Models](http://arxiv.org/abs/2609.02707v2) | ArXiv |  | 1 |
 | [DRACO: Fine-Grained Credit Assignment with Dynamic Rubrics for Long-Horizon Agent Training](http://arxiv.org/abs/2609.04094v1) | ArXiv |  | 1 |
 | [DRFLOW: A Deep Research Benchmark for Personalized Workflow Prediction](http://arxiv.org/abs/2606.18191v1) | ArXiv |  | 1 |
 | [DrugHarness: An Evolvable Agent Harness for Computational Drug Discovery](http://arxiv.org/abs/2610.23791v1) | ArXiv |  | 1 |
@@ -441,6 +443,7 @@
 | [Evolving Agent Interfaces](http://arxiv.org/abs/2610.28601v1) | ArXiv |  | 1 |
 | [Evolving Semantic Indexes for Generative Retrieval](http://arxiv.org/abs/2610.28568v1) | ArXiv |  | 1 |
 | [EvoSCM: Scientific Belief Revision Through Causal Model Evolution and Experimentation](http://arxiv.org/abs/2609.01526v1) | ArXiv |  | 1 |
+| [ExComm: Exploration-Stage Communication for Error-Resilient Agentic Test-Time Scaling](http://arxiv.org/abs/2605.22102v2) | ArXiv |  | 1 |
 | [ExecCritic: Learn to Test, Test to Improve for Coding Agents](http://arxiv.org/abs/2609.09133v1) | ArXiv |  | 1 |
 | [Executable Archaeology: Reanimating the Logic Theorist](http://arxiv.org/abs/2611.19167v1) | ArXiv |  | 1 |
 | [Expansion Counts under Standard A* Tie-Breaking Strategies on the Final Plateau](http://arxiv.org/abs/2609.23293v1) | ArXiv |  | 1 |
@@ -525,6 +528,7 @@
 | [Gen AI in Proof-based Math Courses: A Pilot Study](http://arxiv.org/abs/2509.13570v2) | ArXiv |  | 1 |
 | [GENCO - A Unified Neural Solver Embedded in a Development Framework for Steady-State Grid Analysis](http://arxiv.org/abs/2608.09921v1) | ArXiv |  | 1 |
 | [GENCO - A Unified Neural Solver Embedded in a Development Framework for Steady-State Grid Analysis](http://arxiv.org/abs/2608.09921v2) | ArXiv |  | 1 |
+| [General-purpose language models predict variant effects across molecular systems](http://arxiv.org/abs/2612.07874v1) | ArXiv |  | 1 |
 | [Generating Heterogeneous 3D Geological Microstructures from 2D Images via a Stable Diffusion-Adversarial Model](http://arxiv.org/abs/2609.20358v1) | ArXiv |  | 1 |
 | [Generative Latent Priors for Interpreting and Steering Protein Language Models](http://arxiv.org/abs/2611.09818v1) | ArXiv |  | 2 |
 | [Genome-to-Image Translation: Reconstructing Escherichia coli Morphology from Genomic Sequences](http://arxiv.org/abs/2611.31132v1) | ArXiv |  | 1 |
@@ -754,6 +758,7 @@
 | [NeuSOGA3D: A Neuro-Symbolic Framework for Explainable 3D Geometric Reconstruction](http://arxiv.org/abs/2609.20323v1) | ArXiv |  | 1 |
 | [NeutronGym: Physics-Graded Neutron Instrument Design for LLM Agents](http://arxiv.org/abs/2610.03631v1) | ArXiv |  | 1 |
 | [NgramRL: Accelerating RL Post-Training for Structured Generation via Rollout-Aware N-gram Speculative Decoding](http://arxiv.org/abs/2610.32881v1) | ArXiv |  | 1 |
+| [No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents](http://arxiv.org/abs/2612.07885v1) | ArXiv |  | 1 |
 | [Not All Eval-Awareness Is Equal: Capabilities Framing Predicts Compliance](http://arxiv.org/abs/2608.27340v1) | ArXiv |  | 1 |
 | [Not All Evidence Is Admissible: Evidence Governance for Tool-Augmented Medical Agents](http://arxiv.org/abs/2611.22169v1) | ArXiv |  | 1 |
 | [Not Safe for All: Auditing the Dialect Penalty in Text-to-Image Safety Pipelines](http://arxiv.org/abs/2608.29589v1) | ArXiv |  | 1 |
@@ -1126,6 +1131,7 @@
 | [Type-Safe Is Not Error-Free: A Constrained Decision Head Follows the Option Name, Not the Rubric Bound to It](http://arxiv.org/abs/2609.26758v1) | ArXiv |  | 1 |
 | [Typing Matters: Muscle, Language and Typing Behaviour in Live Keystroke Decoding from sEMG](http://arxiv.org/abs/2611.18464v1) | ArXiv |  | 1 |
 | [Uncertainty-Aware Candidate Generation for Entity Linking in Cyber Threat Intelligence](http://arxiv.org/abs/2611.33086v1) | ArXiv |  | 1 |
+| [UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization](http://arxiv.org/abs/2612.07926v1) | ArXiv |  | 1 |
 | [UniEvo-VL: An On-policy Self-Distillation Training Recipe for Multimodal Model Self-improvement](http://arxiv.org/abs/2609.38721v2) | ArXiv |  | 1 |
 | [Unified Branch-and-Bound Search for the Steiner Traveling Salesman Problem on Graphs of Convex Sets](http://arxiv.org/abs/2608.21319v1) | ArXiv |  | 1 |
 | [UnifiedPlayers: Enhance Tool-Integrated Reasoning in Agentic Reinforcement Learning](http://arxiv.org/abs/2609.20089v1) | ArXiv |  | 1 |

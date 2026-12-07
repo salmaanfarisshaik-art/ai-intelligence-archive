@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2601.22040v3",
+  "schema_version": "1.0",
+  "name": "Leviathan: Decoupling Input and Output Representations in Language Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2601.22040v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2601.22040v3",
+    "updated": "2026-12-04T17:28:56Z",
+    "published": "2026-01-29T17:44:25Z",
+    "title": "Leviathan: Decoupling Input and Output Representations in Language Models",
+    "summary": "Many language models use a single matrix for input embedding and output projection. This couples two distinct objectives: token representation and discrimination over a vocabulary. This work introduces Leviathan, a transformer architecture that replaces the input embedding matrix with learned embedding vectorization (LEV), a compact continuous mapping from token indices to embeddings. Leviathan's output head remains untied for a parameter increase of as low as 0.2%. Under controlled comparisons with identical transformer backbones, Leviathan consistently improves language modeling performance over standard tied-embedding baselines across a 200M--1.2B parameter regime on The Pile with gains that grow during training. At 1.2B scale, Leviathan reduces validation perplexity by 8.4%, requires 2.1x fewer training tokens to reach the tied baseline's final loss, and improves on all six downstream benchmarks evaluated, including a 30% reduction in LAMBADA perplexity. Frequency-stratified analysis reveals gains to be concentrated in rare tokens, where continuous parameterization reduces perplexity by 81%, falling to near zero for the most frequent.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-07T09:35:05Z",
+  "last_updated": "2026-12-04T17:28:56Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2601.22040v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.07931v1",
+  "schema_version": "1.0",
+  "name": "FruitPoseFormer: Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.07931v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.07931v1",
+    "updated": "2026-12-04T18:32:41Z",
+    "published": "2026-12-04T18:32:41Z",
+    "title": "FruitPoseFormer: Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout",
+    "summary": "Robotic fruit harvesting requires accurate fruit pose estimation to support target selection and detachment. Existing detector-based approaches rely on predefined fruit regions, while general-purpose multi-instance pose estimators are not tailored to fruit geometry. This paper presents FruitPoseFormer, a detector-free framework for jointly detecting fruit instances and estimating their keypoints directly from RGB images. Geometry-aware instance queries predict fruit regions that guide a support conditioned spatial keypoint estimation module. Keypoint coordinates are decoded from spatial probability distributions, while a distribution-informed pose-quality module improves pose selection without modifying the predicted coordinates. Evaluated on strawberry, apple, and tomato datasets against five multi-instance pose estimation baselines, FruitPoseFormer achieves F1 scores of 94.42%, 82.35%, and 88.22%, respectively, outperforming the strongest baselines by 0.56, 14.66, and 19.61 percentage points. Distribution-informed scoring further improves F1 by up to 8.42 percentage points over native objectness. These results demonstrate the effectiveness of integrating instance detection, spatial keypoint estimation, and pose-quality assessment for multi-instance fruit pose estimation.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-07T09:35:05Z",
+  "last_updated": "2026-12-04T18:32:41Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.07931v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

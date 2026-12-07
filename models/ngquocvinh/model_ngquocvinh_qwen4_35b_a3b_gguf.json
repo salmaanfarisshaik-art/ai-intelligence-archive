@@ -9,6 +9,11 @@
     "gguf",
     "qwen4",
     "qwen4_moe",
+    "moe",
+    "imatrix",
+    "vision",
+    "multimodal",
+    "long-context",
     "quantized",
     "image-text-to-text",
     "text-generation",
@@ -17,8 +22,7 @@
     "base_model:quantized:Qwen/Qwen4-35B-A3B",
     "license:apache-2.0",
     "endpoints_compatible",
-    "region:us",
-    "imatrix"
+    "region:us"
   ],
   "pipeline_tag": "image-text-to-text",
   "library_name": "llama.cpp",

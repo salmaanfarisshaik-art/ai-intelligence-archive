@@ -550,6 +550,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.20173v2](http://arxiv.org/abs/2605.20173v2)
 
+## ExComm: Exploration-Stage Communication for Error-Resilient Agentic Test-Time Scaling
+- **ID**: arxiv_2605.22102v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.22102v2](http://arxiv.org/abs/2605.22102v2)
+
 ## Towards end-to-end LLM-based censoring-aware survival analysis
 - **ID**: arxiv_2605.25399v2
 - **Source**: ArXiv
@@ -2839,6 +2844,11 @@
 - **ID**: arxiv_2609.02459v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.02459v2](http://arxiv.org/abs/2609.02459v2)
+
+## Door-in-the-Face Requests and Refusal Behaviour in Large Language Models
+- **ID**: arxiv_2609.02707v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.02707v2](http://arxiv.org/abs/2609.02707v2)
 
 ## Repo-To-Skill: Distilling GitHub Repositories Into AI4AI Skills
 - **ID**: arxiv_2609.02749v1
@@ -5999,4 +6009,24 @@
 - **ID**: arxiv_2612.06285v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.06285v1](http://arxiv.org/abs/2612.06285v1)
+
+## General-purpose language models predict variant effects across molecular systems
+- **ID**: arxiv_2612.07874v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07874v1](http://arxiv.org/abs/2612.07874v1)
+
+## No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents
+- **ID**: arxiv_2612.07885v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07885v1](http://arxiv.org/abs/2612.07885v1)
+
+## AI Agents Can Self-Govern
+- **ID**: arxiv_2612.07908v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07908v1](http://arxiv.org/abs/2612.07908v1)
+
+## UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization
+- **ID**: arxiv_2612.07926v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07926v1](http://arxiv.org/abs/2612.07926v1)
 

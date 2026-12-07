@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.07891v1",
+  "schema_version": "1.0",
+  "name": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.07891v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.07891v1",
+    "updated": "2026-12-04T17:58:54Z",
+    "published": "2026-12-04T17:58:54Z",
+    "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+    "summary": "Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot measurement uncertainty. We introduce Distributionally Robust Quantum Kernel Learning (DRQKL), a framework integrating quantum fidelity kernels, positive-semidefinite (PSD)-stabilized Nyström approximation, and Pearson $χ^2$-distributionally robust support vector machines (SVMs). The resulting classifier admits an exact convex conic formulation, while the low-rank construction reduces the number of distinct training fidelity queries from $Θ(n^2)$ to $O(nm)$ for $m\\ll n$ landmarks. We establish an ambiguity-radius-dependent stability bound in the centered kernel spectral norm and characterize landmark approximation through the Hilbert--Schmidt geometry of quantum states. Building on these results, we derive high-probability finite-shot and end-to-end guarantees that explicitly separate landmark approximation, ridge regularization bias, quantum measurement uncertainty, and numerical optimization error. We investigate the robustness--measurement trade-off across four binary visual recognition benchmarks, including breast-ultrasound and chest-radiograph classification, under controlled subpopulation mixture shifts. Our analysis provides a principled connection between distributional robustness, quantum-kernel geometry, and measurement efficiency, with guarantees on the robust training objective rather than arbitrary out-of-distribution generalization.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-07T09:35:05Z",
+  "last_updated": "2026-12-04T17:58:54Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.07891v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

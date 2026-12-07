@@ -50,6 +50,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.07454v1](http://arxiv.org/abs/2608.07454v1)
 
+## Emergent Misaligned Communication in Long-Horizon Multi-Agent LLM Commerce
+- **ID**: arxiv_2608.14825v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.14825v4](http://arxiv.org/abs/2608.14825v4)
+
 ## The Interaction Tax: When Communication Erases Diversity in Multi-Agent Teams
 - **ID**: arxiv_2608.23541v1
 - **Source**: ArXiv

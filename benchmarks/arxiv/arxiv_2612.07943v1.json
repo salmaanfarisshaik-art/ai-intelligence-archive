@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.07943v1",
+  "schema_version": "1.0",
+  "name": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.07943v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CR",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.07943v1",
+    "updated": "2026-12-04T18:41:24Z",
+    "published": "2026-12-04T18:41:24Z",
+    "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+    "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that it remains up to date.",
+    "primary_category": "cs.CR"
+  },
+  "retrieval_timestamp": "2026-12-07T09:35:05Z",
+  "last_updated": "2026-12-04T18:41:24Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.07943v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

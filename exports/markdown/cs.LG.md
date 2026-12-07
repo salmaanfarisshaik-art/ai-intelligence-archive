@@ -815,6 +815,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.14695v1](http://arxiv.org/abs/2606.14695v1)
 
+## Separable neural architectures: a structured capacity allocation primitive for prediction, generation and PDE solution
+- **ID**: arxiv_2606.14934v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.14934v2](http://arxiv.org/abs/2606.14934v2)
+
 ## Exploring a Layer-Wise Design Space for KV Cache Eviction
 - **ID**: arxiv_2606.15157v2
 - **Source**: ArXiv
@@ -2360,6 +2365,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.03713v1](http://arxiv.org/abs/2610.03713v1)
 
+## Slaying the Hydra: Interaction-Aware Circuit Discovery in Language Models
+- **ID**: arxiv_2610.04017v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.04017v2](http://arxiv.org/abs/2610.04017v2)
+
 ## PIT-GCL: Protein Interaction using Topological Graph Contrastive Learning
 - **ID**: arxiv_2610.04850v3
 - **Source**: ArXiv
@@ -2799,6 +2809,11 @@
 - **ID**: arxiv_2610.30104v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.30104v1](http://arxiv.org/abs/2610.30104v1)
+
+## Physics-Aware Optimization for Acoustic Structure Discovery
+- **ID**: arxiv_2610.30411v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.30411v2](http://arxiv.org/abs/2610.30411v2)
 
 ## Diffusion Language Models for Perplexity-Aware Black-Box Attacks
 - **ID**: arxiv_2610.31558v1
@@ -3555,8 +3570,38 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.06223v1](http://arxiv.org/abs/2612.06223v1)
 
+## Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning
+- **ID**: arxiv_2612.06223v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06223v2](http://arxiv.org/abs/2612.06223v2)
+
 ## DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator
 - **ID**: arxiv_2612.06298v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.06298v1](http://arxiv.org/abs/2612.06298v1)
+
+## Unifying Reasoning and Planning through Energy Minimization
+- **ID**: arxiv_2612.07853v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07853v1](http://arxiv.org/abs/2612.07853v1)
+
+## Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements
+- **ID**: arxiv_2612.07891v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07891v1](http://arxiv.org/abs/2612.07891v1)
+
+## Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios
+- **ID**: arxiv_2612.07894v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07894v1](http://arxiv.org/abs/2612.07894v1)
+
+## Sparse Autoencoder Features Causally Influence Active-Site Token Predictions
+- **ID**: arxiv_2612.07896v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07896v1](http://arxiv.org/abs/2612.07896v1)
+
+## Predicting Final Model Behavior with Function Coordinates is Feasible
+- **ID**: arxiv_2612.07984v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07984v1](http://arxiv.org/abs/2612.07984v1)
 

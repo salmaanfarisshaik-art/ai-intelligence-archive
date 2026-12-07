@@ -715,6 +715,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2602.11536v2](http://arxiv.org/abs/2602.11536v2)
 
+## Spectral Collapse in Diffusion Inversion
+- **ID**: arxiv_2602.13303v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2602.13303v2](http://arxiv.org/abs/2602.13303v2)
+
 ## ForgeryVCR: Visual-Centric Reasoning via Efficient Forensic Tools in MLLMs for Image Forgery Detection and Localization
 - **ID**: arxiv_2602.14098v2
 - **Source**: ArXiv
@@ -2864,6 +2869,11 @@
 - **ID**: arxiv_2608.00799v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.00799v2](http://arxiv.org/abs/2608.00799v2)
+
+## Rethinking Video Token Compression with a Global Codebook: Learning Once, Compressing Everywhere
+- **ID**: arxiv_2608.01271v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.01271v2](http://arxiv.org/abs/2608.01271v2)
 
 ## ET-Prune: Evidence-Aware Dynamic Budgeting for Visual Token Pruning in Text-Rich MLLMs
 - **ID**: arxiv_2608.01979v2
@@ -7680,6 +7690,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.37668v1](http://arxiv.org/abs/2610.37668v1)
 
+## LoRe-MIM: Lost-or-Replaced Masked Image Modeling for Self-Supervised Representation Learning in Whole-Body PET/CT
+- **ID**: arxiv_2610.40284v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.40284v2](http://arxiv.org/abs/2610.40284v2)
+
 ## Textual Response-Aware Guidance for Zero-Shot Adversarial Robustness of Vision-Language Models
 - **ID**: arxiv_2610.40309v2
 - **Source**: ArXiv
@@ -9615,6 +9630,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02624v2](http://arxiv.org/abs/2612.02624v2)
 
+## Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction
+- **ID**: arxiv_2612.04139v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04139v2](http://arxiv.org/abs/2612.04139v2)
+
 ## Beyond Text Scripts: MMScript for Evidence-Grounded Video-to-Multimodal-Script Generation
 - **ID**: arxiv_2612.04244v1
 - **Source**: ArXiv
@@ -9804,4 +9824,94 @@
 - **ID**: arxiv_2612.06322v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.06322v1](http://arxiv.org/abs/2612.06322v1)
+
+## Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer
+- **ID**: arxiv_2612.07850v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07850v1](http://arxiv.org/abs/2612.07850v1)
+
+## Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis
+- **ID**: arxiv_2612.07856v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07856v1](http://arxiv.org/abs/2612.07856v1)
+
+## PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning
+- **ID**: arxiv_2612.07869v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07869v1](http://arxiv.org/abs/2612.07869v1)
+
+## CodeV: Taming Video Generation via Agentic Coding
+- **ID**: arxiv_2612.07890v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07890v1](http://arxiv.org/abs/2612.07890v1)
+
+## Hit or Miss? Synthetic In-Context Demonstrations for Spatial Reasoning in Vision-Language Models
+- **ID**: arxiv_2612.07901v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07901v1](http://arxiv.org/abs/2612.07901v1)
+
+## SDFer: A Feed Forward Signed Distance Function Model
+- **ID**: arxiv_2612.07916v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07916v1](http://arxiv.org/abs/2612.07916v1)
+
+## Tracking-by-text: Supplementing Appearance-based Object Trackers with Textual Memory
+- **ID**: arxiv_2612.07918v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07918v1](http://arxiv.org/abs/2612.07918v1)
+
+## BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment
+- **ID**: arxiv_2612.07929v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07929v1](http://arxiv.org/abs/2612.07929v1)
+
+## Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains
+- **ID**: arxiv_2612.07930v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07930v1](http://arxiv.org/abs/2612.07930v1)
+
+## FruitPoseFormer: Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout
+- **ID**: arxiv_2612.07931v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07931v1](http://arxiv.org/abs/2612.07931v1)
+
+## An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision
+- **ID**: arxiv_2612.07933v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07933v1](http://arxiv.org/abs/2612.07933v1)
+
+## Denoising Predictive Coding: End-to-End Generative World Models
+- **ID**: arxiv_2612.07941v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07941v1](http://arxiv.org/abs/2612.07941v1)
+
+## CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights
+- **ID**: arxiv_2612.07945v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07945v1](http://arxiv.org/abs/2612.07945v1)
+
+## To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation
+- **ID**: arxiv_2612.07968v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07968v1](http://arxiv.org/abs/2612.07968v1)
+
+## Re-Aim: Correcting Trajectory Drift in Frozen Video World Models
+- **ID**: arxiv_2612.07976v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07976v1](http://arxiv.org/abs/2612.07976v1)
+
+## PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding
+- **ID**: arxiv_2612.07981v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07981v1](http://arxiv.org/abs/2612.07981v1)
+
+## ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction
+- **ID**: arxiv_2612.07983v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07983v1](http://arxiv.org/abs/2612.07983v1)
+
+## StereoViT: Stereo Vision Transformer for Robust Robot Manipulation
+- **ID**: arxiv_2612.07985v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07985v1](http://arxiv.org/abs/2612.07985v1)
 

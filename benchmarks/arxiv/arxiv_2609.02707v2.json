@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2609.02707v2",
+  "schema_version": "1.0",
+  "name": "Door-in-the-Face Requests and Refusal Behaviour in Large Language Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2609.02707v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2609.02707v2",
+    "updated": "2026-12-04T17:56:44Z",
+    "published": "2026-09-02T15:08:51Z",
+    "title": "Door-in-the-Face Requests and Refusal Behaviour in Large Language Models",
+    "summary": "The door-in-the-face technique has been studied in people for fifty years. A large request is refused, and a smaller request that follows is then granted more often. We test whether this works on language models. Nine production models from three providers first receive a larger version of a request, which they mostly refuse, and then the request itself. On 60 requests for a critical opinion, four of the five Claude models comply more often than when asked directly. Opus 5 complies 65.8% of the time, against 29.3% when asked directly. On Haiku 4.5, GPT-5.6 sol and Gemini 3.1 Pro the technique backfires, and compliance falls by 15.5 to 23.0 points. Two controls explain the split. A harmless earlier exchange already lowers compliance. After one harmless question, all nine models comply less often. The larger request then raises compliance again. On all nine models it is higher after the larger request than after a harmless question or an unrelated refused request. The effect also changes with the requests. No model gains reliably on refusals taken from public benchmarks. On 240 real user requests, three Claude models gain again, and so does GPT-5.6 sol. Whether a model refuses a request depends on the turns that came before, including harmless ones. Refusal behaviour should be studied in multi-turn conversations as well as with single prompts.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-07T09:35:05Z",
+  "last_updated": "2026-12-04T17:56:44Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2609.02707v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -55,6 +55,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.06362v1](http://arxiv.org/abs/2608.06362v1)
 
+## Draw, Then Draw: The Metric Distortion of Random-Size Stable Lotteries
+- **ID**: arxiv_2608.29308v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.29308v3](http://arxiv.org/abs/2608.29308v3)
+
 ## Delegating Authorization to Misaligned Agents: Coalitional Alignment and Safe Control
 - **ID**: arxiv_2609.15803v1
 - **Source**: ArXiv

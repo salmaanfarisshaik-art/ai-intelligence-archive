@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.07918v1",
+  "schema_version": "1.0",
+  "name": "Tracking-by-text: Supplementing Appearance-based Object Trackers with Textual Memory",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.07918v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.07918v1",
+    "updated": "2026-12-04T18:20:17Z",
+    "published": "2026-12-04T18:20:17Z",
+    "title": "Tracking-by-text: Supplementing Appearance-based Object Trackers with Textual Memory",
+    "summary": "Tracking objects in egocentric video provides rich information for downstream tasks like studying human behavior and training autonomous agents, however, the setting proves difficult for current appearance-based trackers. Existing methods focus on maintaining rich, high-dimensional short term memory to track appearance and spatial continuity. As such these methods underperform when scenes rapidly change in the face of sudden camera motion, motion blur, or occlusion. In this paper, we introduce a simple pipeline for object tracking that builds cheap, long-term memory by way of language that we name Tracking-by-text. By supplementing the appearance signals from base trackers with textual memory, we improve the ability to recover object tracks lost in complex egocentric scenes. Our pipeline is training-free, building on base trackers and acting only when they lose track. We show that this joint tracking improves performance by nearly 7 points in tracking success.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-07T09:35:05Z",
+  "last_updated": "2026-12-04T18:20:17Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.07918v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

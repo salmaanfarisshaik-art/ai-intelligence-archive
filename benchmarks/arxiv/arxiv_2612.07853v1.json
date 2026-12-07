@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.07853v1",
+  "schema_version": "1.0",
+  "name": "Unifying Reasoning and Planning through Energy Minimization",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.07853v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.07853v1",
+    "updated": "2026-12-04T17:32:43Z",
+    "published": "2026-12-04T17:32:43Z",
+    "title": "Unifying Reasoning and Planning through Energy Minimization",
+    "summary": "Neural networks often struggle to solve reasoning and planning problems more complex than those encountered during training. Energy-based models offer a natural approach to this challenge by learning objectives that can be optimized with additional computation. However, existing methods rely on specialized training and inference procedures, from differentiating through iterative optimization to annealing across noise-dependent energy landscapes. We introduce Energy Minimization Search (EMS), a unified framework for reasoning and planning through a shared training objective and time-invariant energy minimization. EMS combines Equilibrium Matching with optional contrastive supervision to learn an energy function for each task, using the energy values to evaluate candidates and energy gradients to guide refinement. At inference time, we search on this fixed landscape, allocating additional computation to more refinement steps or candidate solutions. Across reasoning and planning tasks, EMS achieves competitive solution quality, with substantially fewer function evaluations and 33-40% fewer parameters than diffusion-based EBM baselines on the four reasoning tasks.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-07T09:35:05Z",
+  "last_updated": "2026-12-04T17:32:43Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.07853v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

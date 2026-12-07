@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2603.01243v4",
+  "schema_version": "1.0",
+  "name": "Suffix-Constrained Greedy Search Algorithms for Causal Language Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2603.01243v4",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2603.01243v4",
+    "updated": "2026-12-04T17:48:46Z",
+    "published": "2026-03-01T19:46:00Z",
+    "title": "Suffix-Constrained Greedy Search Algorithms for Causal Language Models",
+    "summary": "Large language models (LLMs) are powerful tools that have found applications beyond human-machine interfaces and chatbots. Besides free-form generation, there has been an interest in constrained generation, a setting where LLMs are constrained to generate well-formed outputs with respect to the language defined by a formal grammar. Although appealing, this setting may be overly restrictive for downstream applications. For example, many LLM tasks require the model to reason freely before generating its final response in a specific format.\n  In this work, we introduce suffix-constrained generation, a constrained generation setting in which only the end of the response is constrained by a grammar, a scenario that is not supported by existing constrained generation methods. We introduce several suffix-constrained generation algorithms that are based on greedy search. We experiment on several datasets, and show that our approach allows us to guarantee suffix constraints without having a negative impact on results, and even improves them in many settings.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-07T09:35:05Z",
+  "last_updated": "2026-12-04T17:48:46Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2603.01243v4"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

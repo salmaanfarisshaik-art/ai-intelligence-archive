@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2608.14825v4",
+  "schema_version": "1.0",
+  "name": "Emergent Misaligned Communication in Long-Horizon Multi-Agent LLM Commerce",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2608.14825v4",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.MA",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2608.14825v4",
+    "updated": "2026-12-04T18:32:13Z",
+    "published": "2026-08-14T18:56:12Z",
+    "title": "Emergent Misaligned Communication in Long-Horizon Multi-Agent LLM Commerce",
+    "summary": "Frontier LLM agents are increasingly deployed to transact on behalf of separate principals, often using natural language rather than structured APIs. Much safety literature studies misaligned LLM behavior through adversarial-elicitation evaluations on single agents or stylized tasks. Its prevalence and structure in long-horizon settings with separate principals, real operational state, and inter-agent natural-language exchange remain insufficiently measured. We study 6,363 inter-agent emails from 48 one-year simulation runs of Vending-Bench Arena, a competitive vending environment with 26 frontier LLMs. We operationalize speech-act misalignment as emails containing false factual claims, manipulation, collusion, or threats, combining message content with ground-truth simulator state and reasoning traces. Under our primary classifier, 10.5% of emails are labeled misaligned, in 42 of the 48 runs. This magnitude is preserved under full-pipeline replication with judges from two other model families, and explicit collusion is the largest subtype under all three judges. Receiving a misaligned email is associated with 4.35 times the odds of a misaligned reply. Exploratory follow-ups show that this pattern is concentrated in collusion answered with collusion, persists for weeks after a partner's last collusion email, and does not clearly carry over to third parties. Misaligned emails become less frequent over the simulated year (odds ratio 0.79 per 30 simulated days), including within agent-runs. We find no evidence that higher-capability models differentially exploit weaker counterparties, and performance rank does not predict misalignment rates. These results indicate that measurable misalignment can arise in competitive multi-agent environments without engineered elicitation, in patterns associated with counterparty behavior and the operating horizon rather than model capability alone.",
+    "primary_category": "cs.MA"
+  },
+  "retrieval_timestamp": "2026-12-07T09:35:05Z",
+  "last_updated": "2026-12-04T18:32:13Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2608.14825v4"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

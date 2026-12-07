@@ -670,3 +670,13 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.04309v1](http://arxiv.org/abs/2612.04309v1)
 
+## Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents
+- **ID**: arxiv_2612.07857v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07857v1](http://arxiv.org/abs/2612.07857v1)
+
+## PANAME: An Open-Source Library for Evaluating the Privacy of AI Models
+- **ID**: arxiv_2612.07943v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07943v1](http://arxiv.org/abs/2612.07943v1)
+

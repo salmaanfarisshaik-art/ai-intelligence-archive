@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.32368v2",
+  "schema_version": "1.0",
+  "name": "Decision Models: An Introduction and Capability Evaluation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.32368v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.32368v2",
+    "updated": "2026-12-04T17:55:17Z",
+    "published": "2026-11-24T10:38:36Z",
+    "title": "Decision Models: An Introduction and Capability Evaluation",
+    "summary": "Applications such as ticket routing and incident triage need decisions that software can act on. Decision models provide these outputs through explicit types for choices, binary judgments, and policy scores. We evaluate the accuracy, output validity, and request latency of eleven configurations on 1,000 English and Chinese cases across nine task suites. StartLux Instant achieves 95.1% overall accuracy, returns valid outputs on all 1,000 cases, and has a median request latency of 0.072 s. It reaches 99.4% on classification and routing and selects the correct response on 98 of 100 tool-selection cases. The highest overall accuracy among the evaluated configurations is 97.0%. These results show how a typed decision service can support fast, programmatic decisions and why its suitability depends on task-specific errors and latency requirements.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-07T09:35:05Z",
+  "last_updated": "2026-12-04T17:55:17Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.32368v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

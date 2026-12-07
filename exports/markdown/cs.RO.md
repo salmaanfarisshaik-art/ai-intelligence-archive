@@ -1520,3 +1520,13 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.06308v1](http://arxiv.org/abs/2612.06308v1)
 
+## A Simple World Action Model
+- **ID**: arxiv_2612.07966v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07966v1](http://arxiv.org/abs/2612.07966v1)
+
+## AOPSI: Assisted On-Policy Self-Improvement for World Action Models
+- **ID**: arxiv_2612.07980v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07980v1](http://arxiv.org/abs/2612.07980v1)
+
