@@ -793,6 +793,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_arcinstitute_stack_scbasecount189m
+- **Source**: 
+
+## 
 - **ID**: dataset_arcinstitute_state_parse_filtered
 - **Source**: 
 
@@ -818,6 +822,10 @@
 
 ## 
 - **ID**: dataset_artefactory_argimi_ardian_finance_10k_text
+- **Source**: 
+
+## 
+- **ID**: dataset_artfawl_vintixdatasetii
 - **Source**: 
 
 ## 
@@ -2630,6 +2638,10 @@
 
 ## 
 - **ID**: dataset_epdcl_pd_defect
+- **Source**: 
+
+## 
+- **ID**: dataset_epfl_dlab_jsonschemabench
 - **Source**: 
 
 ## 
@@ -6297,6 +6309,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_juliensimon_space_track_tle_history
+- **Source**: 
+
+## 
 - **ID**: dataset_jumuunhaan_copyright_videos_dataset
 - **Source**: 
 
@@ -6486,6 +6502,10 @@
 
 ## 
 - **ID**: dataset_kmin06_cvpr26_3dctfmcompetition
+- **Source**: 
+
+## 
+- **ID**: dataset_kmmuleelab_p2mdb
 - **Source**: 
 
 ## 
@@ -7606,6 +7626,10 @@
 
 ## 
 - **ID**: dataset_mingde_polargb
+- **Source**: 
+
+## 
+- **ID**: dataset_mingyi_hong_fineweb350b_gpt2
 - **Source**: 
 
 ## 
@@ -8781,6 +8805,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_open_r1_mixture_of_thoughts
+- **Source**: 
+
+## 
 - **ID**: dataset_open_r1_openr1_math_220k
 - **Source**: 
 
@@ -8985,6 +9013,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_orgpedia_mahgrs
+- **Source**: 
+
+## 
 - **ID**: dataset_originlab_game_recordings_free_camera_v2
 - **Source**: 
 
@@ -9066,6 +9098,10 @@
 
 ## 
 - **ID**: dataset_panxy1019_centeredsquare
+- **Source**: 
+
+## 
+- **ID**: dataset_paperswithbacktest_predictionmarkets_daily_trades
 - **Source**: 
 
 ## 
@@ -10453,6 +10489,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_slowguess_arxiv_2020_ocr
+- **Source**: 
+
+## 
 - **ID**: dataset_slowguess_iclr_2025_ocr
 - **Source**: 
 
@@ -10506,6 +10546,10 @@
 
 ## 
 - **ID**: dataset_spawning_pd_extended
+- **Source**: 
+
+## 
+- **ID**: dataset_spcl_arxiv_for_fanns_large
 - **Source**: 
 
 ## 
@@ -11145,6 +11189,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_tinybenchmarks_tinymmlu
+- **Source**: 
+
+## 
 - **ID**: dataset_tishtakalita_multimodal_dataset_image_te_8ceebbfeb2
 - **Source**: 
 
@@ -11410,6 +11458,10 @@
 
 ## 
 - **ID**: dataset_varunburde_transparent_bop
+- **Source**: 
+
+## 
+- **ID**: dataset_vasilisplavos_unboxgov_db
 - **Source**: 
 
 ## 
@@ -12278,6 +12330,10 @@
 
 ## 
 - **ID**: dataset_zaibihassan_quranic_recitation_data
+- **Source**: 
+
+## 
+- **ID**: dataset_zaibihassan_quranic_translation_audio_data
 - **Source**: 
 
 ## 

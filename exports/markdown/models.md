@@ -1548,6 +1548,10 @@
 - **ID**: model_dealignai_bonsai_2_27b_ternary_crack_gguf
 - **Source**: 
 
+## dealignai/Bonsai-2.5-27B-UNCENSORED-GGUF
+- **ID**: model_dealignai_bonsai_2_5_27b_uncensored_gguf
+- **Source**: 
+
 ## dealignai/DeepSeek-V4.1-Flash-UNCENSORED-FP8
 - **ID**: model_dealignai_deepseek_v4_1_flash_uncensored_fp8
 - **Source**: 
@@ -1778,6 +1782,10 @@
 
 ## dgpl/dgpl-experimental-1
 - **ID**: model_dgpl_dgpl_experimental_1
+- **Source**: 
+
+## diablomike20/command-a-plus-05-2026-GGUF
+- **ID**: model_diablomike20_command_a_plus_05_2026_gguf
 - **Source**: 
 
 ## DICPlay/RusMind-Momentum
@@ -2274,6 +2282,10 @@
 
 ## GadflyII/Qwen3-Coder-Next-NVFP4
 - **ID**: model_gadflyii_qwen3_coder_next_nvfp4
+- **Source**: 
+
+## gbuzhf/MiniCPM-V-4.7-35B-A3B-Uncensored-Sangreal-ICE
+- **ID**: model_gbuzhf_minicpm_v_4_7_35b_a3b_uncensored_sangreal_ice
 - **Source**: 
 
 ## gdubicki/Qwen3-Coder-Next-NVFP4-GB10
@@ -2830,6 +2842,10 @@
 
 ## ibnzterrell/Meta-Llama-3.3-70B-Instruct-AWQ-INT4
 - **ID**: model_ibnzterrell_meta_llama_3_3_70b_instruct_awq_int4
+- **Source**: 
+
+## IFM/Jais-ASR-W4A16-AWQ
+- **ID**: model_ifm_jais_asr_w4a16_awq
 - **Source**: 
 
 ## IFM/K2-Horizon-0.9B
@@ -4788,6 +4804,10 @@
 - **ID**: model_nexveridian_qwen3_coder_next_8bit
 - **Source**: 
 
+## ngquocvinh/Qwen4-35B-A3B-GGUF
+- **ID**: model_ngquocvinh_qwen4_35b_a3b_gguf
+- **Source**: 
+
 ## nguyenvulebinh/AV-HuBERT-MuAViC-en
 - **ID**: model_nguyenvulebinh_av_hubert_muavic_en
 - **Source**: 
@@ -5630,6 +5650,10 @@
 
 ## ornith-ai/Ornith-1.5-9B-NVFP4
 - **ID**: model_ornith_ai_ornith_1_5_9b_nvfp4
+- **Source**: 
+
+## OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF
+- **ID**: model_os_software_qwen4_35b_a3b_uncensored_heretic_v2_gguf
 - **Source**: 
 
 ## OS-Software/Ternary-Bonsai-2-27B-Uncensored-Heretic-GGUF
@@ -8474,6 +8498,10 @@
 
 ## Vxtzq/Crowd-v1.5
 - **ID**: model_vxtzq_crowd_v1_5
+- **Source**: 
+
+## w3joe/Qwen4-35B-A3B-abliterated-GGUF
+- **ID**: model_w3joe_qwen4_35b_a3b_abliterated_gguf
 - **Source**: 
 
 ## w-ahmad/LFM2.5-8B-A1B-GGUF-MoQ
