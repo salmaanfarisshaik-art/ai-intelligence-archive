@@ -431,6 +431,11 @@
 - **URL**: [https://openai.com/business/customer-stories/netomi-2026](https://openai.com/business/customer-stories/netomi-2026)
 
 ## 
+- **ID**: rss_https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
+
+## 
 - **ID**: rss_https://openai.com/business/customer-stories/pillsbury
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/customer-stories/pillsbury](https://openai.com/business/customer-stories/pillsbury)
@@ -4801,6 +4806,11 @@
 - **URL**: [https://openai.com/index/microsoft-invests-in-and-partners-with-openai](https://openai.com/index/microsoft-invests-in-and-partners-with-openai)
 
 ## 
+- **ID**: rss_https://openai.com/index/millennium-expands-openai-access
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/millennium-expands-openai-access](https://openai.com/index/millennium-expands-openai-access)
+
+## 
 - **ID**: rss_https://openai.com/index/mirakl
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/mirakl](https://openai.com/index/mirakl)
@@ -7304,6 +7314,11 @@
 - **ID**: rss_https://openai.com/index/vpt
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/vpt](https://openai.com/index/vpt)
+
+## 
+- **ID**: rss_https://openai.com/index/vulnerability-response-with-ai
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/vulnerability-response-with-ai](https://openai.com/index/vulnerability-response-with-ai)
 
 ## 
 - **ID**: rss_https://openai.com/index/warp

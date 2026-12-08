@@ -364548,6 +364548,41 @@
     "local_path": "datasets/andrzejnovak/hf_ds_6abe7b0d6fa702d077c7dadf.json"
   },
   {
+    "id": "hf_ds_6ac0c8249057bb51ee0f006b",
+    "title": "Battam/training-data-foundation",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "data-catalog",
+      "format:parquet",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:pandas",
+      "library:polars",
+      "license:cc0-1.0",
+      "manifest",
+      "modality:tabular",
+      "modality:text",
+      "post-training",
+      "pre-training",
+      "provenance",
+      "region:us",
+      "size_categories:10K<n<100K",
+      "training-data",
+      "urls"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/Battam"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/Battam/training-data-foundation",
+    "local_path": "datasets/battam/hf_ds_6ac0c8249057bb51ee0f006b.json"
+  },
+  {
     "id": "hf_ds_6ac0e3e0aadad5e0492a39f0",
     "title": "roisincrtai/ptb-xl-1.0.3",
     "category": "dataset",
@@ -380024,6 +380059,37 @@
     "local_path": "models/trl-internal-testing/hf_trl-internal-testing_tiny-random-LlamaForCausalLM.json"
   },
   {
+    "id": "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+    "title": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+    "category": "text-generation",
+    "source": "Hugging Face",
+    "tags": [
+      "artemis",
+      "base_model:nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "base_model:quantized:nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "conversational",
+      "endpoints_compatible",
+      "gguf",
+      "imatrix",
+      "license:other",
+      "llama.cpp",
+      "nemotron",
+      "quantized",
+      "region:us",
+      "text-generation",
+      "turintech",
+      "vision"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+    "local_path": "models/turintech/hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF.json"
+  },
+  {
     "id": "hf_txn545_Qwen3.5-122B-A10B-NVFP4",
     "title": "txn545/Qwen3.5-122B-A10B-NVFP4",
     "category": "text-generation",
@@ -383116,6 +383182,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/bartowski/model_bartowski_eva_qwen2_5_14b_v0_2_gguf.json"
+  },
+  {
+    "id": "model_bartowski_flint_v1_1_gguf",
+    "title": "bartowski/flint-v1.1-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/bartowski/model_bartowski_flint_v1_1_gguf.json"
   },
   {
     "id": "model_bartowski_frostwolfai_frost_cyber_mini_uncensored_v1_1_gguf",
@@ -390196,6 +390272,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/liquidai/model_liquidai_lfm2_5_8b_a1b_gguf.json"
+  },
+  {
+    "id": "model_liquidai_lfm2_700m_gguf",
+    "title": "LiquidAI/LFM2-700M-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/liquidai/model_liquidai_lfm2_700m_gguf.json"
   },
   {
     "id": "model_liquidai_lfm2_8b_a1b",
@@ -400016,6 +400102,26 @@
     "links": {},
     "source_url": "",
     "local_path": "models/thaurock/model_thaurock_qwen3_coder_30b_a3b_instruct_abliterated_gguf.json"
+  },
+  {
+    "id": "model_thaurock_z_deepseek_r1_distill_llama_70b_abliterated_gguf",
+    "title": "Thaurock-z/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/thaurock-z/model_thaurock_z_deepseek_r1_distill_llama_70b_abliterated_gguf.json"
+  },
+  {
+    "id": "model_thaurock_z_qwen3_5_122b_a10b_abliterated_gguf",
+    "title": "Thaurock-z/Qwen3.5-122B-A10B-abliterated-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/thaurock-z/model_thaurock_z_qwen3_5_122b_a10b_abliterated_gguf.json"
   },
   {
     "id": "model_thebloke_deepseek_coder_6_7b_base_awq",
@@ -677135,6 +677241,21 @@
     "local_path": "prompts/openai-blog/rss_https___openai.com_business_customer-stories_netomi-2026.json"
   },
   {
+    "id": "rss_https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_business_customer-stories_perplexity-builds-and-secures-codex.json"
+  },
+  {
     "id": "rss_https://openai.com/business/customer-stories/pillsbury",
     "title": "",
     "category": "news",
@@ -690245,6 +690366,21 @@
     "local_path": "prompts/openai-blog/rss_https___openai.com_index_microsoft-invests-in-and-partners-with-openai.json"
   },
   {
+    "id": "rss_https://openai.com/index/millennium-expands-openai-access",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/index/millennium-expands-openai-access",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_index_millennium-expands-openai-access.json"
+  },
+  {
     "id": "rss_https://openai.com/index/mirakl",
     "title": "",
     "category": "news",
@@ -697758,6 +697894,21 @@
     },
     "source_url": "https://openai.com/index/vpt",
     "local_path": "prompts/openai-blog/rss_https___openai.com_index_vpt.json"
+  },
+  {
+    "id": "rss_https://openai.com/index/vulnerability-response-with-ai",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/index/vulnerability-response-with-ai",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_index_vulnerability-response-with-ai.json"
   },
   {
     "id": "rss_https://openai.com/index/warp",

@@ -395,6 +395,13 @@
       "score": 1.0
     }
   ],
+  "9000x": [
+    {
+      "entity_id": "model_rico03_qwen4_35b_a3b_claude_opus_reasoning_distilled_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
   "900k": [
     {
       "entity_id": "dataset_ai_mo_numinamath_1_5",
@@ -571,11 +578,6 @@
     }
   ],
   "912": [
-    {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
-    },
     {
       "entity_id": "dataset_battosai_spreadsheetbench",
       "match_type": "exact",
@@ -805,6 +807,18 @@
       "score": 1.0
     }
   ],
+  "927": [
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "928": [
     {
       "entity_id": "alpaca_-3170578654207705498",
@@ -882,6 +896,11 @@
     },
     {
       "entity_id": "alpaca_7440277527161508314",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_akhadangi_noisefit_lm_eval_results",
       "match_type": "exact",
       "score": 1.0
     },

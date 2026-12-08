@@ -126,6 +126,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_croviatrust_tacet_disclosure_ledger",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_formospeech_hakkaradio_news_cleaned",
       "match_type": "exact",
       "score": 1.0
@@ -478,6 +483,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "dataset_hublabs_hubego_100k",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "dataset_ideas_lab_northwestern_maniguard_bench",
       "match_type": "exact",
       "score": 2.0
@@ -564,6 +574,11 @@
     },
     {
       "entity_id": "hf_ds_69109b3f0570b41ffe28a6ea",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "hf_ds_6af5ee05f9e1e18cb55478eb",
       "match_type": "exact",
       "score": 2.0
     },
@@ -1063,11 +1078,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_hublabs_hubego_100k",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_huggingfaceh4_no_robots",
       "match_type": "exact",
       "score": 1.0
@@ -1459,11 +1469,6 @@
     },
     {
       "entity_id": "hf_ds_6ae993485240eb6b7ac68d30",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "hf_ds_6af5ee05f9e1e18cb55478eb",
       "match_type": "exact",
       "score": 1.0
     },
@@ -2506,6 +2511,18 @@
       "score": 1.0
     }
   ],
+  "000h": [
+    {
+      "entity_id": "dataset_hublabs_hubego_100k",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "hf_ds_6af5ee05f9e1e18cb55478eb",
+      "match_type": "exact",
+      "score": 2.0
+    }
+  ],
   "000x": [
     {
       "entity_id": "arxiv_2611.17309v1",
@@ -2519,6 +2536,11 @@
     }
   ],
   "001": [
+    {
+      "entity_id": "dataset_akhadangi_noisefit_lm_eval_results",
+      "match_type": "exact",
+      "score": 2.0
+    },
     {
       "entity_id": "dataset_anfera236_hhdc",
       "match_type": "exact",
@@ -3000,6 +3022,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_alesha_pro_qwen4_35b_a3b_gsq_rco_uncensored_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_ista_daslab_deepseek_v4_1_flash_1017_gsq_rco_coder_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -3016,6 +3043,11 @@
     },
     {
       "entity_id": "model_ista_daslab_qwen3_8_27b_gsq_rco_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_sc117_qwen4_35b_a3b_abliterated_gsq_rco_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -3081,16 +3113,6 @@
   "007": [
     {
       "entity_id": "alpaca_-7371664931257043792",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_hublabs_hubego_100k",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "hf_ds_6af5ee05f9e1e18cb55478eb",
       "match_type": "exact",
       "score": 1.0
     }
@@ -3402,6 +3424,11 @@
     }
   ],
   "00z": [
+    {
+      "entity_id": "dataset_croviatrust_tacet_disclosure_ledger",
+      "match_type": "exact",
+      "score": 1.0
+    },
     {
       "entity_id": "dataset_nakas_nbm_conus_analysis",
       "match_type": "exact",
@@ -6911,11 +6938,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_flex_pi_robotwin_3d",
       "match_type": "exact",
       "score": 1.0
@@ -10374,11 +10396,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_phields_a_share_l2_trades",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_physinonep07_physinonep07",
       "match_type": "exact",
       "score": 1.0
@@ -10560,6 +10577,18 @@
       "entity_id": "dataset_presentbench_presentbench",
       "match_type": "exact",
       "score": 1.5
+    }
+  ],
+  "073": [
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "07300": [
@@ -11686,6 +11715,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_hublabs_hubego_100k",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_inclusionai_openaoe_2000h",
       "match_type": "exact",
       "score": 1.0
@@ -11717,6 +11751,11 @@
     },
     {
       "entity_id": "dataset_nvidia_open_swe_traces",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_phields_a_share_l2_trades",
       "match_type": "exact",
       "score": 1.0
     },
@@ -11757,6 +11796,11 @@
     },
     {
       "entity_id": "hf_ds_6a4cbc564cdc8fc41b0f1b93",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6af5ee05f9e1e18cb55478eb",
       "match_type": "exact",
       "score": 1.0
     }
@@ -12474,6 +12518,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_croviatrust_tacet_disclosure_ledger",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_deepghs_fancaps_webp_4mpixel",
       "match_type": "exact",
       "score": 1.0
@@ -12575,6 +12624,11 @@
     }
   ],
   "090": [
+    {
+      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
+      "match_type": "exact",
+      "score": 1.0
+    },
     {
       "entity_id": "dataset_openfinmind_stock_dataset",
       "match_type": "exact",
@@ -12896,6 +12950,13 @@
       "entity_id": "model_allenai_molmo_7b_d_0924",
       "match_type": "exact",
       "score": 2.0
+    }
+  ],
+  "09246": [
+    {
+      "entity_id": "dataset_yshedan_datasets",
+      "match_type": "exact",
+      "score": 1.5
     }
   ],
   "09257": [
@@ -14334,11 +14395,6 @@
     },
     {
       "entity_id": "alpaca_-3768697003273022749",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_battam_training_data_foundation",
       "match_type": "exact",
       "score": 1.0
     }

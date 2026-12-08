@@ -9,7 +9,7 @@
   "private": false,
   "sha": "aad042827a85e7bbfadbea3d9d07665b4a62569b",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tTrio\n\t\n\n\n  \n  \n\n\nA unified multimodal dataset combining image, audio, and text from diverse public sources.\n\n\n\t\n\t\t\n\t\n\t\n\t\tUsage\n\t\n\nThis dataset uses Configurations (Subsets) to manage its diverse data sources. You can load specific parts or the entire \"filtered\" dataset without downloading the NSFW portions.\npip install datasets\n\n\n\t\n\t\t\n\t\n\t\n\t\t1. Load the \"filtered\" Subset\n\t\n\nThis configuration loads all 29 safe subsets, excluding the NSFW content.\nfrom datasets import load_dataset\n\n#… See the full description on the dataset page: https://huggingface.co/datasets/VINAY-UMRETHE/Trio-Image-Audio-Text.",
-  "downloads": 47090,
+  "downloads": 46953,
   "tags": [
     "language:hi",
     "language:mr",

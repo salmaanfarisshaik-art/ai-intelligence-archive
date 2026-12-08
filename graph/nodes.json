@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:53:13.850855+00:00",
+  "generated_at": "2026-12-08T21:45:47.932807+00:00",
   "generated_by": "AI Intelligence Archive",
   "generator_phase": "phase_5",
   "nodes": [
@@ -156760,6 +156760,11 @@
     },
     {
       "category": "dataset",
+      "id": "hf_ds_6ac0c8249057bb51ee0f006b",
+      "label": "Battam/training-data-foundation"
+    },
+    {
+      "category": "dataset",
       "id": "hf_ds_6ac0e3e0aadad5e0492a39f0",
       "label": "roisincrtai/ptb-xl-1.0.3"
     },
@@ -163880,6 +163885,11 @@
     },
     {
       "category": "text-generation",
+      "id": "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+      "label": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF"
+    },
+    {
+      "category": "text-generation",
       "id": "hf_txn545_Qwen3.5-122B-A10B-NVFP4",
       "label": "txn545/Qwen3.5-122B-A10B-NVFP4"
     },
@@ -165322,6 +165332,11 @@
       "category": "models",
       "id": "model_bartowski_eva_qwen2_5_14b_v0_2_gguf",
       "label": "bartowski/EVA-Qwen2.5-14B-v0.2-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_bartowski_flint_v1_1_gguf",
+      "label": "bartowski/flint-v1.1-GGUF"
     },
     {
       "category": "models",
@@ -168862,6 +168877,11 @@
       "category": "models",
       "id": "model_liquidai_lfm2_5_8b_a1b_gguf",
       "label": "LiquidAI/LFM2.5-8B-A1B-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_liquidai_lfm2_700m_gguf",
+      "label": "LiquidAI/LFM2-700M-GGUF"
     },
     {
       "category": "models",
@@ -173772,6 +173792,16 @@
       "category": "models",
       "id": "model_thaurock_qwen3_coder_30b_a3b_instruct_abliterated_gguf",
       "label": "Thaurock/Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_thaurock_z_deepseek_r1_distill_llama_70b_abliterated_gguf",
+      "label": "Thaurock-z/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_thaurock_z_qwen3_5_122b_a10b_abliterated_gguf",
+      "label": "Thaurock-z/Qwen3.5-122B-A10B-abliterated-GGUF"
     },
     {
       "category": "models",
@@ -312035,6 +312065,11 @@
     },
     {
       "category": "news",
+      "id": "rss_https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "label": ""
+    },
+    {
+      "category": "news",
       "id": "rss_https://openai.com/business/customer-stories/pillsbury",
       "label": ""
     },
@@ -316405,6 +316440,11 @@
     },
     {
       "category": "news",
+      "id": "rss_https://openai.com/index/millennium-expands-openai-access",
+      "label": ""
+    },
+    {
+      "category": "news",
       "id": "rss_https://openai.com/index/mirakl",
       "label": ""
     },
@@ -318906,6 +318946,11 @@
     {
       "category": "news",
       "id": "rss_https://openai.com/index/vpt",
+      "label": ""
+    },
+    {
+      "category": "news",
+      "id": "rss_https://openai.com/index/vulnerability-response-with-ai",
       "label": ""
     },
     {
@@ -474175,5 +474220,5 @@
     }
   ],
   "schema_version": "1.0",
-  "total_nodes": 94834
+  "total_nodes": 94843
 }

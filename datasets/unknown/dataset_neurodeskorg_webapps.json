@@ -4,12 +4,12 @@
   "author": "neurodeskorg",
   "disabled": false,
   "gated": false,
-  "lastModified": "2026-12-08T07:58:35.000Z",
+  "lastModified": "2026-12-08T21:36:15.000Z",
   "likes": 1,
   "private": false,
-  "sha": "148479cd86aa4f8c40f6d20b52e02f0673c885da",
+  "sha": "d11659e962e0cd2fb7bdcf40d7eee030e7354b78",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tNeurodesk webapps assets\n\t\n\nModels and validation data for https://github.com/neurodesk/webapps, which stores source only.\nLayout and naming:\n\n<app>/ — one directory per app, named as in apps/<app> or exes/<app>; shared assets live under the app that owns them.\n<app>/models/ — weights. Upstream artifacts keep their upstream filename verbatim (synthsr_v20_230130.h5); derived artifacts are <app>-<variant>.onnx (synthsr-v2.onnx, synthstrip-browser.onnx). Precision or graph edits get a… See the full description on the dataset page: https://huggingface.co/datasets/neurodeskorg/webapps.",
-  "downloads": 65320,
+  "downloads": 64994,
   "tags": [
     "license:mit",
     "region:us"

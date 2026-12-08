@@ -704,6 +704,10 @@
 - **ID**: model_bartowski_eva_qwen2_5_14b_v0_2_gguf
 - **Source**: 
 
+## bartowski/flint-v1.1-GGUF
+- **ID**: model_bartowski_flint_v1_1_gguf
+- **Source**: 
+
 ## bartowski/FrostWolfAI_Frost-Cyber-Mini-Uncensored-v1.1-GGUF
 - **ID**: model_bartowski_frostwolfai_frost_cyber_mini_uncensored_v1_1_gguf
 - **Source**: 
@@ -3534,6 +3538,10 @@
 
 ## LiquidAI/LFM2.5-8B-A1B-GGUF
 - **ID**: model_liquidai_lfm2_5_8b_a1b_gguf
+- **Source**: 
+
+## LiquidAI/LFM2-700M-GGUF
+- **ID**: model_liquidai_lfm2_700m_gguf
 - **Source**: 
 
 ## LiquidAI/LFM2-8B-A1B
@@ -7462,6 +7470,14 @@
 
 ## Thaurock/Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF
 - **ID**: model_thaurock_qwen3_coder_30b_a3b_instruct_abliterated_gguf
+- **Source**: 
+
+## Thaurock-z/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF
+- **ID**: model_thaurock_z_deepseek_r1_distill_llama_70b_abliterated_gguf
+- **Source**: 
+
+## Thaurock-z/Qwen3.5-122B-A10B-abliterated-GGUF
+- **ID**: model_thaurock_z_qwen3_5_122b_a10b_abliterated_gguf
 - **Source**: 
 
 ## TheBloke/deepseek-coder-6.7B-base-AWQ

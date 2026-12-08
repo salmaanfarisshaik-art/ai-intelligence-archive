@@ -9,7 +9,7 @@
   "private": false,
   "sha": "b3eef2456b77d99ff7d6a9a3be758168f2e4ffa8",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tAmazon Berkeley Objects (ABO)\n\t\n\nA Hugging Face packaging of the Amazon Berkeley Objects (ABO) dataset. The\ndata content is the official CC BY 4.0 release from\nhttps://amazon-berkeley-objects.s3.amazonaws.com/index.html. This mirror\nchanges only the packaging: files are grouped into typed Parquet shards, and\nevery original media file is preserved byte-for-byte and never transcoded.\nImages use the datasets Image() feature, 3D product models use the native\nMesh() feature (original… See the full description on the dataset page: https://huggingface.co/datasets/huggingface/amazon-berkeley-objects.",
-  "downloads": 88337,
+  "downloads": 94684,
   "tags": [
     "task_categories:image-classification",
     "task_categories:image-to-3d",

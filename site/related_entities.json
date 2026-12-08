@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:54:07Z",
+  "generated_at": "2026-12-08T21:46:45Z",
   "related": {
     "hf_01-ai_Yi-1.5-34B": [
       "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
@@ -531,6 +531,10 @@
       "model_conwayresearch_underdog_saluki_27b_1_0",
       "model_loyalai_underdog_saluki_27b_1_0"
     ],
+    "hf_ISTA-DASLab_Qwen4-35B-A3B-GSQ-RCO-GGUF": [
+      "model_alesha_pro_qwen4_35b_a3b_gsq_rco_uncensored_gguf",
+      "model_sc117_qwen4_35b_a3b_abliterated_gsq_rco_gguf"
+    ],
     "hf_Iker_calibration-dataset": [
       "model_iker_latxa_llama_3_1_70b_instruct_w4a4_nvfp4"
     ],
@@ -579,6 +583,12 @@
     ],
     "hf_JackFram_llama-160m": [
       "model_felladrin_llama_160m_chat_v1"
+    ],
+    "hf_Jackrong_Claude-opus-4.6-TraceInversion-9000x": [
+      "model_rico03_qwen4_35b_a3b_claude_opus_reasoning_distilled_gguf"
+    ],
+    "hf_Jackrong_Claude-opus-4.7-TraceInversion-5000x": [
+      "model_rico03_qwen4_35b_a3b_claude_opus_reasoning_distilled_gguf"
     ],
     "hf_Jackrong_DeepSeek-V4-Pro-Qwen3.5-9B": [
       "model_xtools_at_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic"
@@ -718,6 +728,9 @@
       "model_novachronoai_lfm2_5_1_2b_nova_function_calling_gguf",
       "model_unsloth_lfm2_5_1_2b_instruct_gguf"
     ],
+    "hf_LiquidAI_LFM2.5-1.2B-Thinking": [
+      "model_liquidai_lfm2_5_1_2b_thinking_gguf"
+    ],
     "hf_LiquidAI_LFM2.5-2.6B": [
       "model_davidau_lfm2_5_2_6b_qwen3_8_turbo_brilliance_power_x12_neo_max_gguf",
       "model_liquidai_lfm2_5_2_6b_gguf"
@@ -764,6 +777,7 @@
       "model_liquidai_lfm2_5_8b_a1b_dspark_gguf"
     ],
     "hf_LiquidAI_LFM3-1.7B": [
+      "model_atomicchat_lfm3_1_7b_gguf",
       "model_atomicchat_lfm3_1_7b_uncensored_gguf",
       "model_liquidai_lfm3_1_7b_gguf"
     ],
@@ -1673,6 +1687,7 @@
       "model_orcarouter_qwen4_35b_a3b_abliterated_gguf",
       "model_os_software_qwen4_35b_a3b_uncensored_heretic_v2_gguf",
       "model_radixark_qwen4_35b_a3b_dflash2",
+      "model_rico03_qwen4_35b_a3b_claude_opus_reasoning_distilled_gguf",
       "model_strata_engine_qwen4_35b_a3b_strata"
     ],
     "hf_RASA": [
@@ -2994,6 +3009,9 @@
     "hf_lordx64_Qwen3.6-35B-A3B-Claude-4.7-Opus-Reasoning-Distilled": [
       "model_huihui_ai_huihui_qwen3_6_35b_a3b_claude_4_7_opus_abliterated"
     ],
+    "hf_lordx64_reasoning-distill-claude-opus-4-7-max": [
+      "model_rico03_qwen4_35b_a3b_claude_opus_reasoning_distilled_gguf"
+    ],
     "hf_m-a-p_Code-Feedback": [
       "model_bartowski_cognitivecomputations_dolphin3_0_mistral_24b_gguf",
       "model_bartowski_dolphin3_0_llama3_1_8b_gguf"
@@ -3477,6 +3495,7 @@
       "model_nvidia_nvidia_nemotron_3_5_bolt_74b_a9b_24gb_lilicorr_gguf"
     ],
     "hf_nvidia_NVIDIA-Nemotron-3.5-Bolt-E4B-BF16": [
+      "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
       "model_nvidia_nvidia_nemotron_3_5_bolt_e4b_4gb",
       "model_turintech_nemotron_3_5_bolt_e4b_artemis_gguf",
       "model_unsloth_nvidia_nemotron_3_5_bolt_e4b_gguf"
@@ -4182,6 +4201,9 @@
     "hf_sam-paech_gutenberg3-generalfiction-scifi-fantasy-romance-adventure-dpo": [
       "model_mratsim_minimax_m2_5_bf16_int4_awq"
     ],
+    "hf_samuelcardillo_Qwen3-Coder-Next-Opus-4.6-Reasoning-Distilled": [
+      "model_momix_44_huihui_qwen3_coder_next_opus_4_6_reasoning_distilled_abliterated"
+    ],
     "hf_saricles_Qwen3-Coder-Next-NVFP4-GB10": [
       "model_gdubicki_qwen3_coder_next_nvfp4_gb10",
       "model_ucbye_qwen3_coder_next_nvfp4_gb10"
@@ -4345,6 +4367,9 @@
     ],
     "hf_totally-not-an-llm_EverythingLM-data-V3": [
       "model_felladrin_llama_160m_chat_v1"
+    ],
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF": [
+      "hf_nvidia_NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
     ],
     "hf_tvall43_Qwen3.6-14B-A3B-FableVibes": [
       "model_tvall43_qwen3_6_14b_a3b_fablevibes_gguf"
@@ -4744,6 +4769,9 @@
     "model_aleph_alpha_kolibri_1_1_gguf": [
       "hf_Aleph-Alpha_Kolibri-1.1"
     ],
+    "model_alesha_pro_qwen4_35b_a3b_gsq_rco_uncensored_gguf": [
+      "hf_ISTA-DASLab_Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    ],
     "model_alibiserikbay_jevk5": [
       "hf_Qwen_Qwen3.5-4B"
     ],
@@ -4923,6 +4951,9 @@
     ],
     "model_atomicchat_lfm2_5_24b_a2b_uncensored_gguf": [
       "hf_LiquidAI_LFM2.5-24B-A2B"
+    ],
+    "model_atomicchat_lfm3_1_7b_gguf": [
+      "hf_LiquidAI_LFM3-1.7B"
     ],
     "model_atomicchat_lfm3_1_7b_uncensored_gguf": [
       "hf_LiquidAI_LFM3-1.7B"
@@ -6687,6 +6718,9 @@
     "model_liquidai_lfm2_5_1_2b_thinking": [
       "hf_LiquidAI_LFM2.5-1.2B-Base"
     ],
+    "model_liquidai_lfm2_5_1_2b_thinking_gguf": [
+      "hf_LiquidAI_LFM2.5-1.2B-Thinking"
+    ],
     "model_liquidai_lfm2_5_230m": [
       "hf_LiquidAI_LFM2.5-230M-Base"
     ],
@@ -7389,6 +7423,9 @@
     ],
     "model_model_safetensors_l3_aethora_15b": [
       "hf_TheSkullery_Aether-Lite-V1.2"
+    ],
+    "model_momix_44_huihui_qwen3_coder_next_opus_4_6_reasoning_distilled_abliterated": [
+      "hf_samuelcardillo_Qwen3-Coder-Next-Opus-4.6-Reasoning-Distilled"
     ],
     "model_mradermacher_gemma_4_31b_heretic_i1_gguf": [
       "hf_Luni_Gemma-4-31B-Heretic"
@@ -8828,6 +8865,12 @@
       "hf_Roman1111111_claude-opus-4.6-10000x",
       "hf_nohurry_Opus-4.6-Reasoning-3000x-filtered"
     ],
+    "model_rico03_qwen4_35b_a3b_claude_opus_reasoning_distilled_gguf": [
+      "hf_Jackrong_Claude-opus-4.6-TraceInversion-9000x",
+      "hf_Jackrong_Claude-opus-4.7-TraceInversion-5000x",
+      "hf_Qwen_Qwen4-35B-A3B",
+      "hf_lordx64_reasoning-distill-claude-opus-4-7-max"
+    ],
     "model_rinna_japanese_gpt_neox_small": [
       "hf_Wikipedia",
       "hf_cc100",
@@ -8908,6 +8951,9 @@
     ],
     "model_sc117_ornith_1_0_35b_mtp_apex_gguf": [
       "hf_deepreinforce-ai_Ornith-1.0-35B"
+    ],
+    "model_sc117_qwen4_35b_a3b_abliterated_gsq_rco_gguf": [
+      "hf_ISTA-DASLab_Qwen4-35B-A3B-GSQ-RCO-GGUF"
     ],
     "model_sc117_spark_x2_6_4b_abliterated_fit_gguf": [
       "hf_XHToken_Spark-X2.6-4B"

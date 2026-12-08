@@ -335,6 +335,9 @@
     "hf_CMSManhattan_JiRackUltra_1b",
     "hf_DavidAU_LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF"
   ],
+  "artemis": [
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF"
+  ],
   "arxiv": [
     "hf_ds_6947232e01886522f0154ff9"
   ],
@@ -1172,6 +1175,9 @@
   "base_model:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16": [
     "hf_nvidia_NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4"
   ],
+  "base_model:nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16": [
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF"
+  ],
   "base_model:nvidia/NVIDIA-Nemotron-Nano-9B-v2": [
     "hf_nvidia_NVIDIA-Nemotron-3-Nano-4B-BF16"
   ],
@@ -1238,6 +1244,9 @@
   ],
   "base_model:quantized:nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16": [
     "hf_nvidia_NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4"
+  ],
+  "base_model:quantized:nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16": [
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF"
   ],
   "base_model:quantized:ukisai/Swift-1.5-Qwen3.8-27b": [
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF"
@@ -1499,6 +1508,7 @@
     "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit",
     "hf_trl-internal-testing_tiny-Qwen2ForCausalLM-2.5",
     "hf_trl-internal-testing_tiny-Qwen3ForCausalLM",
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
     "hf_unsloth_Qwen3-Coder-30B-A3B-Instruct-GGUF",
     "hf_unsloth_Qwen3-Coder-Next-GGUF",
@@ -1563,6 +1573,9 @@
   ],
   "data": [
     "kafka"
+  ],
+  "data-catalog": [
+    "hf_ds_6ac0c8249057bb51ee0f006b"
   ],
   "database": [
     "elasticsearch"
@@ -2113,6 +2126,7 @@
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
     "hf_trl-internal-testing_tiny-Qwen2ForCausalLM-2.5",
     "hf_trl-internal-testing_tiny-Qwen3ForCausalLM",
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
     "hf_unsloth_Qwen3-Coder-30B-A3B-Instruct-GGUF",
     "hf_unsloth_Qwen3-Coder-Next-GGUF",
@@ -2374,6 +2388,7 @@
     "hf_ds_6a621659c3e05052122482a1",
     "hf_ds_6a7609d6663f80dd30d388fc",
     "hf_ds_6ab65a7f909092518dca860f",
+    "hf_ds_6ac0c8249057bb51ee0f006b",
     "hf_ds_6acca32f6fa844eabec4e77b",
     "hf_ds_6ad4893ea6e143550bed4f47",
     "hf_ds_6ae993485240eb6b7ac68d30",
@@ -2515,6 +2530,7 @@
     "hf_peasantsmith_GLM-5.3-Flash-Maya-GGUF",
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
     "hf_unsloth_Qwen3-Coder-30B-A3B-Instruct-GGUF",
     "hf_unsloth_Qwen3-Coder-Next-GGUF"
@@ -2697,6 +2713,7 @@
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
     "hf_OsaurusAI_Diplodocus-preview-GGUF",
     "hf_peasantsmith_GLM-5.3-Flash-Maya-GGUF",
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
     "hf_unsloth_Qwen3-Coder-30B-A3B-Instruct-GGUF",
     "hf_unsloth_Qwen3-Coder-Next-GGUF"
@@ -4938,6 +4955,7 @@
     "hf_ds_6a96f1b1177b511ec1b92935",
     "hf_ds_6ab65a7f909092518dca860f",
     "hf_ds_6aba2c7aa8842e5c1f6e6ca4",
+    "hf_ds_6ac0c8249057bb51ee0f006b",
     "hf_ds_6ac0e3e0aadad5e0492a39f0",
     "hf_ds_6acca32f6fa844eabec4e77b",
     "hf_ds_6ad4893ea6e143550bed4f47",
@@ -5079,6 +5097,7 @@
     "hf_ds_6a96f1b1177b511ec1b92935",
     "hf_ds_6ab65a7f909092518dca860f",
     "hf_ds_6aba2c7aa8842e5c1f6e6ca4",
+    "hf_ds_6ac0c8249057bb51ee0f006b",
     "hf_ds_6ac0e3e0aadad5e0492a39f0",
     "hf_ds_6acca32f6fa844eabec4e77b",
     "hf_ds_6ad4893ea6e143550bed4f47",
@@ -5128,6 +5147,7 @@
     "hf_ds_6a4f0a92e633070a2d287ef9",
     "hf_ds_6a7609d6663f80dd30d388fc",
     "hf_ds_6ab65a7f909092518dca860f",
+    "hf_ds_6ac0c8249057bb51ee0f006b",
     "hf_ds_6ad4893ea6e143550bed4f47",
     "hf_ds_6ae993485240eb6b7ac68d30"
   ],
@@ -5208,6 +5228,7 @@
     "hf_ds_6a621659c3e05052122482a1",
     "hf_ds_6a7609d6663f80dd30d388fc",
     "hf_ds_6ab65a7f909092518dca860f",
+    "hf_ds_6ac0c8249057bb51ee0f006b",
     "hf_ds_6acca32f6fa844eabec4e77b",
     "hf_ds_6ad4893ea6e143550bed4f47",
     "hf_ds_6ae993485240eb6b7ac68d30",
@@ -5389,7 +5410,8 @@
     "hf_ds_66f27f215dfdba5747322656",
     "hf_ds_67cac990bdf9000d16109b38",
     "hf_ds_6a1f3e49aa35c86b3f108f05",
-    "hf_ds_6a6941268f214bd8f2a1221a"
+    "hf_ds_6a6941268f214bd8f2a1221a",
+    "hf_ds_6ac0c8249057bb51ee0f006b"
   ],
   "license:cdla-sharing-1.0": [
     "hf_ds_645e8da96320b0efe40ade7a"
@@ -5530,6 +5552,7 @@
     "hf_nvidia_NVIDIA-Nemotron-3-Nano-4B-BF16",
     "hf_nvidia_NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
     "hf_nvidia_Qwen2.5-VL-7B-Instruct-NVFP4",
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
     "hf_zai-org_GLM-5.3"
   ],
@@ -5577,6 +5600,7 @@
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF"
   ],
   "long-context": [
@@ -5597,6 +5621,9 @@
   ],
   "macroeconomics": [
     "hf_ds_69c2419dda894d8e5757461f"
+  ],
+  "manifest": [
+    "hf_ds_6ac0c8249057bb51ee0f006b"
   ],
   "manipulation": [
     "hf_ds_6a2a5f5f2ef38e1f849a8ebf",
@@ -5815,6 +5842,7 @@
     "hf_ds_6a621659c3e05052122482a1",
     "hf_ds_6a702b9b89beb4ee925c3e28",
     "hf_ds_6a7609d6663f80dd30d388fc",
+    "hf_ds_6ac0c8249057bb51ee0f006b",
     "hf_ds_6acca32f6fa844eabec4e77b",
     "hf_ds_6ad4893ea6e143550bed4f47",
     "hf_ds_6ae993485240eb6b7ac68d30",
@@ -5920,6 +5948,7 @@
     "hf_ds_6a7609d6663f80dd30d388fc",
     "hf_ds_6a9ea0a77ac9cae1afea0d24",
     "hf_ds_6ab65a7f909092518dca860f",
+    "hf_ds_6ac0c8249057bb51ee0f006b",
     "hf_ds_6ac0e3e0aadad5e0492a39f0",
     "hf_ds_6acca32f6fa844eabec4e77b",
     "hf_ds_6ad4893ea6e143550bed4f47",
@@ -6074,6 +6103,9 @@
   ],
   "neat": [
     "hf_ds_6a18ded575c463d5aecfcf4d"
+  ],
+  "nemotron": [
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF"
   ],
   "nemotron-3": [
     "hf_nvidia_NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4"
@@ -6257,6 +6289,7 @@
     "hf_farbodtavakkoli_OTel-2.0-LLM-31B-IT"
   ],
   "post-training": [
+    "hf_ds_6ac0c8249057bb51ee0f006b",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF"
   ],
   "postgres": [
@@ -6270,7 +6303,8 @@
     "hf_ds_670f9e9fe97bd0eec84c3118"
   ],
   "pre-training": [
-    "hf_ds_6a153f136ea5882878c26693"
+    "hf_ds_6a153f136ea5882878c26693",
+    "hf_ds_6ac0c8249057bb51ee0f006b"
   ],
   "precancer": [
     "hf_ds_6a2ec08ae425e2822f53fef3"
@@ -6313,6 +6347,9 @@
   ],
   "prompts": [
     "hf_ds_65ce59255f233e28db20fe4f"
+  ],
+  "provenance": [
+    "hf_ds_6ac0c8249057bb51ee0f006b"
   ],
   "proxy": [
     "automated-nginx-reverse-proxy-configurator",
@@ -6377,7 +6414,8 @@
     "hf_nvidia_Gemma-4-26B-A4B-NVFP4",
     "hf_nvidia_Gemma-4-31B-IT-NVFP4",
     "hf_nvidia_Qwen2.5-VL-7B-Instruct-NVFP4",
-    "hf_nvidia_Qwen3.6-35B-A3B-NVFP4"
+    "hf_nvidia_Qwen3.6-35B-A3B-NVFP4",
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF"
   ],
   "question-answering": [
     "hf_ds_64edb45c5c9245397fc83a26",
@@ -6822,6 +6860,7 @@
     "hf_ds_6ab65a7f909092518dca860f",
     "hf_ds_6aba2c7aa8842e5c1f6e6ca4",
     "hf_ds_6abe7b0d6fa702d077c7dadf",
+    "hf_ds_6ac0c8249057bb51ee0f006b",
     "hf_ds_6ac0e3e0aadad5e0492a39f0",
     "hf_ds_6ac6b608bd990480ebe6e800",
     "hf_ds_6acca32f6fa844eabec4e77b",
@@ -6877,6 +6916,7 @@
     "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit",
     "hf_trl-internal-testing_tiny-Qwen2ForCausalLM-2.5",
     "hf_trl-internal-testing_tiny-Qwen3ForCausalLM",
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
     "hf_unsloth_Qwen3-Coder-30B-A3B-Instruct-GGUF",
     "hf_unsloth_Qwen3-Coder-Next-GGUF",
@@ -7184,6 +7224,7 @@
     "hf_ds_6a580014dab1978b184dc4a0",
     "hf_ds_6a68e4ea0c35d2a3ed8c033e",
     "hf_ds_6a8c52a903fa052d1016eb4a",
+    "hf_ds_6ac0c8249057bb51ee0f006b",
     "hf_ds_6ac0e3e0aadad5e0492a39f0",
     "hf_ds_6adcd18137bf4e9e975fd5cd"
   ],
@@ -7913,6 +7954,7 @@
     "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit",
     "hf_trl-internal-testing_tiny-Qwen2ForCausalLM-2.5",
     "hf_trl-internal-testing_tiny-Qwen3ForCausalLM",
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
     "hf_unsloth_Qwen3-Coder-30B-A3B-Instruct-GGUF",
     "hf_unsloth_Qwen3-Coder-Next-GGUF",
@@ -8015,6 +8057,9 @@
   ],
   "tracking": [
     "hf_ds_692ecca11aad0a1d75ac057c"
+  ],
+  "training-data": [
+    "hf_ds_6ac0c8249057bb51ee0f006b"
   ],
   "traits": [
     "hf_ds_66674f5483de542b724d771e"
@@ -8122,6 +8167,9 @@
   "tumor-progression": [
     "hf_ds_6a2ec08ae425e2822f53fef3"
   ],
+  "turintech": [
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF"
+  ],
   "twilio": [
     "twilio-sms-api"
   ],
@@ -8148,6 +8196,9 @@
   ],
   "urdf": [
     "hf_ds_6a409561222ffbb14f69924c"
+  ],
+  "urls": [
+    "hf_ds_6ac0c8249057bb51ee0f006b"
   ],
   "v": [
     "hf_ds_68a7fb1964bbb2ec688d1af2"
@@ -8176,7 +8227,8 @@
     "hf_ds_65c1411cd4c3b8dff2e5e33c",
     "hf_ds_68d557964414197cfe5a942a",
     "hf_microsoft_Phi-3.5-vision-instruct",
-    "hf_peasantsmith_GLM-5.3-Flash-Maya-GGUF"
+    "hf_peasantsmith_GLM-5.3-Flash-Maya-GGUF",
+    "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF"
   ],
   "vision-language-action": [
     "hf_ds_6a5485bf73e76a43b79498f6",

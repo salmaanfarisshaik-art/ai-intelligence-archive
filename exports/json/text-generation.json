@@ -11152,6 +11152,37 @@
     "local_path": "models/trl-internal-testing/hf_trl-internal-testing_tiny-random-LlamaForCausalLM.json"
   },
   {
+    "id": "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+    "title": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+    "category": "text-generation",
+    "source": "Hugging Face",
+    "tags": [
+      "artemis",
+      "base_model:nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "base_model:quantized:nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "conversational",
+      "endpoints_compatible",
+      "gguf",
+      "imatrix",
+      "license:other",
+      "llama.cpp",
+      "nemotron",
+      "quantized",
+      "region:us",
+      "text-generation",
+      "turintech",
+      "vision"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+    "local_path": "models/turintech/hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF.json"
+  },
+  {
     "id": "hf_txn545_Qwen3.5-122B-A10B-NVFP4",
     "title": "txn545/Qwen3.5-122B-A10B-NVFP4",
     "category": "text-generation",

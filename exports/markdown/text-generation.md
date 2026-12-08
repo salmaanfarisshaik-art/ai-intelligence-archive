@@ -4689,6 +4689,12 @@
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/trl-internal-testing/tiny-random-LlamaForCausalLM](https://huggingface.co/trl-internal-testing/tiny-random-LlamaForCausalLM)
 
+## turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF
+- **ID**: hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF
+- **Source**: Hugging Face
+- **URL**: [https://huggingface.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF](https://huggingface.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF)
+- **Tags**: artemis, base_model:nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16, base_model:quantized:nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16, conversational, endpoints_compatible, gguf, imatrix, license:other, llama.cpp, nemotron, quantized, region:us, text-generation, turintech, vision
+
 ## txn545/Qwen3.5-122B-A10B-NVFP4
 - **ID**: hf_txn545_Qwen3.5-122B-A10B-NVFP4
 - **Source**: Hugging Face

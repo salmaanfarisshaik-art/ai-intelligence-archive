@@ -31350,6 +31350,7 @@ hf_ds_6aa585f5e13985455758f8eb,sjkhfuk/fofo,dataset,HuggingFace Datasets,region:
 hf_ds_6ab65a7f909092518dca860f,XiaomiMiMo/MiMo-V2.6-RL-oss,dataset,HuggingFace Datasets,format:parquet|library:datasets|library:mlcroissant|library:pandas|library:polars|license:apache-2.0|modality:document|modality:image|modality:text|region:us|size_categories:1K<n<10K,https://huggingface.co/datasets/XiaomiMiMo/MiMo-V2.6-RL-oss
 hf_ds_6aba2c7aa8842e5c1f6e6ca4,Sharpa-Robotics/SharpaDex-v1.0,dataset,HuggingFace Datasets,bimanual-manipulation|dexterous-manipulation|imitation-learning|language-conditioned-robotics|lerobot|library:datasets|library:lerobot|library:mlcroissant|license:cc-by-nc-4.0|modality:video|region:us|robotics|size_categories:100K<n<1M|tactile-sensing|visuomotor-learning,https://huggingface.co/datasets/Sharpa-Robotics/SharpaDex-v1.0
 hf_ds_6abe7b0d6fa702d077c7dadf,andrzejnovak/higgs-4l-measurement-data,dataset,HuggingFace Datasets,benchmark|high-energy-physics|license:other|physics|region:us,https://huggingface.co/datasets/andrzejnovak/higgs-4l-measurement-data
+hf_ds_6ac0c8249057bb51ee0f006b,Battam/training-data-foundation,dataset,HuggingFace Datasets,data-catalog|format:parquet|library:datasets|library:mlcroissant|library:pandas|library:polars|license:cc0-1.0|manifest|modality:tabular|modality:text|post-training|pre-training|provenance|region:us|size_categories:10K<n<100K|training-data|urls,https://huggingface.co/datasets/Battam/training-data-foundation
 hf_ds_6ac0e3e0aadad5e0492a39f0,roisincrtai/ptb-xl-1.0.3,dataset,HuggingFace Datasets,format:text|library:datasets|library:mlcroissant|modality:text|region:us|size_categories:10K<n<100K,https://huggingface.co/datasets/roisincrtai/ptb-xl-1.0.3
 hf_ds_6ac6b608bd990480ebe6e800,carlotabronze/sm-stuff,dataset,HuggingFace Datasets,region:us,https://huggingface.co/datasets/carlotabronze/sm-stuff
 hf_ds_6acca32f6fa844eabec4e77b,lerobot/FineART,dataset,HuggingFace Datasets,LeRobot|arxiv:2609.36416|bimanual-manipulation|format:parquet|library:dask|library:datasets|library:lerobot|library:mlcroissant|library:polars|license:cc-by-4.0|modality:tabular|modality:text|modality:timeseries|modality:video|region:us|robotics|size_categories:100M<n<1B|subtask-annotations|task_categories:robotics|vision-language-action,https://huggingface.co/datasets/lerobot/FineART
@@ -32774,6 +32775,7 @@ hf_trl-internal-testing_tiny-Qwen3ForCausalLM,trl-internal-testing/tiny-Qwen3For
 hf_trl-internal-testing_tiny-Qwen3ForCausalLM-Instruct-2507,trl-internal-testing/tiny-Qwen3ForCausalLM-Instruct-2507,text-generation,Hugging Face,,https://huggingface.co/trl-internal-testing/tiny-Qwen3ForCausalLM-Instruct-2507
 hf_trl-internal-testing_tiny-Qwen3MoeForCausalLM,trl-internal-testing/tiny-Qwen3MoeForCausalLM,text-generation,Hugging Face,,https://huggingface.co/trl-internal-testing/tiny-Qwen3MoeForCausalLM
 hf_trl-internal-testing_tiny-random-LlamaForCausalLM,trl-internal-testing/tiny-random-LlamaForCausalLM,text-generation,Hugging Face,,https://huggingface.co/trl-internal-testing/tiny-random-LlamaForCausalLM
+hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF,turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF,text-generation,Hugging Face,artemis|base_model:nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16|base_model:quantized:nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16|conversational|endpoints_compatible|gguf|imatrix|license:other|llama.cpp|nemotron|quantized|region:us|text-generation|turintech|vision,https://huggingface.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF
 hf_txn545_Qwen3.5-122B-A10B-NVFP4,txn545/Qwen3.5-122B-A10B-NVFP4,text-generation,Hugging Face,,https://huggingface.co/txn545/Qwen3.5-122B-A10B-NVFP4
 hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF,ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF,text-generation,Hugging Face,arxiv:2604.18556|arxiv:2605.00649|base_model:quantized:ukisai/Swift-1.5-Qwen3.8-27b|base_model:ukisai/Swift-1.5-Qwen3.8-27b|conversational|efficient-thinking|endpoints_compatible|gguf|gsq|imatrix|license:other|llama.cpp|post-training|qwen3_8|rco|reasoning|region:us|text-generation|token-efficient,https://huggingface.co/ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF
 hf_unsloth_DeepSeek-R1-0528-Qwen3-8B-GGUF,unsloth/DeepSeek-R1-0528-Qwen3-8B-GGUF,text-generation,Hugging Face,,https://huggingface.co/unsloth/DeepSeek-R1-0528-Qwen3-8B-GGUF
@@ -33063,6 +33065,7 @@ model_bartowski_deepseek_v4_flash_0731_gguf,bartowski/DeepSeek-V4-Flash-0731-GGU
 model_bartowski_deepseek_v4_flash_gguf,bartowski/DeepSeek-V4-Flash-GGUF,models,,,
 model_bartowski_dolphin3_0_llama3_1_8b_gguf,bartowski/Dolphin3.0-Llama3.1-8B-GGUF,models,,,
 model_bartowski_eva_qwen2_5_14b_v0_2_gguf,bartowski/EVA-Qwen2.5-14B-v0.2-GGUF,models,,,
+model_bartowski_flint_v1_1_gguf,bartowski/flint-v1.1-GGUF,models,,,
 model_bartowski_frostwolfai_frost_cyber_mini_uncensored_v1_1_gguf,bartowski/FrostWolfAI_Frost-Cyber-Mini-Uncensored-v1.1-GGUF,models,,,
 model_bartowski_gemma_2_27b_it_gguf,bartowski/gemma-2-27b-it-GGUF,models,,,
 model_bartowski_gemma_2_2b_it_abliterated_gguf,bartowski/gemma-2-2b-it-abliterated-GGUF,models,,,
@@ -33771,6 +33774,7 @@ model_liquidai_lfm2_5_350m_gguf,LiquidAI/LFM2.5-350M-GGUF,models,,,
 model_liquidai_lfm2_5_8b_a1b,LiquidAI/LFM2.5-8B-A1B,models,,,
 model_liquidai_lfm2_5_8b_a1b_dspark_gguf,LiquidAI/LFM2.5-8B-A1B-DSpark-GGUF,models,,,
 model_liquidai_lfm2_5_8b_a1b_gguf,LiquidAI/LFM2.5-8B-A1B-GGUF,models,,,
+model_liquidai_lfm2_700m_gguf,LiquidAI/LFM2-700M-GGUF,models,,,
 model_liquidai_lfm2_8b_a1b,LiquidAI/LFM2-8B-A1B,models,,,
 model_liquidai_lfm3_1_7b,LiquidAI/LFM3-1.7B,models,,,
 model_liquidai_lfm3_1_7b_gguf,LiquidAI/LFM3-1.7B-GGUF,models,,,
@@ -34753,6 +34757,8 @@ model_tensorfold_nvidia_nemotron_3_5_lightning_30b_a3b_mlx_4bit,TensorFold/NVIDI
 model_thaurock_deepseek_r1_distill_llama_70b_abliterated_gguf,Thaurock/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF,models,,,
 model_thaurock_qwen3_5_122b_a10b_abliterated_gguf,Thaurock/Qwen3.5-122B-A10B-abliterated-GGUF,models,,,
 model_thaurock_qwen3_coder_30b_a3b_instruct_abliterated_gguf,Thaurock/Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF,models,,,
+model_thaurock_z_deepseek_r1_distill_llama_70b_abliterated_gguf,Thaurock-z/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF,models,,,
+model_thaurock_z_qwen3_5_122b_a10b_abliterated_gguf,Thaurock-z/Qwen3.5-122B-A10B-abliterated-GGUF,models,,,
 model_thebloke_deepseek_coder_6_7b_base_awq,TheBloke/deepseek-coder-6.7B-base-AWQ,models,,,
 model_thebloke_deepseek_coder_6_7b_instruct_awq,TheBloke/deepseek-coder-6.7B-instruct-AWQ,models,,,
 model_thebloke_llama_2_7b_chat_gguf,TheBloke/Llama-2-7B-Chat-GGUF,models,,,
@@ -62405,6 +62411,7 @@ rss_https://openai.com/business/customer-stories/intuit,,news,OpenAI Blog,,https
 rss_https://openai.com/business/customer-stories/leave-a-nest,,news,OpenAI Blog,,https://openai.com/business/customer-stories/leave-a-nest
 rss_https://openai.com/business/customer-stories/momentic,,news,OpenAI Blog,,https://openai.com/business/customer-stories/momentic
 rss_https://openai.com/business/customer-stories/netomi-2026,,news,OpenAI Blog,,https://openai.com/business/customer-stories/netomi-2026
+rss_https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex,,news,OpenAI Blog,,https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
 rss_https://openai.com/business/customer-stories/pillsbury,,news,OpenAI Blog,,https://openai.com/business/customer-stories/pillsbury
 rss_https://openai.com/business/customer-stories/revolut,,news,OpenAI Blog,,https://openai.com/business/customer-stories/revolut
 rss_https://openai.com/business/customer-stories/richpanel-ai-customer-support,,news,OpenAI Blog,,https://openai.com/business/customer-stories/richpanel-ai-customer-support
@@ -63279,6 +63286,7 @@ rss_https://openai.com/index/merge-builds-with-openai,,news,OpenAI Blog,,https:/
 rss_https://openai.com/index/meta-learning-for-wrestling,,news,OpenAI Blog,,https://openai.com/index/meta-learning-for-wrestling
 rss_https://openai.com/index/microscope,,news,OpenAI Blog,,https://openai.com/index/microscope
 rss_https://openai.com/index/microsoft-invests-in-and-partners-with-openai,,news,OpenAI Blog,,https://openai.com/index/microsoft-invests-in-and-partners-with-openai
+rss_https://openai.com/index/millennium-expands-openai-access,,news,OpenAI Blog,,https://openai.com/index/millennium-expands-openai-access
 rss_https://openai.com/index/mirakl,,news,OpenAI Blog,,https://openai.com/index/mirakl
 rss_https://openai.com/index/mixi,,news,OpenAI Blog,,https://openai.com/index/mixi
 rss_https://openai.com/index/mixpanel-incident,,news,OpenAI Blog,,https://openai.com/index/mixpanel-incident
@@ -63780,6 +63788,7 @@ rss_https://openai.com/index/virgin-atlantic,,news,OpenAI Blog,,https://openai.c
 rss_https://openai.com/index/virgin-atlantic-oliver-byers,,news,OpenAI Blog,,https://openai.com/index/virgin-atlantic-oliver-byers
 rss_https://openai.com/index/virgin-atlantic/chatgpt-work,,news,OpenAI Blog,,https://openai.com/index/virgin-atlantic/chatgpt-work
 rss_https://openai.com/index/vpt,,news,OpenAI Blog,,https://openai.com/index/vpt
+rss_https://openai.com/index/vulnerability-response-with-ai,,news,OpenAI Blog,,https://openai.com/index/vulnerability-response-with-ai
 rss_https://openai.com/index/warp,,news,OpenAI Blog,,https://openai.com/index/warp
 rss_https://openai.com/index/wasmer,,news,OpenAI Blog,,https://openai.com/index/wasmer
 rss_https://openai.com/index/wayfair,,news,OpenAI Blog,,https://openai.com/index/wayfair
