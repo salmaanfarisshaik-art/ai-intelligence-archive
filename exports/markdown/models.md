@@ -1384,6 +1384,10 @@
 - **ID**: model_crusoeai_deepseek_v4_flash_bf16
 - **Source**: 
 
+## Cudecnik/Qwen4-35B-A3B-steering-matrix
+- **ID**: model_cudecnik_qwen4_35b_a3b_steering_matrix
+- **Source**: 
+
 ## culturerevolt/gemma-4-12b-heretic-abliterated-GGUF
 - **ID**: model_culturerevolt_gemma_4_12b_heretic_abliterated_gguf
 - **Source**: 
@@ -2172,6 +2176,10 @@
 - **ID**: model_failspy_meta_llama_3_8b_instruct_abliterated_v3
 - **Source**: 
 
+## FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF
+- **ID**: model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v2_gguf
+- **Source**: 
+
 ## farbodtavakkoli/OTel-2.0-Decision-26B-A4B-4bit
 - **ID**: model_farbodtavakkoli_otel_2_0_decision_26b_a4b_4bit
 - **Source**: 
@@ -2274,6 +2282,10 @@
 
 ## FrostWolfAI/Frost-Cyber-Mini-Uncensored-v1.1-GGUF
 - **ID**: model_frostwolfai_frost_cyber_mini_uncensored_v1_1_gguf
+- **Source**: 
+
+## gabriellarson/ERNIE-4.5-300B-A47B-PT-GGUF
+- **ID**: model_gabriellarson_ernie_4_5_300b_a47b_pt_gguf
 - **Source**: 
 
 ## GadflyII/GLM-4.7-Flash-NVFP4
@@ -6724,6 +6736,10 @@
 - **ID**: model_radixark_qwen3_8_27b_dspark
 - **Source**: 
 
+## RadixArk/Qwen4-35B-A3B-Dflash2
+- **ID**: model_radixark_qwen4_35b_a3b_dflash2
+- **Source**: 
+
 ## rapatsky/Hy-Memory-30B-A3B-GGUF
 - **ID**: model_rapatsky_hy_memory_30b_a3b_gguf
 - **Source**: 
@@ -7436,6 +7452,10 @@
 - **ID**: model_tensorfold_nvidia_nemotron_3_5_lightning_30b_a3b_mlx_4bit
 - **Source**: 
 
+## Thaurock/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF
+- **ID**: model_thaurock_deepseek_r1_distill_llama_70b_abliterated_gguf
+- **Source**: 
+
 ## Thaurock/Qwen3.5-122B-A10B-abliterated-GGUF
 - **ID**: model_thaurock_qwen3_5_122b_a10b_abliterated_gguf
 - **Source**: 
@@ -7882,6 +7902,10 @@
 
 ## unsloth/flint-GGUF
 - **ID**: model_unsloth_flint_gguf
+- **Source**: 
+
+## unsloth/flint-v1.1-GGUF
+- **ID**: model_unsloth_flint_v1_1_gguf
 - **Source**: 
 
 ## unsloth/gemma-2-27b
@@ -8646,6 +8670,10 @@
 
 ## xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic
 - **ID**: model_xtools_at_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic
+- **Source**: 
+
+## Xylolabs/ERNIE-5.5-Flash-Preview-GGUF
+- **ID**: model_xylolabs_ernie_5_5_flash_preview_gguf
 - **Source**: 
 
 ## YanissAmz/Hy3-295B-A21B-GGUF

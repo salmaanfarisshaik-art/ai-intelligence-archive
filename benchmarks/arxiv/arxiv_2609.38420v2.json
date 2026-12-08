@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2609.38420v2",
+  "schema_version": "1.0",
+  "name": "What Was Said, Not What Was 'Thought': Type-6 Logic for CoT Verification",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2609.38420v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LO",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2609.38420v2",
+    "updated": "2026-12-07T18:38:40Z",
+    "published": "2026-09-29T19:13:28Z",
+    "title": "What Was Said, Not What Was 'Thought': Type-6 Logic for CoT Verification",
+    "summary": "We introduce Type-6 logic, a variant of dynamic epistemic logic augmented with two operators (uncertainty and recurrence), designed to model the inferential dynamics of contemporary large language model (LLM) chain-of-thought (CoT) reasoning. Type-6 accounts for common LLM reasoning pathologies such as unlicensed revision, enthymemes, loopbacks, and unverifiable or incorrect claims. We propose a verifier based on Type-6 that builds a graph out of the trace, and checks it against Type-6's axioms and inference rules. We evaluate it on LLM-generated CoTs across four splits spanning formal and informal reasoning. In our corpus, our verifier shows that derived contradiction is the most common proposition-level hard contradiction, and a median of 2.5% of the propositions of a trace are relevant to the final derivation. Our analysis shows that other verification methods (LLM-judges, other neurosymbolic approaches, etc.) are not interchangeable, within or across underlying models. However, when evaluated by convergent and discriminant validity, Type-6 behaves as a structural measure: on average, it correlates more with LLM-judges and PRMs than they do with each other. LLM-judges asked about the same constructs agree with Type-6 markedly more. However, unlike LLM-judges, Type-6 is uncorrelated with a model-free baseline capturing surface-level features such as type-token ratio or repetition. We prove the verification pass runs in linear time, and the full pipeline in polynomial time when paths are sampled; exhaustive path enumeration is exponential in the worst case, and capped in practice. We release our logic specification and artefacts.",
+    "primary_category": "cs.LO"
+  },
+  "retrieval_timestamp": "2026-12-08T09:52:05Z",
+  "last_updated": "2026-12-07T18:38:40Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2609.38420v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -4,10 +4,10 @@
   "author": "paperswithbacktest",
   "disabled": false,
   "gated": "manual",
-  "lastModified": "2026-12-07T09:26:04.000Z",
+  "lastModified": "2026-12-08T09:13:30.000Z",
   "likes": 0,
   "private": false,
-  "sha": "0fec7c539a2311304ab2058a858d7be2b00b0b1d",
+  "sha": "dff77a452f10580b98da9bf22d688f39aedd0384",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tPrediction Markets Daily Trades\n\t\n\nEvery trade on every outcome token of every Polymarket market since November 2022, as recorded on chain: when, which token, at what price, how much, who took liquidity and who provided it, and since when each of the two wallets had been trading. One row per fill, one file per month (data/train-YYYY-MM.parquet). The same fills as PredictionMarkets-Hourly-Price and PredictionMarkets-Daily-Price: a token's daily volume and n_trades are the sum and… See the full description on the dataset page: https://huggingface.co/datasets/paperswithbacktest/PredictionMarkets-Daily-Trades.",
   "downloads": 48462,
   "tags": [

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2605.08647v2",
+  "schema_version": "1.0",
+  "name": "AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2605.08647v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2605.08647v2",
+    "updated": "2026-12-07T18:56:22Z",
+    "published": "2026-05-09T03:35:09Z",
+    "title": "AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators",
+    "summary": "Multi-agent systems achieve state-of-the-art outcomes through peer collaboration. However, when an agent in the pipeline silently drops a constraint, the system's final output may look correct even though the reasoning chain was quietly corrupted, and existing outcome-based evaluations are blind to such multi-hop process failures. To make these vulnerabilities measurable before deployment, we introduce AgentCollabBench, a diagnostic benchmark of 900 human-validated tasks spanning software engineering, DevOps, and data engineering. Each task isolates one of four behavioral risks: instruction decay (does a constraint survive peer pressure?), false-belief contagion (does a falsehood spread through consensus?), context leakage (does information bleed between tasks?), and tracer durability (does marked data reach the final agent?). Evaluating ten LLM backbones, we expose model-specific vulnerability profiles invisible to outcome-only evaluation that persist across model scale. The metrics are associated with task success but not reducible to it: among runs that pass their task, experts escalate metric-flagged runs for human review 19.4 percentage points more often than unflagged ones. Beyond per-model differences, communication topology emerges as a primary risk factor, associated with 7-40% of the variance in multi-hop information survival. The effect traces to a synthesis bottleneck specific to converging-DAG nodes: an agent weighing competing parent inputs discards constraints carried by a minority branch, a bottleneck structurally absent from linear chains. AGENTCOLLABBENCH demonstrates that suboptimal topology can silently erase the safeguards of highly capable models, arguing that multi-agent reliability is fundamentally a structural problem and that scaling model intelligence alone is no substitute for architecture.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-08T09:52:05Z",
+  "last_updated": "2026-12-07T18:56:22Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2605.08647v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

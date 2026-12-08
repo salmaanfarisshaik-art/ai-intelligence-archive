@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:37:15Z",
+  "generated_at": "2026-12-08T09:54:07Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -1645,6 +1645,11 @@
       "source_id": "model_bartowski_eva_qwen2_5_14b_v0_2_gguf",
       "target_id": "hf_nothingiisreal_Reddit-Dirty-And-WritingPrompts",
       "type": "trained_on"
+    },
+    {
+      "source_id": "model_bartowski_flint_v1_1_gguf",
+      "target_id": "hf_RecursiveSI_flint-v1.1",
+      "type": "derived_from"
     },
     {
       "source_id": "model_bartowski_frostwolfai_frost_cyber_mini_uncensored_v1_1_gguf",
@@ -4909,6 +4914,11 @@
     {
       "source_id": "model_liquidai_lfm2_5_8b_a1b_gguf",
       "target_id": "hf_LiquidAI_LFM2.5-8B-A1B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_liquidai_lfm2_700m_gguf",
+      "target_id": "hf_LiquidAI_LFM2-700M",
       "type": "derived_from"
     },
     {
@@ -10194,6 +10204,16 @@
     {
       "source_id": "model_thaurock_qwen3_coder_30b_a3b_instruct_abliterated_gguf",
       "target_id": "hf_huihui-ai_Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_thaurock_z_deepseek_r1_distill_llama_70b_abliterated_gguf",
+      "target_id": "hf_huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_thaurock_z_qwen3_5_122b_a10b_abliterated_gguf",
+      "target_id": "hf_wangzhang_Qwen3.5-122B-A10B-abliterix",
       "type": "derived_from"
     },
     {

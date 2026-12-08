@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2412.04020v4",
+  "schema_version": "1.0",
+  "name": "PriorMotion: Generative Class-Agnostic Motion Prediction with Raster-Vector Motion Field Priors",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2412.04020v4",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2412.04020v4",
+    "updated": "2026-12-07T18:48:59Z",
+    "published": "2024-12-05T09:56:24Z",
+    "title": "PriorMotion: Generative Class-Agnostic Motion Prediction with Raster-Vector Motion Field Priors",
+    "summary": "Reliable spatial and motion perception is essential for safe autonomous navigation. Recently, class-agnostic motion prediction on bird's-eye view (BEV) cell grids derived from LiDAR point clouds has gained significant attention. However, existing frameworks typically perform cell classification and motion prediction on a per-pixel basis, neglecting important motion field priors such as rigidity constraints, temporal consistency, and future interactions between agents. These limitations lead to degraded performance, particularly in sparse and distant regions. To address these challenges, we introduce PriorMotion, an innovative generative framework designed for class-agnostic motion prediction that integrates essential motion priors by modeling them as distributions within a structured latent space. Specifically, our method captures structured motion priors using raster-vector representations and employs a variational autoencoder with distinct dynamic and static components to learn future motion distributions in the latent space. Experiments on the nuScenes dataset demonstrate that PriorMotion outperforms state-of-the-art methods across both traditional metrics and our newly proposed evaluation criteria. Notably, we achieve improvements of approximately 15.24% in accuracy for fast-moving objects, an 3.59% increase in generalization, a reduction of 0.0163 in motion stability, and a 31.52% reduction in prediction errors in distant regions. Further validation on FMCW LiDAR sensors confirms the robustness of our approach. Code is available at https://github.com/curryqka/PriorMotion.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-08T09:52:05Z",
+  "last_updated": "2026-12-07T18:48:59Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2412.04020v4"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

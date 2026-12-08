@@ -1960,6 +1960,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.07457v1](http://arxiv.org/abs/2608.07457v1)
 
+## Controlled Memory Interference in Continual LLM Agents
+- **ID**: arxiv_2608.07622v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.07622v2](http://arxiv.org/abs/2608.07622v2)
+
 ## Protecting patient privacy in clinical foundation models: Technical and legal perspectives
 - **ID**: arxiv_2608.07705v2
 - **Source**: ArXiv
@@ -6029,4 +6034,44 @@
 - **ID**: arxiv_2612.07926v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.07926v1](http://arxiv.org/abs/2612.07926v1)
+
+## Can Ocean Dynamics Unlock Near Real-Time Underwater Acoustic Communications?
+- **ID**: arxiv_2612.11612v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11612v1](http://arxiv.org/abs/2612.11612v1)
+
+## When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift
+- **ID**: arxiv_2612.11614v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11614v1](http://arxiv.org/abs/2612.11614v1)
+
+## The Trace of a Lucky Answer: Measuring Confidence on Chain-Following Tasks
+- **ID**: arxiv_2612.11641v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11641v1](http://arxiv.org/abs/2612.11641v1)
+
+## Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR
+- **ID**: arxiv_2612.11646v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11646v1](http://arxiv.org/abs/2612.11646v1)
+
+## SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics
+- **ID**: arxiv_2612.11667v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11667v1](http://arxiv.org/abs/2612.11667v1)
+
+## The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture
+- **ID**: arxiv_2612.11677v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11677v1](http://arxiv.org/abs/2612.11677v1)
+
+## Data-Aware Inductive Miner (Extended Version)
+- **ID**: arxiv_2612.11704v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11704v1](http://arxiv.org/abs/2612.11704v1)
+
+## Action Decision Models for Computer Use
+- **ID**: arxiv_2612.11711v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11711v1](http://arxiv.org/abs/2612.11711v1)
 

@@ -110,3 +110,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02353v1](http://arxiv.org/abs/2612.02353v1)
 
+## Absence and Presence of Noise-Robust Quantum Learning Advantage
+- **ID**: arxiv_2612.11662v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11662v1](http://arxiv.org/abs/2612.11662v1)
+

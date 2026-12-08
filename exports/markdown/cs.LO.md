@@ -25,6 +25,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.36279v3](http://arxiv.org/abs/2609.36279v3)
 
+## What Was Said, Not What Was 'Thought': Type-6 Logic for CoT Verification
+- **ID**: arxiv_2609.38420v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.38420v2](http://arxiv.org/abs/2609.38420v2)
+
 ## Beyond LLM Judge: Mechanical Verification for Agentic Autoformalization
 - **ID**: arxiv_2610.20573v1
 - **Source**: ArXiv

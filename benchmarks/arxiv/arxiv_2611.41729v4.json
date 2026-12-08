@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.41729v4",
+  "schema_version": "1.0",
+  "name": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.41729v4",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.RO",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.41729v4",
+    "updated": "2026-12-07T18:33:31Z",
+    "published": "2026-11-30T17:44:56Z",
+    "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+    "summary": "Language-guided mobile navigation benefits from world models that forecast future egocentric views before acting. However, mode collapse and weak cross-domain generalization persist in navigation video world models built on pixel or latent representations. Rethinking world modeling from the perspective of robot simulation, we introduce Navigation Code World Model (NavCWM). Just as simulation separates programmatic scene modeling from sensor rendering, this training-free architecture decouples semantic path planning from visual rendering via executable 3D code. From partial egocentric observations, our agent harness synthesizes scene code with separate visual and collision layers. Closed-loop verification iteratively refines this code against visual, geometric, semantic, and reachability constraints before path planning. The verified program drives two rendering back ends: proxy-conditioned video generation and 3D Gaussian Splatting (3DGS). On Target-Bench, NavCWM raises a frozen video generator's weighted overall trajectory score from 0.277 to 0.503, surpassing the fine-tuned reference. The same scene proxies transfer zero-shot to two other renderers with comparable performance. In real-world 3DGS scans, this executable spatial memory improves semantic navigation success rate over episodic retrieval with fewer LLM tokens. To our knowledge, NavCWM is the first navigation code world model, pointing toward interpretable, verifiable, and generalizable world modeling for mobile robots.",
+    "primary_category": "cs.RO"
+  },
+  "retrieval_timestamp": "2026-12-08T09:52:05Z",
+  "last_updated": "2026-12-07T18:33:31Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.41729v4"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

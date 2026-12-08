@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2605.09002v2",
+  "schema_version": "1.0",
+  "name": "CT-IDP: Segmentation-Derived Quantitative Phenotypes for Interpretable Abdominal CT Disease Classification",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2605.09002v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2605.09002v2",
+    "updated": "2026-12-07T18:18:50Z",
+    "published": "2026-05-09T15:39:02Z",
+    "title": "CT-IDP: Segmentation-Derived Quantitative Phenotypes for Interpretable Abdominal CT Disease Classification",
+    "summary": "In this retrospective study, CT-IDP (CT Image-Derived Phenotypes) was developed using MERLIN abdominal CT (training, validation, and test sets: 15,175, 5,018, and 5,082 studies, respectively) and externally evaluated on two independent datasets: a private single-center dataset (n = 2,000) and AMOS (n = 1,107). Multi-organ segmentations generated using TotalSegmentator provided over 900 morphometric, attenuation, and contextual descriptors. Disease-specific elastic-net logistic regression models were compared with a DINOv3-based vision transformer using area under the receiver operating characteristic curve (AUC) and average precision (AP). Paired bootstrap comparisons and phenotype-stratified analyses were performed. Macro-AUC for CT-IDP versus DINOv3 was 0.897 versus 0.880 on MERLIN, 0.877 versus 0.857 on the private dataset, and 0.780 versus 0.756 on AMOS. Across eight shared findings, CT-IDP achieved higher AUC for abnormalities defined by organ size, attenuation, or calcific burden, whereas DINOv3 performed better for ascites and bowel obstruction. Segmentation-derived quantitative phenotypes achieved higher macro-AUC than a vision-transformer baseline across three datasets. Reduced performance for focal and spatial-pattern abnormalities highlights the complementary operating regimes of measurement and appearance-based classification.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-08T09:52:05Z",
+  "last_updated": "2026-12-07T18:18:50Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2605.09002v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

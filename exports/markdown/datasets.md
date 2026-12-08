@@ -389,6 +389,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_alienkevin_cantone
+- **Source**: 
+
+## 
 - **ID**: dataset_aline_gassenn_meddialog_audio
 - **Source**: 
 
@@ -893,6 +897,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_ato295_bnp_feed
+- **Source**: 
+
+## 
 - **ID**: dataset_atokforps_latent_v1_alpha_03
 - **Source**: 
 
@@ -1222,6 +1230,10 @@
 
 ## 
 - **ID**: dataset_behavior_1k_2026_challenge_rawdata
+- **Source**: 
+
+## 
+- **ID**: dataset_behavior_1k_zipped_datasets
 - **Source**: 
 
 ## 
@@ -1902,6 +1914,10 @@
 
 ## 
 - **ID**: dataset_codepawl_pixel_atlas_glb
+- **Source**: 
+
+## 
+- **ID**: dataset_codepawl_quaternius_glb
 - **Source**: 
 
 ## 
@@ -2674,6 +2690,10 @@
 
 ## 
 - **ID**: dataset_esa_philab_oceandepths
+- **Source**: 
+
+## 
+- **ID**: dataset_esmaeil9ss_tickdata
 - **Source**: 
 
 ## 
@@ -5837,6 +5857,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_infinigen_infinigen2_flying_indoors
+- **Source**: 
+
+## 
 - **ID**: dataset_initiacms_xlrs_bench_visual_grounding_en
 - **Source**: 
 
@@ -6413,6 +6437,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_keenable_ai_needle_results
+- **Source**: 
+
+## 
 - **ID**: dataset_kelvin34501_oakink_v2
 - **Source**: 
 
@@ -6810,6 +6838,10 @@
 
 ## 
 - **ID**: dataset_lhpku20010120_omni_edu
+- **Source**: 
+
+## 
+- **ID**: dataset_li_lab_mmlu_prox
 - **Source**: 
 
 ## 
@@ -8117,6 +8149,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_negar_foroutan_wikimixqa
+- **Source**: 
+
+## 
 - **ID**: dataset_neheller_kits_challenge_imaging
 - **Source**: 
 
@@ -9057,6 +9093,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_osv5m_osv5m
+- **Source**: 
+
+## 
 - **ID**: dataset_othmaneirl_maritime_visual_tracking_dataset_mvtd
 - **Source**: 
 
@@ -9098,6 +9138,10 @@
 
 ## 
 - **ID**: dataset_panxy1019_centeredsquare
+- **Source**: 
+
+## 
+- **ID**: dataset_paperswithbacktest_predictionmarkets_daily_markets
 - **Source**: 
 
 ## 
@@ -10045,6 +10089,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_sakethvemula_sslm_corpus_segments
+- **Source**: 
+
+## 
 - **ID**: dataset_salesforce_giftevalpretrain
 - **Source**: 
 
@@ -10861,6 +10909,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_szlholdings_frontier_54_runs
+- **Source**: 
+
+## 
 - **ID**: dataset_szlholdings_killinchu_osint_corpus
 - **Source**: 
 
@@ -11182,6 +11234,10 @@
 
 ## 
 - **ID**: dataset_timeseventeen_polymarket_v2
+- **Source**: 
+
+## 
+- **ID**: dataset_timjasperstue_atlas_120k
 - **Source**: 
 
 ## 
@@ -12257,6 +12313,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_yx21e_fire_eye_forecasts_preview
+- **Source**: 
+
+## 
 - **ID**: dataset_yx642_metricscenes
 - **Source**: 
 
@@ -12470,6 +12530,10 @@
 
 ## 
 - **ID**: dataset_zizc3_liveshell_community
+- **Source**: 
+
+## 
+- **ID**: dataset_zjq0455_zjq_videos
 - **Source**: 
 
 ## 

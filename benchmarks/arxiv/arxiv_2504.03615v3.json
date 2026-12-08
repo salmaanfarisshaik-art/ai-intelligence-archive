@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2504.03615v3",
+  "schema_version": "1.0",
+  "name": "Autonomous and Self-Adapting System for Synthetic Media Detection and Attribution",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2504.03615v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2504.03615v3",
+    "updated": "2026-12-07T18:43:05Z",
+    "published": "2025-04-04T17:33:59Z",
+    "title": "Autonomous and Self-Adapting System for Synthetic Media Detection and Attribution",
+    "summary": "Detecting AI-generated images is increasingly challenging as new generative models rapidly emerge. Existing detectors perform well on known sources but often fail to recognize images from unseen ones and cannot adapt without human supervision. To address these challenges, we propose AS-AID, an Autonomous and Self-Adaptive AI-Generated Image Identification framework that autonomously detects AI-generated images and integrates models of novel forensic sources without human intervention. AS-AID unifies three key capabilities: (1) an AI-Generated Image Identification subsystem that categorizes an unlabeled image stream into real, known synthetic sources, and unknown synthetic sources using an enhanced forensic embedding space; (2) a New Source Discovery subsystem that isolates high-purity clusters representing newly emerging forensic sources among unattributed images; and (3) an Autonomous Adaptation and Validation subsystem that dynamically expands the embedding space to accommodate novel microstructures and validates each update without human oversight. Extensive experiments demonstrate that AS-AID reliably discovers emerging AI sources, autonomously incorporates them into its model, and maintains high detection accuracy while existing detectors suffer substantial performance drops as new generators appear.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-08T09:52:05Z",
+  "last_updated": "2026-12-07T18:43:05Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2504.03615v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

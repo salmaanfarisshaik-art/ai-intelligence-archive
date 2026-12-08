@@ -885,6 +885,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.07721v3](http://arxiv.org/abs/2605.07721v3)
 
+## AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators
+- **ID**: arxiv_2605.08647v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.08647v2](http://arxiv.org/abs/2605.08647v2)
+
 ## Annotations Mitigate Post-Training Mode Collapse
 - **ID**: arxiv_2605.09995v2
 - **Source**: ArXiv
@@ -1559,6 +1564,11 @@
 - **ID**: arxiv_2607.13205v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.13205v2](http://arxiv.org/abs/2607.13205v2)
+
+## Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents
+- **ID**: arxiv_2607.13591v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.13591v4](http://arxiv.org/abs/2607.13591v4)
 
 ## ReasonLab: A Controlled and Auditable Evaluation of Prompting Techniques for Multiple-Choice QA
 - **ID**: arxiv_2607.14109v2
@@ -3689,6 +3699,11 @@
 - **ID**: arxiv_2609.23466v4
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.23466v4](http://arxiv.org/abs/2609.23466v4)
+
+## STEVE: Stabilizing Textual Gradient-Based Prompt Optimization via Error-Driven Refinement and Regularized Verification
+- **ID**: arxiv_2609.23716v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.23716v2](http://arxiv.org/abs/2609.23716v2)
 
 ## Re:CAP - Auditing Retrieval Coverage in Production RAG Pipelines
 - **ID**: arxiv_2609.24122v2
@@ -6004,4 +6019,19 @@
 - **ID**: arxiv_2612.07921v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.07921v1](http://arxiv.org/abs/2612.07921v1)
+
+## Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity
+- **ID**: arxiv_2612.11636v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11636v1](http://arxiv.org/abs/2612.11636v1)
+
+## SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi
+- **ID**: arxiv_2612.11651v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11651v1](http://arxiv.org/abs/2612.11651v1)
+
+## MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding
+- **ID**: arxiv_2612.11687v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11687v1](http://arxiv.org/abs/2612.11687v1)
 

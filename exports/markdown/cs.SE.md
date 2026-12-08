@@ -525,3 +525,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.04234v1](http://arxiv.org/abs/2612.04234v1)
 
+## Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe
+- **ID**: arxiv_2612.11660v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11660v1](http://arxiv.org/abs/2612.11660v1)
+

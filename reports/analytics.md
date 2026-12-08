@@ -1,32 +1,32 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 94761
+**Total Entities Tracked**: 94834
 
 ## Category Distribution
 
 - **skills**: 31000
 - **prompts**: 27178
 - **instruction_tuning**: 21000
-- **datasets**: 3134
-- **models**: 2223
-- **cs.CV**: 1983
+- **datasets**: 3150
+- **models**: 2230
+- **cs.CV**: 2004
 - **news**: 1492
 - **dataset**: 1286
-- **cs.AI**: 1206
-- **cs.CL**: 1201
+- **cs.AI**: 1215
+- **cs.CL**: 1207
 - **text-generation**: 1022
-- **cs.LG**: 721
-- **cs.RO**: 306
+- **cs.LG**: 726
+- **cs.RO**: 310
 - **cs.CR**: 136
-- **cs.SE**: 105
-- **cs.IR**: 65
+- **cs.SE**: 106
+- **cs.IR**: 66
 - **tool**: 60
 - **cs.HC**: 56
 - **cs.SD**: 51
 - **cs.CY**: 44
 - **cs.MA**: 31
 - **eess.IV**: 27
-- **quant-ph**: 22
+- **quant-ph**: 23
 - **eess.AS**: 21
 - **stat.ML**: 21
 - **cs.DB**: 17
@@ -49,7 +49,7 @@
 - **Tool**: 10
 - **cs.MM**: 10
 - **cond-mat.mtrl-sci**: 9
-- **cs.LO**: 8
+- **cs.LO**: 9
 - **eess.SY**: 8
 - **eess.SP**: 7
 - **IDE Rule**: 6
@@ -91,6 +91,7 @@
 - **math.MG**: 1
 - **math.NA**: 1
 - **math.NT**: 1
+- **math.ST**: 1
 - **physics.acc-ph**: 1
 - **physics.chem-ph**: 1
 - **physics.comp-ph**: 1
@@ -105,8 +106,8 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 32535
-- **ArXiv**: 6258
+- ****: 32558
+- **ArXiv**: 6308
 - **Hugging Face**: 2030
 - **OpenAI Blog**: 1466
 - **HuggingFace Datasets**: 286

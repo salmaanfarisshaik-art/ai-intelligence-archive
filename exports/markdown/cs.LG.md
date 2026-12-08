@@ -2955,6 +2955,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.37647v1](http://arxiv.org/abs/2610.37647v1)
 
+## MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control
+- **ID**: arxiv_2610.37647v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.37647v2](http://arxiv.org/abs/2610.37647v2)
+
 ## Attention as Lattice Gauge Theory: Relations Interact Only Through Wilson Loops
 - **ID**: arxiv_2610.37656v1
 - **Source**: ArXiv
@@ -3604,4 +3609,24 @@
 - **ID**: arxiv_2612.07984v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.07984v1](http://arxiv.org/abs/2612.07984v1)
+
+## What Learned KV-Cache Compensation Actually Repairs
+- **ID**: arxiv_2612.11620v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11620v1](http://arxiv.org/abs/2612.11620v1)
+
+## Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining
+- **ID**: arxiv_2612.11626v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11626v1](http://arxiv.org/abs/2612.11626v1)
+
+## HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models
+- **ID**: arxiv_2612.11675v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11675v1](http://arxiv.org/abs/2612.11675v1)
+
+## Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own
+- **ID**: arxiv_2612.11691v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11691v1](http://arxiv.org/abs/2612.11691v1)
 

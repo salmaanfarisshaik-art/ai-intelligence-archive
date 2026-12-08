@@ -4,10 +4,10 @@
   "author": "Thengbeo",
   "disabled": false,
   "gated": "manual",
-  "lastModified": "2026-12-07T23:27:13.000Z",
+  "lastModified": "2026-12-08T09:46:01.000Z",
   "likes": 0,
   "private": false,
-  "sha": "512a1e1fc1b1df19a448b53bb36e2cf6f54c47a2",
+  "sha": "8be97ed00ffcde9d0428b0730a707c7fd23e1d46",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tSolver 56 — AI Training Data\n\t\n\nData train AI sinh bởi 56 agent slot (AGENT_01–56), đồng bộ lên HF mỗi 30 phút trong lúc sản xuất.\n\n\t\n\t\t\n\t\n\t\n\t\tCấu trúc\n\t\n\n\ndata/loai1_solved.jsonl — Loại 1: mỗi dòng 1 item JSON {case_id, agent_id, difficulty_tier, question_text, assistant_content}; assistant_content dạng <think>...</think><response>...</response>. Tổng mục tiêu 15.596 case.\ndata/loai2_docs.jsonl — Loại 2 (think text / tài liệu giáo trình–bách khoa): mỗi dòng 1 record JSON {case_id… See the full description on the dataset page: https://huggingface.co/datasets/Thengbeo/data-v2.",
   "downloads": 67836,
   "tags": [

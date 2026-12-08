@@ -325,3 +325,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02360v1](http://arxiv.org/abs/2612.02360v1)
 
+## Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL
+- **ID**: arxiv_2612.11688v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11688v1](http://arxiv.org/abs/2612.11688v1)
+

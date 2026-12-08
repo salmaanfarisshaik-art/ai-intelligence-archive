@@ -1460,6 +1460,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.41729v2](http://arxiv.org/abs/2611.41729v2)
 
+## Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering
+- **ID**: arxiv_2611.41729v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41729v4](http://arxiv.org/abs/2611.41729v4)
+
 ## RoMA: VLM as Universal Robot Policy via Environment Scaling
 - **ID**: arxiv_2611.41797v1
 - **Source**: ArXiv
@@ -1529,4 +1534,19 @@
 - **ID**: arxiv_2612.07980v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.07980v1](http://arxiv.org/abs/2612.07980v1)
+
+## R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects
+- **ID**: arxiv_2612.11634v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11634v1](http://arxiv.org/abs/2612.11634v1)
+
+## From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots
+- **ID**: arxiv_2612.11650v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11650v1](http://arxiv.org/abs/2612.11650v1)
+
+## UniWAVE: Unifying World as Video for Embodied Intelligence
+- **ID**: arxiv_2612.11656v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11656v1](http://arxiv.org/abs/2612.11656v1)
 

@@ -50,6 +50,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2412.02575v3](http://arxiv.org/abs/2412.02575v3)
 
+## PriorMotion: Generative Class-Agnostic Motion Prediction with Raster-Vector Motion Field Priors
+- **ID**: arxiv_2412.04020v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2412.04020v4](http://arxiv.org/abs/2412.04020v4)
+
 ## Understanding Transformer-Based Vision Models via Modular Feature Inversion
 - **ID**: arxiv_2412.06534v6
 - **Source**: ArXiv
@@ -70,6 +75,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2502.12119v5](http://arxiv.org/abs/2502.12119v5)
 
+## LEGO-Motion: Learning-Enhanced Grids with Occupancy Instance Modeling for Class-Agnostic Motion Prediction
+- **ID**: arxiv_2503.07367v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2503.07367v2](http://arxiv.org/abs/2503.07367v2)
+
 ## VisionLogic: Discovering and Grounding Decision-Relevant Visual Concepts
 - **ID**: arxiv_2503.10547v3
 - **Source**: ArXiv
@@ -79,6 +89,11 @@
 - **ID**: arxiv_2503.16855v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2503.16855v3](http://arxiv.org/abs/2503.16855v3)
+
+## Autonomous and Self-Adapting System for Synthetic Media Detection and Attribution
+- **ID**: arxiv_2504.03615v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2504.03615v3](http://arxiv.org/abs/2504.03615v3)
 
 ## TestDG: Test-time Domain Generalization for Continual Test-time Adaptation
 - **ID**: arxiv_2504.04981v4
@@ -1159,6 +1174,11 @@
 - **ID**: arxiv_2605.07695v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.07695v2](http://arxiv.org/abs/2605.07695v2)
+
+## CT-IDP: Segmentation-Derived Quantitative Phenotypes for Interpretable Abdominal CT Disease Classification
+- **ID**: arxiv_2605.09002v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.09002v2](http://arxiv.org/abs/2605.09002v2)
 
 ## Probability-Flow Distillation: Distribution Matching in Parameter Space
 - **ID**: arxiv_2605.09071v2
@@ -4775,6 +4795,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.09155v1](http://arxiv.org/abs/2609.09155v1)
 
+## SyncWorld: Visual Calibration Enables World Models as Zero-Shot Simulators
+- **ID**: arxiv_2609.09155v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.09155v2](http://arxiv.org/abs/2609.09155v2)
+
 ## Vision-language models see more about agriculture than they report, and test-time scaling remains bounded by parametric knowledge
 - **ID**: arxiv_2609.09417v3
 - **Source**: ArXiv
@@ -8190,6 +8215,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.09894v1](http://arxiv.org/abs/2611.09894v1)
 
+## Video-Coder: Reinforcing Agentic Coding for Video Generation
+- **ID**: arxiv_2611.09894v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.09894v2](http://arxiv.org/abs/2611.09894v2)
+
 ## Fine-resolution land-use segmentation and synthetic image-label augmentation in the Kathmandu Valley
 - **ID**: arxiv_2611.10847v1
 - **Source**: ArXiv
@@ -9914,4 +9944,79 @@
 - **ID**: arxiv_2612.07985v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.07985v1](http://arxiv.org/abs/2612.07985v1)
+
+## Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA
+- **ID**: arxiv_2612.11642v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11642v1](http://arxiv.org/abs/2612.11642v1)
+
+## BrainGraphFormer: Anatomy-Aware Image-to-Graph Prediction of Brain Connectivity from T1-weighted MRI
+- **ID**: arxiv_2612.11648v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11648v1](http://arxiv.org/abs/2612.11648v1)
+
+## RaSTAR: Joint Multi-Person Tracking and Interaction-Aware Activity Recognition in Motion with mmWave Radar
+- **ID**: arxiv_2612.11655v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11655v1](http://arxiv.org/abs/2612.11655v1)
+
+## QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution
+- **ID**: arxiv_2612.11670v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11670v1](http://arxiv.org/abs/2612.11670v1)
+
+## WorldBind: Explicit Correspondence Makes 4D Composition Easy
+- **ID**: arxiv_2612.11686v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11686v1](http://arxiv.org/abs/2612.11686v1)
+
+## Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps
+- **ID**: arxiv_2612.11698v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11698v1](http://arxiv.org/abs/2612.11698v1)
+
+## Parallel Instance Decoding for Language-Guided Localization in Aerial Images
+- **ID**: arxiv_2612.11701v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11701v1](http://arxiv.org/abs/2612.11701v1)
+
+## WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling
+- **ID**: arxiv_2612.11702v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11702v1](http://arxiv.org/abs/2612.11702v1)
+
+## Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation
+- **ID**: arxiv_2612.11706v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11706v1](http://arxiv.org/abs/2612.11706v1)
+
+## WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild
+- **ID**: arxiv_2612.11709v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11709v1](http://arxiv.org/abs/2612.11709v1)
+
+## How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies
+- **ID**: arxiv_2612.11710v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11710v1](http://arxiv.org/abs/2612.11710v1)
+
+## Code Any Shape: Feedforward 3D Program Generation from a Single Image
+- **ID**: arxiv_2612.11712v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11712v1](http://arxiv.org/abs/2612.11712v1)
+
+## LoopViM: Looped Visual Memory Transformer
+- **ID**: arxiv_2612.11715v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11715v1](http://arxiv.org/abs/2612.11715v1)
+
+## EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders
+- **ID**: arxiv_2612.11716v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11716v1](http://arxiv.org/abs/2612.11716v1)
+
+## PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction
+- **ID**: arxiv_2612.11717v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11717v1](http://arxiv.org/abs/2612.11717v1)
 
