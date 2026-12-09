@@ -10,6 +10,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.19163v1](http://arxiv.org/abs/2608.19163v1)
 
+## West-WRF AI 2-km: High-Resolution Prediction of Integrated Vapor Transport and Precipitation
+- **ID**: arxiv_2609.25512v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.25512v2](http://arxiv.org/abs/2609.25512v2)
+
 ## BridgeCast: Bridging Ocean Wave Forecasts to Reanalysis via Flow Matching with Exogenous Variables
 - **ID**: arxiv_2610.03759v2
 - **Source**: ArXiv

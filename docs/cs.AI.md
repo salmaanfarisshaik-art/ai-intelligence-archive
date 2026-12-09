@@ -188,6 +188,7 @@
 | [Andy: A Mathematical Agent for Rigorous Proof and Autonomous Research](http://arxiv.org/abs/2608.15052v2) | ArXiv |  | 1 |
 | [Annotrace: A Workbench for Step-Level Annotation of Agent Traces](http://arxiv.org/abs/2610.23284v3) | ArXiv |  | 1 |
 | [Answer-Distribution Trajectories: A Stochastic-Dynamics View of LLM Reasoning](http://arxiv.org/abs/2609.09030v1) | ArXiv |  | 1 |
+| [Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic](http://arxiv.org/abs/2612.10445v2) | ArXiv |  | 1 |
 | [AnyGoal: On World Model Generalization Beyond Expert Rollouts](http://arxiv.org/abs/2610.26844v1) | ArXiv |  | 1 |
 | [Applying JEPA-Style Predictive Learning to JA4-Derived Network Fingerprints](http://arxiv.org/abs/2607.08465v2) | ArXiv |  | 1 |
 | [Approximate Recall, Approximate Forecasts: Recall as a Diagnostic for LLM Forecasting Errors](http://arxiv.org/abs/2611.10891v1) | ArXiv |  | 1 |
@@ -330,6 +331,7 @@
 | [ContractScrub: A benchmark for final review of legal contracts](http://arxiv.org/abs/2608.20204v1) | ArXiv |  | 1 |
 | [Contrastive Discovery: Open-Ended Scientific Discovery over Competing Explanations](http://arxiv.org/abs/2611.14514v1) | ArXiv |  | 1 |
 | [Controlled Memory Interference in Continual LLM Agents](http://arxiv.org/abs/2608.07622v2) | ArXiv |  | 1 |
+| [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](http://arxiv.org/abs/2612.13645v1) | ArXiv |  | 1 |
 | [ConvMem: Convolutional Memory for Long-Context Reasoning](http://arxiv.org/abs/2609.10441v1) | ArXiv |  | 1 |
 | [CoPlan: A Trustworthy Co-Intelligence Interface for Care Planning through Role-Based Contestable Argument Graphs](http://arxiv.org/abs/2608.05107v1) | ArXiv |  | 1 |
 | [CoReMem: Cost-Internalizing Memory for Successive Coding Tasks with Prospective Valuation](http://arxiv.org/abs/2611.17316v1) | ArXiv |  | 1 |
@@ -755,6 +757,7 @@
 | [Needwise: Generation-Free Conversational Recommendation from Need-Level Typed Decisions](http://arxiv.org/abs/2611.31175v1) | ArXiv |  | 1 |
 | [NeSyCat Torch: A Differentiable Tensor Implementation of Categorical Semantics for Neurosymbolic Learning](http://arxiv.org/abs/2606.19279v1) | ArXiv |  | 1 |
 | [Networked Intelligence: Active Shared Context Graphs for Human-AI Team Science](http://arxiv.org/abs/2607.13220v2) | ArXiv |  | 1 |
+| [NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction](http://arxiv.org/abs/2612.13547v1) | ArXiv |  | 1 |
 | [Neuro-Symbolic Hierarchical Intention Anticipation in Human Behavior](http://arxiv.org/abs/2609.17064v1) | ArXiv |  | 1 |
 | [NEURON: A Neuro-symbolic System for Grounded Clinical Explainability](http://arxiv.org/abs/2605.01189v3) | ArXiv |  | 1 |
 | [NeuronEye: Query-Guided Visual Concept Activation for Vision-Language Reasoning](http://arxiv.org/abs/2609.38098v1) | ArXiv |  | 1 |
@@ -788,6 +791,7 @@
 | [Optimizing Minimax Regret in Uncertain MDPs with Small Sets of Policies](http://arxiv.org/abs/2608.02509v1) | ArXiv |  | 1 |
 | [OptScientist: Automated Discovery of Optimization Laws](http://arxiv.org/abs/2610.28562v1) | ArXiv |  | 1 |
 | [ORDER: Task-Conditioned Routing for Retrieval-Augmented Generation](http://arxiv.org/abs/2609.17012v1) | ArXiv |  | 1 |
+| [OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](http://arxiv.org/abs/2612.13675v1) | ArXiv |  | 1 |
 | [OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models](http://arxiv.org/abs/2607.28609v1) | ArXiv |  | 1 |
 | [OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models](http://arxiv.org/abs/2607.28609v2) | ArXiv |  | 1 |
 | [Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR](http://arxiv.org/abs/2612.11646v1) | ArXiv |  | 1 |
@@ -890,6 +894,7 @@
 | [Recurrent GraphNeural NetworkswithSet-BasedAggregation](http://arxiv.org/abs/2609.15932v1) | ArXiv |  | 1 |
 | [Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses](http://arxiv.org/abs/2608.24876v1) | ArXiv |  | 1 |
 | [Reducing Order Sensitivity in Decision Models](http://arxiv.org/abs/2611.31174v1) | ArXiv |  | 1 |
+| [Reference-Free Skill-Based Self-Evolution for Professional Work](http://arxiv.org/abs/2612.13587v1) | ArXiv |  | 1 |
 | [ReflectRL: Learning from Golden Negative Trajectories via Reflective-to-Direct Reasoning](http://arxiv.org/abs/2608.03972v1) | ArXiv |  | 1 |
 | [REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback](http://arxiv.org/abs/2611.33748v1) | ArXiv |  | 1 |
 | [Regularizing Treatment Leakage for LLM-based Uplift Estimation](http://arxiv.org/abs/2611.20794v4) | ArXiv |  | 1 |
@@ -1132,6 +1137,7 @@
 | [Tuning the Stochastic Machine: A Systems Engineer's Operating Model for Human-AI Engineering](http://arxiv.org/abs/2608.19125v1) | ArXiv |  | 1 |
 | [Turbo Harness: Instance-Adaptive Harness Optimization](http://arxiv.org/abs/2609.40330v1) | ArXiv |  | 1 |
 | [Twin: Playing an Unknown Game with a Test-Time Digital Twin](http://arxiv.org/abs/2608.14490v1) | ArXiv |  | 1 |
+| [Twin: Playing an Unknown Game with a Test-Time Digital Twin](http://arxiv.org/abs/2608.14490v2) | ArXiv |  | 1 |
 | [TwinCheck: Evidence-Grounded Negative-Twin Verification for Stateful Tool Agents](http://arxiv.org/abs/2609.26911v2) | ArXiv |  | 1 |
 | [TwinCheck: Evidence-Grounded Negative-Twin Verification for Stateful Tool Agents](http://arxiv.org/abs/2609.26911v3) | ArXiv |  | 1 |
 | [Two Heads are Better Than One: Test-time Scaling of Multi-agent Collaborative Reasoning](http://arxiv.org/abs/2504.09772v3) | ArXiv |  | 1 |

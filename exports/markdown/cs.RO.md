@@ -1550,3 +1550,18 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.11656v1](http://arxiv.org/abs/2612.11656v1)
 
+## Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation
+- **ID**: arxiv_2612.13532v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13532v1](http://arxiv.org/abs/2612.13532v1)
+
+## AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes
+- **ID**: arxiv_2612.13533v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13533v1](http://arxiv.org/abs/2612.13533v1)
+
+## VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models
+- **ID**: arxiv_2612.13611v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13611v1](http://arxiv.org/abs/2612.13611v1)
+

@@ -37,6 +37,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_2kxx_proxygenbench
+- **Source**: 
+
+## 
 - **ID**: dataset_3dcodeverse_3dcodeverse_2m
 - **Source**: 
 
@@ -318,6 +322,10 @@
 
 ## 
 - **ID**: dataset_akderekaan_de_power_forecast_data
+- **Source**: 
+
+## 
+- **ID**: dataset_akhadangi_noisefit_lm_eval_results
 - **Source**: 
 
 ## 
@@ -1473,6 +1481,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_btcusddata_binance_ai_data
+- **Source**: 
+
+## 
 - **ID**: dataset_bthomp23_ssl_bus_compressor_control_voltage_dataset
 - **Source**: 
 
@@ -2034,6 +2046,14 @@
 
 ## 
 - **ID**: dataset_criteo_criteoclicklogs
+- **Source**: 
+
+## 
+- **ID**: dataset_croviatrust_tacet_disclosure_ledger
+- **Source**: 
+
+## 
+- **ID**: dataset_cs26_computer_science
 - **Source**: 
 
 ## 
@@ -3161,6 +3181,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_fywang_calvin_task_abcd_d_lerobot
+- **Source**: 
+
+## 
 - **ID**: dataset_g4kmu_lemur
 - **Source**: 
 
@@ -3629,6 +3653,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_harness_hub_agent_bundles
+- **Source**: 
+
+## 
 - **ID**: dataset_harness_hub_termgrade_train_harbor
 - **Source**: 
 
@@ -4013,6 +4041,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_hrl_labs_cdops
+- **Source**: 
+
+## 
 - **ID**: dataset_hrrsmjd_aia_12hour_512x512
 - **Source**: 
 
@@ -4162,6 +4194,10 @@
 
 ## 
 - **ID**: dataset_huggingfacejs_tasks
+- **Source**: 
+
+## 
+- **ID**: dataset_huggingfacem4_chartqa
 - **Source**: 
 
 ## 
@@ -9893,6 +9929,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_rjiao_freegraspdata_v2
+- **Source**: 
+
+## 
 - **ID**: dataset_rl_llm_wiki_knowledge_base
 - **Source**: 
 
@@ -10485,6 +10525,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_siyuc_polar
+- **Source**: 
+
+## 
 - **ID**: dataset_sjkhfuk1_foffo
 - **Source**: 
 
@@ -10694,6 +10738,10 @@
 
 ## 
 - **ID**: dataset_stringfellow_fusion_dw
+- **Source**: 
+
+## 
+- **ID**: dataset_strutf_where_is_my_crypto_going
 - **Source**: 
 
 ## 
@@ -11102,6 +11150,10 @@
 
 ## 
 - **ID**: dataset_theatticusproject_cuad
+- **Source**: 
+
+## 
+- **ID**: dataset_theforecastingcompany_giftevalpretrain
 - **Source**: 
 
 ## 
@@ -12238,6 +12290,10 @@
 
 ## 
 - **ID**: dataset_yqy6_slides_align
+- **Source**: 
+
+## 
+- **ID**: dataset_yshedan_datasets
 - **Source**: 
 
 ## 

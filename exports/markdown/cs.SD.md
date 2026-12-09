@@ -255,3 +255,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.14421v1](http://arxiv.org/abs/2611.14421v1)
 
+## Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models
+- **ID**: arxiv_2612.13543v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13543v1](http://arxiv.org/abs/2612.13543v1)
+

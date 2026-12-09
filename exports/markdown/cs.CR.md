@@ -45,6 +45,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2601.04243v2](http://arxiv.org/abs/2601.04243v2)
 
+## Revising the NIST Taxonomy of Defenses Against Prompt Injection and Jailbreaking: A Systematic Review
+- **ID**: arxiv_2601.22240v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2601.22240v2](http://arxiv.org/abs/2601.22240v2)
+
 ## RPP: A Certified Poisoned-Sample Detection Framework for Backdoor Attacks under Dataset Imbalance
 - **ID**: arxiv_2602.00183v2
 - **Source**: ArXiv

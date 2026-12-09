@@ -165,6 +165,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2510.10232v2](http://arxiv.org/abs/2510.10232v2)
 
+## Trustworthy Retrosynthesis: Eliminating Hallucinations with a Diverse Ensemble of Reaction Scorers
+- **ID**: arxiv_2510.10645v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2510.10645v4](http://arxiv.org/abs/2510.10645v4)
+
 ## Sculpting the Latent Space: Disentanglement with WAE-MMD and Programmable Priors
 - **ID**: arxiv_2510.11953v2
 - **Source**: ArXiv
@@ -534,6 +539,11 @@
 - **ID**: arxiv_2604.26508v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.26508v2](http://arxiv.org/abs/2604.26508v2)
+
+## VQ-SAD: Vector Quantized Structure Aware Diffusion For Molecule Generation
+- **ID**: arxiv_2605.00354v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.00354v2](http://arxiv.org/abs/2605.00354v2)
 
 ## Interpretable experiential learning based on state history and global feedback
 - **ID**: arxiv_2605.00940v2
@@ -3585,6 +3595,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.06298v1](http://arxiv.org/abs/2612.06298v1)
 
+## Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks
+- **ID**: arxiv_2612.07814v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07814v3](http://arxiv.org/abs/2612.07814v3)
+
 ## Unifying Reasoning and Planning through Energy Minimization
 - **ID**: arxiv_2612.07853v1
 - **Source**: ArXiv
@@ -3629,4 +3644,34 @@
 - **ID**: arxiv_2612.11691v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.11691v1](http://arxiv.org/abs/2612.11691v1)
+
+## Recovery, Transfer and Forgetting with On-Policy Distillation
+- **ID**: arxiv_2612.13544v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13544v1](http://arxiv.org/abs/2612.13544v1)
+
+## Training Language Models to Orchestrate Their Own Exploration
+- **ID**: arxiv_2612.13552v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13552v1](http://arxiv.org/abs/2612.13552v1)
+
+## Safe Deployment-Time Learning from Untrusted Users
+- **ID**: arxiv_2612.13633v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13633v1](http://arxiv.org/abs/2612.13633v1)
+
+## Noise Schedule Tuning for Flow Matching
+- **ID**: arxiv_2612.13634v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13634v1](http://arxiv.org/abs/2612.13634v1)
+
+## Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?
+- **ID**: arxiv_2612.13667v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13667v1](http://arxiv.org/abs/2612.13667v1)
+
+## Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue
+- **ID**: arxiv_2612.13673v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13673v1](http://arxiv.org/abs/2612.13673v1)
 

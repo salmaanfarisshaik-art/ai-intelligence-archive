@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.13658v1",
+  "schema_version": "1.0",
+  "name": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.13658v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "q-bio.NC",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.13658v1",
+    "updated": "2026-12-08T18:40:24Z",
+    "published": "2026-12-08T18:40:24Z",
+    "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+    "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a lack of standardized reporting hinder automated information extraction. To address this, we developed a schema-based, LLM-driven WM extraction framework featuring a harmonized tract vocabulary derived from atlases, pipelines (e.g., TractSeg), and biomedical ontologies (Uberon, SNOMED CT). Evaluated on a manually annotated dataset of PubMed articles on dementia, our framework significantly improved tract extraction F1 scores by up to 18% across four of five LLMs (all q < 0.001). This demonstrates that vocabulary-guided LLM extraction can scale WM research synthesis, advancing large-scale meta-analysis.",
+    "primary_category": "q-bio.NC"
+  },
+  "retrieval_timestamp": "2026-12-09T06:26:04Z",
+  "last_updated": "2026-12-08T18:40:24Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.13658v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -50,6 +50,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2412.16555v4](http://arxiv.org/abs/2412.16555v4)
 
+## GENERator: A Long-Context Generative Genomic Foundation Model
+- **ID**: arxiv_2502.07272v6
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2502.07272v6](http://arxiv.org/abs/2502.07272v6)
+
 ## Thinking beyond the anthropomorphic paradigm benefits LLM research
 - **ID**: arxiv_2502.09192v3
 - **Source**: ArXiv
@@ -2244,6 +2249,11 @@
 - **ID**: arxiv_2608.06377v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.06377v1](http://arxiv.org/abs/2608.06377v1)
+
+## FutureBridge: Token Selection Beyond Local Preference in Collaborative Decoding
+- **ID**: arxiv_2608.06819v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.06819v2](http://arxiv.org/abs/2608.06819v2)
 
 ## LitTraceQA: A Benchmark for Multi-Stage Grounding and Verification in Scientific Question Answering
 - **ID**: arxiv_2608.07370v1
@@ -5930,6 +5940,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.41874v2](http://arxiv.org/abs/2611.41874v2)
 
+## Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context
+- **ID**: arxiv_2611.41874v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41874v3](http://arxiv.org/abs/2611.41874v3)
+
 ## Seen Is Set in Stone: Do LLM Agents Know When Not to Look?
 - **ID**: arxiv_2611.41883v1
 - **Source**: ArXiv
@@ -6020,6 +6035,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.07921v1](http://arxiv.org/abs/2612.07921v1)
 
+## PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News
+- **ID**: arxiv_2612.10880v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.10880v2](http://arxiv.org/abs/2612.10880v2)
+
 ## Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity
 - **ID**: arxiv_2612.11636v1
 - **Source**: ArXiv
@@ -6034,4 +6054,39 @@
 - **ID**: arxiv_2612.11687v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.11687v1](http://arxiv.org/abs/2612.11687v1)
+
+## The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse
+- **ID**: arxiv_2612.13531v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13531v1](http://arxiv.org/abs/2612.13531v1)
+
+## WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization
+- **ID**: arxiv_2612.13565v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13565v1](http://arxiv.org/abs/2612.13565v1)
+
+## Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings
+- **ID**: arxiv_2612.13575v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13575v1](http://arxiv.org/abs/2612.13575v1)
+
+## Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models
+- **ID**: arxiv_2612.13589v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13589v1](http://arxiv.org/abs/2612.13589v1)
+
+## Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2
+- **ID**: arxiv_2612.13614v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13614v1](http://arxiv.org/abs/2612.13614v1)
+
+## The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated
+- **ID**: arxiv_2612.13623v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13623v1](http://arxiv.org/abs/2612.13623v1)
+
+## AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent
+- **ID**: arxiv_2612.13684v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13684v1](http://arxiv.org/abs/2612.13684v1)
 

@@ -1,28 +1,28 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 94843
+**Total Entities Tracked**: 94913
 
 ## Category Distribution
 
 - **skills**: 31000
 - **prompts**: 27178
 - **instruction_tuning**: 21000
-- **datasets**: 3150
-- **models**: 2234
-- **cs.CV**: 2004
+- **datasets**: 3164
+- **models**: 2240
+- **cs.CV**: 2021
 - **news**: 1495
 - **dataset**: 1287
-- **cs.AI**: 1215
-- **cs.CL**: 1207
+- **cs.AI**: 1221
+- **cs.CL**: 1218
 - **text-generation**: 1023
-- **cs.LG**: 726
-- **cs.RO**: 310
-- **cs.CR**: 136
+- **cs.LG**: 735
+- **cs.RO**: 313
+- **cs.CR**: 137
 - **cs.SE**: 106
 - **cs.IR**: 66
 - **tool**: 60
 - **cs.HC**: 56
-- **cs.SD**: 51
+- **cs.SD**: 52
 - **cs.CY**: 44
 - **cs.MA**: 31
 - **eess.IV**: 27
@@ -54,12 +54,12 @@
 - **eess.SP**: 7
 - **IDE Rule**: 6
 - **cs.CE**: 6
+- **physics.ao-ph**: 6
+- **q-bio.NC**: 6
 - **Benchmark**: 5
 - **cs.PL**: 5
 - **econ.GN**: 5
-- **physics.ao-ph**: 5
 - **physics.soc-ph**: 5
-- **q-bio.NC**: 5
 - **AI News**: 4
 - **cs.DL**: 4
 - **econ.TH**: 4
@@ -106,8 +106,8 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 32562
-- **ArXiv**: 6308
+- ****: 32582
+- **ArXiv**: 6358
 - **Hugging Face**: 2031
 - **OpenAI Blog**: 1469
 - **HuggingFace Datasets**: 287

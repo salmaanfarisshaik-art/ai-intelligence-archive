@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2609.08345v2",
+  "schema_version": "1.0",
+  "name": "CoVeR: Coverage-Based Token Pruning for Multi-View 3D Reasoning in VLMs",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2609.08345v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2609.08345v2",
+    "updated": "2026-12-08T18:59:13Z",
+    "published": "2026-09-08T07:16:37Z",
+    "title": "CoVeR: Coverage-Based Token Pruning for Multi-View 3D Reasoning in VLMs",
+    "summary": "Multi-view images enable 2D Vision-Language Models (VLMs) to reason about 3D scenes, but they also produce many redundant visual tokens, increasing inference cost. Moreover, retaining all tokens is not always necessary: a smaller, carefully selected set can reduce redundancy while preserving reasoning performance. To this end, we introduce CoVeR, a deterministic, training-free token selection method based on 3D spatial coverage. Given posed RGB-D views, CoVeR first selects representative tokens from occupied voxels and then expands the selection using farthest-point sampling until a specified token budget is reached. This two-stage approach preserves coverage of the observed scene while providing an exact per-scene token count. Extensive experiments show CoVeR outperforms prior SOTAs on all three 3D reasoning benchmarks and generalizes as a plug-and-play module tested across four VLMs. Notably, with only $\\approx$8% of visual tokens, it preserves 93.5% of full-token performance, surpassing SOTA by 3.9 percentage points on average across benchmarks. Project Page: https://humansensinglab.github.io/CoVeR",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-09T06:26:04Z",
+  "last_updated": "2026-12-08T18:59:13Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2609.08345v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

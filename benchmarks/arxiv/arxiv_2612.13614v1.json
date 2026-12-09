@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.13614v1",
+  "schema_version": "1.0",
+  "name": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.13614v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.13614v1",
+    "updated": "2026-12-08T18:04:59Z",
+    "published": "2026-12-08T18:04:59Z",
+    "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+    "summary": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for OpenAI privacy-filter, and it is the lowest of all six models we tested in every one of the 13 languages. On every benchmark we used, it leaks less than GLiNER2 and at most half as much as OpenAI privacy-filter, including on Gretel multilingual and on nor-check, a new Norwegian benchmark. It is not best everywhere: bardsai v3 wins on Gretel English, its own training distribution, and all benchmarks are synthetic. We describe a fair evaluation protocol, report paired confidence intervals, and show where Heimdal still loses.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-09T06:26:04Z",
+  "last_updated": "2026-12-08T18:04:59Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.13614v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

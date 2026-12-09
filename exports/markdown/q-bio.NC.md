@@ -25,3 +25,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.06418v1](http://arxiv.org/abs/2611.06418v1)
 
+## A standardized schema for automated meta-analysis of white-matter tracts literature
+- **ID**: arxiv_2612.13658v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13658v1](http://arxiv.org/abs/2612.13658v1)
+

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2502.07272v6",
+  "schema_version": "1.0",
+  "name": "GENERator: A Long-Context Generative Genomic Foundation Model",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2502.07272v6",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2502.07272v6",
+    "updated": "2026-12-08T18:48:49Z",
+    "published": "2025-02-11T05:39:49Z",
+    "title": "GENERator: A Long-Context Generative Genomic Foundation Model",
+    "summary": "Genomic foundation models hold promise for prediction and sequence design, yet key assumptions underlying their development remain insufficiently tested. We introduce GENERator, an autoregressive genomic foundation model, and a unified framework for evaluating tokenization, architecture and context utilization. GENERator combines functional-context training on 386 billion nucleotides of eukaryotic DNA with 6-mer tokenization and a Transformer backbone. Sequence recovery and variant effect prediction show that 6-mer modeling supports accurate base-level inference with efficient sequence processing. In the tested 6-mer configurations, the Transformer achieves lower training loss than Mamba-2 and StripedHyena2 at matched training data, time and FLOPs. We distinguish advertised from effective context: many models lose accuracy as inputs lengthen, highlighting the gap between accepting long inputs and understanding long contexts. We further evaluate predictive performance against measured computational cost using a cost-effective frontier. Under this criterion, GENERator matches or exceeds Evo2 in multiple settings at substantially lower inference cost. Supervised adaptation yields competitive genomic benchmark performance and coding DNA whose translated proteins exhibit plausible predicted structures. Reporter assays validate promoter-specific enhancer design and a prospective cell-type-specific workflow: all thirty designs, ten per target, are active in their intended cells, with selective enhancers obtained for each of three human cell types. These results challenge assumptions in genomic modeling and establish an efficient, experimentally grounded resource for prediction and design. Public models, code and evaluation resources support wider adoption of genomic AI. Code and resources: https://github.com/GenerTeam/GENERator.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-09T06:26:04Z",
+  "last_updated": "2026-12-08T18:48:49Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2502.07272v6"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

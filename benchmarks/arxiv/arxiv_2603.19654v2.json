@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2603.19654v2",
+  "schema_version": "1.0",
+  "name": "AnoKato: A Real-Capture Dataset for Geometric Perception Beyond the Upright Camera",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2603.19654v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2603.19654v2",
+    "updated": "2026-12-08T18:02:31Z",
+    "published": "2026-03-20T05:37:43Z",
+    "title": "AnoKato: A Real-Capture Dataset for Geometric Perception Beyond the Upright Camera",
+    "summary": "Geometric perception on phones, headsets, and robots must remain reliable when the camera turns sideways, points downward, or is inverted, and visual estimates are needed when inertial sensing is unavailable, drifting, or uninitialized. Yet evaluation still relies on upright views, panorama crops, or synthetic image rotation, none of which capture how scenes and capture conditions change under physical camera motion. We introduce AnoKato, a dataset of 164K frames from 105 continuous phone recordings across 26 indoor and outdoor scenes, with 41% of frames tilted beyond 90°. Each frame includes a gravity label from visual-inertial tracking, two inertial gravity priors, a camera pose, and LiDAR depth; scene-disjoint splits support gravity estimation from single images and video. Panorama-trained calibrators average 73°-84° error on views tilted 60°-120°, and G3T, trained on posed real video, errs by 84° on inverted views. With the same architecture and budget, training on AnoKato instead of full-sphere panorama crops lowers error in this range from 44° to 9°, and from 44° to 18° on ARKitScenes videos, and combining both sources is best overall. Published multi-frame models gain little outside inverted views, while fusing our baseline with VGGT camera motion lowers its video error from 20° to 14°. Images help inertial priors only when their confidence is reliable. Weighting by our baseline lowers the error of an accelerometer prior from 17° to 10°, whereas confident but wrong GeoCalib predictions raise it to 66°. For depth, real inverted captures increase error by 32-53% for four of five models versus matched upright frames, but synthetic rotation of the same frames gives similar increases, and the change for Depth Pro is not significant.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-09T06:26:04Z",
+  "last_updated": "2026-12-08T18:02:31Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2603.19654v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

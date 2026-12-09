@@ -224,6 +224,10 @@
 - **ID**: model_aleph_alpha_kolibri_1_1_gguf
 - **Source**: 
 
+## alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF
+- **ID**: model_alesha_pro_qwen4_35b_a3b_gsq_rco_uncensored_gguf
+- **Source**: 
+
 ## Alibaba-NLP/gte-Qwen2-1.5B-instruct
 - **ID**: model_alibaba_nlp_gte_qwen2_1_5b_instruct
 - **Source**: 
@@ -478,6 +482,10 @@
 
 ## AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF
 - **ID**: model_atomicchat_lfm2_5_24b_a2b_uncensored_gguf
+- **Source**: 
+
+## AtomicChat/LFM3-1.7B-GGUF
+- **ID**: model_atomicchat_lfm3_1_7b_gguf
 - **Source**: 
 
 ## AtomicChat/LFM3-1.7B-Uncensored-GGUF
@@ -3480,6 +3488,10 @@
 - **ID**: model_liquidai_lfm2_5_1_2b_thinking
 - **Source**: 
 
+## LiquidAI/LFM2.5-1.2B-Thinking-GGUF
+- **ID**: model_liquidai_lfm2_5_1_2b_thinking_gguf
+- **Source**: 
+
 ## LiquidAI/LFM2.5-230M
 - **ID**: model_liquidai_lfm2_5_230m
 - **Source**: 
@@ -4662,6 +4674,10 @@
 
 ## modularai/SmolLM-135M-Instruct-FP32
 - **ID**: model_modularai_smollm_135m_instruct_fp32
+- **Source**: 
+
+## Momix-44/Huihui-Qwen3-Coder-Next-Opus-4.6-Reasoning-Distilled-abliterated
+- **ID**: model_momix_44_huihui_qwen3_coder_next_opus_4_6_reasoning_distilled_abliterated
 - **Source**: 
 
 ## MongoDB/voyage-4-nano
@@ -6996,6 +7012,10 @@
 - **ID**: model_rico03_qwen3_6_27b_claude_opus_reasoning_distilled
 - **Source**: 
 
+## rico03/Qwen4-35B-A3B-Claude-Opus-Reasoning-Distilled-GGUF
+- **ID**: model_rico03_qwen4_35b_a3b_claude_opus_reasoning_distilled_gguf
+- **Source**: 
+
 ## rinna/japanese-gpt-neox-small
 - **ID**: model_rinna_japanese_gpt_neox_small
 - **Source**: 
@@ -7126,6 +7146,10 @@
 
 ## SC117/Ornith-1.0-35B-MTP-APEX-GGUF
 - **ID**: model_sc117_ornith_1_0_35b_mtp_apex_gguf
+- **Source**: 
+
+## SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF
+- **ID**: model_sc117_qwen4_35b_a3b_abliterated_gsq_rco_gguf
 - **Source**: 
 
 ## SC117/Spark-X2.6-4B-abliterated-FIT-GGUF

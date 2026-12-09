@@ -4,10 +4,10 @@
   "author": "CroviaTrust",
   "disabled": false,
   "gated": false,
-  "lastModified": "2026-12-08T21:41:26.000Z",
+  "lastModified": "2026-12-09T05:40:44.000Z",
   "likes": 0,
   "private": false,
-  "sha": "1ff64031523d8fcffc37b25f6765c81614a31e44",
+  "sha": "01908e1b5b21fa9e3c2490ab5577abc440247f88",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tTACET disclosure ledger\n\t\n\nEvery hour, Crovia fetches the public model card of a rotating set of\nHugging Face models, runs one published predicate over the bytes — does\nthis card disclose its training data? — and signs what it saw. The hour\nis opened by a public randomness beacon (drand) and closed by a Bitcoin\nanchor (OpenTimestamps). This dataset is that log, byte for byte, as served\nat croviatrust.com/registry/data/tacet.\n\n\t\n\t\t\n\n\n\n\n\t\t\nObserving since\n2026-09-19T18:00:00Z… See the full description on the dataset page: https://huggingface.co/datasets/CroviaTrust/tacet-disclosure-ledger.",
   "downloads": 50135,
   "tags": [

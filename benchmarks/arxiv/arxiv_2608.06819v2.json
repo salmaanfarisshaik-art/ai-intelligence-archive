@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2608.06819v2",
+  "schema_version": "1.0",
+  "name": "FutureBridge: Token Selection Beyond Local Preference in Collaborative Decoding",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2608.06819v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2608.06819v2",
+    "updated": "2026-12-08T17:29:21Z",
+    "published": "2026-08-07T05:19:14Z",
+    "title": "FutureBridge: Token Selection Beyond Local Preference in Collaborative Decoding",
+    "summary": "Token-level collaboration allows a large language model (LLM) to assist a small language model (SLM) when their predictions diverge. Existing methods either use LLM-generated intervention tokens or rank candidates with the LLM's next-token probabilities. Both rely on the LLM's local preference, even though an LLM-selected token may be difficult for the SLM to build on. We present FutureBridge, which ranks joint LLM-SLM token candidates according to how well they support the SLM's subsequent reasoning. During training, an answer-verified LLM trajectory supplies a fixed shared future, and a frozen SLM evaluates every candidate under this common context. The resulting counterfactual scores supervise a lightweight token reranker that observes only the current state and candidate token. At inference, FutureBridge uses the LLM only to expand the candidate pool and selects one token without generating or appending a future suffix. The SLM then resumes decoding. Across five mathematical reasoning benchmarks, FutureBridge improves the Qwen3-1.7B SLM's Math Avg. by 35.1% relative to greedy SLM decoding. These results indicate that token selection benefits from modeling whether the receiving SLM can use each candidate to continue reasoning, rather than relying on the LLM's local preference alone.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-09T06:26:04Z",
+  "last_updated": "2026-12-08T17:29:21Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2608.06819v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

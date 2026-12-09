@@ -2235,6 +2235,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.14490v1](http://arxiv.org/abs/2608.14490v1)
 
+## Twin: Playing an Unknown Game with a Test-Time Digital Twin
+- **ID**: arxiv_2608.14490v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.14490v2](http://arxiv.org/abs/2608.14490v2)
+
 ## Split the Labor: Separating Evidence Interpretation from Decision Aggregation
 - **ID**: arxiv_2608.14509v1
 - **Source**: ArXiv
@@ -6035,6 +6040,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.07926v1](http://arxiv.org/abs/2612.07926v1)
 
+## Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic
+- **ID**: arxiv_2612.10445v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.10445v2](http://arxiv.org/abs/2612.10445v2)
+
 ## Can Ocean Dynamics Unlock Near Real-Time Underwater Acoustic Communications?
 - **ID**: arxiv_2612.11612v1
 - **Source**: ArXiv
@@ -6074,4 +6084,24 @@
 - **ID**: arxiv_2612.11711v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.11711v1](http://arxiv.org/abs/2612.11711v1)
+
+## NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction
+- **ID**: arxiv_2612.13547v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13547v1](http://arxiv.org/abs/2612.13547v1)
+
+## Reference-Free Skill-Based Self-Evolution for Professional Work
+- **ID**: arxiv_2612.13587v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13587v1](http://arxiv.org/abs/2612.13587v1)
+
+## Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models
+- **ID**: arxiv_2612.13645v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13645v1](http://arxiv.org/abs/2612.13645v1)
+
+## OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents
+- **ID**: arxiv_2612.13675v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13675v1](http://arxiv.org/abs/2612.13675v1)
 

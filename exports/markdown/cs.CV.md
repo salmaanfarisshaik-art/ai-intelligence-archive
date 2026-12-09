@@ -865,6 +865,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2603.17304v2](http://arxiv.org/abs/2603.17304v2)
 
+## AnoKato: A Real-Capture Dataset for Geometric Perception Beyond the Upright Camera
+- **ID**: arxiv_2603.19654v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2603.19654v2](http://arxiv.org/abs/2603.19654v2)
+
 ## CVT-Bench: Probing Spatial-State Integrity through Counterfactual Viewpoint Transformations
 - **ID**: arxiv_2603.21114v2
 - **Source**: ArXiv
@@ -4760,6 +4765,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.07780v2](http://arxiv.org/abs/2609.07780v2)
 
+## CoVeR: Coverage-Based Token Pruning for Multi-View 3D Reasoning in VLMs
+- **ID**: arxiv_2609.08345v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.08345v2](http://arxiv.org/abs/2609.08345v2)
+
 ## "World Knowledge" in the Weights: Reading Concept Circuits of Vision Transformers
 - **ID**: arxiv_2609.09055v1
 - **Source**: ArXiv
@@ -6204,6 +6214,11 @@
 - **ID**: arxiv_2610.03717v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.03717v1](http://arxiv.org/abs/2610.03717v1)
+
+## When and What to Prune? Stage-Aware Visual Token Pruning for Efficient VLA
+- **ID**: arxiv_2610.05273v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.05273v2](http://arxiv.org/abs/2610.05273v2)
 
 ## GS-Pool: Object-Level Change Detection in 3D Gaussian Splatting
 - **ID**: arxiv_2610.06688v1
@@ -9945,6 +9960,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.07985v1](http://arxiv.org/abs/2612.07985v1)
 
+## GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion
+- **ID**: arxiv_2612.08438v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.08438v2](http://arxiv.org/abs/2612.08438v2)
+
 ## Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA
 - **ID**: arxiv_2612.11642v1
 - **Source**: ArXiv
@@ -10019,4 +10039,69 @@
 - **ID**: arxiv_2612.11717v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.11717v1](http://arxiv.org/abs/2612.11717v1)
+
+## Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation
+- **ID**: arxiv_2612.13564v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13564v1](http://arxiv.org/abs/2612.13564v1)
+
+## MOCA: Multi-Object Clustering and Assembly with Rectified Point Flow
+- **ID**: arxiv_2612.13582v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13582v1](http://arxiv.org/abs/2612.13582v1)
+
+## A Temporal Geometric-Information Coordination Framework for Smile Authenticity Recognition: Toward Socially Aware Robotics
+- **ID**: arxiv_2612.13598v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13598v1](http://arxiv.org/abs/2612.13598v1)
+
+## EventPilot: Event Cameras for Dynamic Driving Reasoning and Planning
+- **ID**: arxiv_2612.13599v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13599v1](http://arxiv.org/abs/2612.13599v1)
+
+## High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings
+- **ID**: arxiv_2612.13604v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13604v1](http://arxiv.org/abs/2612.13604v1)
+
+## SimNet++: From Real Captures to Physically Interactive Worlds
+- **ID**: arxiv_2612.13621v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13621v1](http://arxiv.org/abs/2612.13621v1)
+
+## FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning
+- **ID**: arxiv_2612.13625v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13625v1](http://arxiv.org/abs/2612.13625v1)
+
+## FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation
+- **ID**: arxiv_2612.13637v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13637v1](http://arxiv.org/abs/2612.13637v1)
+
+## Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation
+- **ID**: arxiv_2612.13678v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13678v1](http://arxiv.org/abs/2612.13678v1)
+
+## GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning
+- **ID**: arxiv_2612.13697v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13697v1](http://arxiv.org/abs/2612.13697v1)
+
+## TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images
+- **ID**: arxiv_2612.13699v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13699v1](http://arxiv.org/abs/2612.13699v1)
+
+## WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On
+- **ID**: arxiv_2612.13700v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13700v1](http://arxiv.org/abs/2612.13700v1)
+
+## Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models
+- **ID**: arxiv_2612.13701v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13701v1](http://arxiv.org/abs/2612.13701v1)
 
