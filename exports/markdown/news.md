@@ -3596,6 +3596,11 @@
 - **URL**: [https://openai.com/index/how-enterprises-put-ai-to-work](https://openai.com/index/how-enterprises-put-ai-to-work)
 
 ## 
+- **ID**: rss_https://openai.com/index/how-much-water-and-electricity-does-ai-use
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/how-much-water-and-electricity-does-ai-use](https://openai.com/index/how-much-water-and-electricity-does-ai-use)
+
+## 
 - **ID**: rss_https://openai.com/index/how-news-organizations-are-using-ai
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/how-news-organizations-are-using-ai](https://openai.com/index/how-news-organizations-are-using-ai)
@@ -4759,6 +4764,11 @@
 - **ID**: rss_https://openai.com/index/mavenagi
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/mavenagi](https://openai.com/index/mavenagi)
+
+## 
+- **ID**: rss_https://openai.com/index/mazda-openai-automotive-design-astra
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/mazda-openai-automotive-design-astra](https://openai.com/index/mazda-openai-automotive-design-astra)
 
 ## 
 - **ID**: rss_https://openai.com/index/measuring-goodharts-law
@@ -7294,6 +7304,11 @@
 - **ID**: rss_https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig](https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig)
+
+## 
+- **ID**: rss_https://openai.com/index/violence-interventions-in-chatgpt
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/violence-interventions-in-chatgpt](https://openai.com/index/violence-interventions-in-chatgpt)
 
 ## 
 - **ID**: rss_https://openai.com/index/virgin-atlantic

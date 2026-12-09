@@ -6175,6 +6175,23 @@
     "local_path": "datasets/wegrthj/hf_ds_69f623abadd8e8047bc039e9.json"
   },
   {
+    "id": "hf_ds_69f623ac00de474ff03b2175",
+    "title": "wegrthj/e94fjt-qi9l-data",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "region:us"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/wegrthj/e94fjt-qi9l-data",
+    "local_path": "datasets/wegrthj/hf_ds_69f623ac00de474ff03b2175.json"
+  },
+  {
     "id": "hf_ds_69f623ac1072ff2a21b45f84",
     "title": "wegrthj/e94fjt-qi9l-raw",
     "category": "dataset",
@@ -6913,6 +6930,23 @@
     },
     "source_url": "https://huggingface.co/datasets/TGMR/one_pass_ingestion",
     "local_path": "datasets/tgmr/hf_ds_6a3ce2355d3bf07542dbe5e9.json"
+  },
+  {
+    "id": "hf_ds_6a3d953ee3489523c584cddf",
+    "title": "Falcon79epok/symbion-multi-ohlcv",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "region:us"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv",
+    "local_path": "datasets/falcon79epok/hf_ds_6a3d953ee3489523c584cddf.json"
   },
   {
     "id": "hf_ds_6a409561222ffbb14f69924c",
@@ -8400,12 +8434,13 @@
       "manual-work",
       "modality:tabular",
       "modality:text",
+      "modality:timeseries",
       "modality:video",
       "physical-ai",
       "region:eu",
       "robot-learning",
       "robotics",
-      "size_categories:100K<n<1M",
+      "size_categories:1B<n<10B",
       "skilled-work",
       "source_datasets:original",
       "task_categories:robotics",

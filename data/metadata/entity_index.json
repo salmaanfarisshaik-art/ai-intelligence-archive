@@ -351462,6 +351462,50 @@
     "local_path": "models/applied-innovation-center/hf_Applied-Innovation-Center_Karnak-40B-v1.0.json"
   },
   {
+    "id": "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF",
+    "title": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
+    "category": "text-generation",
+    "source": "Hugging Face",
+    "tags": [
+      "abliteration",
+      "ar",
+      "atomic-chat",
+      "base_model:LiquidAI/LFM2.5-24B-A2B",
+      "base_model:finetune:LiquidAI/LFM2.5-24B-A2B",
+      "conversational",
+      "de",
+      "en",
+      "endpoints_compatible",
+      "es",
+      "fr",
+      "gguf",
+      "imatrix",
+      "it",
+      "ja",
+      "ko",
+      "lfm2.5",
+      "lfm2moe",
+      "license:other",
+      "liquid",
+      "llama.cpp",
+      "lora",
+      "moe",
+      "pt",
+      "refusal-direction",
+      "region:us",
+      "text-generation",
+      "zh"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
+    "local_path": "models/atomicchat/hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF.json"
+  },
+  {
     "id": "hf_BAAI_AquilaChat2-7B",
     "title": "BAAI/AquilaChat2-7B",
     "category": "text-generation",
@@ -363783,6 +363827,23 @@
     "local_path": "datasets/wegrthj/hf_ds_69f623abadd8e8047bc039e9.json"
   },
   {
+    "id": "hf_ds_69f623ac00de474ff03b2175",
+    "title": "wegrthj/e94fjt-qi9l-data",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "region:us"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/wegrthj/e94fjt-qi9l-data",
+    "local_path": "datasets/wegrthj/hf_ds_69f623ac00de474ff03b2175.json"
+  },
+  {
     "id": "hf_ds_69f623ac1072ff2a21b45f84",
     "title": "wegrthj/e94fjt-qi9l-raw",
     "category": "dataset",
@@ -364521,6 +364582,23 @@
     },
     "source_url": "https://huggingface.co/datasets/TGMR/one_pass_ingestion",
     "local_path": "datasets/tgmr/hf_ds_6a3ce2355d3bf07542dbe5e9.json"
+  },
+  {
+    "id": "hf_ds_6a3d953ee3489523c584cddf",
+    "title": "Falcon79epok/symbion-multi-ohlcv",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "region:us"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv",
+    "local_path": "datasets/falcon79epok/hf_ds_6a3d953ee3489523c584cddf.json"
   },
   {
     "id": "hf_ds_6a409561222ffbb14f69924c",
@@ -366008,12 +366086,13 @@
       "manual-work",
       "modality:tabular",
       "modality:text",
+      "modality:timeseries",
       "modality:video",
       "physical-ai",
       "region:eu",
       "robot-learning",
       "robotics",
-      "size_categories:100K<n<1M",
+      "size_categories:1B<n<10B",
       "skilled-work",
       "source_datasets:original",
       "task_categories:robotics",
@@ -687786,6 +687865,21 @@
     "local_path": "prompts/openai-blog/rss_https___openai.com_index_how-enterprises-put-ai-to-work.json"
   },
   {
+    "id": "rss_https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_index_how-much-water-and-electricity-does-ai-use.json"
+  },
+  {
     "id": "rss_https://openai.com/index/how-news-organizations-are-using-ai",
     "title": "",
     "category": "news",
@@ -691279,6 +691373,21 @@
     },
     "source_url": "https://openai.com/index/mavenagi",
     "local_path": "prompts/openai-blog/rss_https___openai.com_index_mavenagi.json"
+  },
+  {
+    "id": "rss_https://openai.com/index/mazda-openai-automotive-design-astra",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_index_mazda-openai-automotive-design-astra.json"
   },
   {
     "id": "rss_https://openai.com/index/measuring-goodharts-law",
@@ -698884,6 +698993,21 @@
     },
     "source_url": "https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig",
     "local_path": "prompts/openai-blog/rss_https___openai.com_index_vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig.json"
+  },
+  {
+    "id": "rss_https://openai.com/index/violence-interventions-in-chatgpt",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_index_violence-interventions-in-chatgpt.json"
   },
   {
     "id": "rss_https://openai.com/index/virgin-atlantic",

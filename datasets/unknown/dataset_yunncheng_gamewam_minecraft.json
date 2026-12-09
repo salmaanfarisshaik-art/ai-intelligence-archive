@@ -1,0 +1,27 @@
+{
+  "_id": "6a9e6ad40c23efc375527e24",
+  "id": "Yunncheng/gamewam-minecraft",
+  "author": "Yunncheng",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-09-11T14:55:23.000Z",
+  "likes": 2,
+  "private": false,
+  "sha": "80c60ccbc8761131f5b89fb0c1a4dda9614d690f",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tGameWAM Minecraft Datasets\n\t\n\nThis repository contains three Minecraft gameplay datasets used by\nGameWAM: A World Action Model for Video Games.\nAll three use LeRobot v2.1 format and\nshare a 22-D keyboard/mouse action space, a 6-D raw state (pitch, yaw, cursor\nx/y, hotbar, and GUI-open state), and a 15-D canonical proprioceptive\nrepresentation.\nProject page: https://yunncheng.github.io/GameWAM/Code: https://github.com/yunncheng/GameWAM\n\n\t\n\t\t\nDataset\nDirectory\nEpisodes\nFrames… See the full description on the dataset page: https://huggingface.co/datasets/Yunncheng/gamewam-minecraft.",
+  "downloads": 59761,
+  "tags": [
+    "task_categories:reinforcement-learning",
+    "license:apache-2.0",
+    "size_categories:10M<n<100M",
+    "modality:video",
+    "arxiv:2608.26200",
+    "region:us",
+    "lerobot",
+    "minecraft"
+  ],
+  "createdAt": "2026-09-07T07:42:12.000Z",
+  "key": "",
+  "unique_id": "dataset_yunncheng_gamewam_minecraft",
+  "schema_version": "1.0"
+}

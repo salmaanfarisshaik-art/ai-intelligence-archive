@@ -72,6 +72,12 @@
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/Applied-Innovation-Center/Karnak-40B-v1.0](https://huggingface.co/Applied-Innovation-Center/Karnak-40B-v1.0)
 
+## AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF
+- **ID**: hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF
+- **Source**: Hugging Face
+- **URL**: [https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF](https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF)
+- **Tags**: abliteration, ar, atomic-chat, base_model:LiquidAI/LFM2.5-24B-A2B, base_model:finetune:LiquidAI/LFM2.5-24B-A2B, conversational, de, en, endpoints_compatible, es, fr, gguf, imatrix, it, ja, ko, lfm2.5, lfm2moe, license:other, liquid, llama.cpp, lora, moe, pt, refusal-direction, region:us, text-generation, zh
+
 ## BAAI/AquilaChat2-7B
 - **ID**: hf_BAAI_AquilaChat2-7B
 - **Source**: Hugging Face

@@ -1216,6 +1216,12 @@
 - **URL**: [https://huggingface.co/datasets/wegrthj/kbcpjv-v654-data](https://huggingface.co/datasets/wegrthj/kbcpjv-v654-data)
 - **Tags**: region:us
 
+## wegrthj/e94fjt-qi9l-data
+- **ID**: hf_ds_69f623ac00de474ff03b2175
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/wegrthj/e94fjt-qi9l-data](https://huggingface.co/datasets/wegrthj/e94fjt-qi9l-data)
+- **Tags**: region:us
+
 ## wegrthj/e94fjt-qi9l-raw
 - **ID**: hf_ds_69f623ac1072ff2a21b45f84
 - **Source**: HuggingFace Datasets
@@ -1382,6 +1388,12 @@
 - **ID**: hf_ds_6a3ce2355d3bf07542dbe5e9
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/TGMR/one_pass_ingestion](https://huggingface.co/datasets/TGMR/one_pass_ingestion)
+- **Tags**: region:us
+
+## Falcon79epok/symbion-multi-ohlcv
+- **ID**: hf_ds_6a3d953ee3489523c584cddf
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv](https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv)
 - **Tags**: region:us
 
 ## 3dcodeverse/3dcodeverse-2m
@@ -1730,7 +1742,7 @@
 - **ID**: hf_ds_6af5ee05f9e1e18cb55478eb
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/HubLabs/HubEgo-100K](https://huggingface.co/datasets/HubLabs/HubEgo-100K)
-- **Tags**: LeRobot, arxiv:2611.21938, datasets, dexterous-manipulation, egocentric, egocentric-video, embodied-ai, first-person, format:parquet, hand-object-interaction, human-demonstrations, imitation-learning, imu, language:en, lerobot, library:dask, library:datasets, library:lerobot, library:mlcroissant, library:polars, license:cc-by-4.0, manipulation, manual-work, modality:tabular, modality:text, modality:video, physical-ai, region:eu, robot-learning, robotics, size_categories:100K<n<1M, skilled-work, source_datasets:original, task_categories:robotics, task_categories:video-classification, task_categories:video-text-to-text, video, vla, world-model
+- **Tags**: LeRobot, arxiv:2611.21938, datasets, dexterous-manipulation, egocentric, egocentric-video, embodied-ai, first-person, format:parquet, hand-object-interaction, human-demonstrations, imitation-learning, imu, language:en, lerobot, library:dask, library:datasets, library:lerobot, library:mlcroissant, library:polars, license:cc-by-4.0, manipulation, manual-work, modality:tabular, modality:text, modality:timeseries, modality:video, physical-ai, region:eu, robot-learning, robotics, size_categories:1B<n<10B, skilled-work, source_datasets:original, task_categories:robotics, task_categories:video-classification, task_categories:video-text-to-text, video, vla, world-model
 
 ## ACCC1380/private-model
 - **ID**: hf_ds_ACCC1380_private-model

@@ -1,0 +1,28 @@
+{
+  "_id": "6aeb92035b464408118ed949",
+  "id": "TIGER-Lab/WebsiteBench",
+  "author": "TIGER-Lab",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-11-05T22:10:28.000Z",
+  "likes": 2,
+  "private": false,
+  "sha": "d7fcb4c06fee6563e88675fb7ed21135cb26e693",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tWebsiteBench\n\t\n\nGiven a production-level website they can explore through a browser, agents must\nreverse-engineer a full-stack version that matches its appearance and behavior as\nclosely as possible.\nThis dataset holds the 70 WebsiteBench tasks in the native task format of the\nHarbor framework (version 0.25.0).\nThe same task contents are published on Harbor Hub\nas websitebench/WebsiteBench@v1; every task has the same Harbor content hash in both\nplaces. Code, documentation, and the… See the full description on the dataset page: https://huggingface.co/datasets/TIGER-Lab/WebsiteBench.",
+  "downloads": 48254,
+  "tags": [
+    "language:en",
+    "license:apache-2.0",
+    "library:harbor",
+    "region:us",
+    "benchmark",
+    "agents",
+    "web-agents",
+    "website-reconstruction",
+    "harbor"
+  ],
+  "createdAt": "2026-11-04T20:13:55.000Z",
+  "key": "",
+  "unique_id": "dataset_tiger_lab_websitebench",
+  "schema_version": "1.0"
+}

@@ -11,11 +11,6 @@
       "score": 5.0
     },
     {
-      "entity_id": "model_dicplay_rusmind_momentum",
-      "match_type": "exact",
-      "score": 3.0
-    },
-    {
       "entity_id": "model_google_gemma_4_e2b_it_assistant",
       "match_type": "exact",
       "score": 2.0
@@ -166,6 +161,11 @@
       "entity_id": "hf_ds_wegrthj_e94fjt-v654-data",
       "match_type": "exact",
       "score": 3.0
+    },
+    {
+      "entity_id": "hf_ds_69f623ac00de474ff03b2175",
+      "match_type": "exact",
+      "score": 2.0
     },
     {
       "entity_id": "hf_ds_69f623ac1072ff2a21b45f84",
@@ -1711,6 +1711,11 @@
     },
     {
       "entity_id": "dataset_wikimedia_wikipedia",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "dataset_wikimedia_wikisource",
       "match_type": "exact",
       "score": 2.0
     },
@@ -6080,6 +6085,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_yale0_omni_research_haru_dialogue_18k_20261129",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_yangyang857658468_infinity_mm_stage1_webdataset",
       "match_type": "exact",
       "score": 1.0
@@ -6913,6 +6923,11 @@
     },
     {
       "entity_id": "arxiv_2611.33722v1",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/index/violence-interventions-in-chatgpt",
       "match_type": "exact",
       "score": 2.0
     },
@@ -8490,6 +8505,11 @@
       "score": 2.5
     },
     {
+      "entity_id": "dataset_ericspencer00_earthcraft",
+      "match_type": "exact",
+      "score": 2.5
+    },
+    {
       "entity_id": "dataset_richarderkhov_dasp",
       "match_type": "exact",
       "score": 2.5
@@ -9523,6 +9543,13 @@
       "entity_id": "hf_ds_65d51c4ce42dc55225cd92ea",
       "match_type": "exact",
       "score": 1.0
+    }
+  ],
+  "earthcraft": [
+    {
+      "entity_id": "dataset_ericspencer00_earthcraft",
+      "match_type": "exact",
+      "score": 6.0
     }
   ],
   "earthday": [
@@ -19064,6 +19091,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_bartowski_minicpm5_15b_a2_5b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_cactus_compute_needle2",
       "match_type": "exact",
       "score": 1.5
@@ -22394,6 +22426,11 @@
     },
     {
       "entity_id": "alpaca_6973937196842257948",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_ericspencer00_earthcraft",
       "match_type": "exact",
       "score": 1.0
     },
@@ -40310,6 +40347,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_wikimedia_wikisource",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_bartowski_c4ai_command_r7b_12_2024_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -42096,6 +42138,11 @@
     },
     {
       "entity_id": "alpaca_512672980735637050",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/index/how-much-water-and-electricity-does-ai-use",
       "match_type": "exact",
       "score": 2.0
     },
@@ -46220,6 +46267,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_ericspencer00_earthcraft",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_ibm_nasa_geospatial_landslide4sense",
       "match_type": "exact",
       "score": 1.0
@@ -48258,6 +48310,11 @@
       "entity_id": "arxiv_2610.40655v1",
       "match_type": "exact",
       "score": 2.0
+    },
+    {
+      "entity_id": "dataset_catt_bench_vtok101_distr_attribution_baselines",
+      "match_type": "exact",
+      "score": 1.0
     },
     {
       "entity_id": "dataset_lamsheeper_data_attribution_route_attribution_baselines",
@@ -54664,6 +54721,11 @@
       "entity_id": "alpaca_963567356951156144",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "emissivity": [
@@ -60761,6 +60823,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_alyaalmsouti_pleural_line_segmentation_masks",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_amazonscience_document_haystack",
       "match_type": "exact",
       "score": 1.5
@@ -61527,6 +61594,11 @@
     },
     {
       "entity_id": "dataset_erickfm_slippi_public_dataset_v3_7",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_ericspencer00_earthcraft",
       "match_type": "exact",
       "score": 1.5
     },
@@ -62946,6 +63018,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_mhuangx_laion_beyond",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_microsoft_ms_marco",
       "match_type": "exact",
       "score": 1.5
@@ -64336,6 +64413,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_tiger_lab_websitebench",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_tiiuae_falcon_refinedweb",
       "match_type": "exact",
       "score": 1.5
@@ -64626,6 +64708,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_wikimedia_wikisource",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_willi19_autodex_gallery",
       "match_type": "exact",
       "score": 1.5
@@ -64722,6 +64809,11 @@
     },
     {
       "entity_id": "dataset_yahma_alpaca_cleaned",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_yale0_omni_research_haru_dialogue_18k_20261129",
       "match_type": "exact",
       "score": 1.5
     },
@@ -65472,6 +65564,11 @@
     },
     {
       "entity_id": "model_bartowski_meta_llama_llama_4_scout_17b_16e_instruct_old_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_bartowski_minicpm5_15b_a2_5b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -67397,6 +67494,11 @@
     },
     {
       "entity_id": "model_marketeam_qwen_marketing",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_master_is_six_qwen4_35b_a3b_uncensored_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -73625,6 +73727,11 @@
     },
     {
       "entity_id": "dataset_taohan10200_cra5_dataset",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_yale0_omni_research_haru_dialogue_18k_20261129",
       "match_type": "exact",
       "score": 1.0
     },
@@ -80385,6 +80492,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_bartowski_minicpm5_15b_a2_5b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_bartowski_mistral_7b_instruct_v0_3_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -83410,6 +83522,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_master_is_six_qwen4_35b_a3b_uncensored_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_maximilian228_orcarouter_qwen3_8_flash_next_uncensored_nvfp4_gptq_strata",
       "match_type": "exact",
       "score": 1.5
@@ -84726,6 +84843,11 @@
     },
     {
       "entity_id": "model_peft_internal_testing_tiny_random_optforcausallm",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_peiyi9979_math_shepherd_mistral_7b_prm",
       "match_type": "exact",
       "score": 1.5
     },
@@ -87551,6 +87673,11 @@
     },
     {
       "entity_id": "model_voyageai_voyage_4_nano",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_vultr_ornith_1_5_397b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -91999,6 +92126,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "rss_https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/openai-and-broadcom-announce-strategic-collaboration",
       "match_type": "exact",
       "score": 1.0
@@ -95021,6 +95153,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_sfumato_ai_tela_showcase",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_stereo_dataset_stereo_dataset",
       "match_type": "exact",
       "score": 1.0
@@ -95484,6 +95621,11 @@
     },
     {
       "entity_id": "dataset_hkustenterprize_rm26_engineer_exchange",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_tiger_lab_websitebench",
       "match_type": "exact",
       "score": 1.0
     },
@@ -99275,6 +99417,11 @@
       "entity_id": "rss_https://openai.com/index/mercari",
       "match_type": "exact",
       "score": 2.0
+    },
+    {
+      "entity_id": "model_master_is_six_qwen4_35b_a3b_uncensored_gguf",
+      "match_type": "exact",
+      "score": 1.5
     },
     {
       "entity_id": "alpaca_-2094622958397673493",
@@ -113996,6 +114143,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "dataset_zbao_windeskground",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "hf_ds_6ab65a7f909092518dca860f",
       "match_type": "exact",
       "score": 2.0
@@ -114762,6 +114914,11 @@
     },
     {
       "entity_id": "dataset_wikimedia_wikipedia",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_wikimedia_wikisource",
       "match_type": "exact",
       "score": 1.5
     },
@@ -115733,6 +115890,11 @@
     },
     {
       "entity_id": "dataset_yinpei_robomme_data_h5",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_yunncheng_gamewam_minecraft",
       "match_type": "exact",
       "score": 1.0
     },
@@ -119666,6 +119828,20 @@
       "score": 1.0
     }
   ],
+  "ericspencer": [
+    {
+      "entity_id": "dataset_ericspencer00_earthcraft",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
+  "ericspencer00": [
+    {
+      "entity_id": "dataset_ericspencer00_earthcraft",
+      "match_type": "exact",
+      "score": 3.0
+    }
+  ],
   "erie": [
     {
       "entity_id": "alpaca_686122287138482735",
@@ -121818,6 +121994,11 @@
     },
     {
       "entity_id": "dataset_wikimedia_wikipedia",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_wikimedia_wikisource",
       "match_type": "exact",
       "score": 1.5
     },
@@ -128181,6 +128362,11 @@
       "entity_id": "arxiv_2610.31635v1",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "estimating": [
@@ -128742,6 +128928,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_oshdataset_oshd",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_ropedia_ai_xperience_10m",
       "match_type": "exact",
       "score": 1.5
@@ -129162,6 +129353,11 @@
     },
     {
       "entity_id": "dataset_wikimedia_wikipedia",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_wikimedia_wikisource",
       "match_type": "exact",
       "score": 1.5
     },
@@ -129823,6 +130019,11 @@
     },
     {
       "entity_id": "dataset_wikimedia_wikipedia",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_wikimedia_wikisource",
       "match_type": "exact",
       "score": 1.0
     },
@@ -131305,6 +131506,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_wikimedia_wikisource",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_bigscience_bloom_1b1",
       "match_type": "exact",
       "score": 1.5
@@ -132611,6 +132817,11 @@
       "entity_id": "arxiv_2611.33706v1",
       "match_type": "exact",
       "score": 2.0
+    },
+    {
+      "entity_id": "dataset_mhuangx_laion_beyond",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "evacuate": [
@@ -133319,6 +133530,11 @@
     },
     {
       "entity_id": "model_liquidai_lfm3_1_7b",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_master_is_six_qwen4_35b_a3b_uncensored_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -135162,6 +135378,11 @@
     },
     {
       "entity_id": "dataset_mhjiang0408_mac_bench",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_mhuangx_laion_beyond",
       "match_type": "exact",
       "score": 1.0
     },
@@ -137050,6 +137271,11 @@
     },
     {
       "entity_id": "dataset_yqy6_slides_align",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_zbao_windeskground",
       "match_type": "exact",
       "score": 1.0
     },
@@ -139149,6 +139375,11 @@
     },
     {
       "entity_id": "dataset_zai_org_rpc_bench",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_zbao_windeskground",
       "match_type": "exact",
       "score": 1.0
     },
@@ -142443,6 +142674,11 @@
     },
     {
       "entity_id": "dataset_mickeykang_event6dblender",
+      "match_type": "exact",
+      "score": 2.5
+    },
+    {
+      "entity_id": "dataset_oshdataset_oshd",
       "match_type": "exact",
       "score": 2.5
     },
@@ -148284,6 +148520,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_catt_bench_vtok101_distr_attribution_baselines",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_chennzi_agentic_forecasting_results",
       "match_type": "exact",
       "score": 1.0
@@ -148509,6 +148750,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_oshdataset_oshd",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_peetpedro_ultrawhale_dogfood",
       "match_type": "exact",
       "score": 1.0
@@ -148615,6 +148861,11 @@
     },
     {
       "entity_id": "dataset_tiagozip_threads",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_tiger_lab_websitebench",
       "match_type": "exact",
       "score": 1.0
     },
@@ -150739,6 +150990,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_oshdataset_oshd",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "gh_1048065319",
       "match_type": "exact",
       "score": 1.0
@@ -152676,6 +152932,13 @@
       "entity_id": "arxiv_2611.23212v1",
       "match_type": "exact",
       "score": 2.0
+    }
+  ],
+  "evk4": [
+    {
+      "entity_id": "dataset_oshdataset_oshd",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "evmbench": [
@@ -155149,6 +155412,11 @@
     },
     {
       "entity_id": "dataset_wangyz1999_x_ego_cs",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_yale0_omni_research_haru_dialogue_18k_20261129",
       "match_type": "exact",
       "score": 1.0
     },
@@ -160193,6 +160461,11 @@
     },
     {
       "entity_id": "dataset_wikimedia_wikipedia",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_wikimedia_wikisource",
       "match_type": "exact",
       "score": 1.0
     },
@@ -179151,6 +179424,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_zbao_windeskground",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "hf_ds_661fd64b78f1a52516055d33",
       "match_type": "exact",
       "score": 1.0
@@ -190565,6 +190843,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_ericspencer00_earthcraft",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_eugene6923_self_bench",
       "match_type": "exact",
       "score": 1.0
@@ -190626,6 +190909,11 @@
     },
     {
       "entity_id": "dataset_szlholdings_killinchu_osint_corpus",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_tiger_lab_websitebench",
       "match_type": "exact",
       "score": 1.0
     },
@@ -190740,6 +191028,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "rss_https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/industrial-policy-for-the-intelligence-age",
       "match_type": "exact",
       "score": 1.0
@@ -190761,6 +191054,11 @@
     },
     {
       "entity_id": "rss_https://openai.com/index/learn-teach-chatgpt-work-codex",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/index/mazda-openai-automotive-design-astra",
       "match_type": "exact",
       "score": 1.0
     },
