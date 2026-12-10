@@ -920,7 +920,7 @@
 - **ID**: hf_ds_6954cdff0a36f347a9b323fd
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/genrobot2025/10Kh-RealOmin-OpenData](https://huggingface.co/datasets/genrobot2025/10Kh-RealOmin-OpenData)
-- **Tags**: agent, dual-arm, embodied intelligence, language:en, language:zh, license:cc-by-sa-4.0, modality:video, real-world, region:us, robotic, size_categories:n>1T, task_categories:reinforcement-learning, task_categories:robotics, video, vla
+- **Tags**: agent, dual-arm, embodied intelligence, language:en, language:zh, library:datasets, library:mlcroissant, license:cc-by-sa-4.0, modality:3d, modality:text, modality:video, real-world, region:us, robotic, size_categories:n<1K, task_categories:reinforcement-learning, task_categories:robotics, video, vla
 
 ## ad1t7a/10Kh-RealOmin-OpenData
 - **ID**: hf_ds_695abb3c1fe276bf8ff463d4

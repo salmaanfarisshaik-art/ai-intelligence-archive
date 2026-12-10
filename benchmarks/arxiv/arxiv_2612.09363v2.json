@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.09363v2",
+  "schema_version": "1.0",
+  "name": "Local Repair and Downstream Reliability in Medical VLMs: A Controlled Study",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.09363v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.09363v2",
+    "updated": "2026-12-09T17:54:12Z",
+    "published": "2026-12-06T03:48:48Z",
+    "title": "Local Repair and Downstream Reliability in Medical VLMs: A Controlled Study",
+    "summary": "Medical vision-language models answer sequences of questions about chest X-rays. We study whether correcting one wrong answer helps them answer the remaining questions correctly. Using MedGemma-4B and Qwen2.5-VL-7B on CXReasonBench, we separate target repair, subsequent-answer correctness, and whole-chain completion. On 90 matched cases, tools repair 61/85 initially wrong first-anatomy answers for MedGemma and 59/78 for Qwen. MedGemma gains four correct continuations and loses one; Qwen gains none and loses two. All seven newly completed Qwen chains already had correct continuations. Individual later answers can nevertheless improve inside continuations that remain incorrect. A post-review whole-anatomy oracle supplies every preceding benchmark anatomy answer while retaining other model-generated history. Against canonical-native replay, measurement correctness changes from 21 to 21/90 for MedGemma and 23 to 28/90 for Qwen; both primary patient-cluster intervals include zero. These results establish neither no effect nor a model difference. On 236 supported cases, direct answer selection completes more chains than native generation or the tested evidence prompts, but querying before selection costs more without an established full-cohort completion advantage. Completion gains must therefore be distinguished from downstream gains and consistency from independent verification. Low completion, benchmark design exposure, post-results analyses, parser limitations, and unfinished anatomical and semantic validation preclude deployment claims.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-10T11:04:19Z",
+  "last_updated": "2026-12-09T17:54:12Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.09363v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

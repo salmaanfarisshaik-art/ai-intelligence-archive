@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.23386v3",
+  "schema_version": "1.0",
+  "name": "Chorus: Shared N-gram Embeddings with Layer-wise Adaptation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.23386v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.23386v3",
+    "updated": "2026-12-09T18:53:18Z",
+    "published": "2026-11-17T19:00:05Z",
+    "title": "Chorus: Shared N-gram Embeddings with Layer-wise Adaptation",
+    "summary": "Language models can gain capacity at little computational cost from n-gram embedding tables: large tables of learned vectors for short sequences of consecutive tokens, which are looked up and added to the model's input or to its intermediate layers. Recent designs commonly use a separate n-gram embedding table for each layer, which makes the tables costly in memory and prevents layers from sharing what they learn. Sharing a single table, however, gives every layer the same embedding and leaves no room for layer-wise preferences, and it performs poorly in practice. We propose Chorus, in which one set of n-gram embedding tables serves the whole network and every layer reads it in its own way. Each layer maps the refined embedding through its own projection layer, after rescaling its components by factors computed from its current hidden state. Chorus matches the quality of existing n-gram methods with 87% smaller tables: with 1.2B table parameters it predicts text better than FactorEngram and DeepSeek's Engram do with 9.6B. It outperforms Engram, TN-gram and FactorEngram in every setting where we compared them, across table sizes from 20M to 9.6B parameters. We also show that the recently proposed memory-efficient optimizer Ember works well with Chorus, saving 99.2% of table-optimizer memory compared with AdamW without degrading training performance. The advantage persists in a 1B-backbone model with a 2B table, and across a scaling ladder up to 1B backbone parameters Chorus maintains roughly a 2x effective compute advantage over a plain model. These results enable further scaling of n-gram embedding tables along the table-size axis by reducing memory use and allowing shared knowledge to be reused across layers.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-10T11:04:19Z",
+  "last_updated": "2026-12-09T18:53:18Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.23386v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

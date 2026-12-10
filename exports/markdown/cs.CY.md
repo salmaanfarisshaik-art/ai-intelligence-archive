@@ -45,6 +45,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2510.12915v3](http://arxiv.org/abs/2510.12915v3)
 
+## Exploring Student Perception on Gen AI Adoption in Higher Education: A Descriptive Study
+- **ID**: arxiv_2603.27777v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2603.27777v4](http://arxiv.org/abs/2603.27777v4)
+
 ## Large language models eroding science understanding: an empirical study of malignment
 - **ID**: arxiv_2604.25639v2
 - **Source**: ArXiv

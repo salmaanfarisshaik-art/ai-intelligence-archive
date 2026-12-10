@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.40377v3",
+  "schema_version": "1.0",
+  "name": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.40377v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.40377v3",
+    "updated": "2026-12-09T18:49:34Z",
+    "published": "2026-11-30T03:59:21Z",
+    "title": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models",
+    "summary": "A central divide separates explicit chain-of-thought (CoT) reasoning, which verbalizes one surface token at a time, from representation-space world models, which aim to predict and plan over abstract states. We introduce StepJEPA, a novel framework that establishes adaptive latent thinking as an alternative reasoning mechanism to CoT within LLMs. StepJEPA makes one logical reasoning step the unit of latent state prediction. By adapting off-the-shelf autoregressive transformers (<1% additional parameters), StepJEPA encodes each logical step into a compact latent state, predicts step-to-step transitions in representation space via a Joint-Embedding Predictive Architecture (JEPA) objective, halts reasoning adaptively, and decodes any latent step into readable text on demand. StepJEPA unlocks capabilities absent in prior approaches and CoT. First, it teaches models as small as 19M parameters compositional deduction from scratch, where every baseline fails, achieving near-perfect accuracy. Second, its depth generalization scales with model capacity, and enables models to execute coherent latent reasoning chains much longer than what they are trained on, reaching +25 points over explicit CoT at 1B parameters on out-of-distribution mathematical reasoning. Third, StepJEPA reduces inference-time latency by condensing verbose reasoning into atomic latent steps that require 3.2x fewer forward passes than CoT, while outperforming every matched latent baseline on GSM8k. Finally, on-demand step decoding enables the direct diagnosis of StepJEPA's limitations, motivating future approaches. We demonstrate the causal necessity of representation-space prediction via JEPA in unlocking unprecedented capabilities within LLMs, paving the way for deliberative planning in representation space for powerful and efficient reasoning.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-10T11:04:19Z",
+  "last_updated": "2026-12-09T18:49:34Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.40377v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1565,3 +1565,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.13611v1](http://arxiv.org/abs/2612.13611v1)
 
+## Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics
+- **ID**: arxiv_2612.15420v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15420v1](http://arxiv.org/abs/2612.15420v1)
+

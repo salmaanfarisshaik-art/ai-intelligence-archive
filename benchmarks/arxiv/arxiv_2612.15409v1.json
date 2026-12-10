@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.15409v1",
+  "schema_version": "1.0",
+  "name": "Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.15409v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.15409v1",
+    "updated": "2026-12-09T18:15:00Z",
+    "published": "2026-12-09T18:15:00Z",
+    "title": "Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time",
+    "summary": "The world evolves continuously, yet geometry foundation models reconstruct it only at the instants their input frames were captured, leaving the motion between and beyond them unmodeled. We present Aion, which encodes timestamped RGB frames into a global, continuous-time 4D scene representation. Queried at, between, or beyond the input frames, it locates any observed point at any time by modeling camera and object motion. Trained only on public data, it achieves state-of-the-art 3D tracking, video depth, and camera pose at the input frames, up to scale and in meters. Queried between frames, it learns directly from asynchronous sensor measurements such as LiDAR, and tracks sparsely encoded videos of thousands of frames more accurately and faster than dedicated long-video trackers. Queried beyond the last frame, it forecasts metric 3D tracks, outperforming the strongest baselines by about 30%.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-10T11:04:19Z",
+  "last_updated": "2026-12-09T18:15:00Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.15409v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

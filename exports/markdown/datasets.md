@@ -141,6 +141,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_adhyanshverma_yt
+- **Source**: 
+
+## 
 - **ID**: dataset_adityaan_fxymph9nl8qv
 - **Source**: 
 
@@ -557,6 +561,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_alyaalmsouti_pleural_line_segmentation_masks
+- **Source**: 
+
+## 
 - **ID**: dataset_amazonscience_document_haystack
 - **Source**: 
 
@@ -778,6 +786,10 @@
 
 ## 
 - **ID**: dataset_applied_ai_018_peacock_data_public_datasets_idc
+- **Source**: 
+
+## 
+- **ID**: dataset_applied_ai_018_peacock_data_public_datasets_idc_warc_data
 - **Source**: 
 
 ## 
@@ -1646,6 +1658,10 @@
 
 ## 
 - **ID**: dataset_catherinearnett_montok
+- **Source**: 
+
+## 
+- **ID**: dataset_catt_bench_vtok101_distr_attribution_baselines
 - **Source**: 
 
 ## 
@@ -2698,6 +2714,10 @@
 
 ## 
 - **ID**: dataset_ericng17_hcm_traffic_snapshots
+- **Source**: 
+
+## 
+- **ID**: dataset_ericspencer00_earthcraft
 - **Source**: 
 
 ## 
@@ -6221,6 +6241,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_jesbu1_egodex_rfm
+- **Source**: 
+
+## 
 - **ID**: dataset_jetbard_tmx_feed_g9nh5j
 - **Source**: 
 
@@ -7229,6 +7253,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_lucasrellik_hyperion_cdn
+- **Source**: 
+
+## 
 - **ID**: dataset_lucazanella_videocon_syn
 - **Source**: 
 
@@ -7653,6 +7681,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_mhuangx_laion_beyond
+- **Source**: 
+
+## 
 - **ID**: dataset_mic_dkfz_openmind
 - **Source**: 
 
@@ -7690,6 +7722,10 @@
 
 ## 
 - **ID**: dataset_mike33_polychartqa
+- **Source**: 
+
+## 
+- **ID**: dataset_mindykkyan_taobao_productsadsdb
 - **Source**: 
 
 ## 
@@ -8625,6 +8661,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_nyaamoe_nicolog
+- **Source**: 
+
+## 
 - **ID**: dataset_nyanko_devs_gelbooru2026
 - **Source**: 
 
@@ -9122,6 +9162,10 @@
 
 ## 
 - **ID**: dataset_oshaban_cacd_cropped_faces
+- **Source**: 
+
+## 
+- **ID**: dataset_oshdataset_oshd
 - **Source**: 
 
 ## 
@@ -10341,6 +10385,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_sfumato_ai_tela_showcase
+- **Source**: 
+
+## 
 - **ID**: dataset_shadena_mathnet
 - **Source**: 
 
@@ -10582,6 +10630,10 @@
 
 ## 
 - **ID**: dataset_slowguess_arxiv_2020_ocr
+- **Source**: 
+
+## 
+- **ID**: dataset_slowguess_arxiv_2024_ocr
 - **Source**: 
 
 ## 
@@ -11265,6 +11317,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_tiger_lab_websitebench
+- **Source**: 
+
+## 
 - **ID**: dataset_tigerresearch_pretrain_zh
 - **Source**: 
 
@@ -11629,6 +11685,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_vikhyatk_openimages_bbox
+- **Source**: 
+
+## 
 - **ID**: dataset_villanovaai_multi_cosyn_400k
 - **Source**: 
 
@@ -11909,6 +11969,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_weipang142857_blob_rsw_0923
+- **Source**: 
+
+## 
 - **ID**: dataset_weixu_zhang_visrl_bench_results
 - **Source**: 
 
@@ -11926,6 +11990,10 @@
 
 ## 
 - **ID**: dataset_wikimedia_wikipedia
+- **Source**: 
+
+## 
+- **ID**: dataset_wikimedia_wikisource
 - **Source**: 
 
 ## 
@@ -12161,6 +12229,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_yale0_omni_research_haru_dialogue_18k_20261129
+- **Source**: 
+
+## 
 - **ID**: dataset_yandex_yambda
 - **Source**: 
 
@@ -12341,6 +12413,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_yunncheng_gamewam_minecraft
+- **Source**: 
+
+## 
 - **ID**: dataset_yuristan_ios_data_v2_r9q4m1
 - **Source**: 
 
@@ -12454,6 +12530,10 @@
 
 ## 
 - **ID**: dataset_zalando_datasets_fashion_mnist
+- **Source**: 
+
+## 
+- **ID**: dataset_zbao_windeskground
 - **Source**: 
 
 ## 

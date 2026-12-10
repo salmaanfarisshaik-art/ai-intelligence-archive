@@ -105,3 +105,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.37953v1](http://arxiv.org/abs/2611.37953v1)
 
+## One-Step Feature Learning in Two-Layer Networks: Polynomial Features
+- **ID**: arxiv_2612.15423v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15423v1](http://arxiv.org/abs/2612.15423v1)
+

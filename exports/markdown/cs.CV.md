@@ -500,6 +500,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2512.03449v4](http://arxiv.org/abs/2512.03449v4)
 
+## InStyle: Instant Appearance Stylization of 3D Shapes
+- **ID**: arxiv_2512.03683v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2512.03683v3](http://arxiv.org/abs/2512.03683v3)
+
 ## Dual Cross-Attention Siamese Transformer for Rectal Tumor Regrowth Assessment in Watch-and-Wait Endoscopy
 - **ID**: arxiv_2512.03883v3
 - **Source**: ArXiv
@@ -6220,6 +6225,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.05273v2](http://arxiv.org/abs/2610.05273v2)
 
+## When and What to Prune? Stage-Aware Visual Token Pruning for Efficient VLA
+- **ID**: arxiv_2610.05273v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.05273v3](http://arxiv.org/abs/2610.05273v3)
+
 ## GS-Pool: Object-Level Change Detection in 3D Gaussian Splatting
 - **ID**: arxiv_2610.06688v1
 - **Source**: ArXiv
@@ -7625,6 +7635,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.34028v1](http://arxiv.org/abs/2610.34028v1)
 
+## GRASP: Group-Adaptive Hybrid RL-SFT Post-Training for Medical VQA without Reasoning Annotations
+- **ID**: arxiv_2610.34561v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.34561v2](http://arxiv.org/abs/2610.34561v2)
+
 ## An Agentic AI Workflow for Liver Lesion Segmentation and Structured Radiology Reporting
 - **ID**: arxiv_2610.34599v3
 - **Source**: ArXiv
@@ -8384,6 +8399,11 @@
 - **ID**: arxiv_2611.15789v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.15789v2](http://arxiv.org/abs/2611.15789v2)
+
+## Open Vision Banana: A Fully Open Recipe for Generative Visual Perception
+- **ID**: arxiv_2611.15844v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.15844v2](http://arxiv.org/abs/2611.15844v2)
 
 ## DuoJEPA: Cross-Modal Translation Between Unaligned Self-Supervised Embedding Spaces
 - **ID**: arxiv_2611.15968v2
@@ -10104,4 +10124,79 @@
 - **ID**: arxiv_2612.13701v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.13701v1](http://arxiv.org/abs/2612.13701v1)
+
+## Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time
+- **ID**: arxiv_2612.15409v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15409v1](http://arxiv.org/abs/2612.15409v1)
+
+## What Are Twenty Balanced Labels per Class Worth in Long-Tailed Recognition?
+- **ID**: arxiv_2612.15422v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15422v1](http://arxiv.org/abs/2612.15422v1)
+
+## An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection
+- **ID**: arxiv_2612.15425v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15425v1](http://arxiv.org/abs/2612.15425v1)
+
+## Conformal Uncertainty Calibration for 3D Gaussian Splatting
+- **ID**: arxiv_2612.15426v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15426v1](http://arxiv.org/abs/2612.15426v1)
+
+## $π^2$-Flow: Analyzing and Improving $π$-Flow
+- **ID**: arxiv_2612.15428v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15428v1](http://arxiv.org/abs/2612.15428v1)
+
+## Sketch First, Details Later: Reliability-Guided Self-Supervised Cross-View Geo-Localization
+- **ID**: arxiv_2612.15437v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15437v1](http://arxiv.org/abs/2612.15437v1)
+
+## Performance Analysis of Deep Transfer Learning Model in Brain Tumor Classifications
+- **ID**: arxiv_2612.15460v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15460v1](http://arxiv.org/abs/2612.15460v1)
+
+## Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast
+- **ID**: arxiv_2612.15464v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15464v1](http://arxiv.org/abs/2612.15464v1)
+
+## CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology
+- **ID**: arxiv_2612.15465v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15465v1](http://arxiv.org/abs/2612.15465v1)
+
+## Learning to Reason over Long-Horizon Personal Visual Data
+- **ID**: arxiv_2612.15482v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15482v1](http://arxiv.org/abs/2612.15482v1)
+
+## DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion
+- **ID**: arxiv_2612.15485v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15485v1](http://arxiv.org/abs/2612.15485v1)
+
+## CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction
+- **ID**: arxiv_2612.15486v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15486v1](http://arxiv.org/abs/2612.15486v1)
+
+## AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim
+- **ID**: arxiv_2612.15487v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15487v1](http://arxiv.org/abs/2612.15487v1)
+
+## Learning to Write Contextualized Visual Memories for Personal AI Agents
+- **ID**: arxiv_2612.15489v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15489v1](http://arxiv.org/abs/2612.15489v1)
+
+## StreamJIT: Duplex inference for Timely Proactive Video Interaction
+- **ID**: arxiv_2612.15490v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15490v1](http://arxiv.org/abs/2612.15490v1)
 

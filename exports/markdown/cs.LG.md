@@ -180,6 +180,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2510.14717v2](http://arxiv.org/abs/2510.14717v2)
 
+## Justitia: Fair and Efficient Scheduling of Task-parallel LLM Agents with Selective Pampering
+- **ID**: arxiv_2510.17015v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2510.17015v3](http://arxiv.org/abs/2510.17015v3)
+
 ## Forgetting to Forget: Attention Sink as A Gateway for Backdooring LLM Unlearning
 - **ID**: arxiv_2510.17021v2
 - **Source**: ArXiv
@@ -535,6 +540,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.21335v3](http://arxiv.org/abs/2604.21335v3)
 
+## How Fast Should a Model Commit to Supervision? Training Reasoning Models on the Tsallis Loss Continuum
+- **ID**: arxiv_2604.25907v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.25907v4](http://arxiv.org/abs/2604.25907v4)
+
 ## Progressive Semantic Communication for Efficient Edge-Cloud Vision-Language Models
 - **ID**: arxiv_2604.26508v2
 - **Source**: ArXiv
@@ -624,6 +634,11 @@
 - **ID**: arxiv_2605.10889v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.10889v2](http://arxiv.org/abs/2605.10889v2)
+
+## Enabling Performant and Flexible Model-Internal Observability for LLM Inference
+- **ID**: arxiv_2605.11093v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.11093v2](http://arxiv.org/abs/2605.11093v2)
 
 ## Let the Batch Decide, On- or Off-Policy: Effective Sample Size for RL Post-Training
 - **ID**: arxiv_2605.12380v2
@@ -2245,6 +2260,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.35760v1](http://arxiv.org/abs/2609.35760v1)
 
+## Reward-rate Policy Gradient for Efficient Machine Learning Engineering Agents
+- **ID**: arxiv_2609.36393v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.36393v2](http://arxiv.org/abs/2609.36393v2)
+
 ## Channel-Dependent State Space Model for Multivariate Time Series Forecasting
 - **ID**: arxiv_2609.36453v3
 - **Source**: ArXiv
@@ -2389,6 +2409,11 @@
 - **ID**: arxiv_2610.06387v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.06387v2](http://arxiv.org/abs/2610.06387v2)
+
+## Scaling Down the Scaling Laws: Parameter Efficiency and Compute-Optimal Training in Resource-Constrained Large Language Models
+- **ID**: arxiv_2610.06387v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.06387v3](http://arxiv.org/abs/2610.06387v3)
 
 ## Frozen Factor or Spectral Band? In LoRA, the Factor Matters More at Low Rank
 - **ID**: arxiv_2610.06621v2
@@ -3625,6 +3650,16 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.07984v1](http://arxiv.org/abs/2612.07984v1)
 
+## TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models
+- **ID**: arxiv_2612.09098v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.09098v2](http://arxiv.org/abs/2612.09098v2)
+
+## Local Repair and Downstream Reliability in Medical VLMs: A Controlled Study
+- **ID**: arxiv_2612.09363v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.09363v2](http://arxiv.org/abs/2612.09363v2)
+
 ## What Learned KV-Cache Compensation Actually Repairs
 - **ID**: arxiv_2612.11620v1
 - **Source**: ArXiv
@@ -3674,4 +3709,39 @@
 - **ID**: arxiv_2612.13673v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.13673v1](http://arxiv.org/abs/2612.13673v1)
+
+## FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs
+- **ID**: arxiv_2612.15379v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15379v1](http://arxiv.org/abs/2612.15379v1)
+
+## How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition
+- **ID**: arxiv_2612.15384v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15384v1](http://arxiv.org/abs/2612.15384v1)
+
+## Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization
+- **ID**: arxiv_2612.15391v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15391v1](http://arxiv.org/abs/2612.15391v1)
+
+## From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail
+- **ID**: arxiv_2612.15411v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15411v1](http://arxiv.org/abs/2612.15411v1)
+
+## Can Language Models Learn from Failures Alone at Test Time?
+- **ID**: arxiv_2612.15433v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15433v1](http://arxiv.org/abs/2612.15433v1)
+
+## Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization
+- **ID**: arxiv_2612.15448v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15448v1](http://arxiv.org/abs/2612.15448v1)
+
+## Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers
+- **ID**: arxiv_2612.15491v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15491v1](http://arxiv.org/abs/2612.15491v1)
 

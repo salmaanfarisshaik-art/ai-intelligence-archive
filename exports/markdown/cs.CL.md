@@ -3580,6 +3580,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.20104v1](http://arxiv.org/abs/2609.20104v1)
 
+## Design of the IBM Granite 5.0 TurboCTC ASR Model
+- **ID**: arxiv_2609.20104v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.20104v2](http://arxiv.org/abs/2609.20104v2)
+
 ## To Copy or Not to Copy: Controlling Speculative Decoding via Intrinsic Model Signals
 - **ID**: arxiv_2609.20186v1
 - **Source**: ArXiv
@@ -5035,6 +5040,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.34027v1](http://arxiv.org/abs/2610.34027v1)
 
+## T2D: Target-to-Draft Model Pruning & Adaptation for Efficient Speculative Decoding
+- **ID**: arxiv_2610.34103v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.34103v3](http://arxiv.org/abs/2610.34103v3)
+
 ## SEMA-Auto: Sighted and Efficient Multi-Turn Attack with Autonomy
 - **ID**: arxiv_2610.35743v1
 - **Source**: ArXiv
@@ -5690,6 +5700,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.23218v1](http://arxiv.org/abs/2611.23218v1)
 
+## Chorus: Shared N-gram Embeddings with Layer-wise Adaptation
+- **ID**: arxiv_2611.23386v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.23386v3](http://arxiv.org/abs/2611.23386v3)
+
 ## LipSpell: A Language-Independent Phonetic Scoring Framework for Spelling Correction Combining Distinctive-Feature Edit Distance, Keyboard Geometry, and Corpus Frequency
 - **ID**: arxiv_2611.24285v2
 - **Source**: ArXiv
@@ -5920,6 +5935,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.37917v1](http://arxiv.org/abs/2611.37917v1)
 
+## StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models
+- **ID**: arxiv_2611.40377v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.40377v3](http://arxiv.org/abs/2611.40377v3)
+
 ## Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use
 - **ID**: arxiv_2611.41768v1
 - **Source**: ArXiv
@@ -6089,4 +6109,14 @@
 - **ID**: arxiv_2612.13684v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.13684v1](http://arxiv.org/abs/2612.13684v1)
+
+## MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing
+- **ID**: arxiv_2612.15402v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15402v1](http://arxiv.org/abs/2612.15402v1)
+
+## When English Says Only "You": Script and Social Register in LLM Generation
+- **ID**: arxiv_2612.15419v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15419v1](http://arxiv.org/abs/2612.15419v1)
 

@@ -832,6 +832,10 @@
 - **ID**: model_bartowski_microsoft_phi_4_mini_instruct_gguf
 - **Source**: 
 
+## bartowski/MiniCPM5-15B-A2.5B-GGUF
+- **ID**: model_bartowski_minicpm5_15b_a2_5b_gguf
+- **Source**: 
+
 ## bartowski/Mistral-7B-Instruct-v0.3-GGUF
 - **ID**: model_bartowski_mistral_7b_instruct_v0_3_gguf
 - **Source**: 
@@ -3172,6 +3176,10 @@
 - **ID**: model_jimbothigpen_qwen3_6_35b_a3b_gguf
 - **Source**: 
 
+## Jimesarrice/Qwen4-35B-A3B-Uncensored-AD-Strata-IQ4_XS-HF
+- **ID**: model_jimesarrice_qwen4_35b_a3b_uncensored_ad_strata_iq4_xs_hf
+- **Source**: 
+
 ## jimmy31chen/RVN-Qwen3.8-Flash-Next-Abliterated-Uncensored-IQ3_S-Strata
 - **ID**: model_jimmy31chen_rvn_qwen3_8_flash_next_abliterated_uncensored_iq3_s_strata
 - **Source**: 
@@ -4010,6 +4018,10 @@
 
 ## marketeam/Qwen-Marketing
 - **ID**: model_marketeam_qwen_marketing
+- **Source**: 
+
+## master-is-six/Qwen4-35B-A3B-Uncensored-GGUF
+- **ID**: model_master_is_six_qwen4_35b_a3b_uncensored_gguf
 - **Source**: 
 
 ## Maximilian228/OrcaRouter-Qwen3.8-Flash-Next-Uncensored-NVFP4-GPTQ-Strata
@@ -5802,6 +5814,10 @@
 
 ## peft-internal-testing/tiny-random-OPTForCausalLM
 - **ID**: model_peft_internal_testing_tiny_random_optforcausallm
+- **Source**: 
+
+## peiyi9979/math-shepherd-mistral-7b-prm
+- **ID**: model_peiyi9979_math_shepherd_mistral_7b_prm
 - **Source**: 
 
 ## pentacoxian-dev/Qwen3.8-Flash-Next-IQ3E-Q8D-MTP-GGUF
@@ -8554,6 +8570,10 @@
 
 ## voyageai/voyage-4-nano
 - **ID**: model_voyageai_voyage_4_nano
+- **Source**: 
+
+## vultr/Ornith-1.5-397B-GGUF
+- **ID**: model_vultr_ornith_1_5_397b_gguf
 - **Source**: 
 
 ## Vxtzq/Crowd-v1

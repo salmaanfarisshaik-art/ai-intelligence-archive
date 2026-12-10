@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.34561v2",
+  "schema_version": "1.0",
+  "name": "GRASP: Group-Adaptive Hybrid RL-SFT Post-Training for Medical VQA without Reasoning Annotations",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.34561v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.34561v2",
+    "updated": "2026-12-09T18:05:24Z",
+    "published": "2026-10-25T21:00:59Z",
+    "title": "GRASP: Group-Adaptive Hybrid RL-SFT Post-Training for Medical VQA without Reasoning Annotations",
+    "summary": "Adapting general-purpose vision-language models (VLMs) to medical visual question answering (VQA) is valuable for helping clinicians read medical images and make diagnoses, but labeled data are scarce and give only short answers, with no reasoning annotations. Supervised fine-tuning (SFT) fits these labels but overfits to them and amplifies their biases, eroding out-of-domain (OOD) generalization. Reinforcement learning (RL) better preserves generalization but gets no direct supervision from the gold answer. Most existing SFT-RL hybrids apply SFT and RL one at a time or need reasoning traces from experts or stronger models, which medical VQA data rarely provide. We propose GRASP, which combines RL and SFT in every update using only short answers. RL preserves the model's generalization and improves its answers by comparing a group of samples for each question. SFT teaches the gold answer after the model's own reasoning to supply the direct supervision RL lacks, with a dynamic weight that falls as group accuracy rises. All-correct and all-wrong groups give RL no correctness signal, so GRASP's RL objective (GSPO-EGC) corrects their advantages by comparing each group's outcome with the model's running accuracy. Tuning only about 1% of the parameters with LoRA, GRASP outperforms all compared training objectives both in domain and on OOD open-ended questions across Qwen3-VL-8B, InternVL3-8B and Gemma 3-4B. On an OOD benchmark spanning eight imaging modalities, GRASP-trained InternVL3-8B and Qwen3-VL-8B beat all 10 compared general and medical VLMs in open-ended accuracy, including models trained on up to 2,600 times more data or with over 250 times more trainable parameters. We release MedTerse, a dataset of 12.9K short-answer questions, and our code at https://github.com/sea-comet/GRASP-MedVQA.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-10T11:04:19Z",
+  "last_updated": "2026-12-09T18:05:24Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.34561v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

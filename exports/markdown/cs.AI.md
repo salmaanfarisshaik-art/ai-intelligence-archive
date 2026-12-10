@@ -6085,6 +6085,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.11711v1](http://arxiv.org/abs/2612.11711v1)
 
+## Action Decision Models for Computer Use
+- **ID**: arxiv_2612.11711v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11711v2](http://arxiv.org/abs/2612.11711v2)
+
 ## NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction
 - **ID**: arxiv_2612.13547v1
 - **Source**: ArXiv
@@ -6104,4 +6109,39 @@
 - **ID**: arxiv_2612.13675v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.13675v1](http://arxiv.org/abs/2612.13675v1)
+
+## cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents
+- **ID**: arxiv_2612.15388v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15388v1](http://arxiv.org/abs/2612.15388v1)
+
+## Coding Agents Can Hide and Restore Facts in Model Weights
+- **ID**: arxiv_2612.15395v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15395v1](http://arxiv.org/abs/2612.15395v1)
+
+## SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs
+- **ID**: arxiv_2612.15396v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15396v1](http://arxiv.org/abs/2612.15396v1)
+
+## Training LLMs to Guide Research by Studying AI Research Papers
+- **ID**: arxiv_2612.15445v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15445v1](http://arxiv.org/abs/2612.15445v1)
+
+## Proof or Hack? Hacks are Contagious, Intelligence is Less So
+- **ID**: arxiv_2612.15466v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15466v1](http://arxiv.org/abs/2612.15466v1)
+
+## CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies
+- **ID**: arxiv_2612.15475v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15475v1](http://arxiv.org/abs/2612.15475v1)
+
+## On the science of autonomous research and discovery I
+- **ID**: arxiv_2612.15488v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15488v1](http://arxiv.org/abs/2612.15488v1)
 
