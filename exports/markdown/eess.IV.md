@@ -130,8 +130,18 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.09854v2](http://arxiv.org/abs/2611.09854v2)
 
+## Coarse-to-Fine 3D MRI Reconstruction via Resolution-Agnostic Neural Operators
+- **ID**: arxiv_2611.14979v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.14979v2](http://arxiv.org/abs/2611.14979v2)
+
 ## How Much Does Saliency Accuracy Matter for Saliency-Guided 360-degree Image Compression?
 - **ID**: arxiv_2611.21532v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.21532v1](http://arxiv.org/abs/2611.21532v1)
+
+## ExtentPVT: Lesion-Size Coverage as a Correctable Determinant of Cross-Centre Generalisation in Polyp Segmentation
+- **ID**: arxiv_2612.08902v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.08902v2](http://arxiv.org/abs/2612.08902v2)
 

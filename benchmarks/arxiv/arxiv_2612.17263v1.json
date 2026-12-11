@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.17263v1",
+  "schema_version": "1.0",
+  "name": "Learning Acoustic Scene Decomposition",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.17263v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.SD",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.17263v1",
+    "updated": "2026-12-10T18:35:09Z",
+    "published": "2026-12-10T18:35:09Z",
+    "title": "Learning Acoustic Scene Decomposition",
+    "summary": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing methods tackle pieces of this problem in isolation, focusing on RIR estimation, audio source separation, or dereverberation, typically under single-source assumptions. We instead pose it as a single inverse problem and present ASCEND, a diffusion-based framework that recovers all components jointly. Our key idea is that a correct decomposition, when re-rendered through the known acoustic forward model, must reproduce the input mixture. We turn this into an inference-time signal via consistency-guided sampling for both diffusion and flow matching: at every sampling step, we re-render the current estimates, measure the mismatch with the input, and use its gradient to guide sampling. We use a transformer model with attention that operates both within and across audio source streams. On large-scale simulated benchmarks, ASCEND outperforms task-specific baselines on RIR estimation and dry-source extraction, with gains that transfer zero-shot to real-world recordings.",
+    "primary_category": "cs.SD"
+  },
+  "retrieval_timestamp": "2026-12-11T05:18:15Z",
+  "last_updated": "2026-12-10T18:35:09Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.17263v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

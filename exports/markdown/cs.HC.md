@@ -280,3 +280,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.24888v1](http://arxiv.org/abs/2611.24888v1)
 
+## Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans
+- **ID**: arxiv_2612.17326v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17326v1](http://arxiv.org/abs/2612.17326v1)
+

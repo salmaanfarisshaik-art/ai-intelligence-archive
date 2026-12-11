@@ -1570,3 +1570,13 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.15420v1](http://arxiv.org/abs/2612.15420v1)
 
+## Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse
+- **ID**: arxiv_2612.17322v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17322v1](http://arxiv.org/abs/2612.17322v1)
+
+## PhysHow: Grounding Procedural Knowledge into Physical Experience
+- **ID**: arxiv_2612.17324v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17324v1](http://arxiv.org/abs/2612.17324v1)
+

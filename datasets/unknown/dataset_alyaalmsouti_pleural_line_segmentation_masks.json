@@ -9,7 +9,7 @@
   "private": false,
   "sha": "b7413dbb8a67a1b780fe9bb0c4032cd0822df533",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tPleural-Line Masks with Stanford LUS Frames\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nThis dataset contains pleural-line masks and their corresponding lung-ultrasound frames for anatomy-guided video classification.\nThe mask set includes:\n\nmasks created by four human annotators via sam2 model point promting and video aggregation;\nmasks predicted by a U-Net and subsequently reviewed and validated; and\nthe metadata required to reproduce the training pipeline.\n\nThe ultrasound frames originate… See the full description on the dataset page: https://huggingface.co/datasets/alyaalmsouti/Pleural-Line-Segmentation-Masks.",
-  "downloads": 57371,
+  "downloads": 72141,
   "tags": [
     "task_categories:image-segmentation",
     "task_categories:video-classification",

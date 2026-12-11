@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:05:18Z",
+  "generated_at": "2026-12-11T05:19:26Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -547,6 +547,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
+      "target_id": "hf_Qwen_Qwen3.8-27B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit",
       "target_id": "hf_Qwen_Qwen3.6-27B",
       "type": "derived_from"
@@ -1019,6 +1024,11 @@
     {
       "source_id": "model_amazon_bmojof_primed_hqwen3_8b_instruct",
       "target_id": "hf_Qwen_Qwen3-8B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_amazon_fmr_ergo",
+      "target_id": "hf_Amazon-FMR_Ergo-bf16",
       "type": "derived_from"
     },
     {
@@ -4312,6 +4322,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_incoai_inkling_2_mini_dflash2",
+      "target_id": "hf_thinkingmachines_Inkling-2-Mini",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_incoai_qwen3_6_35b_a3b_dflash2",
       "target_id": "hf_Qwen_Qwen3.6-35B-A3B",
       "type": "derived_from"
@@ -4762,8 +4777,18 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_kevinexus_inkling_2_flashpin_26b_gguf",
+      "target_id": "hf_thinkingmachines_TML-d24-varloop-research",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_kevinjk51_qwen3_6_12b_iq_ultra_heretic_uncensored_thinking_v2_hightop_gguf",
       "target_id": "hf_DavidAU_Qwen3.6-12B-IQ-Ultra-Heretic-Uncensored-Thinking-V2-Hightop",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_kindlingai_amazon_ergo_exlr8_k2_k3_k4",
+      "target_id": "hf_Amazon-FMR_Ergo-bf16",
       "type": "derived_from"
     },
     {
@@ -4894,6 +4919,11 @@
     {
       "source_id": "model_lessthanthreeai_qwen3_8_27b_humanlike_chat_gguf",
       "target_id": "hf_huihui-ai_Huihui-Qwen3.8-27B-abliterated",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_lethalbeats_qwen4_35b_a3b_gsq_rco_iq3_xxs_strata_gguf",
+      "target_id": "hf_ISTA-DASLab_Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "type": "derived_from"
     },
     {
@@ -9930,6 +9960,11 @@
       "source_id": "model_shibing624_macbert4csc_base_chinese",
       "target_id": "hf_shibing624_CSC",
       "type": "trained_on"
+    },
+    {
+      "source_id": "model_shoemoney_qwen4_35b_a3b_shoemoney_ai_gguf_uncensored_nsfw",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
+      "type": "derived_from"
     },
     {
       "source_id": "model_shozi007_qwen3_coder_next_uncensored_heretic_gguf",

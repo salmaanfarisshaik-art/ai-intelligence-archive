@@ -21,6 +21,7 @@
   "2-bit": [
     "hf_antirez_deepseek-v4-gguf",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit"
   ],
   "27 reasoning modes": [
@@ -239,6 +240,9 @@
     "hf_ds_68d557964414197cfe5a942a",
     "hf_ds_6954cdff0a36f347a9b323fd",
     "hf_ds_695abb3c1fe276bf8ff463d4"
+  ],
+  "agentic": [
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF"
   ],
   "agents": [
     "hf_ds_6ad4893ea6e143550bed4f47"
@@ -1087,7 +1091,8 @@
   "base_model:Qwen/Qwen3.8-27B": [
     "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
-    "hf_prism-ml_Ternary-Bonsai-2-27B-gguf"
+    "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF"
   ],
   "base_model:deepseek-ai/DeepSeek-V3.2-Exp-Base": [
     "hf_deepseek-ai_DeepSeek-V3.2"
@@ -1232,7 +1237,8 @@
   "base_model:quantized:Qwen/Qwen3.8-27B": [
     "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
-    "hf_prism-ml_Ternary-Bonsai-2-27B-gguf"
+    "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF"
   ],
   "base_model:quantized:deepseek-ai/DeepSeek-V4-Flash": [
     "hf_antirez_deepseek-v4-gguf"
@@ -1336,6 +1342,7 @@
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Bonsai-27B-mlx-1bit",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit"
   ],
   "brazil": [
@@ -1517,6 +1524,7 @@
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Bonsai-27B-mlx-1bit",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit",
     "hf_trl-internal-testing_tiny-Qwen2ForCausalLM-2.5",
     "hf_trl-internal-testing_tiny-Qwen3ForCausalLM",
@@ -1561,6 +1569,7 @@
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Bonsai-27B-mlx-1bit",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit"
   ],
   "custom_code": [
@@ -2139,6 +2148,7 @@
     "hf_prefeitura-rio_Rio-3.0-Open-Mini",
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_trl-internal-testing_tiny-Qwen2ForCausalLM-2.5",
     "hf_trl-internal-testing_tiny-Qwen3ForCausalLM",
     "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
@@ -2303,6 +2313,7 @@
     "hf_ds_635a7af27c648d4ee2e5df19",
     "hf_ds_65ce59255f233e28db20fe4f",
     "hf_ds_66674f5483de542b724d771e",
+    "hf_ds_6807e358846babc6229d171c",
     "hf_ds_68179ef58e267618d9e7bc61"
   ],
   "format:imagefolder": [
@@ -2548,6 +2559,7 @@
     "hf_peasantsmith_GLM-5.3-Flash-Maya-GGUF",
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
     "hf_unsloth_Qwen3-Coder-30B-A3B-Instruct-GGUF",
@@ -2697,6 +2709,7 @@
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Bonsai-27B-mlx-1bit",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit"
   ],
   "iac": [
@@ -2923,6 +2936,7 @@
     "hf_ds_621ffdd236468d709f184284",
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
+    "hf_ds_6807e358846babc6229d171c",
     "hf_ds_68179ef58e267618d9e7bc61",
     "hf_ds_6835c1a1f7b44d5d5071e8b2",
     "hf_ds_698aee8a9b778894943e6c5d",
@@ -4922,6 +4936,7 @@
     "hf_ds_67d0465e363941e3a07ed1bb",
     "hf_ds_67e58fa6625f0f6c8447f37c",
     "hf_ds_67eb39ec9c3049765889d084",
+    "hf_ds_6807e358846babc6229d171c",
     "hf_ds_680f523123b95edd6987db29",
     "hf_ds_68101f6210b86ba322aabec8",
     "hf_ds_68179ef58e267618d9e7bc61",
@@ -5065,6 +5080,7 @@
     "hf_ds_67d0465e363941e3a07ed1bb",
     "hf_ds_67e58fa6625f0f6c8447f37c",
     "hf_ds_67eb39ec9c3049765889d084",
+    "hf_ds_6807e358846babc6229d171c",
     "hf_ds_680f523123b95edd6987db29",
     "hf_ds_68101f6210b86ba322aabec8",
     "hf_ds_68179ef58e267618d9e7bc61",
@@ -5159,6 +5175,7 @@
     "hf_ds_66bb76014dbf7716986c7f86",
     "hf_ds_670f9e9fe97bd0eec84c3118",
     "hf_ds_67374c18c32c765810f748f6",
+    "hf_ds_6807e358846babc6229d171c",
     "hf_ds_68101f6210b86ba322aabec8",
     "hf_ds_68179ef58e267618d9e7bc61",
     "hf_ds_68251f06823e816aeea2d9dc",
@@ -5222,6 +5239,7 @@
     "hf_ds_67134260dda81cf20b75342e",
     "hf_ds_67374c18c32c765810f748f6",
     "hf_ds_675d7e29e24babdf1842d270",
+    "hf_ds_6807e358846babc6229d171c",
     "hf_ds_680f523123b95edd6987db29",
     "hf_ds_68101f6210b86ba322aabec8",
     "hf_ds_68179ef58e267618d9e7bc61",
@@ -5355,6 +5373,7 @@
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Bonsai-27B-mlx-1bit",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit",
     "hf_unsloth_Qwen3-Coder-30B-A3B-Instruct-GGUF",
     "hf_unsloth_Qwen3-Coder-Next-GGUF",
@@ -5497,6 +5516,7 @@
     "hf_ds_6785649a41a64e1582b8bb05",
     "hf_ds_678fa21dec882f210c23b7b6",
     "hf_ds_67e58fa6625f0f6c8447f37c",
+    "hf_ds_6807e358846babc6229d171c",
     "hf_ds_68101f6210b86ba322aabec8",
     "hf_ds_68179ef58e267618d9e7bc61",
     "hf_ds_6835e17a87372e2e733402a8",
@@ -5621,7 +5641,8 @@
   ],
   "llama-cpp": [
     "hf_prism-ml_Bonsai-27B-gguf",
-    "hf_prism-ml_Ternary-Bonsai-2-27B-gguf"
+    "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF"
   ],
   "llama.cpp": [
     "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF",
@@ -5631,6 +5652,7 @@
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF"
   ],
@@ -5723,6 +5745,7 @@
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Bonsai-27B-mlx-1bit",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit"
   ],
   "microsoft": [
@@ -5788,6 +5811,7 @@
   ],
   "modality:document": [
     "hf_ds_670f9e9fe97bd0eec84c3118",
+    "hf_ds_6807e358846babc6229d171c",
     "hf_ds_683195b70ed0a5b1919c6f22",
     "hf_ds_697716f663bd3f05cc3c7760",
     "hf_ds_69bd10117ce15b06bbea0357",
@@ -5817,6 +5841,7 @@
     "hf_ds_67e193c71ac8060c365af303",
     "hf_ds_67e58fa6625f0f6c8447f37c",
     "hf_ds_67eb39ec9c3049765889d084",
+    "hf_ds_6807e358846babc6229d171c",
     "hf_ds_6826807a875b575a7ab09a99",
     "hf_ds_68822a776cf08537cb6be0af",
     "hf_ds_6887a1762cef2ff976d3eeeb",
@@ -5860,6 +5885,7 @@
     "hf_ds_66a9fba22c7c3ebdd7de3d33",
     "hf_ds_66f27f215dfdba5747322656",
     "hf_ds_675d7e29e24babdf1842d270",
+    "hf_ds_6807e358846babc6229d171c",
     "hf_ds_68b209361fda17d2b03263e4",
     "hf_ds_69822b12f4c99fc122169639",
     "hf_ds_699250f08be5bf8321aeb29e",
@@ -5932,6 +5958,7 @@
     "hf_ds_675d7e29e24babdf1842d270",
     "hf_ds_67ab2149bc76a9aab3ff90ed",
     "hf_ds_6804d9b810dede0a63020b0a",
+    "hf_ds_6807e358846babc6229d171c",
     "hf_ds_680f523123b95edd6987db29",
     "hf_ds_68101f6210b86ba322aabec8",
     "hf_ds_68179ef58e267618d9e7bc61",
@@ -6067,7 +6094,8 @@
   ],
   "mtp": [
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
-    "hf_nvidia_NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4"
+    "hf_nvidia_NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF"
   ],
   "multi-file": [
     "hf_ds_6a80b0577ce7785d1c42af57"
@@ -6227,6 +6255,7 @@
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Bonsai-27B-mlx-1bit",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit"
   ],
   "oncology": [
@@ -6362,6 +6391,7 @@
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Bonsai-27B-mlx-1bit",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit"
   ],
   "probes": [
@@ -6743,6 +6773,7 @@
     "hf_ds_67eb39ec9c3049765889d084",
     "hf_ds_68020294df94b88d36e6140c",
     "hf_ds_6804d9b810dede0a63020b0a",
+    "hf_ds_6807e358846babc6229d171c",
     "hf_ds_680f523123b95edd6987db29",
     "hf_ds_68101f6210b86ba322aabec8",
     "hf_ds_6814185418a7181816023b68",
@@ -6762,6 +6793,7 @@
     "hf_ds_68699f43b939abc945dbaaf8",
     "hf_ds_688209a61f4d0375592760e0",
     "hf_ds_68822a776cf08537cb6be0af",
+    "hf_ds_688670cc47dae32a87b04dbf",
     "hf_ds_6887a1762cef2ff976d3eeeb",
     "hf_ds_68a5ee2849792b1224356f09",
     "hf_ds_68a7fb1964bbb2ec688d1af2",
@@ -6864,6 +6896,7 @@
     "hf_ds_6a307dae8e258cbed418ec58",
     "hf_ds_6a34c6065edc6bacb0b36213",
     "hf_ds_6a3519d6ceabed997ec9ea1e",
+    "hf_ds_6a368cad5427d61a91d284b5",
     "hf_ds_6a382f6fa519cd301493b37b",
     "hf_ds_6a3ce2355d3bf07542dbe5e9",
     "hf_ds_6a3d953ee3489523c584cddf",
@@ -6958,6 +6991,7 @@
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Bonsai-27B-mlx-1bit",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit",
     "hf_trl-internal-testing_tiny-Qwen2ForCausalLM-2.5",
     "hf_trl-internal-testing_tiny-Qwen3ForCausalLM",
@@ -7257,6 +7291,7 @@
     "hf_ds_677ff7222275f6f6a02bd0e9",
     "hf_ds_6785649a41a64e1582b8bb05",
     "hf_ds_67eb39ec9c3049765889d084",
+    "hf_ds_6807e358846babc6229d171c",
     "hf_ds_680f523123b95edd6987db29",
     "hf_ds_68179ef58e267618d9e7bc61",
     "hf_ds_68beb76057ea4f948c293200",
@@ -7488,7 +7523,8 @@
   ],
   "speculative-decoding": [
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
-    "hf_RadixArk_Kimi-K3-DSpark"
+    "hf_RadixArk_Kimi-K3-DSpark",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF"
   ],
   "speech": [
     "hf_ds_6835c1a1f7b44d5d5071e8b2",
@@ -7619,6 +7655,7 @@
   ],
   "task_categories:image-to-text": [
     "hf_ds_669caf535bd3f749a3c87c11",
+    "hf_ds_6807e358846babc6229d171c",
     "hf_ds_68179ef58e267618d9e7bc61",
     "hf_ds_698aee8a9b778894943e6c5d",
     "hf_ds_6a18ded575c463d5aecfcf4d"
@@ -7889,6 +7926,7 @@
   "ternary": [
     "hf_CMSManhattan_JiRackUltra_1b",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit"
   ],
   "terraform": [
@@ -7997,6 +8035,7 @@
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Bonsai-27B-mlx-1bit",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit",
     "hf_trl-internal-testing_tiny-Qwen2ForCausalLM-2.5",
     "hf_trl-internal-testing_tiny-Qwen3ForCausalLM",
@@ -8096,7 +8135,8 @@
     "hf_CMSManhattan_JiRackUltra_1b"
   ],
   "tool-calling": [
-    "hf_farbodtavakkoli_OTel-2.0-LLM-31B-IT"
+    "hf_farbodtavakkoli_OTel-2.0-LLM-31B-IT",
+    "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF"
   ],
   "tool-use": [
     "hf_OsaurusAI_Diplodocus-preview-GGUF"

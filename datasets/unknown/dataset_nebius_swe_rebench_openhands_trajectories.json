@@ -9,7 +9,7 @@
   "private": false,
   "sha": "35455389ab51bf5e2306bfd436ef72d0f98bf882",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nSWE-rebench-OpenHands-Trajectories is a dataset of multi-turn agent trajectories for software engineering tasks, collected\nusing Qwen/Qwen3-Coder-480B-A35B-Instruct with OpenHands (v0.54.0) agent scaffolding.\nThis dataset captures complete agent execution traces as they attempt to resolve real GitHub issues from\nnebius/SWE-rebench.\nEach trajectory contains the agent's step-by-step reasoning, actions, and environmental observations.\n\n\t\n\t\t\nMetric… See the full description on the dataset page: https://huggingface.co/datasets/nebius/SWE-rebench-openhands-trajectories.",
-  "downloads": 59022,
+  "downloads": 59440,
   "tags": [
     "license:cc-by-4.0",
     "size_categories:10K<n<100K",

@@ -16,6 +16,10 @@
 - **ID**: model_0bserverx_qwen3_8_27b_heretic_gsq_rco_gguf
 - **Source**: 
 
+## 0bserverx/RVN-Qwen3.8-Flash-Next-Abliterated-Uncensored-GGUF
+- **ID**: model_0bserverx_rvn_qwen3_8_flash_next_abliterated_uncensored_gguf
+- **Source**: 
+
 ## 0xSero/deepseek-v4-flash-0731-spark
 - **ID**: model_0xsero_deepseek_v4_flash_0731_spark
 - **Source**: 
@@ -258,6 +262,10 @@
 
 ## allenai/Molmo-7B-D-0924
 - **ID**: model_allenai_molmo_7b_d_0924
+- **Source**: 
+
+## allenai/olmicro-2.7b-base
+- **ID**: model_allenai_olmicro_2_7b_base
 - **Source**: 
 
 ## allenai/OLMo-1B-hf
@@ -2900,6 +2908,10 @@
 - **ID**: model_ifm_k2_horizon_mova_36b_a4b_gguf
 - **Source**: 
 
+## ig1/medgemma-27b-it-FP8-Dynamic
+- **ID**: model_ig1_medgemma_27b_it_fp8_dynamic
+- **Source**: 
+
 ## igorls/gemma-4-12B-it-heretic-GGUF
 - **ID**: model_igorls_gemma_4_12b_it_heretic_gguf
 - **Source**: 
@@ -3206,6 +3218,10 @@
 
 ## julianmb/Qwen-3.8-27B-ROCmFP4-FAST-GGUF
 - **ID**: model_julianmb_qwen_3_8_27b_rocmfp4_fast_gguf
+- **Source**: 
+
+## Jundot/DeepSeek-V4-Flash-0731-oQ4e-mtp
+- **ID**: model_jundot_deepseek_v4_flash_0731_oq4e_mtp
 - **Source**: 
 
 ## JunHowie/Qwen3-14B-GPTQ-Int4

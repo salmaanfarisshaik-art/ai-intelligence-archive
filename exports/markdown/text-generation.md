@@ -4317,6 +4317,12 @@
 - **URL**: [https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf](https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf)
 - **Tags**: 2-bit, base_model:Qwen/Qwen3.8-27B, base_model:quantized:Qwen/Qwen3.8-27B, bonsai, conversational, cuda, endpoints_compatible, gguf, hybrid-attention, license:apache-2.0, llama-cpp, llama.cpp, metal, on-device, prismml, region:us, ternary, text-generation
 
+## prism-ml/Ternary-Bonsai-2.5-27B-GGUF
+- **ID**: hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF
+- **Source**: Hugging Face
+- **URL**: [https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)
+- **Tags**: 2-bit, agentic, base_model:Qwen/Qwen3.8-27B, base_model:quantized:Qwen/Qwen3.8-27B, bonsai, conversational, cuda, endpoints_compatible, gguf, hybrid-attention, license:apache-2.0, llama-cpp, llama.cpp, metal, mtp, on-device, prismml, region:us, speculative-decoding, ternary, text-generation, tool-calling
+
 ## prism-ml/Ternary-Bonsai-27B-mlx-2bit
 - **ID**: hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit
 - **Source**: Hugging Face

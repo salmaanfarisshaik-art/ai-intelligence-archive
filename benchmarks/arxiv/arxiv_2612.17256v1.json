@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.17256v1",
+  "schema_version": "1.0",
+  "name": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.17256v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.17256v1",
+    "updated": "2026-12-10T18:32:30Z",
+    "published": "2026-12-10T18:32:30Z",
+    "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+    "summary": "Evaluating an LLM often involves sampling multiple responses to the same task. Because generations from the same task tend to be clustered, they should not be treated as independent experimental units. More generations reduce uncertainty within tasks, while more tasks provide information across tasks. We study this breadth--depth trade-off in sequential paired model comparison using a bounded task-level aGRAPA e-process with generation depth selected predictably from completed tasks. We relate the classical cost-optimal allocation rule to local e-value growth and derive an effect-aware depth under the quadratic aGRAPA approximation. Across the cost scenarios, the data-driven policies averaged over the six discovery-selected HumanEval comparisons differed from the validation-best fixed depths by at most 1.1 percentage points in rejection probability and 1.5 percentage points of budget in restricted decision cost.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-11T05:18:15Z",
+  "last_updated": "2026-12-10T18:32:30Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.17256v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -9145,6 +9145,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.31240v1](http://arxiv.org/abs/2611.31240v1)
 
+## Which Way Is Up? Rotated Photos Silently Hurt Multi-View 3D Foundation Models
+- **ID**: arxiv_2611.31478v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.31478v2](http://arxiv.org/abs/2611.31478v2)
+
 ## BEARING: Who Is Talking to Whom? Grounding Acoustic Direction in Vision for Online Multi-Party Conversation
 - **ID**: arxiv_2611.31735v2
 - **Source**: ArXiv
@@ -10199,4 +10204,104 @@
 - **ID**: arxiv_2612.15490v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.15490v1](http://arxiv.org/abs/2612.15490v1)
+
+## A Judge Is All You Need: Adding Control to Editing Models without Paired Data
+- **ID**: arxiv_2612.17229v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17229v1](http://arxiv.org/abs/2612.17229v1)
+
+## EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices
+- **ID**: arxiv_2612.17232v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17232v1](http://arxiv.org/abs/2612.17232v1)
+
+## UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction
+- **ID**: arxiv_2612.17239v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17239v1](http://arxiv.org/abs/2612.17239v1)
+
+## PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents
+- **ID**: arxiv_2612.17240v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17240v1](http://arxiv.org/abs/2612.17240v1)
+
+## Understanding and Harnessing Latent Knowledge in Large Foundation Models
+- **ID**: arxiv_2612.17246v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17246v1](http://arxiv.org/abs/2612.17246v1)
+
+## DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection
+- **ID**: arxiv_2612.17277v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17277v1](http://arxiv.org/abs/2612.17277v1)
+
+## Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead
+- **ID**: arxiv_2612.17284v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17284v1](http://arxiv.org/abs/2612.17284v1)
+
+## Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators
+- **ID**: arxiv_2612.17285v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17285v1](http://arxiv.org/abs/2612.17285v1)
+
+## Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation
+- **ID**: arxiv_2612.17307v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17307v1](http://arxiv.org/abs/2612.17307v1)
+
+## Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning
+- **ID**: arxiv_2612.17312v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17312v1](http://arxiv.org/abs/2612.17312v1)
+
+## VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization
+- **ID**: arxiv_2612.17316v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17316v1](http://arxiv.org/abs/2612.17316v1)
+
+## Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding
+- **ID**: arxiv_2612.17323v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17323v1](http://arxiv.org/abs/2612.17323v1)
+
+## Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval
+- **ID**: arxiv_2612.17335v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17335v1](http://arxiv.org/abs/2612.17335v1)
+
+## Agentic Video Motion Editing with Point Tracks
+- **ID**: arxiv_2612.17336v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17336v1](http://arxiv.org/abs/2612.17336v1)
+
+## MAGE: Metric Agentic Geometry Estimation using Accidental Rulers
+- **ID**: arxiv_2612.17342v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17342v1](http://arxiv.org/abs/2612.17342v1)
+
+## SoundingBoxes: What, When, and Where Sounds Occur in Videos
+- **ID**: arxiv_2612.17343v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17343v1](http://arxiv.org/abs/2612.17343v1)
+
+## SoPhy: Physically Plausible Video Generation via Self-Distillation
+- **ID**: arxiv_2612.17344v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17344v1](http://arxiv.org/abs/2612.17344v1)
+
+## VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing
+- **ID**: arxiv_2612.17345v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17345v1](http://arxiv.org/abs/2612.17345v1)
+
+## Code as Pixels: Language Model Programs for Better Image Diffusion
+- **ID**: arxiv_2612.17346v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17346v1](http://arxiv.org/abs/2612.17346v1)
+
+## MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
+- **ID**: arxiv_2612.17347v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17347v1](http://arxiv.org/abs/2612.17347v1)
 

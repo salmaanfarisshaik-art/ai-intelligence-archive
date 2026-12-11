@@ -30,3 +30,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.13658v1](http://arxiv.org/abs/2612.13658v1)
 
+## In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics
+- **ID**: arxiv_2612.17289v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17289v1](http://arxiv.org/abs/2612.17289v1)
+

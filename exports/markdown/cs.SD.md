@@ -260,3 +260,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.13543v1](http://arxiv.org/abs/2612.13543v1)
 
+## Learning Acoustic Scene Decomposition
+- **ID**: arxiv_2612.17263v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17263v1](http://arxiv.org/abs/2612.17263v1)
+

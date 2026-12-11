@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2602.18671v5",
+  "schema_version": "1.0",
+  "name": "Spilled Energy in Large Language Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2602.18671v5",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2602.18671v5",
+    "updated": "2026-12-10T18:14:18Z",
+    "published": "2026-02-21T00:38:47Z",
+    "title": "Spilled Energy in Large Language Models",
+    "summary": "We reinterpret the final Large Language Model (LLM) softmax classifier as an Energy-Based Model (EBM), decomposing the sequence-to-sequence probability chain into multiple interacting EBMs at inference. This principled approach allows us to track ``energy spills\" during decoding, which we empirically show correlate with factual errors, biases, and failures. Similar to Orgad et al. (2025), our method localizes the exact answer token and subsequently tests for hallucinations. Crucially, however, we achieve this without requiring trained probe classifiers or activation ablations. Instead, we introduce two completely training-free metrics derived directly from output logits: spilled energy, which captures the discrepancy between energy values across consecutive generation steps that should theoretically match, and marginalized energy, which is measurable at a single step. Evaluated on nine benchmarks across state-of-the-art LLMs (including LLaMA, Mistral, and Gemma) and on synthetic algebraic operations (Qwen3), spilled energy separates correct from incorrect answers on synthetic arithmetic. On the real-world benchmarks it performs close to trained probes evaluated across datasets, without any training. Code available at: github.com/OmnAI-Lab/spilled-energy",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-11T05:18:15Z",
+  "last_updated": "2026-12-10T18:14:18Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2602.18671v5"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

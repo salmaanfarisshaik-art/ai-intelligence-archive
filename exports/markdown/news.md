@@ -3551,6 +3551,11 @@
 - **URL**: [https://openai.com/index/holiday-extras](https://openai.com/index/holiday-extras)
 
 ## 
+- **ID**: rss_https://openai.com/index/honoring-human-rights-defenders
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/honoring-human-rights-defenders](https://openai.com/index/honoring-human-rights-defenders)
+
+## 
 - **ID**: rss_https://openai.com/index/horizon-1000
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/horizon-1000](https://openai.com/index/horizon-1000)
@@ -4374,6 +4379,11 @@
 - **ID**: rss_https://openai.com/index/investing-in-merge-labs
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/investing-in-merge-labs](https://openai.com/index/investing-in-merge-labs)
+
+## 
+- **ID**: rss_https://openai.com/index/investing-in-san-francisco-housing
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/investing-in-san-francisco-housing](https://openai.com/index/investing-in-san-francisco-housing)
 
 ## 
 - **ID**: rss_https://openai.com/index/invideo-ai
@@ -6126,6 +6136,11 @@
 - **URL**: [https://openai.com/index/reasoning-models-chain-of-thought-controllability](https://openai.com/index/reasoning-models-chain-of-thought-controllability)
 
 ## 
+- **ID**: rss_https://openai.com/index/reconstructing-molecular-structures-with-ai
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/reconstructing-molecular-structures-with-ai](https://openai.com/index/reconstructing-molecular-structures-with-ai)
+
+## 
 - **ID**: rss_https://openai.com/index/red-teaming-network
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/red-teaming-network](https://openai.com/index/red-teaming-network)
@@ -7484,6 +7499,11 @@
 - **ID**: rss_https://openai.com/openai-o1-contributions
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/openai-o1-contributions](https://openai.com/openai-o1-contributions)
+
+## 
+- **ID**: rss_https://openai.com/policies/au-privacy-information
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/policies/au-privacy-information](https://openai.com/policies/au-privacy-information)
 
 ## 
 - **ID**: rss_https://openai.com/signals/research/2026q1-update

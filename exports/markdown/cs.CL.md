@@ -6120,3 +6120,13 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.15419v1](http://arxiv.org/abs/2612.15419v1)
 
+## Combinatorial grammar without lexical conservation in the Voynich codex
+- **ID**: arxiv_2612.17262v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17262v1](http://arxiv.org/abs/2612.17262v1)
+
+## ATLAS: Agentic ASR Tuning for Research Labor Scaling
+- **ID**: arxiv_2612.17287v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17287v1](http://arxiv.org/abs/2612.17287v1)
+

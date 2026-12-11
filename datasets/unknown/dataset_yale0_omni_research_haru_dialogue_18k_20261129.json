@@ -9,7 +9,7 @@
   "private": false,
   "sha": "c30f4582bb0c8a92f56480a214b76127f7b2f7e8",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tOmni-Research bilingual dialogue speech targets\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tSage-Interaction voice training\n\t\n\nSage Voice v2 contains 4,187 duplex conversations and 7,434 transcribed human recordings. The duplex and encoder views use the same JSONL columns. Each row includes its exact Sage SFT JSON in sage_json. See the training files and restore commands.\nThe duplex manifest binds 8,374 assistant waveforms to their speak positions and references 1,156 continuous playback tracks. The signed… See the full description on the dataset page: https://huggingface.co/datasets/yale0/omni-research-haru-dialogue-18k-20261129.",
-  "downloads": 48327,
+  "downloads": 63273,
   "tags": [
     "task_categories:automatic-speech-recognition",
     "task_categories:text-to-speech",

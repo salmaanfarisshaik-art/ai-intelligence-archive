@@ -9,7 +9,7 @@
   "private": false,
   "sha": "07b214f89812fba1cfac9bb5e56feea4dfdf1c63",
   "description": "This dataset was created using LeRobot.\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Structure\n\t\n\nmeta/info.json:\n{\n    \"codebase_version\": \"v2.1\",\n    \"robot_type\": \"language_table_xarm\",\n    \"total_episodes\": 1000,\n    \"total_frames\": 24891,\n    \"total_tasks\": 962,\n    \"total_videos\": 1000,\n    \"total_chunks\": 1,\n    \"chunks_size\": 1000,\n    \"fps\": 10,\n    \"splits\": {\n        \"train\": \"0:1000\"\n    },\n    \"data_path\": \"data/chunk-{episode_chunk:03d}/episode_{episode_index:06d}.parquet\",\n    \"video_path\":… See the full description on the dataset page: https://huggingface.co/datasets/LehongWu/language_table_sim-lerobot.",
-  "downloads": 269698,
+  "downloads": 269442,
   "tags": [
     "task_categories:robotics",
     "license:apache-2.0",

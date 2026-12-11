@@ -3655,6 +3655,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.09098v2](http://arxiv.org/abs/2612.09098v2)
 
+## TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models
+- **ID**: arxiv_2612.09098v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.09098v3](http://arxiv.org/abs/2612.09098v3)
+
 ## Local Repair and Downstream Reliability in Medical VLMs: A Controlled Study
 - **ID**: arxiv_2612.09363v2
 - **Source**: ArXiv
@@ -3710,6 +3715,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.13673v1](http://arxiv.org/abs/2612.13673v1)
 
+## LORE: Learning to Omit Redundant Experts
+- **ID**: arxiv_2612.15200v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15200v2](http://arxiv.org/abs/2612.15200v2)
+
 ## FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs
 - **ID**: arxiv_2612.15379v1
 - **Source**: ArXiv
@@ -3744,4 +3754,19 @@
 - **ID**: arxiv_2612.15491v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.15491v1](http://arxiv.org/abs/2612.15491v1)
+
+## AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems
+- **ID**: arxiv_2612.17228v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17228v1](http://arxiv.org/abs/2612.17228v1)
+
+## Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth
+- **ID**: arxiv_2612.17256v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17256v1](http://arxiv.org/abs/2612.17256v1)
+
+## On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models
+- **ID**: arxiv_2612.17319v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17319v1](http://arxiv.org/abs/2612.17319v1)
 

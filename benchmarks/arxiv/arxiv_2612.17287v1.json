@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.17287v1",
+  "schema_version": "1.0",
+  "name": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.17287v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.17287v1",
+    "updated": "2026-12-10T18:47:10Z",
+    "published": "2026-12-10T18:47:10Z",
+    "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+    "summary": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error. We tackle this bottleneck by introducing \\textit{A}gentic ASR \\textit{T}uning for Research \\textit{LA}bor \\textit{S}caling (\\textit{ATLAS}), an open-source agent workflow built on ESPnet3 that automates iterative experimentation. Given a natural-language objective and an initial recipe, ATLAS executes experiments and accumulates empirical knowledge to guide subsequent decisions. We evaluate ATLAS in two complementary settings: low-resource ASR tasks on seven languages for assessing the agent's capability to autonomously adapt systems, and the 100-hour subset of LibriSpeech as a controlled setting for analyzing compute and research labor efficiency. We compare against Optuna, a standard hyperparameter-optimization framework, zero-shot multilingual ASR baselines and expert human tuning in terms of ASR performance. Results suggest that autonomous agents can reduce manual trial-and-error in low-resource ASR, approaching strong non-agent performance on most languages while requiring substantially less human effort.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-11T05:18:15Z",
+  "last_updated": "2026-12-10T18:47:10Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.17287v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

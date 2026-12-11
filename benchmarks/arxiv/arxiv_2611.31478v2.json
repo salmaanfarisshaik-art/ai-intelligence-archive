@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.31478v2",
+  "schema_version": "1.0",
+  "name": "Which Way Is Up? Rotated Photos Silently Hurt Multi-View 3D Foundation Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.31478v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.31478v2",
+    "updated": "2026-12-10T18:58:24Z",
+    "published": "2026-11-23T19:50:08Z",
+    "title": "Which Way Is Up? Rotated Photos Silently Hurt Multi-View 3D Foundation Models",
+    "summary": "Multi-view 3D foundation models estimate camera poses and 3D points from a set of photos in one forward pass. Many cameras store a portrait shot sideways, with an orientation tag telling viewers how to turn it, and this tag can be ignored, lost or wrong. We measure how rotated photos affect five such models on three datasets. A few rotated photos lower camera pose accuracy for every model, and the sideways photos already in a standard benchmark do the same. Even the most robust model still loses accuracy. The failure is also silent: the models' confidence does not reliably flag it, and most official image loaders ignore the tag. The fixes we test each correct only part of the problem. These findings call for orientation checks in reconstruction pipelines and benchmarks.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-11T05:18:15Z",
+  "last_updated": "2026-12-10T18:58:24Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.31478v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

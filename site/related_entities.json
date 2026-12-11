@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:05:18Z",
+  "generated_at": "2026-12-11T05:19:26Z",
   "related": {
     "hf_01-ai_Yi-1.5-34B": [
       "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
@@ -85,6 +85,10 @@
     ],
     "hf_Amazon-FMR_Ergo": [
       "model_antirez_ergo_gguf"
+    ],
+    "hf_Amazon-FMR_Ergo-bf16": [
+      "model_amazon_fmr_ergo",
+      "model_kindlingai_amazon_ergo_exlr8_k2_k3_k4"
     ],
     "hf_Andycurrent_Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_GGUF": [
       "hf_google_gemma-3-1b-it"
@@ -540,6 +544,7 @@
     ],
     "hf_ISTA-DASLab_Qwen4-35B-A3B-GSQ-RCO-GGUF": [
       "model_alesha_pro_qwen4_35b_a3b_gsq_rco_uncensored_gguf",
+      "model_lethalbeats_qwen4_35b_a3b_gsq_rco_iq3_xxs_strata_gguf",
       "model_sc117_qwen4_35b_a3b_abliterated_gsq_rco_gguf"
     ],
     "hf_Iker_calibration-dataset": [
@@ -1626,6 +1631,7 @@
       "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
       "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
       "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
+      "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
       "model_0bserverx_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
       "model_aeon_7_qwen3_8_27b_aeon_ultimate_uncensored_bf16",
       "model_atomicchat_qwen3_8_27b_gguf",
@@ -1697,6 +1703,7 @@
       "model_os_software_qwen4_35b_a3b_uncensored_heretic_v2_gguf",
       "model_radixark_qwen4_35b_a3b_dflash2",
       "model_rico03_qwen4_35b_a3b_claude_opus_reasoning_distilled_gguf",
+      "model_shoemoney_qwen4_35b_a3b_shoemoney_ai_gguf_uncensored_nsfw",
       "model_strata_engine_qwen4_35b_a3b_strata"
     ],
     "hf_RASA": [
@@ -4188,6 +4195,7 @@
       "model_os_software_ternary_bonsai_2_27b_uncensored_heretic_v2_gguf"
     ],
     "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF": [
+      "hf_Qwen_Qwen3.8-27B",
       "model_atomicchat_ternary_bonsai_2_5_27b_uncensored_gguf",
       "model_dealignai_bonsai_2_5_27b_uncensored_gguf"
     ],
@@ -4358,8 +4366,12 @@
     "hf_thinkingmachines_Inkling-2-Mini": [
       "model_abenzerps_inkling_2_mini_gsq_rco_gguf",
       "model_ccore_inkling_2_mini_3d_coder",
+      "model_incoai_inkling_2_mini_dflash2",
       "model_ista_daslab_inkling_2_mini_gsq_rco_gguf",
       "model_orcarouter_inkling_2_mini_abliterated_gguf"
+    ],
+    "hf_thinkingmachines_TML-d24-varloop-research": [
+      "model_kevinexus_inkling_2_flashpin_26b_gguf"
     ],
     "hf_thuml_UTSD": [
       "model_thuml_sundial_base_128m"
@@ -4890,6 +4902,9 @@
     ],
     "model_amazon_bmojof_primed_hqwen3_8b_instruct": [
       "hf_Qwen_Qwen3-8B"
+    ],
+    "model_amazon_fmr_ergo": [
+      "hf_Amazon-FMR_Ergo-bf16"
     ],
     "model_amazon_gdn_primed_hqwen3_8b_instruct": [
       "hf_Qwen_Qwen3-8B"
@@ -6453,6 +6468,9 @@
     "model_incoai_glm_5_3_flash_dflash2": [
       "hf_zai-org_GLM-5.3-Flash"
     ],
+    "model_incoai_inkling_2_mini_dflash2": [
+      "hf_thinkingmachines_Inkling-2-Mini"
+    ],
     "model_incoai_qwen3_6_35b_a3b_dflash2": [
       "hf_Qwen_Qwen3.6-35B-A3B"
     ],
@@ -6667,8 +6685,14 @@
       "hf_SYSPIN",
       "hf_canopylabs_3b-hi-ft-research_release"
     ],
+    "model_kevinexus_inkling_2_flashpin_26b_gguf": [
+      "hf_thinkingmachines_TML-d24-varloop-research"
+    ],
     "model_kevinjk51_qwen3_6_12b_iq_ultra_heretic_uncensored_thinking_v2_hightop_gguf": [
       "hf_DavidAU_Qwen3.6-12B-IQ-Ultra-Heretic-Uncensored-Thinking-V2-Hightop"
+    ],
+    "model_kindlingai_amazon_ergo_exlr8_k2_k3_k4": [
+      "hf_Amazon-FMR_Ergo-bf16"
     ],
     "model_kindlingai_glm_5_3_exlr8_k2_k3_k4": [
       "hf_zai-org_GLM-5.3-BF16"
@@ -6745,6 +6769,9 @@
     ],
     "model_lessthanthreeai_qwen3_8_27b_humanlike_chat_gguf": [
       "hf_huihui-ai_Huihui-Qwen3.8-27B-abliterated"
+    ],
+    "model_lethalbeats_qwen4_35b_a3b_gsq_rco_iq3_xxs_strata_gguf": [
+      "hf_ISTA-DASLab_Qwen4-35B-A3B-GSQ-RCO-GGUF"
     ],
     "model_lewtun_talkie_1930_13b_it_hf": [
       "hf_talkie-lm_talkie-1930-13b-it"
@@ -9048,6 +9075,9 @@
     ],
     "model_shibing624_macbert4csc_base_chinese": [
       "hf_shibing624_CSC"
+    ],
+    "model_shoemoney_qwen4_35b_a3b_shoemoney_ai_gguf_uncensored_nsfw": [
+      "hf_Qwen_Qwen4-35B-A3B"
     ],
     "model_shozi007_qwen3_coder_next_uncensored_heretic_gguf": [
       "hf_llmfan46_Qwen3-Coder-Next-Uncensored-Heretic"

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.17343v1",
+  "schema_version": "1.0",
+  "name": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.17343v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.17343v1",
+    "updated": "2026-12-10T18:59:54Z",
+    "published": "2026-12-10T18:59:54Z",
+    "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
+    "summary": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models and disconnected outputs. We instead unify these into one task called dense audio-visual grounding and train a single model, SoundingBoxes, that jointly captions, timestamps, transcribes, and localizes every sound event. To train our model, we develop an annotation pipeline that cascades specialized and reasoning models to generate labels at scale. On a new benchmark that evaluates all three jointly, SoundingBoxes nearly doubles the accuracy of Gemini 3.1 Pro. It also achieves the state of the art on sound source localization and speaker attribution, while remaining competitive on timestamping and captioning.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-11T05:18:15Z",
+  "last_updated": "2026-12-10T18:59:54Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.17343v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

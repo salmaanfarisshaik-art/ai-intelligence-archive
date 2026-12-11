@@ -45,3 +45,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.19050v2](http://arxiv.org/abs/2611.19050v2)
 
+## MatterGen2: Inverse design of inorganic materials with up to 100 atoms
+- **ID**: arxiv_2612.17224v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17224v1](http://arxiv.org/abs/2612.17224v1)
+

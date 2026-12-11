@@ -652,6 +652,12 @@
 - **URL**: [https://huggingface.co/datasets/mamed0v/TurkmenSpeech](https://huggingface.co/datasets/mamed0v/TurkmenSpeech)
 - **Tags**: language:tk, license:cc-by-nc-4.0, modality:audio, modality:text, region:us, size_categories:100K<n<1M, task_categories:automatic-speech-recognition, task_categories:text-to-speech
 
+## ieasybooks-org/waqfeya-library
+- **ID**: hf_ds_6807e358846babc6229d171c
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/ieasybooks-org/waqfeya-library](https://huggingface.co/datasets/ieasybooks-org/waqfeya-library)
+- **Tags**: format:csv, language:ar, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, modality:document, modality:image, modality:tabular, modality:text, region:us, size_categories:10K<n<100K, task_categories:image-to-text
+
 ## nebius/SWE-rebench
 - **ID**: hf_ds_680f523123b95edd6987db29
 - **Source**: HuggingFace Datasets
@@ -765,6 +771,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/InternRobotics/InternData-A1](https://huggingface.co/datasets/InternRobotics/InternData-A1)
 - **Tags**: Embodied-AI, Robotic manipulation, arxiv:2511.16651, language:en, modality:3d, modality:image, modality:text, region:us, size_categories:n>1T, task_categories:other, task_categories:robotics
+
+## ahashanahmed/csv
+- **ID**: hf_ds_688670cc47dae32a87b04dbf
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/ahashanahmed/csv](https://huggingface.co/datasets/ahashanahmed/csv)
+- **Tags**: region:us
 
 ## HuggingFaceM4/FineVision
 - **ID**: hf_ds_6887a1762cef2ff976d3eeeb
@@ -1376,6 +1388,12 @@
 - **ID**: hf_ds_6a3519d6ceabed997ec9ea1e
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/k9cli/video-vec2wav2-tokenizer](https://huggingface.co/datasets/k9cli/video-vec2wav2-tokenizer)
+- **Tags**: region:us
+
+## Mindykkyan/Taobao-ProductsAdsDB
+- **ID**: hf_ds_6a368cad5427d61a91d284b5
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/Mindykkyan/Taobao-ProductsAdsDB](https://huggingface.co/datasets/Mindykkyan/Taobao-ProductsAdsDB)
 - **Tags**: region:us
 
 ## Syn4D/Syn4D

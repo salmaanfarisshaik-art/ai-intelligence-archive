@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.17344v1",
+  "schema_version": "1.0",
+  "name": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.17344v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.17344v1",
+    "updated": "2026-12-10T18:59:55Z",
+    "published": "2026-12-10T18:59:55Z",
+    "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+    "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information. By aligning pairwise relations between their intermediate features, we transfer the physical plausibility benefits of interpolation to video generation. We update the teacher through an exponential moving average of the student to benefit from improved physical plausibility. Our experiments demonstrate improved physical plausibility over representation alignment baselines using large pretrained models.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-11T05:18:15Z",
+  "last_updated": "2026-12-10T18:59:55Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.17344v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

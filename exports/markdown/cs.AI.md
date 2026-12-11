@@ -270,6 +270,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2602.18640v3](http://arxiv.org/abs/2602.18640v3)
 
+## Spilled Energy in Large Language Models
+- **ID**: arxiv_2602.18671v5
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2602.18671v5](http://arxiv.org/abs/2602.18671v5)
+
 ## ActionEngine: From Reactive to Programmatic Web Agents via State Machine Memory
 - **ID**: arxiv_2602.20502v2
 - **Source**: ArXiv
@@ -5350,6 +5355,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.14514v1](http://arxiv.org/abs/2611.14514v1)
 
+## May an AI Agent Be Epistemically Akratic? Higher-Order Evidence & the Limits of Self-Correction
+- **ID**: arxiv_2611.14889v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.14889v2](http://arxiv.org/abs/2611.14889v2)
+
 ## Can MLLMs Reason over Surround-View Driving Videos? A Multi-View Autonomous Driving QA Benchmark
 - **ID**: arxiv_2611.15225v2
 - **Source**: ArXiv
@@ -5935,6 +5945,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.41910v1](http://arxiv.org/abs/2611.41910v1)
 
+## Beyond Reweighting: Architectural Post-Training for Reasoning LLMs
+- **ID**: arxiv_2612.02014v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02014v2](http://arxiv.org/abs/2612.02014v2)
+
 ## AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training
 - **ID**: arxiv_2612.02354v1
 - **Source**: ArXiv
@@ -6140,8 +6155,63 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.15475v1](http://arxiv.org/abs/2612.15475v1)
 
+## CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies
+- **ID**: arxiv_2612.15475v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15475v2](http://arxiv.org/abs/2612.15475v2)
+
 ## On the science of autonomous research and discovery I
 - **ID**: arxiv_2612.15488v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.15488v1](http://arxiv.org/abs/2612.15488v1)
+
+## Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching
+- **ID**: arxiv_2612.17207v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17207v1](http://arxiv.org/abs/2612.17207v1)
+
+## Encoding Best-First Search for Temporal Planning into Reinforcement Learning (Extended Version)
+- **ID**: arxiv_2612.17213v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17213v1](http://arxiv.org/abs/2612.17213v1)
+
+## Weight Space Misfolding
+- **ID**: arxiv_2612.17230v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17230v1](http://arxiv.org/abs/2612.17230v1)
+
+## Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents
+- **ID**: arxiv_2612.17231v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17231v1](http://arxiv.org/abs/2612.17231v1)
+
+## Finite Characterizability of $\mathcal{E\mkern-2mu L}$ and $\mathcal{E\mkern-2mu LI}$ Ontologies
+- **ID**: arxiv_2612.17234v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17234v1](http://arxiv.org/abs/2612.17234v1)
+
+## FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning
+- **ID**: arxiv_2612.17241v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17241v1](http://arxiv.org/abs/2612.17241v1)
+
+## Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification
+- **ID**: arxiv_2612.17253v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17253v1](http://arxiv.org/abs/2612.17253v1)
+
+## Intervened partial replay for multi-turn agent trajectory repair
+- **ID**: arxiv_2612.17271v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17271v1](http://arxiv.org/abs/2612.17271v1)
+
+## Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts
+- **ID**: arxiv_2612.17306v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17306v1](http://arxiv.org/abs/2612.17306v1)
+
+## Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?
+- **ID**: arxiv_2612.17333v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17333v1](http://arxiv.org/abs/2612.17333v1)
 
