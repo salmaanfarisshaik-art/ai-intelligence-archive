@@ -1,20 +1,20 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 95056
+**Total Entities Tracked**: 95081
 
 ## Category Distribution
 
 - **skills**: 31000
 - **prompts**: 27178
 - **instruction_tuning**: 21000
-- **datasets**: 3184
-- **models**: 2249
+- **datasets**: 3198
+- **models**: 2255
 - **cs.CV**: 2061
-- **news**: 1502
-- **dataset**: 1292
+- **news**: 1504
+- **dataset**: 1294
 - **cs.AI**: 1243
 - **cs.CL**: 1226
-- **text-generation**: 1025
+- **text-generation**: 1026
 - **cs.LG**: 754
 - **cs.RO**: 316
 - **cs.CR**: 137
@@ -106,11 +106,11 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 32611
+- ****: 32631
 - **ArXiv**: 6458
-- **Hugging Face**: 2033
-- **OpenAI Blog**: 1476
-- **HuggingFace Datasets**: 292
+- **Hugging Face**: 2034
+- **OpenAI Blog**: 1478
+- **HuggingFace Datasets**: 294
 - **GitHub Trending**: 60
 - **BAIR Blog**: 26
 - **Backend**: 10
@@ -150,13 +150,13 @@
 
 ## Top Tags
 
-- **region:us**: 394
-- **library:datasets**: 126
-- **library:mlcroissant**: 126
+- **region:us**: 397
+- **library:datasets**: 127
+- **library:mlcroissant**: 127
 - **modality:text**: 108
-- **text-generation**: 104
+- **text-generation**: 105
 - **language:en**: 98
-- **license:apache-2.0**: 91
+- **license:apache-2.0**: 92
 - **endpoints_compatible**: 88
 - **conversational**: 85
 - **library:polars**: 82
@@ -176,14 +176,14 @@
 - **size_categories:n<1K**: 34
 - **deploy:sagemaker**: 30
 - **modality:video**: 30
+- **size_categories:100K<n<1M**: 30
 - **size_categories:10K<n<100K**: 30
 - **eval-results**: 29
-- **size_categories:100K<n<1M**: 29
 - **license:cc-by-4.0**: 28
 - **enterprise**: 25
+- **gguf**: 23
 - **qwen3**: 23
 - **task_categories:robotics**: 23
-- **gguf**: 22
 - **size_categories:1M<n<10M**: 18
 - **api**: 16
 - **arxiv:2505.09388**: 16

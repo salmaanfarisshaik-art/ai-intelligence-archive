@@ -4469,6 +4469,12 @@
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/stepfun-ai/step3](https://huggingface.co/stepfun-ai/step3)
 
+## strata-engine/Qwen4-35B-A3B-Strata
+- **ID**: hf_strata-engine_Qwen4-35B-A3B-Strata
+- **Source**: Hugging Face
+- **URL**: [https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata)
+- **Tags**: base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, gguf, license:apache-2.0, moe, mtp, quantization, qwen, qwen4, region:us, strata, text-generation
+
 ## swiss-ai/Apertus-8B-Instruct-2509
 - **ID**: hf_swiss-ai_Apertus-8B-Instruct-2509
 - **Source**: Hugging Face

@@ -1,0 +1,32 @@
+{
+  "_id": "6b0596cee23374fe5b1c5a09",
+  "id": "nihatxp/coc-emu-lab",
+  "author": "nihatxp",
+  "disabled": false,
+  "gated": "manual",
+  "lastModified": "2026-12-06T19:58:20.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "7c2d2b632625dd0c5e1fc23e7ca19bf96d79edd3",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tCoC Village Lab\n\t\n\nTake one real Clash of Clans village, attack it again and again in an emulator, and keep the plans that reach 100 %\ndestruction (3 stars). The goal is a fast, verified place to train reinforcement-learning agents, so nothing has to\nbe tried in the real game.\nNot open to the public yet. Not enough data has been collected so far. Access is granted on request, by hand;\nI will open it more widely once there is enough data.\n\n\t\n\t\t\n\n\n\n\n\t\t\nScenarios\n1,612\n\n\nAttempts\n22… See the full description on the dataset page: https://huggingface.co/datasets/nihatxp/coc-emu-lab.",
+  "downloads": 51359,
+  "tags": [
+    "task_categories:reinforcement-learning",
+    "license:other",
+    "size_categories:1K<n<10K",
+    "format:parquet",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us",
+    "clash-of-clans",
+    "simulation"
+  ],
+  "createdAt": "2026-11-24T13:53:18.000Z",
+  "key": "",
+  "unique_id": "dataset_nihatxp_coc_emu_lab",
+  "schema_version": "1.0"
+}

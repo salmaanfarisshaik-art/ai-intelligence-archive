@@ -9,7 +9,7 @@
   "private": false,
   "sha": "8715570f56811c6cc842008f90271e843318bd55",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tAgent harness bundles\n\t\n\nPrebuilt, self-contained installs of agent harnesses, for sandboxes that start by the hundred (RL training, evals):\none download from the Hub's CDN replaces each harness's own installer and package downloads.\n\n\t\n\t\t\nFile\nContents\nsha256\n\n\n\t\t\ndsh-0.2.2-rc.1-node24.23.0-linux-x64.tar.gz\nDeepSeek Harness 0.2.2-rc.1 (npm install -g, npm's defaults: no install scripts) on Node.js v24.23.0 linux-x64 (include/ and share/ left out). Needs glibc ≥ 2.28.\nsee .sha256… See the full description on the dataset page: https://huggingface.co/datasets/harness-hub/agent-bundles.",
-  "downloads": 168475,
+  "downloads": 168496,
   "tags": [
     "license:mit",
     "region:us"

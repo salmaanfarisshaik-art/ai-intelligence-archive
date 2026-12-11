@@ -1,0 +1,28 @@
+{
+  "_id": "6a8f82fcee7c65f978500c66",
+  "id": "simular-ai/sai-osworld-v2-benchmark-runs",
+  "author": "simular-ai",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-08-27T17:03:12.000Z",
+  "likes": 2,
+  "private": false,
+  "sha": "fb621da25cb55a45e19f4258eea4c4fd795c625a",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tSai on OSWorld-V2 — benchmark runs of record\n\t\n\nTwo complete 108-task runs of the Sai computer-use agent on OSWorld-V2, with full\nper-task evidence: scores, trajectories, agent runtime logs, evaluator logs, API\nprotocol logs, and run manifests.\n\n\t\n\t\t\nRun\nDate\nTasks scored\nMean score\nPerfect (1.0)\nZeros\n\n\n\t\t\nrun1/\n2026-08-12\n108/108\n0.7276\n28\n7\n\n\nrun2/\n2026-08-20\n108/108\n0.7329\n33\n5\n\n\n\t\n\nModel anthropic/claude-opus-5, thinking max, --max_steps 500, screenshot-only\nobservation… See the full description on the dataset page: https://huggingface.co/datasets/simular-ai/sai-osworld-v2-benchmark-runs.",
+  "downloads": 53298,
+  "tags": [
+    "task_categories:other",
+    "license:other",
+    "size_categories:n<1K",
+    "modality:text",
+    "region:us",
+    "osworld",
+    "computer-use",
+    "agent-benchmark",
+    "evaluation"
+  ],
+  "createdAt": "2026-08-27T00:21:16.000Z",
+  "key": "",
+  "unique_id": "dataset_simular_ai_sai_osworld_v2_benchmark_runs",
+  "schema_version": "1.0"
+}

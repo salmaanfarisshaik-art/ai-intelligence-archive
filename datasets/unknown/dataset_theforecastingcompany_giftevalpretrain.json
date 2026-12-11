@@ -9,7 +9,7 @@
   "private": false,
   "sha": "a48e0a0021b5d9624ea2e6cfb8ff11fec53fa6c7",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tGiftEval Pretrain (Derived)\n\t\n\nThis dataset is a derived version of Salesforce/GiftEvalPretrain, the pre-training dataset aligned with the GIFT-Eval benchmark for time series foundation models.\n\n\t\n\t\t\n\t\n\t\n\t\tDifferences from the original\n\t\n\n\nConverted from Arrow to Parquet format\nSame 144 dataset subsets, no changes to underlying time series values\n\n\n\t\n\t\t\n\t\n\t\n\t\tUsage\n\t\n\nfrom datasets import load_dataset\n\ndataset = load_dataset(\"theforecastingcompany/GiftEvalPretrain\", \"m1_yearly\")… See the full description on the dataset page: https://huggingface.co/datasets/theforecastingcompany/GiftEvalPretrain.",
-  "downloads": 54550,
+  "downloads": 56315,
   "tags": [
     "task_categories:time-series-forecasting",
     "license:apache-2.0",

@@ -1,0 +1,33 @@
+{
+  "_id": "6a6e54c58ff97abaa588b52d",
+  "id": "swadhinbiswas/air-traffic",
+  "author": "swadhinbiswas",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-11-06T11:36:54.000Z",
+  "likes": 1,
+  "private": false,
+  "sha": "51ea1d67ab87386f08caaab29959a3cb55c035df",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tEU Air Traffic Lake\n\t\n\nLive and scheduled European air traffic as versioned Parquet: raw Bronze intake windows from the collector, plus curated Silver snapshots refreshed by a scheduled pipeline.\n\n\t\n\t\t\n\t\n\t\n\t\tUpdates\n\t\n\n\nBronze windows land continuously (positions every ~5 min, weather every 5 min, departures twice an hour, arrivals backfilled nightly).\nEach of the Silver snapshots below is replaced every 15 minutes by the lake pipeline.\nThe Eurostat airport-traffic benchmark and… See the full description on the dataset page: https://huggingface.co/datasets/swadhinbiswas/air-traffic.",
+  "downloads": 60324,
+  "tags": [
+    "task_categories:tabular-classification",
+    "task_categories:tabular-regression",
+    "task_categories:time-series-forecasting",
+    "language:en",
+    "license:mit",
+    "region:us",
+    "aviation",
+    "ads-b",
+    "flight-tracking",
+    "meteorology",
+    "meteorology-aviation",
+    "open-data",
+    "parquet",
+    "time-series"
+  ],
+  "createdAt": "2026-08-01T20:19:17.000Z",
+  "key": "",
+  "unique_id": "dataset_swadhinbiswas_air_traffic",
+  "schema_version": "1.0"
+}

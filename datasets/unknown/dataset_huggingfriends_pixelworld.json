@@ -1,0 +1,27 @@
+{
+  "_id": "6afbfc27a678226241f953d4",
+  "id": "HuggingFriends/PixelWorld",
+  "author": "HuggingFriends",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-12-11T22:53:17.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "e338323df035942b5fe65ef98c6790d9ebc26d39",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tPixelWorld: generated videos and agent traces\n\t\n\nDashboard ·\nCode and current protocol ·\nUpload guide\nCoding agents write Python and emit RGB video frames directly. The current\nmain suite contains Physics-IQ Verified (198 I2V cases), RBench Common\nManipulation (50 I2V cases), PhyGenBench (160 T2V prompts), and PCVE-RigidBench\n(129 V2V edits). Main quality is 720p at 24 FPS; PCVE retains its 4-second\nediting timeline, the other tasks use 5 seconds. The code repository documents… See the full description on the dataset page: https://huggingface.co/datasets/HuggingFriends/PixelWorld.",
+  "downloads": 51924,
+  "tags": [
+    "task_categories:image-to-video",
+    "task_categories:text-to-video",
+    "task_categories:video-to-video",
+    "license:other",
+    "region:us",
+    "pixelworld",
+    "coding-agent",
+    "physics"
+  ],
+  "createdAt": "2026-11-17T07:03:03.000Z",
+  "key": "",
+  "unique_id": "dataset_huggingfriends_pixelworld",
+  "schema_version": "1.0"
+}

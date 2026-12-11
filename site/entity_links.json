@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:19:26Z",
+  "generated_at": "2026-12-11T22:54:21Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -554,6 +554,11 @@
     {
       "source_id": "hf_prism-ml_Ternary-Bonsai-27B-mlx-2bit",
       "target_id": "hf_Qwen_Qwen3.6-27B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "hf_strata-engine_Qwen4-35B-A3B-Strata",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
       "type": "derived_from"
     },
     {
@@ -3892,6 +3897,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_hletrd_hy4_flash_uncensored_gguf",
+      "target_id": "hf_tencent_Hy4-flash",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_hob_forge_kolibri_1_gguf",
       "target_id": "hf_Aleph-Alpha_Kolibri-1",
       "type": "derived_from"
@@ -4677,6 +4687,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_karlexai_kimi_k3_1_pro_gguf",
+      "target_id": "hf_moonshotai_Kimi-K3.1-Pro",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_katanemo_arch_router_1_5b",
       "target_id": "hf_Qwen_Qwen2.5-1.5B-Instruct",
       "type": "derived_from"
@@ -4843,6 +4858,21 @@
     },
     {
       "source_id": "model_kujira_underdog_saluki_27b_1_0_mtp_gguf",
+      "target_id": "hf_LoyalAI_Underdog-Saluki-27B-1.0",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_kujirachan_qwen4_35b_a3b_chips_abliterated_gguf",
+      "target_id": "hf_unsloth_Qwen4-35B-A3B-GGUF",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_kujirachan_underdog_saluki_27b_1_0_mtp_abliterated_gguf",
+      "target_id": "hf_Kujira_Underdog-Saluki-27B-1.0-MTP-GGUF",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_kujirachan_underdog_saluki_27b_1_0_mtp_gguf",
       "target_id": "hf_LoyalAI_Underdog-Saluki-27B-1.0",
       "type": "derived_from"
     },
@@ -5792,6 +5822,11 @@
       "type": "trained_on"
     },
     {
+      "source_id": "model_lucebox_luceloop_26b_fast_gguf",
+      "target_id": "hf_thinkingmachines_Inkling-2-Mini",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_luffythefox_qwen3_5_9b_claude_4_6_opus_uncensored_distilled_gguf",
       "target_id": "hf_Jackrong_Qwen3.5-reasoning-700x",
       "type": "trained_on"
@@ -6729,6 +6764,11 @@
     {
       "source_id": "model_nanbeige_nanbeige4_2_3b",
       "target_id": "hf_Nanbeige_Nanbeige4.2-3B-Base",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_nanbeige_nanbeige4_3_3b_gguf",
+      "target_id": "hf_Nanbeige_Nanbeige4.3-3B",
       "type": "derived_from"
     },
     {
@@ -8372,6 +8412,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_os_software_qwen4_35b_a3b_uncensored_heretic_v3_gguf",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_os_software_ternary_bonsai_2_27b_uncensored_heretic_gguf",
       "target_id": "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
       "type": "derived_from"
@@ -9962,6 +10007,16 @@
       "type": "trained_on"
     },
     {
+      "source_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_14_7gb",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_3_5_10_6gb",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_shoemoney_qwen4_35b_a3b_shoemoney_ai_gguf_uncensored_nsfw",
       "target_id": "hf_Qwen_Qwen4-35B-A3B",
       "type": "derived_from"
@@ -10924,6 +10979,11 @@
     {
       "source_id": "model_unsloth_glm_4_7_flash_reap_23b_a3b_gguf",
       "target_id": "hf_cerebras_GLM-4.7-Flash-REAP-23B-A3B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_unsloth_glm_4_7_gguf",
+      "target_id": "hf_zai-org_GLM-4.7",
       "type": "derived_from"
     },
     {

@@ -426,6 +426,11 @@
 - **URL**: [https://openai.com/business/customer-stories/momentic](https://openai.com/business/customer-stories/momentic)
 
 ## 
+- **ID**: rss_https://openai.com/business/customer-stories/mozilla-firefox-security
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/customer-stories/mozilla-firefox-security](https://openai.com/business/customer-stories/mozilla-firefox-security)
+
+## 
 - **ID**: rss_https://openai.com/business/customer-stories/netomi-2026
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/customer-stories/netomi-2026](https://openai.com/business/customer-stories/netomi-2026)
@@ -4069,6 +4074,11 @@
 - **ID**: rss_https://openai.com/index/introducing-gpt-6-2-astra-sol
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/introducing-gpt-6-2-astra-sol](https://openai.com/index/introducing-gpt-6-2-astra-sol)
+
+## 
+- **ID**: rss_https://openai.com/index/introducing-gpt-6-3-astra
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/introducing-gpt-6-3-astra](https://openai.com/index/introducing-gpt-6-3-astra)
 
 ## 
 - **ID**: rss_https://openai.com/index/introducing-gpt-6-cyber

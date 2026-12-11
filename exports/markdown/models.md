@@ -348,6 +348,10 @@
 - **ID**: model_amazon_bmojof_primed_hqwen3_8b_instruct
 - **Source**: 
 
+## Amazon-FMR/Ergo
+- **ID**: model_amazon_fmr_ergo
+- **Source**: 
+
 ## amazon/GDN-primed-HQwen3-8B-Instruct
 - **ID**: model_amazon_gdn_primed_hqwen3_8b_instruct
 - **Source**: 
@@ -2960,6 +2964,10 @@
 - **ID**: model_incoai_glm_5_3_flash_dflash2
 - **Source**: 
 
+## incoai/Inkling-2-Mini-DFlash2
+- **ID**: model_incoai_inkling_2_mini_dflash2
+- **Source**: 
+
 ## incoai/Qwen3.6-35B-A3B-DFlash2
 - **ID**: model_incoai_qwen3_6_35b_a3b_dflash2
 - **Source**: 
@@ -3288,8 +3296,16 @@
 - **ID**: model_kenpath_svara_tts_v1
 - **Source**: 
 
+## kevinexus/Inkling-2-FlashPin-26B-GGUF
+- **ID**: model_kevinexus_inkling_2_flashpin_26b_gguf
+- **Source**: 
+
 ## KevinJK51/Qwen3.6-12B-IQ-Ultra-Heretic-Uncensored-Thinking-V2-Hightop-GGUF
 - **ID**: model_kevinjk51_qwen3_6_12b_iq_ultra_heretic_uncensored_thinking_v2_hightop_gguf
+- **Source**: 
+
+## kindlingai/amazon-ergo-exlr8-k2-k3-k4
+- **ID**: model_kindlingai_amazon_ergo_exlr8_k2_k3_k4
 - **Source**: 
 
 ## kindlingai/glm-5.3-exlr8-k2-k3-k4
@@ -3418,6 +3434,10 @@
 
 ## LessThanThreeAI/Qwen3.8-27B-Humanlike-Chat-GGUF
 - **ID**: model_lessthanthreeai_qwen3_8_27b_humanlike_chat_gguf
+- **Source**: 
+
+## lethalbeats/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-Strata-GGUF
+- **ID**: model_lethalbeats_qwen4_35b_a3b_gsq_rco_iq3_xxs_strata_gguf
 - **Source**: 
 
 ## lewtun/talkie-1930-13b-it-hf
@@ -7226,6 +7246,10 @@
 
 ## shibing624/macbert4csc-base-chinese
 - **ID**: model_shibing624_macbert4csc_base_chinese
+- **Source**: 
+
+## shoemoney/qwen4-35b-a3b-shoemoney-ai-gguf-uncensored-nsfw
+- **ID**: model_shoemoney_qwen4_35b_a3b_shoemoney_ai_gguf_uncensored_nsfw
 - **Source**: 
 
 ## Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF

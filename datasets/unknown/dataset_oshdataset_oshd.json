@@ -9,7 +9,7 @@
   "private": false,
   "sha": "eb032bfafd467306a9db6eba0a76a99b0b918fa5",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\toshd\n\t\n\nSynchronized recordings from one rig: a Prophesee EVK4 (IMX636) event\ncamera, a FLIR Blackfly S Firefly frame camera, an Intel RealSense D455\n(color + depth), plus -- where recorded -- a Livox Mid-360 lidar + IMU,\nmotion-capture poses and the robot's own control/state topics. Everything\nis recorded on a single host per trajectory, so every timestamp_ns within\none trajectory shares one clock -- just match by nearest timestamp.\nThis dataset accumulates multiple recording… See the full description on the dataset page: https://huggingface.co/datasets/OSHDataset/oshd.",
-  "downloads": 130698,
+  "downloads": 132725,
   "tags": [
     "license:cc-by-4.0",
     "size_categories:10B<n<100B",

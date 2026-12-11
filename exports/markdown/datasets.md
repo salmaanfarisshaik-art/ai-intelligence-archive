@@ -1261,6 +1261,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_beifengdo_electronic_books
+- **Source**: 
+
+## 
 - **ID**: dataset_beileicui_c3vdv2
 - **Source**: 
 
@@ -1326,6 +1330,10 @@
 
 ## 
 - **ID**: dataset_bestwishysh_opens2v_5m
+- **Source**: 
+
+## 
+- **ID**: dataset_beyondxia1212_drivaerrim
 - **Source**: 
 
 ## 
@@ -3222,6 +3230,10 @@
 
 ## 
 - **ID**: dataset_galileo_ai_ragbench
+- **Source**: 
+
+## 
+- **ID**: dataset_gasstation_gs_images_v3
 - **Source**: 
 
 ## 
@@ -6089,6 +6101,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_jackfurby_playing_cards
+- **Source**: 
+
+## 
 - **ID**: dataset_jacktrum938_proobjaverse_300k
 - **Source**: 
 
@@ -6685,6 +6701,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_labofsahil_patents_publications_dataset
+- **Source**: 
+
+## 
 - **ID**: dataset_labofsahil_pypi_packages_metadata_dataset
 - **Source**: 
 
@@ -7202,6 +7222,10 @@
 
 ## 
 - **ID**: dataset_lmquan_newtonbench_60k
+- **Source**: 
+
+## 
+- **ID**: dataset_lmucko_crystallography_open_database
 - **Source**: 
 
 ## 
@@ -8065,6 +8089,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_mutonix_vript
+- **Source**: 
+
+## 
 - **ID**: dataset_mutou0308_co3dv2
 - **Source**: 
 
@@ -8146,6 +8174,10 @@
 
 ## 
 - **ID**: dataset_nasa_impact_wxc_bench
+- **Source**: 
+
+## 
+- **ID**: dataset_nason_dol_visas_database
 - **Source**: 
 
 ## 
@@ -9157,6 +9189,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_osamap3_ps3_ph
+- **Source**: 
+
+## 
 - **ID**: dataset_osamap3_psp_ph
 - **Source**: 
 
@@ -9306,6 +9342,10 @@
 
 ## 
 - **ID**: dataset_peterlltaylor_tg_aduio
+- **Source**: 
+
+## 
+- **ID**: dataset_petersunde_bato_xcomic_recovery
 - **Source**: 
 
 ## 
@@ -10633,7 +10673,15 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_slowguess_arxiv_2023_ocr
+- **Source**: 
+
+## 
 - **ID**: dataset_slowguess_arxiv_2024_ocr
+- **Source**: 
+
+## 
+- **ID**: dataset_slowguess_arxiv_2025_ocr
 - **Source**: 
 
 ## 
@@ -10734,6 +10782,10 @@
 
 ## 
 - **ID**: dataset_ssuresh_fortran_code_repos
+- **Source**: 
+
+## 
+- **ID**: dataset_stacx_lab_programmable_vla
 - **Source**: 
 
 ## 
@@ -11054,6 +11106,10 @@
 
 ## 
 - **ID**: dataset_tanganke_sun397
+- **Source**: 
+
+## 
+- **ID**: dataset_tanish434_mixamo_animations_characters
 - **Source**: 
 
 ## 
