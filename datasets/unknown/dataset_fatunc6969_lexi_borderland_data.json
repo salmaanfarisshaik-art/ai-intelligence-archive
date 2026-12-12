@@ -4,10 +4,10 @@
   "author": "FatUnc6969",
   "disabled": false,
   "gated": false,
-  "lastModified": "2026-12-11T22:52:23.000Z",
+  "lastModified": "2026-12-12T12:08:29.000Z",
   "likes": 1,
   "private": false,
-  "sha": "1b2da935376b03a64c980bd8435cec480b40037e",
+  "sha": "fb2f3e5bbb12c58446b8064dedc817753938f328",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tTeach the working, not the transcript: a 3B model that survives its own memory wipe\n\t\n\nLexsi AI Safety & Alignment Hackathon · Track 3 (Agentic Fine-tuning). Model: CohereLabs Tiny Aya Global (3.35B) + one LoRA. Training: Lexsi AgentTune (create_distill_trainer; create_agentic_trainer(\"grpo\") for the GRPO ablation).\n\nEvery number below is rebuilt from raw per-item logs (python -m train.report, python -m train.xfer_report → artifacts/eval/RESULTS.md, TRANSFER.md). Greedy decoding… See the full description on the dataset page: https://huggingface.co/datasets/FatUnc6969/lexi-borderland-data.",
   "downloads": 59800,
   "tags": [

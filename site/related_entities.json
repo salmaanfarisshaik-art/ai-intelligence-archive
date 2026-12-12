@@ -1,8 +1,9 @@
 {
-  "generated_at": "2026-12-11T22:54:21Z",
+  "generated_at": "2026-12-12T12:10:26Z",
   "related": {
     "hf_01-ai_Yi-1.5-34B": [
       "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
+      "model_belluxx_base_models_lib",
       "model_dphn_dolphin_2_9_1_yi_1_5_34b"
     ],
     "hf_01-ai_Yi-1.5-6B-Chat": [
@@ -458,6 +459,9 @@
     "hf_HuggingFaceM4_DoclingMatix": [
       "model_ibm_granite_granite_docling_258m"
     ],
+    "hf_HuggingFaceTB_SmolLM-135M": [
+      "model_huggingfacetb_smollm_135m_instruct"
+    ],
     "hf_HuggingFaceTB_SmolLM2-1.7B": [
       "model_huggingfacetb_smollm2_1_7b_instruct"
     ],
@@ -484,6 +488,9 @@
     ],
     "hf_HuggingFaceTB_SmolLM3-3B-Base": [
       "model_huggingfacetb_smollm3_3b"
+    ],
+    "hf_HuggingFaceTB_everyday-conversations-llama3.1-2k": [
+      "model_huggingfacetb_smollm_135m_instruct"
     ],
     "hf_HuggingFaceTB_finemath": [
       "model_asilarkness_diffurefill_1b"
@@ -545,7 +552,8 @@
     "hf_ISTA-DASLab_Qwen4-35B-A3B-GSQ-RCO-GGUF": [
       "model_alesha_pro_qwen4_35b_a3b_gsq_rco_uncensored_gguf",
       "model_lethalbeats_qwen4_35b_a3b_gsq_rco_iq3_xxs_strata_gguf",
-      "model_sc117_qwen4_35b_a3b_abliterated_gsq_rco_gguf"
+      "model_sc117_qwen4_35b_a3b_abliterated_gsq_rco_gguf",
+      "model_tanarchy_qwen4_35b_a3b_uncensored_gsq_rco_gguf"
     ],
     "hf_Iker_calibration-dataset": [
       "model_iker_latxa_llama_3_1_70b_instruct_w4a4_nvfp4"
@@ -626,7 +634,8 @@
       "model_luffythefox_qwen3_5_9b_claude_4_6_opus_uncensored_distilled_gguf",
       "model_mconcat_qwen3_5_27b_claude_4_6_opus_reasoning_distilled_fp8_dynamic",
       "model_rico03_qwen3_6_27b_claude_opus_reasoning_distilled",
-      "model_timteh673_qwen3_5_122b_a10b_opus_reasoning_gguf"
+      "model_timteh673_qwen3_5_122b_a10b_opus_reasoning_gguf",
+      "model_youseff1987_qwen3_6_35b_a3b_claude_4_6_opus_reasoning_distilled_gguf_with_mmproj"
     ],
     "hf_Jackrong_Qwopus3.5-9B-v3": [
       "model_jackrong_mlx_qwopus3_5_9b_v3_4bit"
@@ -814,6 +823,9 @@
     ],
     "hf_Ma7ee7_Qwen3.8_4B_Distilled": [
       "model_ma7ee7_qwen3_8_4b_distilled_gguf"
+    ],
+    "hf_Magpie-Align_Magpie-Pro-300K-Filtered": [
+      "model_huggingfacetb_smollm_135m_instruct"
     ],
     "hf_ManniX-ITA_JackOD-9B-Coder": [
       "model_mannix_ita_jackod_9b_coder_mtp_gguf"
@@ -1580,6 +1592,7 @@
       "model_z_lab_qwen3_5_4b_dflash"
     ],
     "hf_Qwen_Qwen3.5-9B": [
+      "model_atomicchat_qwen3_5_9b_gguf",
       "model_autotrust_autotrust_decider_mini_9b",
       "model_autotrust_jev_9b",
       "model_empero_ai_qwythos_9b_claude_mythos_5_1m",
@@ -1703,6 +1716,8 @@
     ],
     "hf_Qwen_Qwen4-35B-A3B": [
       "hf_strata-engine_Qwen4-35B-A3B-Strata",
+      "model_agentionai_qwen4_35b_a3b_ap_gguf",
+      "model_aimlapi_qwen4_35b_a3b_uncensored_abliterated_gsq_rco_gguf",
       "model_bartowski_qwen4_35b_a3b_gguf",
       "model_cudecnik_qwen4_35b_a3b_steering_matrix",
       "model_master_is_six_qwen4_35b_a3b_uncensored_gguf",
@@ -1747,7 +1762,8 @@
     "hf_Roman1111111_claude-opus-4.6-10000x": [
       "model_hesamation_qwen3_6_35b_a3b_claude_4_6_opus_reasoning_distilled_gguf",
       "model_rico03_qwen3_6_27b_claude_opus_reasoning_distilled",
-      "model_timteh673_qwen3_5_122b_a10b_opus_reasoning_gguf"
+      "model_timteh673_qwen3_5_122b_a10b_opus_reasoning_gguf",
+      "model_youseff1987_qwen3_6_35b_a3b_claude_4_6_opus_reasoning_distilled_gguf_with_mmproj"
     ],
     "hf_Roman1111111_gpt5.5-terminal": [
       "model_ankitai_parable_granite_4_1_3b_claude_fable_5_gguf",
@@ -2143,6 +2159,9 @@
     ],
     "hf_behbudiy_translation-instruction": [
       "model_uzlm_alloma_3b_instruct"
+    ],
+    "hf_bigcode_self-oss-instruct-sc2-exec-filter-50k": [
+      "model_huggingfacetb_smollm_135m_instruct"
     ],
     "hf_bigcode_starcoderdata": [
       "hf_TinyLlama_TinyLlama-1.1B-Chat-v1.0",
@@ -2809,7 +2828,8 @@
       "model_kblueleaf_tipo_500m_ft"
     ],
     "hf_hesamation_Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled": [
-      "model_hesamation_qwen3_6_35b_a3b_claude_4_6_opus_reasoning_distilled_gguf"
+      "model_hesamation_qwen3_6_35b_a3b_claude_4_6_opus_reasoning_distilled_gguf",
+      "model_youseff1987_qwen3_6_35b_a3b_claude_4_6_opus_reasoning_distilled_gguf_with_mmproj"
     ],
     "hf_hoskinson-center_proof-pile": [
       "model_bsc_lt_salamandra_7b_instruct"
@@ -2936,6 +2956,9 @@
     ],
     "hf_inclusionAI_Ling-3.1-flash": [
       "model_bartowski_ling_3_1_flash_gguf"
+    ],
+    "hf_inclusionAI_Ling-3.2-air": [
+      "model_peasantsmith_ling_3_2_air_maya_gguf"
     ],
     "hf_inclusionAI_Ling-mini-base-2.0": [
       "model_inclusionai_ling_mini_2_0"
@@ -3430,7 +3453,8 @@
       "model_luffythefox_qwen3_5_9b_claude_4_6_opus_uncensored_distilled_gguf",
       "model_mconcat_qwen3_5_27b_claude_4_6_opus_reasoning_distilled_fp8_dynamic",
       "model_rico03_qwen3_6_27b_claude_opus_reasoning_distilled",
-      "model_timteh673_qwen3_5_122b_a10b_opus_reasoning_gguf"
+      "model_timteh673_qwen3_5_122b_a10b_opus_reasoning_gguf",
+      "model_youseff1987_qwen3_6_35b_a3b_claude_4_6_opus_reasoning_distilled_gguf_with_mmproj"
     ],
     "hf_nothingiisreal_Reddit-Dirty-And-WritingPrompts": [
       "model_bartowski_eva_qwen2_5_14b_v0_2_gguf"
@@ -3995,13 +4019,16 @@
       "model_openbmb_minicpm_v_4_7_35b_a3b_dspark_gguf"
     ],
     "hf_openbmb_MiniCPM5-15B-A2.5B": [
-      "model_bartowski_minicpm5_15b_a2_5b_gguf"
+      "model_bartowski_minicpm5_15b_a2_5b_gguf",
+      "model_maternion_minicpm5_15b_a2_5b_dynamic_gguf"
     ],
     "hf_openbmb_MiniCPM5-2B": [
       "model_peculiar_ragdoll_sharp_minicpm5_2b_gguf"
     ],
     "hf_openbmb_Ultra-FineWeb": [
       "model_bartowski_minicpm5_15b_a2_5b_gguf",
+      "model_maternion_minicpm5_15b_a2_5b_dynamic_gguf",
+      "model_openbmb_minicpm5_15b_a2_5b",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_1b",
       "model_openbmb_minicpm5_1b_gguf",
@@ -4014,6 +4041,8 @@
     "hf_openbmb_Ultra-FineWeb-L3": [
       "model_asilarkness_diffurefill_1b",
       "model_bartowski_minicpm5_15b_a2_5b_gguf",
+      "model_maternion_minicpm5_15b_a2_5b_dynamic_gguf",
+      "model_openbmb_minicpm5_15b_a2_5b",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_1b",
       "model_openbmb_minicpm5_1b_gguf",
@@ -4027,6 +4056,8 @@
     ],
     "hf_openbmb_UltraData-Code": [
       "model_bartowski_minicpm5_15b_a2_5b_gguf",
+      "model_maternion_minicpm5_15b_a2_5b_dynamic_gguf",
+      "model_openbmb_minicpm5_15b_a2_5b",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_2b",
       "model_openbmb_minicpm5_2b_dspark",
@@ -4035,6 +4066,8 @@
     ],
     "hf_openbmb_UltraData-Math": [
       "model_bartowski_minicpm5_15b_a2_5b_gguf",
+      "model_maternion_minicpm5_15b_a2_5b_dynamic_gguf",
+      "model_openbmb_minicpm5_15b_a2_5b",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_1b",
       "model_openbmb_minicpm5_1b_gguf",
@@ -4046,6 +4079,8 @@
     ],
     "hf_openbmb_UltraData-RL-2609": [
       "model_bartowski_minicpm5_15b_a2_5b_gguf",
+      "model_maternion_minicpm5_15b_a2_5b_dynamic_gguf",
+      "model_openbmb_minicpm5_15b_a2_5b",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_2b",
       "model_openbmb_minicpm5_2b_dspark",
@@ -4054,6 +4089,8 @@
     ],
     "hf_openbmb_UltraData-SFT-2605": [
       "model_bartowski_minicpm5_15b_a2_5b_gguf",
+      "model_maternion_minicpm5_15b_a2_5b_dynamic_gguf",
+      "model_openbmb_minicpm5_15b_a2_5b",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_1b",
       "model_openbmb_minicpm5_1b_gguf",
@@ -4065,6 +4102,8 @@
     ],
     "hf_openbmb_UltraData-SFT-Agent-2609": [
       "model_bartowski_minicpm5_15b_a2_5b_gguf",
+      "model_maternion_minicpm5_15b_a2_5b_dynamic_gguf",
+      "model_openbmb_minicpm5_15b_a2_5b",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_2b",
       "model_openbmb_minicpm5_2b_dspark",
@@ -4073,6 +4112,8 @@
     ],
     "hf_openbmb_UltraX-Preview": [
       "model_bartowski_minicpm5_15b_a2_5b_gguf",
+      "model_maternion_minicpm5_15b_a2_5b_dynamic_gguf",
+      "model_openbmb_minicpm5_15b_a2_5b",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_2b",
       "model_openbmb_minicpm5_2b_dspark",
@@ -4342,6 +4383,7 @@
       "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
       "model_dphn_dolphin_2_9_1_llama_3_70b",
       "model_dphn_dolphin_2_9_1_yi_1_5_34b",
+      "model_huggingfacetb_smollm_135m_instruct",
       "model_nousresearch_hermes_2_pro_mistral_7b",
       "model_nousresearch_nous_hermes_2_mixtral_8x7b_dpo",
       "model_openllm_france_lucie_7b_instruct_v1_1"
@@ -4449,6 +4491,9 @@
     "hf_ukisai_Swift-1.5-Qwen3.8-27b": [
       "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
       "model_ukisai_swift_1_5_qwen3_8_27b_gsq_rco_gguf"
+    ],
+    "hf_unsloth_GLM-5.3-Flash-GGUF": [
+      "model_meshllm_glm_5_3_flash_ud_q4_k_xl_layers"
     ],
     "hf_unsloth_Mistral-Small-3.2-24B-Instruct-2506": [
       "model_redhatai_mistral_small_3_2_24b_instruct_2506_nvfp4"
@@ -4801,6 +4846,9 @@
     "model_agentionai_qwen3_8_flash_next_rocmfp4_fast_imatrix_gguf": [
       "hf_Qwen_Qwen3.8-Flash-Next"
     ],
+    "model_agentionai_qwen4_35b_a3b_ap_gguf": [
+      "hf_Qwen_Qwen4-35B-A3B"
+    ],
     "model_ai4bharat_indic_parler_tts": [
       "hf_ai4b-hf_GLOBE-annotated"
     ],
@@ -4821,6 +4869,9 @@
     ],
     "model_aidc_ai_ovis2_1b": [
       "hf_AIDC-AI_Ovis-dataset"
+    ],
+    "model_aimlapi_qwen4_35b_a3b_uncensored_abliterated_gsq_rco_gguf": [
+      "hf_Qwen_Qwen4-35B-A3B"
     ],
     "model_aiopsinspace_qwen3_6_27b_uncensored_hauhaucs_aggressive_mtp": [
       "hf_HauhauCS_Qwen3.6-27B-Uncensored-HauhauCS-Aggressive"
@@ -5051,6 +5102,9 @@
     ],
     "model_atomicchat_qwen3_5_9b_dflash_gguf": [
       "hf_z-lab_Qwen3.5-9B-DFlash"
+    ],
+    "model_atomicchat_qwen3_5_9b_gguf": [
+      "hf_Qwen_Qwen3.5-9B"
     ],
     "model_atomicchat_qwen3_8_27b_gguf": [
       "hf_Qwen_Qwen3.8-27B"
@@ -5471,6 +5525,9 @@
     ],
     "model_bccard_qwen3_30b_a3b_fp8_dynamic": [
       "hf_Qwen_Qwen3-30B-A3B"
+    ],
+    "model_belluxx_base_models_lib": [
+      "hf_01-ai_Yi-1.5-34B"
     ],
     "model_bg_digitalservices_gemma_4_26b_a4b_it_nvfp4": [
       "hf_google_gemma-4-26B-A4B-it"
@@ -6332,6 +6389,13 @@
     ],
     "model_huggingfacetb_smollm_135m": [
       "hf_HuggingFaceTB_smollm-corpus"
+    ],
+    "model_huggingfacetb_smollm_135m_instruct": [
+      "hf_HuggingFaceTB_SmolLM-135M",
+      "hf_HuggingFaceTB_everyday-conversations-llama3.1-2k",
+      "hf_Magpie-Align_Magpie-Pro-300K-Filtered",
+      "hf_bigcode_self-oss-instruct-sc2-exec-filter-50k",
+      "hf_teknium_OpenHermes-2.5"
     ],
     "model_huggingfacetb_smollm_1_7b": [
       "hf_HuggingFaceTB_smollm-corpus"
@@ -7226,6 +7290,17 @@
     "model_master_is_six_qwen4_35b_a3b_uncensored_gguf": [
       "hf_Qwen_Qwen4-35B-A3B"
     ],
+    "model_maternion_minicpm5_15b_a2_5b_dynamic_gguf": [
+      "hf_openbmb_MiniCPM5-15B-A2.5B",
+      "hf_openbmb_Ultra-FineWeb",
+      "hf_openbmb_Ultra-FineWeb-L3",
+      "hf_openbmb_UltraData-Code",
+      "hf_openbmb_UltraData-Math",
+      "hf_openbmb_UltraData-RL-2609",
+      "hf_openbmb_UltraData-SFT-2605",
+      "hf_openbmb_UltraData-SFT-Agent-2609",
+      "hf_openbmb_UltraX-Preview"
+    ],
     "model_maximilian228_orcarouter_qwen3_8_flash_next_uncensored_nvfp4_gptq_strata": [
       "hf_orcarouter_Qwen3.8-Flash-Next-Uncensored"
     ],
@@ -7429,6 +7504,9 @@
     ],
     "model_meshllm_gemma_4_e4b_it_q4_k_m_layers": [
       "hf_unsloth_gemma-4-E4B-it-GGUF"
+    ],
+    "model_meshllm_glm_5_3_flash_ud_q4_k_xl_layers": [
+      "hf_unsloth_GLM-5.3-Flash-GGUF"
     ],
     "model_meshllm_qwen3_5_397b_a17b_ud_q4_k_xl_layers": [
       "hf_unsloth_Qwen3.5-397B-A17B-GGUF"
@@ -8096,6 +8174,16 @@
     "model_openai_gpt_oss_safeguard_20b": [
       "hf_openai_gpt-oss-20b"
     ],
+    "model_openbmb_minicpm5_15b_a2_5b": [
+      "hf_openbmb_Ultra-FineWeb",
+      "hf_openbmb_Ultra-FineWeb-L3",
+      "hf_openbmb_UltraData-Code",
+      "hf_openbmb_UltraData-Math",
+      "hf_openbmb_UltraData-RL-2609",
+      "hf_openbmb_UltraData-SFT-2605",
+      "hf_openbmb_UltraData-SFT-Agent-2609",
+      "hf_openbmb_UltraX-Preview"
+    ],
     "model_openbmb_minicpm5_15b_a2_5b_gguf": [
       "hf_openbmb_Ultra-FineWeb",
       "hf_openbmb_Ultra-FineWeb-L3",
@@ -8302,6 +8390,9 @@
     ],
     "model_peasantsmith_glm_5_3_flash_maya_m_derisked_iq2_s_gguf": [
       "hf_peasantsmith_GLM-5.3-Flash-Maya-GGUF"
+    ],
+    "model_peasantsmith_ling_3_2_air_maya_gguf": [
+      "hf_inclusionAI_Ling-3.2-air"
     ],
     "model_peculiar_ragdoll_sharp_minicpm5_2b_gguf": [
       "hf_openbmb_MiniCPM5-2B"
@@ -9264,6 +9355,9 @@
     "model_tablinum_moon_beam_2_8b_a1b_gguf_research": [
       "hf_tablinum_Moon-Beam-2-8B-A1B-Research"
     ],
+    "model_tanarchy_qwen4_35b_a3b_uncensored_gsq_rco_gguf": [
+      "hf_ISTA-DASLab_Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    ],
     "model_taobao_mnn_qwen3_4b_mnn": [
       "hf_Qwen_Qwen3-4B"
     ],
@@ -10058,6 +10152,12 @@
     ],
     "model_yentinglin_llama_3_taiwan_8b_instruct": [
       "hf_meta-llama_Meta-Llama-3-70B"
+    ],
+    "model_youseff1987_qwen3_6_35b_a3b_claude_4_6_opus_reasoning_distilled_gguf_with_mmproj": [
+      "hf_Jackrong_Qwen3.5-reasoning-700x",
+      "hf_Roman1111111_claude-opus-4.6-10000x",
+      "hf_hesamation_Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled",
+      "hf_nohurry_Opus-4.6-Reasoning-3000x-filtered"
     ],
     "model_youssofal_qwen3_8_27b_mtplx_optimized_speed": [
       "hf_Qwen_Qwen3.8-27B"

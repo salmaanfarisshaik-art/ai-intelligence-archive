@@ -2572,6 +2572,10 @@
 - **ID**: model_hikari07jp_ternary_bonsai_2_27b_abliterated_gguf
 - **Source**: 
 
+## hletrd/Hy4-flash-Uncensored-GGUF
+- **ID**: model_hletrd_hy4_flash_uncensored_gguf
+- **Source**: 
+
 ## hmellor/Ilama-3.2-1B
 - **ID**: model_hmellor_ilama_3_2_1b
 - **Source**: 
@@ -3260,6 +3264,10 @@
 - **ID**: model_kapitsaprime_clover_35b_a3b_preview_mlx_4bit
 - **Source**: 
 
+## KarLexAI/Kimi-K3.1-Pro-GGUF
+- **ID**: model_karlexai_kimi_k3_1_pro_gguf
+- **Source**: 
+
 ## katanemo/Arch-Router-1.5B
 - **ID**: model_katanemo_arch_router_1_5b
 - **Source**: 
@@ -3358,6 +3366,18 @@
 
 ## Kujira/Underdog-Saluki-27B-1.0-MTP-GGUF
 - **ID**: model_kujira_underdog_saluki_27b_1_0_mtp_gguf
+- **Source**: 
+
+## Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF
+- **ID**: model_kujirachan_qwen4_35b_a3b_chips_abliterated_gguf
+- **Source**: 
+
+## Kujirachan/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF
+- **ID**: model_kujirachan_underdog_saluki_27b_1_0_mtp_abliterated_gguf
+- **Source**: 
+
+## Kujirachan/Underdog-Saluki-27B-1.0-MTP-GGUF
+- **ID**: model_kujirachan_underdog_saluki_27b_1_0_mtp_gguf
 - **Source**: 
 
 ## Kwaipilot/KAT-Coder-V2.5-Dev
@@ -4002,6 +4022,10 @@
 
 ## LSX-UniWue/LLaMmlein_1B_prerelease
 - **ID**: model_lsx_uniwue_llammlein_1b_prerelease
+- **Source**: 
+
+## Lucebox/LuceLoop-26B-Fast-GGUF
+- **ID**: model_lucebox_luceloop_26b_fast_gguf
 - **Source**: 
 
 ## LuffyTheFox/Qwen3.5-9B-Claude-4.6-Opus-Uncensored-Distilled-GGUF
@@ -4834,6 +4858,10 @@
 
 ## Nanbeige/Nanbeige4.2-3B
 - **ID**: model_nanbeige_nanbeige4_2_3b
+- **Source**: 
+
+## Nanbeige/Nanbeige4.3-3B-GGUF
+- **ID**: model_nanbeige_nanbeige4_3_3b_gguf
 - **Source**: 
 
 ## NANI-Nithin/K2-Horizon-MoVA-36B-A4B-GGUF
@@ -5738,6 +5766,10 @@
 
 ## OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF
 - **ID**: model_os_software_qwen4_35b_a3b_uncensored_heretic_v2_gguf
+- **Source**: 
+
+## OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF
+- **ID**: model_os_software_qwen4_35b_a3b_uncensored_heretic_v3_gguf
 - **Source**: 
 
 ## OS-Software/Ternary-Bonsai-2-27B-Uncensored-Heretic-GGUF
@@ -7248,6 +7280,14 @@
 - **ID**: model_shibing624_macbert4csc_base_chinese
 - **Source**: 
 
+## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB
+- **ID**: model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_14_7gb
+- **Source**: 
+
+## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB
+- **ID**: model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_3_5_10_6gb
+- **Source**: 
+
 ## shoemoney/qwen4-35b-a3b-shoemoney-ai-gguf-uncensored-nsfw
 - **ID**: model_shoemoney_qwen4_35b_a3b_shoemoney_ai_gguf_uncensored_nsfw
 - **Source**: 
@@ -8066,6 +8106,10 @@
 
 ## unsloth/GLM-4.7-Flash-REAP-23B-A3B-GGUF
 - **ID**: model_unsloth_glm_4_7_flash_reap_23b_a3b_gguf
+- **Source**: 
+
+## unsloth/GLM-4.7-GGUF
+- **ID**: model_unsloth_glm_4_7_gguf
 - **Source**: 
 
 ## unsloth/GLM-5.1-GGUF

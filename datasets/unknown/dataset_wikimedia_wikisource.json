@@ -9,7 +9,7 @@
   "private": false,
   "sha": "f31a033f5f3d2107b3e864e578710df104a00baa",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for Wikimedia Wikisource\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nWikisource dataset containing cleaned articles of all languages.\nThe dataset is built from the Wikisource dumps (https://dumps.wikimedia.org/)\nwith one subset per language, each containing a single train split.\nEach example contains the content of one full Wikisource text with cleaning to strip\nmarkdown and unwanted sections (references, etc.).\nAll language subsets have already been processed for recent dump… See the full description on the dataset page: https://huggingface.co/datasets/wikimedia/wikisource.",
-  "downloads": 71756,
+  "downloads": 75101,
   "tags": [
     "task_categories:text-generation",
     "task_categories:fill-mask",

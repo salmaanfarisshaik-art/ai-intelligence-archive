@@ -1523,6 +1523,11 @@
       "score": 4.0
     },
     {
+      "entity_id": "dataset_adskailab_zero_to_cad_1m",
+      "match_type": "exact",
+      "score": 4.0
+    },
+    {
       "entity_id": "model_shafire_zero_gemma4_e4b_openzero_gguf",
       "match_type": "exact",
       "score": 3.5
@@ -3899,6 +3904,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_maternion_minicpm5_15b_a2_5b_dynamic_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_maximilian228_orcarouter_qwen3_8_flash_next_uncensored_nvfp4_gptq_strata",
       "match_type": "exact",
       "score": 1.5
@@ -4065,6 +4075,11 @@
     },
     {
       "entity_id": "model_openbmb_minicpm4_8b",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_openbmb_minicpm5_15b_a2_5b",
       "match_type": "exact",
       "score": 1.5
     },
@@ -4954,11 +4969,23 @@
       "entity_id": "dataset_gtsinger_gtsinger",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "dataset_internrobotics_gamerealm",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "zhao1": [
     {
       "entity_id": "dataset_yizhouz_masiv",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
+  "zhao2026gamerealm": [
+    {
+      "entity_id": "dataset_internrobotics_gamerealm",
       "match_type": "exact",
       "score": 1.0
     }
@@ -5031,6 +5058,13 @@
   "zhengjie": [
     {
       "entity_id": "dataset_sii_wangzj_polymarket_data",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
+  "zhengyuan": [
+    {
+      "entity_id": "dataset_pediamedai_childgait",
       "match_type": "exact",
       "score": 1.0
     }
@@ -5423,6 +5457,13 @@
     },
     {
       "entity_id": "dataset_whalezzz_m2rag",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
+  "zhu2": [
+    {
+      "entity_id": "dataset_pediamedai_childgait",
       "match_type": "exact",
       "score": 1.0
     }
@@ -6584,6 +6625,11 @@
     },
     {
       "entity_id": "dataset_coherelabs_xp3x",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_data_is_better_together_fineweb_c",
       "match_type": "exact",
       "score": 1.5
     },

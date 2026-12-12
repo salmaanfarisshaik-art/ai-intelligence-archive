@@ -5,7 +5,7 @@
   "disabled": false,
   "gated": false,
   "lastModified": "2026-12-11T10:29:23.000Z",
-  "likes": 415,
+  "likes": 438,
   "private": false,
   "sha": "c8f07446b31e8b114b43415a809223a488b1ec40",
   "description": "\n\n\t\n\t\t\n\t\n\t\n\t\tAtlantic-CC v1.0\n\t\n\nAtlantic-CC is a 17.1T-token open pretraining dataset built from Common Crawl with Generative Curation.\nUnlike prior open datasets, which rely on cheap heuristics and classifiers to decide what to keep, Generative\nCuration curates with a strong LLM that follows a natural-language specification describing useful training\ndata. To scale this to all of Common Crawl, we distilled the LLM into a fast cascade of three classifiers and\nran it over 8.58M WARCs from 2013… See the full description on the dataset page: https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0.",

@@ -2,7 +2,7 @@
   "unique_id": "hf_ds_6a5057faeddbe6c98682ed1a",
   "schema_version": "1.0",
   "name": "linxy/USDT-M_Perpetual_Futures",
-  "description": "\n\t\n\t\t\n\t\n\t\n\t\tUSDT-M Perpetual Futures (Binance)\n\t\n\nBinance USDT-margined perpetual futures historical data, including OHLCV klines,\nmark / index / premium-index prices, open-interest & long/short ratios, and funding rates.\nAuto-updated daily from the official Binance public data mirror.\n币安 U 本位永续合约 历史数据集，包含 K 线、标记价格、指数价格、溢价指数、持仓量及多空比、资金费率，\n每日从 Binance 官方数据镜像自动更新。\nLast updated on 2026-11-28 02:15:56 UTC\n\n\t\n\t\t\n\t\n\t\n\t\tUsage\n\t\n\nData is stored as Parquet in per-symbol subdirectories.\nimport pandas as… See the full description on the dataset page: https://huggingface.co/datasets/linxy/USDT-M_Perpetual_Futures.",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tUSDT-M Perpetual Futures (Binance)\n\t\n\nBinance USDT-margined perpetual futures historical data, including OHLCV klines,\nmark / index / premium-index prices, open-interest & long/short ratios, and funding rates.\nAuto-updated daily from the official Binance public data mirror.\n币安 U 本位永续合约 历史数据集，包含 K 线、标记价格、指数价格、溢价指数、持仓量及多空比、资金费率，\n每日从 Binance 官方数据镜像自动更新。\nLast updated on 2026-12-12 02:22:19 UTC\n\n\t\n\t\t\n\t\n\t\n\t\tUsage\n\t\n\nData is stored as Parquet in per-symbol subdirectories.\nimport pandas as… See the full description on the dataset page: https://huggingface.co/datasets/linxy/USDT-M_Perpetual_Futures.",
   "size": "1832811",
   "source_url": "https://huggingface.co/datasets/linxy/USDT-M_Perpetual_Futures",
   "source_name": "HuggingFace Datasets",
@@ -14,11 +14,11 @@
     "author": "linxy",
     "disabled": false,
     "gated": false,
-    "lastModified": "2026-11-28T03:05:12.000Z",
+    "lastModified": "2026-12-12T03:19:13.000Z",
     "likes": 5,
     "private": false,
-    "sha": "ebd0e75a95a8deb9145cf114c52c057b1b2105d4",
-    "description": "\n\t\n\t\t\n\t\n\t\n\t\tUSDT-M Perpetual Futures (Binance)\n\t\n\nBinance USDT-margined perpetual futures historical data, including OHLCV klines,\nmark / index / premium-index prices, open-interest & long/short ratios, and funding rates.\nAuto-updated daily from the official Binance public data mirror.\n币安 U 本位永续合约 历史数据集，包含 K 线、标记价格、指数价格、溢价指数、持仓量及多空比、资金费率，\n每日从 Binance 官方数据镜像自动更新。\nLast updated on 2026-11-28 02:15:56 UTC\n\n\t\n\t\t\n\t\n\t\n\t\tUsage\n\t\n\nData is stored as Parquet in per-symbol subdirectories.\nimport pandas as… See the full description on the dataset page: https://huggingface.co/datasets/linxy/USDT-M_Perpetual_Futures.",
+    "sha": "66834bae0379684b4b12b2c0baabbd341f561fbe",
+    "description": "\n\t\n\t\t\n\t\n\t\n\t\tUSDT-M Perpetual Futures (Binance)\n\t\n\nBinance USDT-margined perpetual futures historical data, including OHLCV klines,\nmark / index / premium-index prices, open-interest & long/short ratios, and funding rates.\nAuto-updated daily from the official Binance public data mirror.\n币安 U 本位永续合约 历史数据集，包含 K 线、标记价格、指数价格、溢价指数、持仓量及多空比、资金费率，\n每日从 Binance 官方数据镜像自动更新。\nLast updated on 2026-12-12 02:22:19 UTC\n\n\t\n\t\t\n\t\n\t\n\t\tUsage\n\t\n\nData is stored as Parquet in per-symbol subdirectories.\nimport pandas as… See the full description on the dataset page: https://huggingface.co/datasets/linxy/USDT-M_Perpetual_Futures.",
     "downloads": 1832811,
     "tags": [
       "task_categories:time-series-forecasting",
@@ -36,8 +36,8 @@
     "createdAt": "2026-07-10T02:24:58.000Z",
     "key": ""
   },
-  "retrieval_timestamp": "2026-12-11T22:53:25.769503+00:00",
-  "last_updated": "2026-11-28T03:05:12.000Z",
+  "retrieval_timestamp": "2026-12-12T12:09:18.689369+00:00",
+  "last_updated": "2026-12-12T03:19:13.000Z",
   "links": {
     "related_models": [
       "datasets/linxy"

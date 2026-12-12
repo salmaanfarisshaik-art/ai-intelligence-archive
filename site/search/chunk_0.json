@@ -2830,6 +2830,20 @@
       "score": 1.5
     }
   ],
+  "00371": [
+    {
+      "entity_id": "dataset_pediamedai_childgait",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
+  "00375": [
+    {
+      "entity_id": "dataset_lk123_infoseek",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
   "0039": [
     {
       "entity_id": "model_openai_community_gpt2",
@@ -3032,6 +3046,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_aimlapi_qwen4_35b_a3b_uncensored_abliterated_gsq_rco_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_alesha_pro_qwen4_35b_a3b_gsq_rco_uncensored_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -3058,6 +3077,11 @@
     },
     {
       "entity_id": "model_sc117_qwen4_35b_a3b_abliterated_gsq_rco_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_tanarchy_qwen4_35b_a3b_uncensored_gsq_rco_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -3213,6 +3237,13 @@
   "00841": [
     {
       "entity_id": "dataset_nguha_legalbench",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
+  "00853": [
+    {
+      "entity_id": "dataset_voxel51_sku110k_test",
       "match_type": "exact",
       "score": 1.5
     }
@@ -3453,6 +3484,11 @@
     },
     {
       "entity_id": "model_bartowski_eva_qwen2_5_14b_v0_2_gguf",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
+      "entity_id": "model_belluxx_base_models_lib",
       "match_type": "exact",
       "score": 3.0
     },
@@ -8756,6 +8792,13 @@
       "score": 1.5
     }
   ],
+  "05442": [
+    {
+      "entity_id": "dataset_1aurent_ade20k",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
   "05457": [
     {
       "entity_id": "dataset_allenai_ai2_arc",
@@ -11496,12 +11539,22 @@
   ],
   "07900": [
     {
+      "entity_id": "model_maternion_minicpm5_15b_a2_5b_dynamic_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_openbmb_minicpm4_1_8b",
       "match_type": "exact",
       "score": 1.5
     },
     {
       "entity_id": "model_openbmb_minicpm4_8b",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_openbmb_minicpm5_15b_a2_5b",
       "match_type": "exact",
       "score": 1.5
     },
@@ -12582,11 +12635,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_chartgalaxy_chartgalaxy",
       "match_type": "exact",
       "score": 1.0
@@ -12747,6 +12795,16 @@
     },
     {
       "entity_id": "dataset_openbmb_ultradata_sft_agent_2609",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_maternion_minicpm5_15b_a2_5b_dynamic_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_openbmb_minicpm5_15b_a2_5b",
       "match_type": "exact",
       "score": 1.5
     },

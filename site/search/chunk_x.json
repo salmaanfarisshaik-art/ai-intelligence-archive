@@ -1331,6 +1331,11 @@
   ],
   "xingyu": [
     {
+      "entity_id": "dataset_internrobotics_gamerealm",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_internrobotics_synthverse",
       "match_type": "exact",
       "score": 1.0
@@ -1418,6 +1423,11 @@
     },
     {
       "entity_id": "hf_openai-community_gpt2-xl",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "model_meshllm_glm_5_3_flash_ud_q4_k_xl_layers",
       "match_type": "exact",
       "score": 2.0
     },
@@ -2321,6 +2331,11 @@
     },
     {
       "entity_id": "dataset_osv5m_osv5m",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_pediamedai_childgait",
       "match_type": "exact",
       "score": 1.0
     },

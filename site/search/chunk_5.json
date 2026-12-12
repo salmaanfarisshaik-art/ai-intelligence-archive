@@ -1933,6 +1933,11 @@
       "score": 3.0
     },
     {
+      "entity_id": "model_huggingfacetb_smollm_135m_instruct",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_ma7ee7_qwen3_8_4b_distilled_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -2162,11 +2167,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_espnet_yodas",
       "match_type": "exact",
       "score": 1.0
@@ -2355,6 +2355,11 @@
     },
     {
       "entity_id": "dataset_aise_tudelft_mosaic_refactoring",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
       "match_type": "exact",
       "score": 1.0
     },
@@ -2569,6 +2574,11 @@
       "entity_id": "model_openllm_france_lucie_7b_instruct_v1_1",
       "match_type": "exact",
       "score": 1.5
+    },
+    {
+      "entity_id": "dataset_lk123_infoseek",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "52m": [
@@ -3488,11 +3498,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_linxy_usdt_m_perpetual_futures",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_major_tom_core_s2l1c",
       "match_type": "exact",
       "score": 1.0
@@ -3504,11 +3509,6 @@
     },
     {
       "entity_id": "dataset_sharpa_robotics_sharpadex_v1_0",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "hf_ds_6a5057faeddbe6c98682ed1a",
       "match_type": "exact",
       "score": 1.0
     },
@@ -4579,13 +4579,6 @@
       "score": 1.0
     }
   ],
-  "5895": [
-    {
-      "entity_id": "dataset_beketov027_soccer_eval_clips",
-      "match_type": "exact",
-      "score": 1.0
-    }
-  ],
   "589z": [
     {
       "entity_id": "dataset_saghi776_detectai_dataset",
@@ -4737,6 +4730,13 @@
     },
     {
       "entity_id": "dataset_teraflopai_sec_edgar",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
+  "5908": [
+    {
+      "entity_id": "dataset_beketov027_soccer_eval_clips",
       "match_type": "exact",
       "score": 1.0
     }
@@ -4932,6 +4932,11 @@
     },
     {
       "entity_id": "model_litert_community_qwen2_5_1_5b_instruct",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
+      "entity_id": "model_maternion_minicpm5_15b_a2_5b_dynamic_gguf",
       "match_type": "exact",
       "score": 5.0
     },
@@ -5392,6 +5397,11 @@
     },
     {
       "entity_id": "model_openbmb_minicpm4_0_5b",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "model_openbmb_minicpm5_15b_a2_5b",
       "match_type": "exact",
       "score": 2.0
     },
