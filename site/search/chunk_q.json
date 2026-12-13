@@ -1775,6 +1775,13 @@
       "score": 1.0
     }
   ],
+  "quadruped": [
+    {
+      "entity_id": "dataset_tlpss_ap10k_cropped_512x512",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "quadtok": [
     {
       "entity_id": "arxiv_2610.10497v1",
@@ -12617,6 +12624,11 @@
       "entity_id": "alpaca_8573160970093785275",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "dataset_cnpjaberto_cnpj_dados_receita_brasil_2026_11",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "quebec": [
@@ -14916,6 +14928,11 @@
     },
     {
       "entity_id": "dataset_allenai_qasc",
+      "match_type": "exact",
+      "score": 2.5
+    },
+    {
+      "entity_id": "dataset_amphionlive_emiliaduplex",
       "match_type": "exact",
       "score": 2.5
     },
@@ -19511,6 +19528,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_ggg93949943_skillsbench_155_tasks_environments",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_huggingfaceswarms_swarmchat_v8",
       "match_type": "exact",
       "score": 1.0
@@ -24049,6 +24071,11 @@
     },
     {
       "entity_id": "dataset_alphadojo_dojo_sector_precomputed",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_chitoyuuri_polymarket_l2_v3_1_archive",
       "match_type": "exact",
       "score": 1.0
     },

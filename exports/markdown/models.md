@@ -164,6 +164,10 @@
 - **ID**: model_agentionai_qwen3_8_flash_next_rocmfp4_fast_imatrix_gguf
 - **Source**: 
 
+## agentionai/Qwen4-35B-A3B-AP-GGUF
+- **ID**: model_agentionai_qwen4_35b_a3b_ap_gguf
+- **Source**: 
+
 ## Agnuxo/CAJAL-4B
 - **ID**: model_agnuxo_cajal_4b
 - **Source**: 
@@ -202,6 +206,10 @@
 
 ## AIDC-AI/Ovis2-1B
 - **ID**: model_aidc_ai_ovis2_1b
+- **Source**: 
+
+## aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF
+- **ID**: model_aimlapi_qwen4_35b_a3b_uncensored_abliterated_gsq_rco_gguf
 - **Source**: 
 
 ## AIOpsInSpace/Qwen3.6-27B-Uncensored-HauhauCS-Aggressive-MTP
@@ -522,6 +530,10 @@
 
 ## AtomicChat/Qwen3.5-9B-DFlash-GGUF
 - **ID**: model_atomicchat_qwen3_5_9b_dflash_gguf
+- **Source**: 
+
+## AtomicChat/Qwen3.5-9B-GGUF
+- **ID**: model_atomicchat_qwen3_5_9b_gguf
 - **Source**: 
 
 ## AtomicChat/Qwen3.8-27B-GGUF
@@ -1086,6 +1098,10 @@
 
 ## Beetle-HumanScale/beetle-monolingual-humanscale-eng
 - **ID**: model_beetle_humanscale_beetle_monolingual_humanscale_eng
+- **Source**: 
+
+## Belluxx/base-models-lib
+- **ID**: model_belluxx_base_models_lib
 - **Source**: 
 
 ## bg-digitalservices/Gemma-4-26B-A4B-it-NVFP4
@@ -2676,6 +2692,10 @@
 - **ID**: model_huggingfacetb_smollm_135m
 - **Source**: 
 
+## HuggingFaceTB/SmolLM-135M-Instruct
+- **ID**: model_huggingfacetb_smollm_135m_instruct
+- **Source**: 
+
 ## HuggingFaceTB/SmolLM-1.7B
 - **ID**: model_huggingfacetb_smollm_1_7b
 - **Source**: 
@@ -4084,6 +4104,10 @@
 - **ID**: model_master_is_six_qwen4_35b_a3b_uncensored_gguf
 - **Source**: 
 
+## maternion/MiniCPM5-15B-A2.5B-Dynamic-GGUF
+- **ID**: model_maternion_minicpm5_15b_a2_5b_dynamic_gguf
+- **Source**: 
+
 ## Maximilian228/OrcaRouter-Qwen3.8-Flash-Next-Uncensored-NVFP4-GPTQ-Strata
 - **ID**: model_maximilian228_orcarouter_qwen3_8_flash_next_uncensored_nvfp4_gptq_strata
 - **Source**: 
@@ -4366,6 +4390,10 @@
 
 ## meshllm/gemma-4-E4B-it-Q4_K_M-layers
 - **ID**: model_meshllm_gemma_4_e4b_it_q4_k_m_layers
+- **Source**: 
+
+## meshllm/GLM-5.3-Flash-UD-Q4_K_XL-layers
+- **ID**: model_meshllm_glm_5_3_flash_ud_q4_k_xl_layers
 - **Source**: 
 
 ## meshllm/Qwen3.5-397B-A17B-UD-Q4_K_XL-layers
@@ -5460,6 +5488,10 @@
 - **ID**: model_openbmb_minicpm4_8b
 - **Source**: 
 
+## openbmb/MiniCPM5-15B-A2.5B
+- **ID**: model_openbmb_minicpm5_15b_a2_5b
+- **Source**: 
+
 ## openbmb/MiniCPM5-15B-A2.5B-GGUF
 - **ID**: model_openbmb_minicpm5_15b_a2_5b_gguf
 - **Source**: 
@@ -5842,6 +5874,10 @@
 
 ## peasantsmith/GLM-5.3-Flash-Maya-M-Derisked-IQ2_S-GGUF
 - **ID**: model_peasantsmith_glm_5_3_flash_maya_m_derisked_iq2_s_gguf
+- **Source**: 
+
+## peasantsmith/Ling-3.2-air-Maya-GGUF
+- **ID**: model_peasantsmith_ling_3_2_air_maya_gguf
 - **Source**: 
 
 ## peculiar-ragdoll/Sharp-MiniCPM5-2B-GGUF
@@ -7328,6 +7364,10 @@
 - **ID**: model_slevinw_qwen3_8_27b_heretic_abliterated_uncensored_gguf
 - **Source**: 
 
+## slm4all/SLM4ALL-v1
+- **ID**: model_slm4all_slm4all_v1
+- **Source**: 
+
 ## sneedjak/Adelic-Gemma-4-12B-GGUF
 - **ID**: model_sneedjak_adelic_gemma_4_12b_gguf
 - **Source**: 
@@ -7494,6 +7534,10 @@
 
 ## tablinum/Moon-Beam-2-8B-A1B-GGUF-Research
 - **ID**: model_tablinum_moon_beam_2_8b_a1b_gguf_research
+- **Source**: 
+
+## tanarchy/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF
+- **ID**: model_tanarchy_qwen4_35b_a3b_uncensored_gsq_rco_gguf
 - **Source**: 
 
 ## taobao-mnn/Qwen3-4B-MNN
@@ -8826,6 +8870,10 @@
 
 ## yentinglin/Llama-3-Taiwan-8B-Instruct
 - **ID**: model_yentinglin_llama_3_taiwan_8b_instruct
+- **Source**: 
+
+## Youseff1987/Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled-GGUF-with-mmproj
+- **ID**: model_youseff1987_qwen3_6_35b_a3b_claude_4_6_opus_reasoning_distilled_gguf_with_mmproj
 - **Source**: 
 
 ## Youssofal/Qwen3.6-27B-MTPLX-Optimized-Speed
