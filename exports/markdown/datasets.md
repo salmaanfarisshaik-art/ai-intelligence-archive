@@ -145,6 +145,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_adhyanshverma_youtube_video_v1
+- **Source**: 
+
+## 
 - **ID**: dataset_adhyanshverma_yt
 - **Source**: 
 
@@ -602,6 +606,10 @@
 
 ## 
 - **ID**: dataset_amphion_emilia_dataset
+- **Source**: 
+
+## 
+- **ID**: dataset_amphionlive_emiliaduplex
 - **Source**: 
 
 ## 
@@ -1825,6 +1833,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_chitoyuuri_polymarket_l2_v3_1_archive
+- **Source**: 
+
+## 
 - **ID**: dataset_chongyanchen_vqaonline
 - **Source**: 
 
@@ -1914,6 +1926,10 @@
 
 ## 
 - **ID**: dataset_cnboonhanpublic_data_v3_loose_archive
+- **Source**: 
+
+## 
+- **ID**: dataset_cnpjaberto_cnpj_dados_receita_brasil_2026_11
 - **Source**: 
 
 ## 
@@ -2137,6 +2153,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_cyber_insight_309_test_number
+- **Source**: 
+
+## 
 - **ID**: dataset_cybergym_iclr26_cybergym
 - **Source**: 
 
@@ -2246,6 +2266,10 @@
 
 ## 
 - **ID**: dataset_datasocial_tiktok_5_6b_videos
+- **Source**: 
+
+## 
+- **ID**: dataset_datawhale_every_embodied_amd_project_archive_20261028
 - **Source**: 
 
 ## 
@@ -3001,6 +3025,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_finedet_openimages
+- **Source**: 
+
+## 
 - **ID**: dataset_fineenvs_data_agent_harbor_train
 - **Source**: 
 
@@ -3362,6 +3390,10 @@
 
 ## 
 - **ID**: dataset_gfdg34fsd_shrink2
+- **Source**: 
+
+## 
+- **ID**: dataset_ggg93949943_skillsbench_155_tasks_environments
 - **Source**: 
 
 ## 
@@ -3754,6 +3786,10 @@
 
 ## 
 - **ID**: dataset_hbxnov_distill_r1_qwen_math_1_5b_128_solns_math_verifications
+- **Source**: 
+
+## 
+- **ID**: dataset_hcltech_robotics_simreadybench
 - **Source**: 
 
 ## 
@@ -6741,6 +6777,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_lab_msp_libritts_r_stark
+- **Source**: 
+
+## 
 - **ID**: dataset_labelmaker_arkit_labelmaker
 - **Source**: 
 
@@ -6946,6 +6986,10 @@
 
 ## 
 - **ID**: dataset_lez_wildrelight
+- **Source**: 
+
+## 
+- **ID**: dataset_lezexop_goo
 - **Source**: 
 
 ## 
@@ -9801,6 +9845,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_qitaoz_scannetpp_iphone
+- **Source**: 
+
+## 
 - **ID**: dataset_qiwang98_videorft_data
 - **Source**: 
 
@@ -11213,6 +11261,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_tasksource_spair71k_grid
+- **Source**: 
+
+## 
 - **ID**: dataset_tasl_lab_uniocc
 - **Source**: 
 
@@ -11490,6 +11542,10 @@
 
 ## 
 - **ID**: dataset_tjdud123_tagma
+- **Source**: 
+
+## 
+- **ID**: dataset_tlpss_ap10k_cropped_512x512
 - **Source**: 
 
 ## 

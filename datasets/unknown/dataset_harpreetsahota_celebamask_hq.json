@@ -1,0 +1,33 @@
+{
+  "_id": "68e549212516db99c3b95d94",
+  "id": "harpreetsahota/celebamask-hq",
+  "author": "harpreetsahota",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2025-10-07T20:33:14.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "104c62424cac2a283f081c40a321af08875eb649",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for celebamask-hq\n\t\n\n\n\n\n\n\n\nThis is a FiftyOne dataset with 30000 samples.\n\n\t\n\t\t\n\t\n\t\n\t\tInstallation\n\t\n\nIf you haven't already, install FiftyOne:\npip install -U fiftyone\n\n\n\t\n\t\t\n\t\n\t\n\t\tUsage\n\t\n\nimport fiftyone as fo\nfrom fiftyone.utils.huggingface import load_from_hub\n\n# Load the dataset\n# Note: other available arguments include 'max_samples', etc\ndataset = load_from_hub(\"harpreetsahota/celebamask-hq\")\n\n# Launch the App\nsession = fo.launch_app(dataset)\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset… See the full description on the dataset page: https://huggingface.co/datasets/harpreetsahota/celebamask-hq.",
+  "downloads": 61418,
+  "tags": [
+    "task_categories:image-classification",
+    "task_categories:image-segmentation",
+    "language:en",
+    "size_categories:10K<n<100K",
+    "format:imagefolder",
+    "modality:image",
+    "library:datasets",
+    "library:mlcroissant",
+    "library:fiftyone",
+    "region:us",
+    "fiftyone",
+    "image",
+    "image-classification",
+    "image-segmentation"
+  ],
+  "createdAt": "2025-10-07T17:08:49.000Z",
+  "key": "",
+  "unique_id": "dataset_harpreetsahota_celebamask_hq",
+  "schema_version": "1.0"
+}

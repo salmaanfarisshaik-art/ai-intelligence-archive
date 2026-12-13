@@ -1,0 +1,27 @@
+{
+  "_id": "6ad8e11e2813ee771cb894d1",
+  "id": "crawlcheck/resolve-snapshot",
+  "author": "crawlcheck",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-12-13T20:20:44.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "508fcb9068997d1a094ff5fddcf6486db8a74b56",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tCrawlCheck: Resolve snapshot (daily, signed)\n\t\n\nEvery public signed answer about a measured site, one file set a day; each line is a ResolveV1 answer that verifies on its own. Newest day only; older days stay on crawlcheck.io.\nMirrored from crawlcheck.io/spec/resolve by the CrawlCheck Worker; the site is the canonical copy and is updated first. Measured by CrawlCheck's own observer. Free under CC BY 4.0: credit \"CrawlCheck\" with the URL of the file.\nEach edition is a signed… See the full description on the dataset page: https://huggingface.co/datasets/crawlcheck/resolve-snapshot.",
+  "downloads": 56818,
+  "tags": [
+    "language:en",
+    "license:cc-by-4.0",
+    "region:us",
+    "web-measurement",
+    "signed-data",
+    "verifiable",
+    "website-audit",
+    "crawlcheck"
+  ],
+  "createdAt": "2026-10-21T15:58:22.000Z",
+  "key": "",
+  "unique_id": "dataset_crawlcheck_resolve_snapshot",
+  "schema_version": "1.0"
+}

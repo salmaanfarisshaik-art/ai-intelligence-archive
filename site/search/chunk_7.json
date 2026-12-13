@@ -380,6 +380,11 @@
       "entity_id": "model_liquidai_lfm2_700m_gguf",
       "match_type": "exact",
       "score": 5.0
+    },
+    {
+      "entity_id": "dataset_zzliang_grit",
+      "match_type": "exact",
+      "score": 2.5
     }
   ],
   "700x": [
@@ -584,6 +589,11 @@
     },
     {
       "entity_id": "model_bartowski_meta_llama_3_1_70b_instruct_gguf",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
+      "entity_id": "model_bartowski_negative_llama_70b_gguf",
       "match_type": "exact",
       "score": 5.0
     },
@@ -1303,6 +1313,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_arnieramesh_counterstrike_dataset",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_blanchon_cs2_dataset_render",
       "match_type": "exact",
       "score": 1.0
@@ -1382,18 +1397,6 @@
       "score": 1.5
     }
   ],
-  "727": [
-    {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
-      "match_type": "exact",
-      "score": 1.0
-    }
-  ],
   "7276": [
     {
       "entity_id": "dataset_simular_ai_sai_osworld_v2_benchmark_runs",
@@ -1436,6 +1439,11 @@
     }
   ],
   "72b": [
+    {
+      "entity_id": "model_bartowski_magnum_v4_72b_gguf",
+      "match_type": "exact",
+      "score": 5.0
+    },
     {
       "entity_id": "model_bartowski_qwen2_5_72b_instruct_gguf",
       "match_type": "exact",

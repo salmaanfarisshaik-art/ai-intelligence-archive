@@ -9,7 +9,7 @@
   "private": false,
   "sha": "a3d95e0d2ba6ebbe8e44ab8748fba1bada755b78",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for harpreetsahota/sku110k_test\n\t\n\n\nThis is a FiftyOne dataset with 2936 samples.\n\n\t\n\t\t\n\t\n\t\n\t\tInstallation\n\t\n\nIf you haven't already, install FiftyOne:\npip install -U fiftyone\n\n\n\t\n\t\t\n\t\n\t\n\t\tUsage\n\t\n\nimport fiftyone as fo\nfrom fiftyone.utils.huggingface import load_from_hub\n\n# Load the dataset\n# Note: other available arguments include 'max_samples', etc\ndataset = load_from_hub(\"Voxel51/sku110k_test\")\n\n# Launch the App\nsession = fo.launch_app(dataset)\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset… See the full description on the dataset page: https://huggingface.co/datasets/Voxel51/sku110k_test.",
-  "downloads": 54138,
+  "downloads": 57383,
   "tags": [
     "task_categories:object-detection",
     "language:en",

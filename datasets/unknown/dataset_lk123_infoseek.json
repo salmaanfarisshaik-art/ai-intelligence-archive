@@ -9,7 +9,7 @@
   "private": false,
   "sha": "137a171bd9e6b31d20d0239d5d73269900fb4540",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tInfoSeek: Open Data Synthesis For Deep Research\n\t\n\nPaper | Code\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Information\n\t\n\n\ndata/InfoSeek.jsonl\nContains the full research tree structures of InfoSeek. Each sample starts from a root node with a research question, its corresponding entity, and process information for sub-questions (stored in root). Also expands into intermediate tree structure during each step of construction (stored in all_tree_list). Totally 52K samples.\n\ndata/InfoSeekQA.jsonl\nA collection… See the full description on the dataset page: https://huggingface.co/datasets/Lk123/InfoSeek.",
-  "downloads": 55893,
+  "downloads": 56255,
   "tags": [
     "task_categories:question-answering",
     "language:en",
