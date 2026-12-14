@@ -14,10 +14,10 @@
     "author": "lmarena-ai",
     "disabled": false,
     "gated": false,
-    "lastModified": "2026-12-13T04:05:40.000Z",
-    "likes": 44,
+    "lastModified": "2026-12-14T04:01:49.000Z",
+    "likes": 45,
     "private": false,
-    "sha": "59bcb8bdf6ece76553766e8d78e5008db9c636e9",
+    "sha": "8e9e86d276a5d1c4cce4e28798bf0d486053e2af",
     "description": "\n\t\n\t\t\n\t\n\t\n\t\tArena Leaderboard Dataset\n\t\n\nHistorical snapshots of the Arena leaderboard.\n\n\t\n\t\t\n\t\n\t\n\t\tUsage\n\t\n\nfrom datasets import load_dataset\n\n# Load all historical text style control data\nds = load_dataset(\"lmarena-ai/leaderboard-dataset\", \"text_style_control\", split=\"full\")\n\n# Load the current text style control leaderboard\nds = load_dataset(\"lmarena-ai/leaderboard-dataset\", \"text_style_control\", split=\"latest\")\n\n# Filter to overall category\nds =… See the full description on the dataset page: https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset.",
     "downloads": 511900,
     "tags": [
@@ -35,8 +35,8 @@
     "createdAt": "2026-04-02T19:50:32.000Z",
     "key": ""
   },
-  "retrieval_timestamp": "2026-12-13T20:55:41.350156+00:00",
-  "last_updated": "2026-12-13T04:05:40.000Z",
+  "retrieval_timestamp": "2026-12-14T09:21:25.914319+00:00",
+  "last_updated": "2026-12-14T04:01:49.000Z",
   "links": {
     "related_models": [
       "datasets/lmarena-ai"

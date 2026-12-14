@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2606.12200v3",
+  "schema_version": "1.0",
+  "name": "Implicit Neural Representations of Individual Behavior",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2606.12200v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2606.12200v3",
+    "updated": "2026-12-11T18:45:17Z",
+    "published": "2026-06-10T15:19:41Z",
+    "title": "Implicit Neural Representations of Individual Behavior",
+    "summary": "Behavioral datasets often mix demonstrations from different policies without recording which policy produced each episode. We study how to learn useful representations of these behaviors without policy labels, assuming that the policy remains fixed within each episode. We introduce Behavioral INR, which adapts implicit neural representations from vision to behavior. A vision INR represents an image as a function from pixel coordinates to colors; Behavioral INR represents behavior as a function from states to actions. Each episode supplies observations of this function. A compact episode code adjusts a shared neural network to explain those observations, describing how the agent responds to states. Training learns the shared network and episode codes jointly; for a new episode, we freeze the network and fit a code to the available state-action pairs. Because an episode is treated as a set of samples from an underlying function, the same model handles variable episode lengths and sampling rates, much as a vision INR handles different image resolutions. We also define policy-level out-of-distribution (OOD) shifts along state-distribution and action-distribution axes. We evaluate on synthetic Gaussian random field (GRF) policies and MuJoCo Hopper with controlled splits, and on real-world chess, robot-manipulation, and Formula 1 data. Fitted episode codes identify policies under policy-level distribution shift where amortized history encoders fall to chance, and fitted decoders predict out-of-distribution actions most accurately in every domain where we measure prediction. The gain comes from fitting the code rather than from a particular conditioning architecture. Behavioral INR thus offers a functional view of behavior that preserves policy identity under distribution shift, at the cost of iterative inference per episode.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-14T09:21:20Z",
+  "last_updated": "2026-12-11T18:45:17Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2606.12200v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

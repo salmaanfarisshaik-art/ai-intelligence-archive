@@ -443,6 +443,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "arxiv_2612.16323v2",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "dataset_bofenghuang_stt_pseudo_labeled_whisper_large_v3_multilingual",
       "match_type": "exact",
       "score": 2.0
@@ -3072,11 +3077,6 @@
     },
     {
       "entity_id": "model_ista_daslab_qwen3_8_27b_gsq_rco_gguf",
-      "match_type": "exact",
-      "score": 1.5
-    },
-    {
-      "entity_id": "model_sc117_qwen4_35b_a3b_abliterated_gsq_rco_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -9356,13 +9356,6 @@
       "score": 1.5
     }
   ],
-  "061": [
-    {
-      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
-      "match_type": "exact",
-      "score": 1.0
-    }
-  ],
   "06121": [
     {
       "entity_id": "dataset_locuslab_tofu",
@@ -11533,7 +11526,17 @@
   ],
   "079": [
     {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_nebius_swe_rebench_v2",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
       "match_type": "exact",
       "score": 1.0
     }
@@ -11938,22 +11941,12 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_lioooox_t2i_corebench_images",
       "match_type": "exact",
       "score": 1.0
     },
     {
       "entity_id": "hf_ds_68beb76057ea4f948c293200",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
       "match_type": "exact",
       "score": 1.0
     }
@@ -12030,6 +12023,18 @@
       "entity_id": "dataset_ln2697_lead_123d",
       "match_type": "exact",
       "score": 1.5
+    }
+  ],
+  "081": [
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "08127": [

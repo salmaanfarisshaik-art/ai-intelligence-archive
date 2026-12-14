@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.18911v1",
+  "schema_version": "1.0",
+  "name": "Filament-Level Fusion of Whole-Disk U-Nets with a Learned Candidate-Quality Head",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.18911v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.18911v1",
+    "updated": "2026-12-11T17:48:09Z",
+    "published": "2026-12-11T17:48:09Z",
+    "title": "Filament-Level Fusion of Whole-Disk U-Nets with a Learned Candidate-Quality Head",
+    "summary": "This report describes our solution to the Solar Filament Segmentation Challenge 2026, a Kaggle competition on automatic segmentation of solar filaments in GONG H-alpha observations. Our system predicts every test image with twenty whole-disk ConvNeXt-T U-Nets (four model families x five cross-validation folds, eight-way test-time augmentation), turns every probability map into filament candidates, scores each candidate with a small CNN that predicts its matched IoU, and fuses the candidates of all members at the filament level rather than averaging maps. It reaches a public-leaderboard PQ of 0.39 and an out-of-fold PQ of 0.458 on the 707 training observations (0.439 for our single-family baseline). We also report a metric audit, a leave-one-family-out ablation showing that every family contributes, and ten controlled experiments that did not improve PQ, including Mask R-CNN members, a larger encoder, topology-aware losses, graph reconnection, a physical contrast prior and image-adaptive thresholds.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-14T09:21:20Z",
+  "last_updated": "2026-12-11T17:48:09Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.18911v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -825,6 +825,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2603.11252v2](http://arxiv.org/abs/2603.11252v2)
 
+## Towards Automated Initial Probe Placement in Transthoracic Teleultrasound Using Human Mesh and Skeleton Recovery
+- **ID**: arxiv_2603.11257v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2603.11257v3](http://arxiv.org/abs/2603.11257v3)
+
 ## O3N: Omnidirectional Open-Vocabulary Occupancy Prediction for Urban Autonomous Agents
 - **ID**: arxiv_2603.12144v4
 - **Source**: ArXiv
@@ -9225,6 +9230,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.33157v1](http://arxiv.org/abs/2611.33157v1)
 
+## LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting
+- **ID**: arxiv_2611.33344v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.33344v2](http://arxiv.org/abs/2611.33344v2)
+
 ## Linear-Time Online Visual Geometry Transformer with Hybrid Architecture
 - **ID**: arxiv_2611.33650v1
 - **Source**: ArXiv
@@ -10205,6 +10215,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.15490v1](http://arxiv.org/abs/2612.15490v1)
 
+## ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns
+- **ID**: arxiv_2612.16323v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.16323v2](http://arxiv.org/abs/2612.16323v2)
+
 ## A Judge Is All You Need: Adding Control to Editing Models without Paired Data
 - **ID**: arxiv_2612.17229v1
 - **Source**: ArXiv
@@ -10304,4 +10319,79 @@
 - **ID**: arxiv_2612.17347v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.17347v1](http://arxiv.org/abs/2612.17347v1)
+
+## Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry
+- **ID**: arxiv_2612.18840v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18840v1](http://arxiv.org/abs/2612.18840v1)
+
+## LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models
+- **ID**: arxiv_2612.18862v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18862v1](http://arxiv.org/abs/2612.18862v1)
+
+## MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding
+- **ID**: arxiv_2612.18889v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18889v1](http://arxiv.org/abs/2612.18889v1)
+
+## MOD-ISP: A Modular, Open, and Differentiable Image Signal Processor
+- **ID**: arxiv_2612.18891v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18891v1](http://arxiv.org/abs/2612.18891v1)
+
+## No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines
+- **ID**: arxiv_2612.18892v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18892v1](http://arxiv.org/abs/2612.18892v1)
+
+## Filament-Level Fusion of Whole-Disk U-Nets with a Learned Candidate-Quality Head
+- **ID**: arxiv_2612.18911v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18911v1](http://arxiv.org/abs/2612.18911v1)
+
+## TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection
+- **ID**: arxiv_2612.18922v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18922v1](http://arxiv.org/abs/2612.18922v1)
+
+## There and Back Again: Higher-Order Bidirectional Consistency for Few-Step Flow Matching
+- **ID**: arxiv_2612.18933v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18933v1](http://arxiv.org/abs/2612.18933v1)
+
+## Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model
+- **ID**: arxiv_2612.18943v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18943v1](http://arxiv.org/abs/2612.18943v1)
+
+## Action-Conditioned Video World Model as a Generalist Robotic Data Platform
+- **ID**: arxiv_2612.18985v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18985v1](http://arxiv.org/abs/2612.18985v1)
+
+## Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models
+- **ID**: arxiv_2612.18988v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18988v1](http://arxiv.org/abs/2612.18988v1)
+
+## What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models
+- **ID**: arxiv_2612.18990v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18990v1](http://arxiv.org/abs/2612.18990v1)
+
+## FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition
+- **ID**: arxiv_2612.19012v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.19012v1](http://arxiv.org/abs/2612.19012v1)
+
+## SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images
+- **ID**: arxiv_2612.19037v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.19037v1](http://arxiv.org/abs/2612.19037v1)
+
+## ArcheOne-3D: Grounding Any 3D Object in the Wild
+- **ID**: arxiv_2612.19038v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.19038v1](http://arxiv.org/abs/2612.19038v1)
 

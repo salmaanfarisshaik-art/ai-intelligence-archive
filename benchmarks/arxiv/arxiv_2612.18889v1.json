@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.18889v1",
+  "schema_version": "1.0",
+  "name": "MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.18889v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.18889v1",
+    "updated": "2026-12-11T17:34:30Z",
+    "published": "2026-12-11T17:34:30Z",
+    "title": "MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding",
+    "summary": "We introduce MALiBU3D, a large-scale multitask benchmark spanning 2,213 km$^2$ across metropolitan France and comprising 59.5 billion LiDAR points, each annotated for five tasks: land-cover segmentation, forest-cover segmentation, natural-habitat distribution estimation, road-network prediction, and elevation regression. We benchmark six established 3D architectures across these tasks, and investigate the potential of MALiBU3D for training ALS foundation models through supervised multitask and self-supervised pretraining. We find that simple linear probes on frozen backbones approach fully supervised state-of-the-art performance across five external datasets. Despite the abundance and diversity of available annotations, self-supervised pretraining often yields more transferable representations than multitask supervision. These results establish MALiBU3D as both a comprehensive benchmark for 3D architectures and a large-scale training ground for transferable ALS representations. The dataset, codebase, and trained models are available at https://louisgeist.github.io/malibu.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-14T09:21:20Z",
+  "last_updated": "2026-12-11T17:34:30Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.18889v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -548,6 +548,10 @@
 - **ID**: model_atomicchat_qwen3_8_flash_next_uncensored_gguf
 - **Source**: 
 
+## AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF
+- **ID**: model_atomicchat_qwen4_35b_a3b_uncensored_gsq_rco_gguf
+- **Source**: 
+
 ## AtomicChat/Ripple-65B-Preview-GGUF
 - **ID**: model_atomicchat_ripple_65b_preview_gguf
 - **Source**: 
@@ -804,6 +808,10 @@
 - **ID**: model_bartowski_l3_8b_stheno_v3_2_gguf
 - **Source**: 
 
+## bartowski/Laguna-S-2.1-GGUF
+- **ID**: model_bartowski_laguna_s_2_1_gguf
+- **Source**: 
+
 ## bartowski/Ling-3.0-tiny-GGUF
 - **ID**: model_bartowski_ling_3_0_tiny_gguf
 - **Source**: 
@@ -834,6 +842,10 @@
 
 ## bartowski/Llama-3.3-70B-Instruct-GGUF
 - **ID**: model_bartowski_llama_3_3_70b_instruct_gguf
+- **Source**: 
+
+## bartowski/magnum-v4-72b-GGUF
+- **ID**: model_bartowski_magnum_v4_72b_gguf
 - **Source**: 
 
 ## bartowski/Meta-Llama-3.1-70B-Instruct-GGUF
@@ -890,6 +902,10 @@
 
 ## bartowski/Nanbeige_Nanbeige4.3-33B-GGUF
 - **ID**: model_bartowski_nanbeige_nanbeige4_3_33b_gguf
+- **Source**: 
+
+## bartowski/Negative_LLAMA_70B-GGUF
+- **ID**: model_bartowski_negative_llama_70b_gguf
 - **Source**: 
 
 ## bartowski/NemoMix-Unleashed-12B-GGUF
@@ -1950,6 +1966,10 @@
 
 ## DuoNeural/Gemma4-12B-IT-Abliterated-GGUF
 - **ID**: model_duoneural_gemma4_12b_it_abliterated_gguf
+- **Source**: 
+
+## dymoo/Qwen4-35B-A3B-Pi-Hermes-Concise-LoRA
+- **ID**: model_dymoo_qwen4_35b_a3b_pi_hermes_concise_lora
 - **Source**: 
 
 ## ebircak/gemma-4-31B-it-4bit-W4A16-AWQ
@@ -3340,6 +3360,10 @@
 - **ID**: model_kindlingai_glm_5_3_exlr8_k2_k3_k4
 - **Source**: 
 
+## kindlingai/Kimi-K3.1-Pro-exlr8-k1p5
+- **ID**: model_kindlingai_kimi_k3_1_pro_exlr8_k1p5
+- **Source**: 
+
 ## kingjones777/Qwen3.8-27B-ROCmFP4-STRIX-MTP-GGUF
 - **ID**: model_kingjones777_qwen3_8_27b_rocmfp4_strix_mtp_gguf
 - **Source**: 
@@ -3370,6 +3394,10 @@
 
 ## KRAFTON/Raon-1-mini-preview-gguf
 - **ID**: model_krafton_raon_1_mini_preview_gguf
+- **Source**: 
+
+## KRAFTON/Raon-1-nano-gguf
+- **ID**: model_krafton_raon_1_nano_gguf
 - **Source**: 
 
 ## KridgeDookie/Qwen3.8-27B-ABLITERATED-UNCENSORED-PHILADELPHIA-CLASS
@@ -4106,6 +4134,10 @@
 
 ## maternion/MiniCPM5-15B-A2.5B-Dynamic-GGUF
 - **ID**: model_maternion_minicpm5_15b_a2_5b_dynamic_gguf
+- **Source**: 
+
+## maternion/MiniCPM5-15B-A2.5B-GGUF
+- **ID**: model_maternion_minicpm5_15b_a2_5b_gguf
 - **Source**: 
 
 ## Maximilian228/OrcaRouter-Qwen3.8-Flash-Next-Uncensored-NVFP4-GPTQ-Strata
@@ -5210,6 +5242,10 @@
 
 ## nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-LiLiCorr-GGUF
 - **ID**: model_nvidia_nvidia_nemotron_3_5_bolt_74b_a9b_24gb_lilicorr_gguf
+- **Source**: 
+
+## nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB
+- **ID**: model_nvidia_nvidia_nemotron_3_5_bolt_e2b_2gb
 - **Source**: 
 
 ## nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB
@@ -7152,6 +7188,10 @@
 - **ID**: model_roneneldan_tinystories_1m
 - **Source**: 
 
+## roneneldan/TinyStories-33M
+- **ID**: model_roneneldan_tinystories_33m
+- **Source**: 
+
 ## roneneldan/TinyStories-8M
 - **ID**: model_roneneldan_tinystories_8m
 - **Source**: 
@@ -8134,6 +8174,10 @@
 
 ## unsloth/GLM-4.5-Air-GGUF
 - **ID**: model_unsloth_glm_4_5_air_gguf
+- **Source**: 
+
+## unsloth/GLM-4.6-GGUF
+- **ID**: model_unsloth_glm_4_6_gguf
 - **Source**: 
 
 ## unsloth/GLM-4.7-Flash

@@ -145,3 +145,13 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.08902v2](http://arxiv.org/abs/2612.08902v2)
 
+## Registration-in-the-Loop Cross-Modal Similarity Learning from Foundation-Model Features
+- **ID**: arxiv_2612.18860v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18860v1](http://arxiv.org/abs/2612.18860v1)
+
+## Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification
+- **ID**: arxiv_2612.18876v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18876v1](http://arxiv.org/abs/2612.18876v1)
+

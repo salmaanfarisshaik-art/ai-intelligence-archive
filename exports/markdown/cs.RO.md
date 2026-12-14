@@ -1580,3 +1580,13 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.17324v1](http://arxiv.org/abs/2612.17324v1)
 
+## Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing
+- **ID**: arxiv_2612.19001v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.19001v1](http://arxiv.org/abs/2612.19001v1)
+
+## PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
+- **ID**: arxiv_2612.19034v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.19034v1](http://arxiv.org/abs/2612.19034v1)
+

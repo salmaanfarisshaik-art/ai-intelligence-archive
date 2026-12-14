@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.18990v1",
+  "schema_version": "1.0",
+  "name": "What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.18990v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.18990v1",
+    "updated": "2026-12-11T18:46:21Z",
+    "published": "2026-12-11T18:46:21Z",
+    "title": "What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models",
+    "summary": "Vision-language models can base their predictions on the wrong evidence, relying on spurious context rather than class-defining visual features. Post-hoc debiasing can suppress such shortcuts without retraining the model, but often leaves unclear what is removed, where it resides, and whether useful class evidence is lost. We introduce WeFix, which discovers unknown shortcuts in CLIP and uses mechanistic explanations to guide targeted weight edits. Starting from class names, WeFix first identifies what spurious attributes the model relies on through human-readable terms, then locates where they are encoded by tracing their influence to fine-grained attention components. It then reveals why the shortcut influences predictions by isolating components that prioritize spurious attributes over class evidence, and selectively removes their influence through a closed-form weight edit. WeFix requires neither prior knowledge of the bias nor task images. When unlabeled images are available, WeFix+ grounds the same process in visual evidence. Across three benchmarks and nine CLIP backbones, WeFix improves mean worst-group accuracy by 11.3 points over the strongest baseline without a bias prior, while making the targeted computations interpretable.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-14T09:21:20Z",
+  "last_updated": "2026-12-11T18:46:21Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.18990v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2607.02632v3",
+  "schema_version": "1.0",
+  "name": "QuantFlow: A Compact Time-Series Foundation Model with Bidirectional Mamba and Federated Learning",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2607.02632v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2607.02632v3",
+    "updated": "2026-12-11T17:22:27Z",
+    "published": "2026-07-02T14:16:48Z",
+    "title": "QuantFlow: A Compact Time-Series Foundation Model with Bidirectional Mamba and Federated Learning",
+    "summary": "Time-series forecasting across heterogeneous, privacy-sensitive datasets requires computationally efficient models that transfer across domains without centralizing raw observations. This paper introduces QuantFlow, a compact time-series foundation model integrating inverted variable embedding, bidirectional Mamba state-space modeling, TSMixup augmentation, quantile regression, and sample-weighted federated optimization. Each variable token encodes its observed history, while state-space processing models cross-variable relationships. QuantFlow is evaluated on 13 real-world datasets spanning energy, transportation, meteorology, finance, environmental monitoring, and epidemiology. Eight datasets are used in pretraining for centralized and federated evaluation, and five are held out for zero-shot transfer. Under centralized training, QuantFlow achieves R^2 values above 0.90 on all eight datasets and retains strong federated forecasting performance with 20 non-IID clients and three communication rounds. Across forecast horizons of up to 720 steps, reported comparisons with Informer, FEDformer, TimesNet, TimeMixer, iTransformer, and N-HiTS indicate competitive performance, particularly at shorter horizons on Traffic; several baselines perform better on Weather. Zero-shot evaluation yields average R^2 values of 0.760 on Solar-Energy and 0.752 on Bitcoin. Ablation results indicate a larger contribution from inverted embedding and an additional gain from bidirectional Mamba processing. QuantFlow offers an integrated approach to uncertainty-aware forecasting and distributed learning without sharing raw observations during federated and zero-shot adaptations.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-14T09:21:20Z",
+  "last_updated": "2026-12-11T17:22:27Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2607.02632v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

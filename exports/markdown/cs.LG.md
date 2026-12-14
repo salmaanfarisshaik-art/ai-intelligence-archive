@@ -805,6 +805,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.12200v2](http://arxiv.org/abs/2606.12200v2)
 
+## Implicit Neural Representations of Individual Behavior
+- **ID**: arxiv_2606.12200v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.12200v3](http://arxiv.org/abs/2606.12200v3)
+
 ## Existence Precedes Value: Joint Modeling of Observational Existence and Evolving States in Time Series Forecasting
 - **ID**: arxiv_2606.13571v1
 - **Source**: ArXiv
@@ -979,6 +984,11 @@
 - **ID**: arxiv_2606.32034v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.32034v2](http://arxiv.org/abs/2606.32034v2)
+
+## QuantFlow: A Compact Time-Series Foundation Model with Bidirectional Mamba and Federated Learning
+- **ID**: arxiv_2607.02632v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.02632v3](http://arxiv.org/abs/2607.02632v3)
 
 ## Aligning Language Models with Selective Prediction
 - **ID**: arxiv_2607.03528v2
@@ -2400,6 +2410,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.04017v2](http://arxiv.org/abs/2610.04017v2)
 
+## KALEIDO: Input-Space Adaptation of a Vision Model for Time-Series Forecasting Through Gated Fold Geometries
+- **ID**: arxiv_2610.04786v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.04786v2](http://arxiv.org/abs/2610.04786v2)
+
 ## PIT-GCL: Protein Interaction using Topological Graph Contrastive Learning
 - **ID**: arxiv_2610.04850v3
 - **Source**: ArXiv
@@ -3769,4 +3784,14 @@
 - **ID**: arxiv_2612.17319v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.17319v1](http://arxiv.org/abs/2612.17319v1)
+
+## Learning Inference Clocks for Finite-Step Generative ODEs
+- **ID**: arxiv_2612.18839v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18839v1](http://arxiv.org/abs/2612.18839v1)
+
+## Multi-Stream Residuals Carry Their Own Bias
+- **ID**: arxiv_2612.18878v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18878v1](http://arxiv.org/abs/2612.18878v1)
 

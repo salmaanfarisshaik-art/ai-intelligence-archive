@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:57:02Z",
+  "generated_at": "2026-12-14T09:22:49Z",
   "related": {
     "hf_01-ai_Yi-1.5-34B": [
       "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
@@ -313,8 +313,17 @@
     "hf_Fizzarolli_MN-12b-Sunrose": [
       "model_inflatebot_mn_12b_mag_mell_r1"
     ],
+    "hf_FreedomIntelligence_HuatuoGPT-o1-72B": [
+      "model_bartowski_huatuogpt_o1_72b_gguf"
+    ],
     "hf_FreedomIntelligence_SocraticChat": [
       "model_mratsim_minimax_m2_5_bf16_int4_awq"
+    ],
+    "hf_FreedomIntelligence_medical-o1-reasoning-SFT": [
+      "model_bartowski_huatuogpt_o1_72b_gguf"
+    ],
+    "hf_FreedomIntelligence_medical-o1-verifiable-problem": [
+      "model_bartowski_huatuogpt_o1_72b_gguf"
     ],
     "hf_FrostWolfAI_Frost-Cyber-Mini-Uncensored-v1.1": [
       "model_bartowski_frostwolfai_frost_cyber_mini_uncensored_v1_1_gguf",
@@ -477,7 +486,8 @@
     ],
     "hf_HuggingFaceTB_SmolLM2-135M-Instruct": [
       "hf_HuggingFaceTB_SmolLM2-135M",
-      "model_bartowski_smollm2_135m_instruct_gguf"
+      "model_bartowski_smollm2_135m_instruct_gguf",
+      "model_slm4all_slm4all_v1"
     ],
     "hf_HuggingFaceTB_SmolLM2-360M": [
       "model_huggingfacetb_smollm2_360m_instruct"
@@ -511,6 +521,9 @@
     ],
     "hf_IFM_Jais-ASR": [
       "model_ifm_jais_asr_w4a16_awq"
+    ],
+    "hf_IFM_K2-Chat": [
+      "model_legraphista_k2_chat_imat_gguf"
     ],
     "hf_IFM_K2-Horizon-3.7B": [
       "model_ifm_k2_horizon_3_7b_gguf"
@@ -4309,6 +4322,9 @@
     "hf_rAIfle_SorcererLM-8x22b-bf16": [
       "model_quant_cartel_sorcererlm_8x22b_imat_gguf"
     ],
+    "hf_rednote-hilab_dots.llm1.inst": [
+      "model_bartowski_rednote_hilab_dots_llm1_inst_gguf"
+    ],
     "hf_ricursiveAI_Ripple-65B-Preview": [
       "model_atomicchat_ripple_65b_preview_gguf"
     ],
@@ -5321,6 +5337,11 @@
     "model_bartowski_hermes_3_llama_3_1_70b_gguf": [
       "hf_NousResearch_Hermes-3-Llama-3.1-70B"
     ],
+    "model_bartowski_huatuogpt_o1_72b_gguf": [
+      "hf_FreedomIntelligence_HuatuoGPT-o1-72B",
+      "hf_FreedomIntelligence_medical-o1-reasoning-SFT",
+      "hf_FreedomIntelligence_medical-o1-verifiable-problem"
+    ],
     "model_bartowski_huggingfacetb_smollm3_3b_gguf": [
       "hf_HuggingFaceTB_SmolLM3-3B"
     ],
@@ -5533,6 +5554,9 @@
     ],
     "model_bartowski_qwq_32b_preview_gguf": [
       "hf_Qwen_QwQ-32B-Preview"
+    ],
+    "model_bartowski_rednote_hilab_dots_llm1_inst_gguf": [
+      "hf_rednote-hilab_dots.llm1.inst"
     ],
     "model_bartowski_smollm2_135m_instruct_gguf": [
       "hf_HuggingFaceTB_SmolLM2-135M-Instruct"
@@ -6918,6 +6942,9 @@
     ],
     "model_legraphista_glm_4_9b_chat_imat_gguf": [
       "hf_zai-org_glm-4-9b-chat"
+    ],
+    "model_legraphista_k2_chat_imat_gguf": [
+      "hf_IFM_K2-Chat"
     ],
     "model_legraphista_k2_ckpt_360_imat_gguf": [
       "hf_LLM360_K2"
@@ -9317,6 +9344,9 @@
     ],
     "model_slevinw_qwen3_8_27b_heretic_abliterated_uncensored_gguf": [
       "hf_Qwen_Qwen3.8-27B"
+    ],
+    "model_slm4all_slm4all_v1": [
+      "hf_HuggingFaceTB_SmolLM2-135M-Instruct"
     ],
     "model_sneedjak_adelic_gemma_4_12b_gguf": [
       "hf_google_gemma-4-12B"

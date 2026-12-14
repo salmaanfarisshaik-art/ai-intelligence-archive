@@ -6215,3 +6215,58 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.17333v1](http://arxiv.org/abs/2612.17333v1)
 
+## How Much Perceptual Information Does a Question Need? A Cumulative Textual-Information Audit of Multimodal Benchmarks
+- **ID**: arxiv_2612.18841v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18841v1](http://arxiv.org/abs/2612.18841v1)
+
+## Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions
+- **ID**: arxiv_2612.18852v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18852v1](http://arxiv.org/abs/2612.18852v1)
+
+## Dual-View Temporal-Spectral-Spatial Coupling with Logit-Level Fusion for MI-EEG Decoding
+- **ID**: arxiv_2612.18861v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18861v1](http://arxiv.org/abs/2612.18861v1)
+
+## ITDRBench: An Agent in a China Shop
+- **ID**: arxiv_2612.18871v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18871v1](http://arxiv.org/abs/2612.18871v1)
+
+## When Should a NOVA Classifier Abstain? Benchmarking Model Uncertainty Against Expert Disagreement
+- **ID**: arxiv_2612.18949v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18949v1](http://arxiv.org/abs/2612.18949v1)
+
+## Containing Rogue AI Swarms with Defender Agents
+- **ID**: arxiv_2612.18956v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18956v1](http://arxiv.org/abs/2612.18956v1)
+
+## Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models
+- **ID**: arxiv_2612.18958v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18958v1](http://arxiv.org/abs/2612.18958v1)
+
+## Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2
+- **ID**: arxiv_2612.18975v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18975v1](http://arxiv.org/abs/2612.18975v1)
+
+## Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models
+- **ID**: arxiv_2612.19017v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.19017v1](http://arxiv.org/abs/2612.19017v1)
+
+## HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering
+- **ID**: arxiv_2612.19018v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.19018v1](http://arxiv.org/abs/2612.19018v1)
+
+## PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics
+- **ID**: arxiv_2612.19022v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.19022v1](http://arxiv.org/abs/2612.19022v1)
+

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2605.28219v2",
+  "schema_version": "1.0",
+  "name": "SmartIterator: Visual Analytics Workflows for Supervising Unsupervised Data Grouping",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2605.28219v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.HC",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2605.28219v2",
+    "updated": "2026-12-11T18:17:40Z",
+    "published": "2026-05-27T09:35:32Z",
+    "title": "SmartIterator: Visual Analytics Workflows for Supervising Unsupervised Data Grouping",
+    "summary": "Unsupervised methods that group data items, such as clustering, community detection, and topic modeling, are commonly tuned by searching for an ``optimal'' parameter setting with summary statistics and heuristics such as the elbow method. Statistics of a whole result can hide findings that appear only when the results of different runs are compared in detail, for example a small group of items that differ strongly from the rest. We present \\emph{SmartIterator}~(SI), a general visual analytics approach to the systematic comparative exploration of the results of multiple runs. SI takes an ordered sequence of results across a range of parameter settings as the object of analysis. It combines quality metrics along this sequence with interactive visual tracing of how groups persist, split, and merge, with similarities between groups from different runs, and with domain-specific views of the groups. We instantiate the approach in six-phase workflows for density-based clustering, partition-based clustering, and topic modeling. A software prototype, \\emph{IteraScope}~(IS), developed to apply, test, and refine the approach, supports the workflows. We demonstrate them in three case studies with different types of data (spatio-temporal, multivariate, and textual) and different methods. In each study, tracing the groups revealed what quality metrics did not show. Informal feedback from data scientists, visualization researchers, teachers, and students supports the utility of the approach and its value for teaching; a controlled comparison with metric-based selection is future work.",
+    "primary_category": "cs.HC"
+  },
+  "retrieval_timestamp": "2026-12-14T09:21:20Z",
+  "last_updated": "2026-12-11T18:17:40Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2605.28219v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

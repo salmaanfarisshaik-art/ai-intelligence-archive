@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:57:02Z",
+  "generated_at": "2026-12-14T09:22:49Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -1757,6 +1757,21 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_bartowski_huatuogpt_o1_72b_gguf",
+      "target_id": "hf_FreedomIntelligence_HuatuoGPT-o1-72B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_bartowski_huatuogpt_o1_72b_gguf",
+      "target_id": "hf_FreedomIntelligence_medical-o1-reasoning-SFT",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_bartowski_huatuogpt_o1_72b_gguf",
+      "target_id": "hf_FreedomIntelligence_medical-o1-verifiable-problem",
+      "type": "trained_on"
+    },
+    {
       "source_id": "model_bartowski_huggingfacetb_smollm3_3b_gguf",
       "target_id": "hf_HuggingFaceTB_SmolLM3-3B",
       "type": "derived_from"
@@ -2159,6 +2174,11 @@
     {
       "source_id": "model_bartowski_qwq_32b_preview_gguf",
       "target_id": "hf_Qwen_QwQ-32B-Preview",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_bartowski_rednote_hilab_dots_llm1_inst_gguf",
+      "target_id": "hf_rednote-hilab_dots.llm1.inst",
       "type": "derived_from"
     },
     {
@@ -5014,6 +5034,11 @@
     {
       "source_id": "model_legraphista_glm_4_9b_chat_imat_gguf",
       "target_id": "hf_zai-org_glm-4-9b-chat",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_legraphista_k2_chat_imat_gguf",
+      "target_id": "hf_IFM_K2-Chat",
       "type": "derived_from"
     },
     {
@@ -10309,6 +10334,11 @@
     {
       "source_id": "model_slevinw_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
       "target_id": "hf_Qwen_Qwen3.8-27B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_slm4all_slm4all_v1",
+      "target_id": "hf_HuggingFaceTB_SmolLM2-135M-Instruct",
       "type": "derived_from"
     },
     {

@@ -685,3 +685,18 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.07943v1](http://arxiv.org/abs/2612.07943v1)
 
+## Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models
+- **ID**: arxiv_2612.18866v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18866v1](http://arxiv.org/abs/2612.18866v1)
+
+## SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks
+- **ID**: arxiv_2612.19015v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.19015v1](http://arxiv.org/abs/2612.19015v1)
+
+## EigenMark : Robust and Undetectable Image Watermarking
+- **ID**: arxiv_2612.19030v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.19030v1](http://arxiv.org/abs/2612.19030v1)
+

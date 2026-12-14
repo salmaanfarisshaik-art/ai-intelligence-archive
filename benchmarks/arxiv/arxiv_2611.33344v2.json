@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.33344v2",
+  "schema_version": "1.0",
+  "name": "LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.33344v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.33344v2",
+    "updated": "2026-12-11T18:57:13Z",
+    "published": "2026-11-24T19:27:22Z",
+    "title": "LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting",
+    "summary": "Class-agnostic counting requires the user to specify what to count, usually with a class name or a few annotated boxes. We propose a richer text-based specification: a structured layout that names the target, the region that holds it, the distractors to ignore. A prompt upsampler writes this layout from the image and the requested category alone, and an image-editing diffusion model, adapted into a single-step counter, turns it into a density map. Because counting datasets pair each image with a single valid density map, a counter trained on it learns to ignore the layout. We therefore train on synthetic counterfactuals in which one image admits several valid density maps, so that the layout cannot be ignored. On FSC-147 we improve on the previous zero-shot state of the art and we set the best reported result on LOOKALIKES while being told the least about each image. A single photograph can be counted by category, by region, or by granularity without retraining. Code: https://github.com/adrian-dalessandro/LGCount",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-14T09:21:20Z",
+  "last_updated": "2026-12-11T18:57:13Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.33344v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

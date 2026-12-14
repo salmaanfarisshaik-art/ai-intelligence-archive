@@ -40,3 +40,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.20752v1](http://arxiv.org/abs/2609.20752v1)
 
+## Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems
+- **ID**: arxiv_2612.18882v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18882v1](http://arxiv.org/abs/2612.18882v1)
+

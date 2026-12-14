@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.18891v1",
+  "schema_version": "1.0",
+  "name": "MOD-ISP: A Modular, Open, and Differentiable Image Signal Processor",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.18891v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.18891v1",
+    "updated": "2026-12-11T17:35:17Z",
+    "published": "2026-12-11T17:35:17Z",
+    "title": "MOD-ISP: A Modular, Open, and Differentiable Image Signal Processor",
+    "summary": "Image signal processors (ISPs) convert raw sensor data into images for display. AI-driven workflows require a software ISP that complies with the Digital Negative (DNG) specification and is modular, open-source, differentiable, and high-throughput. However, existing software ISPs provide only a subset of these properties. We present MOD-ISP, a 17-stage DNG-compliant ISP in PyTorch that is modular, open-source, differentiable, and high-throughput on GPU. MOD-ISP functions as both a standalone renderer and a differentiable module within training loops. Since MOD-ISP is end-to-end differentiable, raw restoration networks can be supervised directly in the target display space, improving the rendered quality. MOD-ISP can be used to improve state-of-the-art neural ISPs. Additionally, the high GPU throughput of MOD-ISP enables efficient online data augmentation. MOD-ISP can be installed via pip install modisp, with demos and code available on the project webpage at https://modisp.github.io/",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-14T09:21:20Z",
+  "last_updated": "2026-12-11T17:35:17Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.18891v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

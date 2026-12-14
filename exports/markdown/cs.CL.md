@@ -6130,3 +6130,18 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.17287v1](http://arxiv.org/abs/2612.17287v1)
 
+## Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges
+- **ID**: arxiv_2612.18915v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18915v1](http://arxiv.org/abs/2612.18915v1)
+
+## Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision
+- **ID**: arxiv_2612.18963v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18963v1](http://arxiv.org/abs/2612.18963v1)
+
+## True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models
+- **ID**: arxiv_2612.19027v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.19027v1](http://arxiv.org/abs/2612.19027v1)
+

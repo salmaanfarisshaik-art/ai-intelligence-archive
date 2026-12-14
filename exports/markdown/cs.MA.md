@@ -155,3 +155,18 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.18493v1](http://arxiv.org/abs/2611.18493v1)
 
+## Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges
+- **ID**: arxiv_2612.18928v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18928v1](http://arxiv.org/abs/2612.18928v1)
+
+## A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies
+- **ID**: arxiv_2612.19026v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.19026v1](http://arxiv.org/abs/2612.19026v1)
+
+## Beyond Compliance: Norm Internalisation in Multi-Agent Systems
+- **ID**: arxiv_2612.19031v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.19031v1](http://arxiv.org/abs/2612.19031v1)
+

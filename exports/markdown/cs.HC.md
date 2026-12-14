@@ -70,6 +70,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.27999v2](http://arxiv.org/abs/2605.27999v2)
 
+## SmartIterator: Visual Analytics Workflows for Supervising Unsupervised Data Grouping
+- **ID**: arxiv_2605.28219v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.28219v2](http://arxiv.org/abs/2605.28219v2)
+
 ## Label Over Logic? How Source Cues Bias Human Fallacy Judgments More Than LLMs
 - **ID**: arxiv_2605.29928v3
 - **Source**: ArXiv

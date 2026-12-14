@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2603.11257v3",
+  "schema_version": "1.0",
+  "name": "Towards Automated Initial Probe Placement in Transthoracic Teleultrasound Using Human Mesh and Skeleton Recovery",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2603.11257v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2603.11257v3",
+    "updated": "2026-12-11T18:28:51Z",
+    "published": "2026-03-11T19:36:29Z",
+    "title": "Towards Automated Initial Probe Placement in Transthoracic Teleultrasound Using Human Mesh and Skeleton Recovery",
+    "summary": "Cardiac and lung ultrasound require operators to locate patient-specific intercostal acoustic windows and adjust probe position, rotation, and force to acquire standard views. In teleultrasound, experts may navigate using ultrasound images after approximate placement, but limited 3D perception makes remote guidance of initial placement difficult. We present tUS-PIPG, a framework for teleultrasound Patient registration and anatomy-informed Initial Probe placement Guidance. A novice captures calibrated RGB and depth images using a mixed reality headset. An edge server reconstructs the patient body surface and estimates skeletal landmarks from multiview RGB images and an accumulated depth point cloud. The method leverages spatial and temporal consistency across observations to achieve robust, training-free human registration. Skeletal landmarks guide estimation of intercostal regions, and the headset overlays virtual probe placement on the reconstructed body surface. We evaluated registration and placement guidance in a healthcare setting across multiple transthoracic cardiac and lung scan planes in situ. In a pilot study with five healthy volunteers, mean surface error was 15 mm, and mean error relative to palpated anatomical landmarks was 41.0 mm. These results suggest that the framework can effectively provide novice operators with a warm start in positioning the probe for remote expert adjustment.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-14T09:21:20Z",
+  "last_updated": "2026-12-11T18:28:51Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2603.11257v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}
