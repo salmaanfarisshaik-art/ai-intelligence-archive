@@ -9,7 +9,7 @@
   "private": false,
   "sha": "5876cb47ca94990bd53e12599896c42bfbc7eace",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tSkillsBench tasks and environments\n\t\n\n本包包含 155 道题目的题面、必要输入、环境构建文件和基础镜像。每道题均采用相同的目录结构和使用方式。\n\n\t\n\t\t\n\t\n\t\n\t\t文件结构\n\t\n\n\ntasks/<task_id>/task.md：题面、输入位置和输出要求。\ntasks/<task_id>/environment/：Dockerfile、初始化脚本及必要输入文件。\ntasks/<task_id>/runtime.json：运行资源与超时配置。\nquestions.jsonl、task_ids.txt：全部 155 道题的索引。\nimages/、image-manifest.json：基础镜像归档、标签和校验值。\nscripts/、SHA256SUMS：完整性校验、镜像加载和环境构建工具。\n\n\n\t\n\t\t\n\t\n\t\n\t\t使用方法\n\t\n\n使用 Linux amd64 Docker 环境及 Python 3。在解压目录执行：\npython3 scripts/verify_package.py\npython3 -m pip… See the full description on the dataset page: https://huggingface.co/datasets/ggg93949943/skillsbench-155-tasks-environments.",
-  "downloads": 57112,
+  "downloads": 63705,
   "tags": [
     "region:us"
   ],

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2505.18423v2",
+  "schema_version": "1.0",
+  "name": "CENet: Context Enhancement Network for Medical Image Segmentation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2505.18423v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2505.18423v2",
+    "updated": "2026-12-14T17:19:34Z",
+    "published": "2025-05-23T23:22:18Z",
+    "title": "CENet: Context Enhancement Network for Medical Image Segmentation",
+    "summary": "Medical image segmentation, particularly in multi-domain scenarios, requires precise preservation of anatomical structures across diverse representations. While deep learning has advanced this field, existing models often struggle with accurate boundary representation, variability in organ morphology, and information loss during downsampling, limiting their accuracy and robustness. To address these challenges, we propose the Context Enhancement Network (CENet), a novel segmentation framework featuring two key innovations. First, the Dual Selective Enhancement Block (DSEB) integrated into skip connections enhances boundary details and improves the detection of smaller organs in a context-aware manner. Second, the Context Feature Attention Module (CFAM) in the decoder employs a multi-scale design to maintain spatial integrity, reduce feature redundancy, and mitigate overly enhanced representations. Extensive evaluations on both radiology and dermoscopic datasets demonstrate that CENet outperforms state-of-the-art (SOTA) methods in multi-organ segmentation and boundary detail preservation, offering a robust and accurate solution for complex medical image analysis tasks. Code is available at https://github.com/xmindflow/cenet.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-15T07:20:18Z",
+  "last_updated": "2026-12-14T17:19:34Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2505.18423v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.22782v1",
+  "schema_version": "1.0",
+  "name": "KKT-Inspired Learning for Balancing Safety and Progress in Driving Planners",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.22782v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.RO",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.22782v1",
+    "updated": "2026-12-14T17:47:32Z",
+    "published": "2026-12-14T17:47:32Z",
+    "title": "KKT-Inspired Learning for Balancing Safety and Progress in Driving Planners",
+    "summary": "End-to-end driving planners predominantly rely on imitation learning, which implicitly entangles safety, progress, and other driving objectives within expert trajectories. Motivated by the distinct roles of safety constraints and progress optimization, we propose an asymmetric learning framework that combines explicit physical safety supervision with imitation learning. Inspired by the first-order structure of constrained optimization, we establish gradient-oriented design principles for safety penalties (boundary sensitivity, far-field gradient decay, and bounded constraint activation) and construct continuous, physically grounded penalties with state-dependent optimization behavior. For progress, we transfer coordinated safety-progress behaviors from offline scored trajectories, selecting near-optimal targets that minimize initial imitation discrepancy within a bounded quality tolerance. Controlled experiments reveal a positive interaction between explicit safety supervision and near-optimal expert learning, without additional network parameters or inference overhead. On NAVSIM, our supervised lightweight planning head achieves 92.3 PDMS, the highest among compared single-view direct planners. Code is available at https://github.com/lechenh/KKT-Driving",
+    "primary_category": "cs.RO"
+  },
+  "retrieval_timestamp": "2026-12-15T07:20:18Z",
+  "last_updated": "2026-12-14T17:47:32Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.22782v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

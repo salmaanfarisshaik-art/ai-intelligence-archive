@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 95218
+**Total Entities Tracked**: 95282
 
 ## Category Distribution
 
@@ -8,20 +8,20 @@
 - **prompts**: 27178
 - **instruction_tuning**: 21000
 - **datasets**: 3250
-- **models**: 2289
-- **cs.CV**: 2079
-- **news**: 1504
-- **dataset**: 1295
-- **cs.AI**: 1254
-- **cs.CL**: 1229
+- **models**: 2292
+- **cs.CV**: 2095
+- **news**: 1514
+- **dataset**: 1296
+- **cs.AI**: 1270
+- **cs.CL**: 1241
 - **text-generation**: 1026
-- **cs.LG**: 759
-- **cs.RO**: 318
+- **cs.LG**: 762
+- **cs.RO**: 319
 - **cs.CR**: 140
 - **cs.SE**: 106
 - **cs.IR**: 66
 - **tool**: 60
-- **cs.HC**: 58
+- **cs.HC**: 59
 - **cs.SD**: 53
 - **cs.CY**: 45
 - **cs.MA**: 34
@@ -95,6 +95,7 @@
 - **physics.acc-ph**: 1
 - **physics.chem-ph**: 1
 - **physics.comp-ph**: 1
+- **physics.geo-ph**: 1
 - **physics.optics**: 1
 - **physics.plasm-ph**: 1
 - **q-bio.BM**: 1
@@ -106,13 +107,13 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 32717
-- **ArXiv**: 6508
+- ****: 32720
+- **ArXiv**: 6558
 - **Hugging Face**: 2034
-- **OpenAI Blog**: 1478
-- **HuggingFace Datasets**: 295
+- **OpenAI Blog**: 1485
+- **HuggingFace Datasets**: 296
 - **GitHub Trending**: 60
-- **BAIR Blog**: 26
+- **BAIR Blog**: 29
 - **Backend**: 10
 - **Database**: 10
 - **DevOps**: 10
@@ -150,34 +151,34 @@
 
 ## Top Tags
 
-- **region:us**: 398
-- **library:datasets**: 128
-- **library:mlcroissant**: 128
-- **modality:text**: 108
+- **region:us**: 399
+- **library:datasets**: 129
+- **library:mlcroissant**: 129
+- **modality:text**: 110
 - **text-generation**: 105
 - **language:en**: 98
 - **license:apache-2.0**: 92
 - **endpoints_compatible**: 88
 - **conversational**: 85
-- **library:polars**: 82
+- **library:polars**: 83
 - **safetensors**: 81
 - **transformers**: 79
-- **format:parquet**: 65
+- **format:parquet**: 66
 - **license:mit**: 62
 - **modality:image**: 48
+- **library:dask**: 42
 - **library:pandas**: 42
-- **library:dask**: 41
 - **text-generation-inference**: 40
 - **deploy:azure**: 39
 - **en**: 38
 - **task_categories:text-generation**: 38
 - **license:other**: 37
-- **modality:tabular**: 36
+- **modality:tabular**: 37
 - **size_categories:n<1K**: 35
+- **size_categories:100K<n<1M**: 31
+- **size_categories:10K<n<100K**: 31
 - **deploy:sagemaker**: 30
 - **modality:video**: 30
-- **size_categories:100K<n<1M**: 30
-- **size_categories:10K<n<100K**: 30
 - **eval-results**: 29
 - **license:cc-by-4.0**: 28
 - **enterprise**: 25

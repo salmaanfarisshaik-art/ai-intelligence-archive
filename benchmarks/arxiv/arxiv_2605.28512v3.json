@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2605.28512v3",
+  "schema_version": "1.0",
+  "name": "On Compositional Learning Behaviours in Formal Mathematics",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2605.28512v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2605.28512v3",
+    "updated": "2026-12-14T17:46:39Z",
+    "published": "2026-05-27T14:15:04Z",
+    "title": "On Compositional Learning Behaviours in Formal Mathematics",
+    "summary": "Language model-based AI agents capable of conquering the Olympiad-level tail of formal mathematics require Compositional Learning Behaviours (CLBs) -- the capacity to ground and recombine novel symbolic structures in context, beyond mere recombination of prelearned atoms. We propose S2B-LM, an adaptation of the CLB-evaluating Symbolic Behaviour Benchmark that removes numerical processing as a confound and adds chain-of-thought scaffolding to elicit rather than merely probe latent CLB competency. Cross-evaluating ten Lean 4 theorem provers on CLB competency in S2B-LM and miniF2F whole-proof performance, we find correlational and causal evidence of our claim: First, a necessary-condition analysis via quadrant test yields p=0.004, with model scale correlating with performance but not being necessary for it. Second, extracting a CLB-encoding activation direction from DeepSeek-Prover-V2-7B using S2B-LM traces via Contrastive Activation Addition and applying it during miniF2F whole-proof generation on the informative AIME and AMC 12 problems, CLB suppression collapses solve rate from 62.9% to 10.7%, without loss of coherence, while suppressing a random activation direction of equal magnitude leaves it at 59.5%. Together, these results show that CLB competency is necessary but not sufficient for the hard tail of formal mathematical verification.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-15T07:20:18Z",
+  "last_updated": "2026-12-14T17:46:39Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2605.28512v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

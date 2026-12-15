@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.00239v3",
+  "schema_version": "1.0",
+  "name": "ScaleShift: Base-Two Wire Lower Bounds for Threshold Circuits",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.00239v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.00239v3",
+    "updated": "2026-12-14T17:28:28Z",
+    "published": "2026-11-30T19:21:25Z",
+    "title": "ScaleShift: Base-Two Wire Lower Bounds for Threshold Circuits",
+    "summary": "Computing parity in constant-depth linear threshold circuits with real weights exhibits an exponential gap in wire scaling across depth. Layered constructions by Paturi and Saks achieve excess wire exponents decaying at golden-ratio base 1.618, whereas multi-layer lower bounds since Impagliazzo, Paturi, and Saks have stalled at base 2.414. We introduce ScaleShift, a multiscale random restriction lowering the wire decay base to 2 for arbitrary real weights and unrestricted skip connections. Instead of orienting inputs monotonically or normalizing gates in Euclidean norm, ScaleShift splits fixed weights into disjoint dyadic buckets, normalizes each bucket in infinity norm, and applies independent fractional shifts before product rounding without discarding variables. Combining ScaleShift with skip-wire cancellation and hypercube edge slicing yields wire exponent 32/19 at depth two, super-linear wires up to doubly logarithmic depth, a 4/3 boost in gate exponents, and polynomial separation of threshold formulas from circuits from depth five onward. Finally, our single-step square-root degree rate is optimal for constant-margin interior product rounding, and any sharper rate would improve hypercube edge slicing.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-15T07:20:18Z",
+  "last_updated": "2026-12-14T17:28:28Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.00239v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

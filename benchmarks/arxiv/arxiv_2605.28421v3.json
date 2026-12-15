@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2605.28421v3",
+  "schema_version": "1.0",
+  "name": "DenoiseRL: Bootstrapping Reasoning Models to Recover from Noisy Prefixes",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2605.28421v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2605.28421v3",
+    "updated": "2026-12-14T17:45:13Z",
+    "published": "2026-05-27T12:52:58Z",
+    "title": "DenoiseRL: Bootstrapping Reasoning Models to Recover from Noisy Prefixes",
+    "summary": "Reinforcement learning has become a central paradigm for advancing reasoning in large language models, yet most existing methods still depend on stronger teacher models or heavily curated difficult datasets, limiting scalable capability improvement. In this paper, we introduce DenoiseRL, a reinforcement learning framework that enables recovery-oriented optimization over failures from weak models without relying on stronger-teacher trajectories. Instead of relying on stronger supervision or carefully engineered data, DenoiseRL learns directly from noisy reasoning prefixes by converting them into opportunities for improvement, while exercising fine-grained control over the noise intensity, making training more scalable and effective. This yields a richer and more diverse learning signal, improving exploration efficiency by leveraging imperfect model behavior. Empirically, DenoiseRL consistently outperforms strong on-policy RL baselines across competitive mathematical reasoning tasks and interactive decision-making tasks, while promoting stronger self-corrective behavior as training difficulty increases, highlighting an effective and scalable pathway for improving agentic reasoning capabilities of large language models.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-15T07:20:18Z",
+  "last_updated": "2026-12-14T17:45:13Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2605.28421v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

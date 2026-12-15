@@ -1,0 +1,30 @@
+{
+  "_id": "6a6b7ce42ad8232fddf425c5",
+  "id": "danil-e/rlpinn-ablation-runs",
+  "author": "danil-e",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-11-16T22:14:40.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "d421c472c0cb44e9e381f055c185a1d785bb0c33",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tRLPINN ablation runs\n\t\n\nЛоги и результаты запусков абляции DQN-стека RL-агента (PINNacle).\nБуферы для этих запусков лежат в\ndanil-e/rlpinn-ablation-buffers.\n\n\t\n\t\t\n\t\n\t\n\t\tСтруктура\n\t\n\nruns/<pde>/<ablation>/<run_tag>/\n    params.json               # гиперпараметры запуска\n    metrics.jsonl             # по строке на лог метрик (шаг + ~30 метрик агента)\n    others.json\n    log.txt                   # полный stdout/stderr запуска\n    rl_model_snapshots/       # веса агента по шагам… See the full description on the dataset page: https://huggingface.co/datasets/danil-e/rlpinn-ablation-runs.",
+  "downloads": 66213,
+  "tags": [
+    "license:mit",
+    "size_categories:10K<n<100K",
+    "format:imagefolder",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:mlcroissant",
+    "region:us",
+    "pinn",
+    "reinforcement-learning",
+    "ablation"
+  ],
+  "createdAt": "2026-07-30T16:33:40.000Z",
+  "key": "",
+  "unique_id": "dataset_danil_e_rlpinn_ablation_runs",
+  "schema_version": "1.0"
+}

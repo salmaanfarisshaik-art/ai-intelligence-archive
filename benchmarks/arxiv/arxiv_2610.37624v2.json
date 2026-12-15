@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.37624v2",
+  "schema_version": "1.0",
+  "name": "Rare, Relevant, and Still Wrong: How Memory Fails LLM Group Decisions",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.37624v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.37624v2",
+    "updated": "2026-12-14T17:42:25Z",
+    "published": "2026-10-27T17:49:39Z",
+    "title": "Rare, Relevant, and Still Wrong: How Memory Fails LLM Group Decisions",
+    "summary": "When an LLM agent team compresses its discussion into a short memory for a final decision maker, the memory must decide which claims to keep. Two heuristics are natural: keep the rarest claims, or keep the claims relevant to the decision criteria. We introduce CrossProfile, a benchmark of 480 hidden-profile tasks that varies which agents hold supporting, misleading, and irrelevant facts while keeping each fact's wording and the correct answer fixed. Neither heuristic is reliable. On all four models we test, rarest-first selection helps when the useful evidence is private and hurts when the misleading evidence is private, and on average it does no better than random selection. Relevance-first selection keeps misleading facts because they are on topic, and in the classic hidden-profile setting it trails rarest-first selection by 20 to 32 points. On the two open models, accuracy tracks the evidence lead that the memory retains for the correct option rather than the rule that produced it. The decision model adds a second failure: it reads the list of agents attached to each fact as corroboration. Removing these attributions raises accuracy by 13 to 24 points in the classic setting, and stating in the prompt that they are not independent does not help. In natural discussions, agents rarely state their private facts at all, and the full transcript is less useful than an empty memory.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-15T07:20:18Z",
+  "last_updated": "2026-12-14T17:42:25Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.37624v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

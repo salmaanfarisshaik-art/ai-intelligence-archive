@@ -3795,3 +3795,18 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.18878v1](http://arxiv.org/abs/2612.18878v1)
 
+## Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation
+- **ID**: arxiv_2612.22753v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22753v1](http://arxiv.org/abs/2612.22753v1)
+
+## Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR
+- **ID**: arxiv_2612.22800v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22800v1](http://arxiv.org/abs/2612.22800v1)
+
+## Operator Language Model: a world model of PDEs with the precision of numerical solvers
+- **ID**: arxiv_2612.22806v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22806v1](http://arxiv.org/abs/2612.22806v1)
+

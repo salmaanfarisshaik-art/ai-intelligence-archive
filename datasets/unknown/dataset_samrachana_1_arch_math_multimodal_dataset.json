@@ -1,0 +1,33 @@
+{
+  "_id": "6ab23316b1d5237b9a90aac0",
+  "id": "Samrachana-1/arch-math-multimodal-dataset",
+  "author": "Samrachana-1",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-09-22T20:47:51.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "6172f68d8f27340e52065f32b3382e12e468458c",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tarch-math-multimodal-dataset\n\t\n\nA collection of math- and chart-related OCR/vision datasets, combined for training multimodal math models. Seven sources, roughly 25–30GB total, covering handwritten math OCR, printed math OCR, chart QA/instruction data, and chart/graph images.\n\n\t\n\t\t\n\t\n\t\n\t\tRepo structure\n\t\n\narch-math-multimodal-dataset/\n├── mathwriting/\n│   └── png/\n│       ├── test/      (individual PNGs, browsable)\n│       ├── valid/     (individual PNGs, browsable)\n│       └──… See the full description on the dataset page: https://huggingface.co/datasets/Samrachana-1/arch-math-multimodal-dataset.",
+  "downloads": 56351,
+  "tags": [
+    "task_categories:image-to-text",
+    "task_categories:visual-question-answering",
+    "license:unknown",
+    "size_categories:10K<n<100K",
+    "format:imagefolder",
+    "modality:image",
+    "library:datasets",
+    "library:mlcroissant",
+    "region:us",
+    "math",
+    "ocr",
+    "handwriting",
+    "charts",
+    "multimodal"
+  ],
+  "createdAt": "2026-09-22T07:49:42.000Z",
+  "key": "",
+  "unique_id": "dataset_samrachana_1_arch_math_multimodal_dataset",
+  "schema_version": "1.0"
+}

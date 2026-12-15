@@ -3,7 +3,7 @@
   "id": "AEON-7/Gemma-4-E4B-it-Uncensored-NVFP4",
   "likes": 5,
   "private": false,
-  "downloads": 163073,
+  "downloads": 154060,
   "tags": [
     "transformers",
     "safetensors",
@@ -64,10 +64,11 @@
     "vision-language",
     "vllm",
     "weight-quantization",
+    "draft-model",
     "en",
-    "base_model:TrevorJS/gemma-4-26B-A4B-it-uncensored",
-    "base_model:quantized:TrevorJS/gemma-4-26B-A4B-it-uncensored",
-    "license:gemma",
+    "base_model:TrevorJS/gemma-4-E4B-it-uncensored",
+    "base_model:quantized:TrevorJS/gemma-4-E4B-it-uncensored",
+    "license:apache-2.0",
     "endpoints_compatible",
     "8-bit",
     "region:us"

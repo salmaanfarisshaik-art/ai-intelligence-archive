@@ -131,6 +131,21 @@
 - **URL**: [https://bair.berkeley.edu/blog/2026/12/05/fantasticml/](https://bair.berkeley.edu/blog/2026/12/05/fantasticml/)
 
 ## 
+- **ID**: rss_https://bair.berkeley.edu/blog/2026/12/13/fdfo/
+- **Source**: BAIR Blog
+- **URL**: [https://bair.berkeley.edu/blog/2026/12/13/fdfo/](https://bair.berkeley.edu/blog/2026/12/13/fdfo/)
+
+## 
+- **ID**: rss_https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/
+- **Source**: BAIR Blog
+- **URL**: [https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/](https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/)
+
+## 
+- **ID**: rss_https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/
+- **Source**: BAIR Blog
+- **URL**: [https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/](https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/)
+
+## 
 - **ID**: rss_https://openai.com/academy/applications-of-ai
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/academy/applications-of-ai](https://openai.com/academy/applications-of-ai)
@@ -376,6 +391,11 @@
 - **URL**: [https://openai.com/business/customer-stories/clay-plugins-openai](https://openai.com/business/customer-stories/clay-plugins-openai)
 
 ## 
+- **ID**: rss_https://openai.com/business/customer-stories/coderabbit-design-production-codex
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/customer-stories/coderabbit-design-production-codex](https://openai.com/business/customer-stories/coderabbit-design-production-codex)
+
+## 
 - **ID**: rss_https://openai.com/business/customer-stories/godaddy
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/customer-stories/godaddy](https://openai.com/business/customer-stories/godaddy)
@@ -421,6 +441,11 @@
 - **URL**: [https://openai.com/business/customer-stories/leave-a-nest](https://openai.com/business/customer-stories/leave-a-nest)
 
 ## 
+- **ID**: rss_https://openai.com/business/customer-stories/mixi-codex
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/customer-stories/mixi-codex](https://openai.com/business/customer-stories/mixi-codex)
+
+## 
 - **ID**: rss_https://openai.com/business/customer-stories/momentic
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/customer-stories/momentic](https://openai.com/business/customer-stories/momentic)
@@ -434,6 +459,11 @@
 - **ID**: rss_https://openai.com/business/customer-stories/netomi-2026
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/customer-stories/netomi-2026](https://openai.com/business/customer-stories/netomi-2026)
+
+## 
+- **ID**: rss_https://openai.com/business/customer-stories/ollive-ai-decisions-api
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/customer-stories/ollive-ai-decisions-api](https://openai.com/business/customer-stories/ollive-ai-decisions-api)
 
 ## 
 - **ID**: rss_https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
@@ -4416,6 +4446,11 @@
 - **URL**: [https://openai.com/index/ironclad](https://openai.com/index/ironclad)
 
 ## 
+- **ID**: rss_https://openai.com/index/is-insurance-the-answer
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/is-insurance-the-answer](https://openai.com/index/is-insurance-the-answer)
+
+## 
 - **ID**: rss_https://openai.com/index/itau-generative-ai
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/itau-generative-ai](https://openai.com/index/itau-generative-ai)
@@ -4801,6 +4836,11 @@
 - **URL**: [https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science)
 
 ## 
+- **ID**: rss_https://openai.com/index/meet-skydive
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/meet-skydive](https://openai.com/index/meet-skydive)
+
+## 
 - **ID**: rss_https://openai.com/index/memory-and-new-controls-for-chatgpt
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/memory-and-new-controls-for-chatgpt](https://openai.com/index/memory-and-new-controls-for-chatgpt)
@@ -5109,6 +5149,11 @@
 - **ID**: rss_https://openai.com/index/norad-holiday-collaboration
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/norad-holiday-collaboration](https://openai.com/index/norad-holiday-collaboration)
+
+## 
+- **ID**: rss_https://openai.com/index/norad-tracks-santa-2026
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/norad-tracks-santa-2026](https://openai.com/index/norad-tracks-santa-2026)
 
 ## 
 - **ID**: rss_https://openai.com/index/notion
@@ -6034,6 +6079,11 @@
 - **ID**: rss_https://openai.com/index/preply
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/preply](https://openai.com/index/preply)
+
+## 
+- **ID**: rss_https://openai.com/index/preserving-human-understanding
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/preserving-human-understanding](https://openai.com/index/preserving-human-understanding)
 
 ## 
 - **ID**: rss_https://openai.com/index/previewing-gpt-5-6-sol

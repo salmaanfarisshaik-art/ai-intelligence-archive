@@ -1418,7 +1418,7 @@
 - **ID**: hf_ds_6a3d953ee3489523c584cddf
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv](https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv)
-- **Tags**: region:us
+- **Tags**: format:parquet, library:dask, library:datasets, library:mlcroissant, library:polars, modality:tabular, modality:text, region:us, size_categories:100K<n<1M
 
 ## 3dcodeverse/3dcodeverse-2m
 - **ID**: hf_ds_6a409561222ffbb14f69924c
@@ -1527,6 +1527,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/xlangai/osworld_v2_assets](https://huggingface.co/datasets/xlangai/osworld_v2_assets)
 - **Tags**: format:imagefolder, library:datasets, library:mlcroissant, modality:image, region:us, size_categories:n<1K
+
+## bcv-commons/compact-alignments
+- **ID**: hf_ds_6a64e0619e225460ba73064c
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/bcv-commons/compact-alignments](https://huggingface.co/datasets/bcv-commons/compact-alignments)
+- **Tags**: bible, interlinear, license:cc0-1.0, modality:text, region:us, size_categories:10K<n<100K, task_categories:token-classification, task_categories:translation, word-alignment
 
 ## gfdg34fsd/sh
 - **ID**: hf_ds_6a67b67edd8543ddc375d370

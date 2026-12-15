@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.28349v3",
+  "schema_version": "1.0",
+  "name": "Grammar-as-a-Drafter: More Tokens per Speculative Decoding Step on Grammar-Constrained Structured Outputs",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.28349v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.28349v3",
+    "updated": "2026-12-14T17:26:39Z",
+    "published": "2026-11-20T22:00:38Z",
+    "title": "Grammar-as-a-Drafter: More Tokens per Speculative Decoding Step on Grammar-Constrained Structured Outputs",
+    "summary": "Speculative decoding accelerates LLM generation by verifying multiple drafted tokens in one target forward pass, yet under grammar-constrained structured outputs (JSON schemas, regular expressions, tool-call formats) the drafter does not see the grammar and wastes proposals on deterministic keys, delimiters, and indentation that the grammar engine already knows. We present Grammar-as-a-Drafter (GaaD), which merges grammar-forced tokens (out-degree 1 in the grammar automaton) with any model or lookup drafter's proposal into a single draft row of width K (which can exceed the drafter's proposal length K_M): agreeing drafts are promoted to GRAMMAR, disagreeing proposals are truncated, and grammar tokens fill the remaining slots. The verify step accepts GRAMMAR drafts without computing their logits, composing with any drafter without adding kernels or compilation on the critical path. Evaluated across three engines on TPU v7x (vllm-torchtpu and an independent Rust serving runtime) and NVIDIA A100-80GB GPU (upstream vLLM) with MTP, DFlash, and n-gram drafters, GaaD raises average acceptance length on the JSON character-profile benchmark from 1.30-2.06 to 3.64-5.43 and decodes 2.66-2.81x faster at batch size 1 and 1.14-1.70x faster at batch size 64 (2.59-2.70x in Rust up to 397B parameters, retaining 2.29-2.38x at high concurrency; 2.24x over MTP at B=1 and 1.23x at B=64 on A100). Across real-world JSON Schema suites (JSONSchemaBench, BFCL v4, and GSM8K JSON) under both greedy and sampled (T=0.6) decoding, GaaD preserves downstream task accuracy while delivering 1.05-1.58x speedups in Rust on TPU and 1.06-1.15x on A100, and we quantify tokenization drift when grammar-masked greedy decoding chooses non-canonical tokenizations of forced text.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-15T07:20:18Z",
+  "last_updated": "2026-12-14T17:26:39Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.28349v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

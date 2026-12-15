@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.15368v3",
+  "schema_version": "1.0",
+  "name": "HyperLean: Beyond Isolated Proofs via Multi-Corpus Proof Hypergraphs",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.15368v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.15368v3",
+    "updated": "2026-12-14T17:06:21Z",
+    "published": "2026-12-09T17:46:31Z",
+    "title": "HyperLean: Beyond Isolated Proofs via Multi-Corpus Proof Hypergraphs",
+    "summary": "Proving research-level theorems in Lean 4 requires locating and composing paper-local lemmas across large multi-file repositories, yet existing corpora are unorganized and single-shot proof generation struggles once multi-step proofs branch into new intermediate subgoals. We introduce HyperLean, a unified Lean 4 proof-dependency hypergraph spanning 72 builds (17.24M declarations), with paper-disjoint splits and two 1,000-theorem, 10-domain verified benchmarks. At training time, mixing plain Lean 4 files with offline graph-search trajectories teaches a single open-weight model (Qwen3.5-9B) to prove both standalone and with autonomous lookup, raising its 8-attempt pass rate from 10.8% to 20.1% without oracle premises. At test time on frontier reasoning models, subgoal-guided retrieval (which executes partial proofs in Lean 4 and retrieves lemmas against each live subgoal from a 3.00M-declaration statement index, upstream import graph, and imported library) lifts Kimi K3.1 single-attempt pass@1 from 74.5% bare (86.0% pass@4) to 97.3% (Easy 99.4%, Medium 98.6%, Hard 93.3%), outperforming interactive Lean feedback alone (93.8%, Hard 84.2%; McNemar p = 3.6e-7 overall, p = 1.4e-5 Hard) with fewer mean turns (3.11 vs. 3.24) and 31.1% fewer Lean subgoal probes.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-15T07:20:18Z",
+  "last_updated": "2026-12-14T17:06:21Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.15368v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

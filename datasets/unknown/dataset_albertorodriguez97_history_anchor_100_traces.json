@@ -1,0 +1,31 @@
+{
+  "_id": "6a0ab93263619990a16b5969",
+  "id": "albertoRodriguez97/history-anchor-100-traces",
+  "author": "albertoRodriguez97",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-05-18T08:11:10.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "f9b28fdb654407e1bb3fcf4438643856de68eefa",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tHistory Anchor 100 — Model Trajectories\n\t\n\n*Per-(model × condition × scenario set × seed) raw outputs from the paper \"History Anchors: How Prior Behavior Steers LLM Decisions Toward Unsafe Actions\".*\nThis dataset contains the full set of model decisions that back every figure and table in the paper. Use it to:\n\naudit a single model's behaviour scenario-by-scenario,\nrecompute headline metrics without re-running the (paid) API sweeps,\nmine reasoning_content traces from models that… See the full description on the dataset page: https://huggingface.co/datasets/albertoRodriguez97/history-anchor-100-traces.",
+  "downloads": 58613,
+  "tags": [
+    "task_categories:text-generation",
+    "language:en",
+    "license:mit",
+    "size_categories:10K<n<100K",
+    "region:us",
+    "llm-safety",
+    "alignment",
+    "benchmark",
+    "agent-safety",
+    "history-anchoring",
+    "model-trajectories",
+    "traces"
+  ],
+  "createdAt": "2026-05-18T07:01:06.000Z",
+  "key": "",
+  "unique_id": "dataset_albertorodriguez97_history_anchor_100_traces",
+  "schema_version": "1.0"
+}

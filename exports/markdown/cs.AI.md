@@ -400,6 +400,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.05165v3](http://arxiv.org/abs/2604.05165v3)
 
+## Planning Task Shielding: Detecting and Repairing Flaws in Planning Tasks through Turning them Unsolvable
+- **ID**: arxiv_2604.07042v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.07042v4](http://arxiv.org/abs/2604.07042v4)
+
 ## IatroBench: A Pre-Registered Benchmark of Clinical Omission in Language Models
 - **ID**: arxiv_2604.07709v5
 - **Source**: ArXiv
@@ -584,6 +589,11 @@
 - **ID**: arxiv_2605.27628v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.27628v2](http://arxiv.org/abs/2605.27628v2)
+
+## DenoiseRL: Bootstrapping Reasoning Models to Recover from Noisy Prefixes
+- **ID**: arxiv_2605.28421v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.28421v3](http://arxiv.org/abs/2605.28421v3)
 
 ## Hallucination Mitigation with Agentic AI, Nested Learning, and AI Sustainability via Semantic Caching
 - **ID**: arxiv_2605.29055v2
@@ -4750,6 +4760,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.32874v1](http://arxiv.org/abs/2610.32874v1)
 
+## Do "True" and "False" Add Up to One? Complement Consistency in LLM-Agent Opinion Simulations
+- **ID**: arxiv_2610.32874v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.32874v2](http://arxiv.org/abs/2610.32874v2)
+
 ## Advancing SVD-based LLM Compression via Layer-Wise Error Model Search
 - **ID**: arxiv_2610.32878v1
 - **Source**: ArXiv
@@ -4839,6 +4854,11 @@
 - **ID**: arxiv_2610.37624v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.37624v1](http://arxiv.org/abs/2610.37624v1)
+
+## Rare, Relevant, and Still Wrong: How Memory Fails LLM Group Decisions
+- **ID**: arxiv_2610.37624v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.37624v2](http://arxiv.org/abs/2610.37624v2)
 
 ## What Improves During Pretraining? Tracking Knowledge Acquisition with Point-in-Time Models
 - **ID**: arxiv_2610.37631v1
@@ -5945,6 +5965,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.41910v1](http://arxiv.org/abs/2611.41910v1)
 
+## ScaleShift: Base-Two Wire Lower Bounds for Threshold Circuits
+- **ID**: arxiv_2612.00239v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.00239v3](http://arxiv.org/abs/2612.00239v3)
+
 ## Beyond Reweighting: Architectural Post-Training for Reasoning LLMs
 - **ID**: arxiv_2612.02014v2
 - **Source**: ArXiv
@@ -6054,6 +6079,11 @@
 - **ID**: arxiv_2612.07926v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.07926v1](http://arxiv.org/abs/2612.07926v1)
+
+## The Autonomous Research Compiler for Physics-Verified Device Design
+- **ID**: arxiv_2612.08604v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.08604v2](http://arxiv.org/abs/2612.08604v2)
 
 ## Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic
 - **ID**: arxiv_2612.10445v2
@@ -6269,4 +6299,54 @@
 - **ID**: arxiv_2612.19022v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.19022v1](http://arxiv.org/abs/2612.19022v1)
+
+## A file-level catalog of cells and test conditions for leakage-aware machine learning on public battery data
+- **ID**: arxiv_2612.22685v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22685v1](http://arxiv.org/abs/2612.22685v1)
+
+## Evaluating Recursive Self-Improvement for Agent Token Efficiency
+- **ID**: arxiv_2612.22689v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22689v1](http://arxiv.org/abs/2612.22689v1)
+
+## SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems
+- **ID**: arxiv_2612.22716v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22716v1](http://arxiv.org/abs/2612.22716v1)
+
+## Explainable Federated Model for Carbon Emission Monitoring and Policy Support
+- **ID**: arxiv_2612.22748v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22748v1](http://arxiv.org/abs/2612.22748v1)
+
+## Weight-Space Programming Needs a Standard Library
+- **ID**: arxiv_2612.22773v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22773v1](http://arxiv.org/abs/2612.22773v1)
+
+## FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization
+- **ID**: arxiv_2612.22775v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22775v1](http://arxiv.org/abs/2612.22775v1)
+
+## LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback
+- **ID**: arxiv_2612.22787v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22787v1](http://arxiv.org/abs/2612.22787v1)
+
+## PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs
+- **ID**: arxiv_2612.22794v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22794v1](http://arxiv.org/abs/2612.22794v1)
+
+## Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization
+- **ID**: arxiv_2612.22803v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22803v1](http://arxiv.org/abs/2612.22803v1)
+
+## An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems
+- **ID**: arxiv_2612.22815v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22815v1](http://arxiv.org/abs/2612.22815v1)
 

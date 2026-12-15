@@ -180,6 +180,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2505.18315v3](http://arxiv.org/abs/2505.18315v3)
 
+## CENet: Context Enhancement Network for Medical Image Segmentation
+- **ID**: arxiv_2505.18423v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2505.18423v2](http://arxiv.org/abs/2505.18423v2)
+
 ## AniCrafter: Customizing Realistic Human-Centric Animation via Avatar-Background Conditioning in Video Diffusion Models
 - **ID**: arxiv_2505.20255v3
 - **Source**: ArXiv
@@ -1255,6 +1260,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.20158v2](http://arxiv.org/abs/2605.20158v2)
 
+## NeuroQA: A Shortcut-Audited Benchmark for 3D Brain MRI Visual Question Answering
+- **ID**: arxiv_2605.20525v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.20525v2](http://arxiv.org/abs/2605.20525v2)
+
 ## VISTAQA: Benchmarking Joint Visual Question Answering and Pixel-Level Evidence
 - **ID**: arxiv_2605.20676v2
 - **Source**: ArXiv
@@ -1889,6 +1899,11 @@
 - **ID**: arxiv_2606.30611v4
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.30611v4](http://arxiv.org/abs/2606.30611v4)
+
+## VLAs acceleration with Reasoning-Aware Speculative Decoding
+- **ID**: arxiv_2606.31160v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.31160v2](http://arxiv.org/abs/2606.31160v2)
 
 ## WorldRoamBench: An Open-World Benchmark for Long-Horizon Stability of Interactive World Models
 - **ID**: arxiv_2606.31672v4
@@ -3039,6 +3054,11 @@
 - **ID**: arxiv_2608.04452v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.04452v2](http://arxiv.org/abs/2608.04452v2)
+
+## PhysMind: From Video to Executable Worlds for Training-Free Physical Reasoning
+- **ID**: arxiv_2608.04575v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.04575v2](http://arxiv.org/abs/2608.04575v2)
 
 ## Towards Physics of Multimodal Pretraining: Knowledge Flow, Modality Synergy, Early Unification, and Recipes
 - **ID**: arxiv_2608.05000v2
@@ -10320,6 +10340,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.17347v1](http://arxiv.org/abs/2612.17347v1)
 
+## RivetAR: Continuous Dynamic Anchoring for Mobile Augmented Reality
+- **ID**: arxiv_2612.17794v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17794v2](http://arxiv.org/abs/2612.17794v2)
+
 ## Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry
 - **ID**: arxiv_2612.18840v1
 - **Source**: ArXiv
@@ -10394,4 +10419,59 @@
 - **ID**: arxiv_2612.19038v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.19038v1](http://arxiv.org/abs/2612.19038v1)
+
+## FoldGI: Folding Iterative Optimization into Feedforward Prediction and Learned Refinement for Fast 2D Gaussian Image Representation
+- **ID**: arxiv_2612.22691v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22691v1](http://arxiv.org/abs/2612.22691v1)
+
+## On Persistent Socioeconomic Priors in Text-to-Image Models
+- **ID**: arxiv_2612.22723v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22723v1](http://arxiv.org/abs/2612.22723v1)
+
+## Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation
+- **ID**: arxiv_2612.22726v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22726v1](http://arxiv.org/abs/2612.22726v1)
+
+## YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO
+- **ID**: arxiv_2612.22727v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22727v1](http://arxiv.org/abs/2612.22727v1)
+
+## HGS-Former: Hodge-Filtered Simplicial Reasoning and 2D Gaussian Splatting for Single-Image Deraining
+- **ID**: arxiv_2612.22742v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22742v1](http://arxiv.org/abs/2612.22742v1)
+
+## ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling
+- **ID**: arxiv_2612.22746v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22746v1](http://arxiv.org/abs/2612.22746v1)
+
+## NoSeam: Exposing a Detection Gap in Whole-Frame Person Editing
+- **ID**: arxiv_2612.22751v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22751v1](http://arxiv.org/abs/2612.22751v1)
+
+## RelScan: Open-Vocabulary Object Relations for 3D Scans with Query-Time Semantic Cracking
+- **ID**: arxiv_2612.22760v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22760v1](http://arxiv.org/abs/2612.22760v1)
+
+## Procedural VFX Generation with AI Agents
+- **ID**: arxiv_2612.22765v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22765v1](http://arxiv.org/abs/2612.22765v1)
+
+## Direct Text-Driven Humanoid Control as Motion Diffusion
+- **ID**: arxiv_2612.22772v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22772v1](http://arxiv.org/abs/2612.22772v1)
+
+## BEP: Enforcing Energy Budgets for Individual Sessions in Adaptive Video Streaming
+- **ID**: arxiv_2612.22795v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22795v1](http://arxiv.org/abs/2612.22795v1)
 

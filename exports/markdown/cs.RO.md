@@ -1590,3 +1590,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.19034v1](http://arxiv.org/abs/2612.19034v1)
 
+## KKT-Inspired Learning for Balancing Safety and Progress in Driving Planners
+- **ID**: arxiv_2612.22782v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22782v1](http://arxiv.org/abs/2612.22782v1)
+

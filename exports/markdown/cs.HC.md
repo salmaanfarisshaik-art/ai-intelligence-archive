@@ -290,3 +290,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.17326v1](http://arxiv.org/abs/2612.17326v1)
 
+## Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated
+- **ID**: arxiv_2612.22758v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22758v1](http://arxiv.org/abs/2612.22758v1)
+

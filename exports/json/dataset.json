@@ -7029,7 +7029,15 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "region:us"
+      "format:parquet",
+      "library:dask",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:polars",
+      "modality:tabular",
+      "modality:text",
+      "region:us",
+      "size_categories:100K<n<1M"
     ],
     "links": {
       "related_models": [],
@@ -7537,6 +7545,33 @@
     },
     "source_url": "https://huggingface.co/datasets/xlangai/osworld_v2_assets",
     "local_path": "datasets/xlangai/hf_ds_6a625419fe2cfbf10faf98ec.json"
+  },
+  {
+    "id": "hf_ds_6a64e0619e225460ba73064c",
+    "title": "bcv-commons/compact-alignments",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "bible",
+      "interlinear",
+      "license:cc0-1.0",
+      "modality:text",
+      "region:us",
+      "size_categories:10K<n<100K",
+      "task_categories:token-classification",
+      "task_categories:translation",
+      "word-alignment"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/bcv-commons"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/bcv-commons/compact-alignments",
+    "local_path": "datasets/bcv-commons/hf_ds_6a64e0619e225460ba73064c.json"
   },
   {
     "id": "hf_ds_6a67b67edd8543ddc375d370",

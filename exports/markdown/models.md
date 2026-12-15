@@ -768,6 +768,10 @@
 - **ID**: model_bartowski_hermes_3_llama_3_1_70b_gguf
 - **Source**: 
 
+## bartowski/HuatuoGPT-o1-72B-GGUF
+- **ID**: model_bartowski_huatuogpt_o1_72b_gguf
+- **Source**: 
+
 ## bartowski/HuggingFaceTB_SmolLM3-3B-GGUF
 - **ID**: model_bartowski_huggingfacetb_smollm3_3b_gguf
 - **Source**: 
@@ -1050,6 +1054,10 @@
 
 ## bartowski/QwQ-32B-Preview-GGUF
 - **ID**: model_bartowski_qwq_32b_preview_gguf
+- **Source**: 
+
+## bartowski/rednote-hilab_dots.llm1.inst-GGUF
+- **ID**: model_bartowski_rednote_hilab_dots_llm1_inst_gguf
 - **Source**: 
 
 ## bartowski/SmolLM2-135M-Instruct-GGUF
@@ -3486,6 +3494,10 @@
 
 ## legraphista/glm-4-9b-chat-IMat-GGUF
 - **ID**: model_legraphista_glm_4_9b_chat_imat_gguf
+- **Source**: 
+
+## legraphista/K2-Chat-IMat-GGUF
+- **ID**: model_legraphista_k2_chat_imat_gguf
 - **Source**: 
 
 ## legraphista/K2-ckpt_360-IMat-GGUF

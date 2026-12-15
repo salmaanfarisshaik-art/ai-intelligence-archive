@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.22716v1",
+  "schema_version": "1.0",
+  "name": "SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.22716v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.22716v1",
+    "updated": "2026-12-14T17:15:56Z",
+    "published": "2026-12-14T17:15:56Z",
+    "title": "SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems",
+    "summary": "Vehicle Routing Problems (VRPs) arise across many real-world constraint combinations. Recent neural combinatorial optimization approaches perform well on individual variants but often fail to generalize across unseen constraint combinations. We hypothesize that existing neural decoders entangle local feasibility signals (current vehicle state) with global structural signals (spatial organization of the instance), tying learned decisions to the training constraint set. We introduce SOLID (Slot-Oriented Learning with Instance Denoising), which separates these signals through a dual-pointer decoder with capped score-level gating. Node embeddings are compressed into routing-region representations via Slot Attention for global structure, paired with a node pointer for local feasibility. An auxiliary denoising objective regularizes the slots during training and is discarded at inference with no added cost. Across 16 VRP variants, including combinations unseen during training, SOLID consistently outperforms strong baselines, especially out-of-distribution. These results suggest that explicitly separating signals improves the generalization of neural routing models.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-15T07:20:18Z",
+  "last_updated": "2026-12-14T17:15:56Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.22716v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

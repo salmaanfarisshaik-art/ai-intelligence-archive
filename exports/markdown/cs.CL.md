@@ -270,6 +270,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2510.03223v3](http://arxiv.org/abs/2510.03223v3)
 
+## SID: Multi-LLM Debate Driven by Self Signals
+- **ID**: arxiv_2510.06843v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2510.06843v3](http://arxiv.org/abs/2510.06843v3)
+
 ## CARPAS: Towards Content-Aware Refinement of Provided Aspects for Summarization in Large Language Models
 - **ID**: arxiv_2510.07177v2
 - **Source**: ArXiv
@@ -994,6 +999,11 @@
 - **ID**: arxiv_2605.27882v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.27882v2](http://arxiv.org/abs/2605.27882v2)
+
+## On Compositional Learning Behaviours in Formal Mathematics
+- **ID**: arxiv_2605.28512v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.28512v3](http://arxiv.org/abs/2605.28512v3)
 
 ## Do VLMs Align Better with Humans than LLMs during Natural Reading?
 - **ID**: arxiv_2605.28818v2
@@ -5395,6 +5405,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.06876v1](http://arxiv.org/abs/2611.06876v1)
 
+## Latency-Aware Adaptive Best-of-$N$
+- **ID**: arxiv_2611.07453v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.07453v2](http://arxiv.org/abs/2611.07453v2)
+
 ## SpecCTMC: Exact Speculative Simulation of Diffusion Language Model Continuous-Time Markov Chains
 - **ID**: arxiv_2611.08362v1
 - **Source**: ArXiv
@@ -5544,6 +5559,11 @@
 - **ID**: arxiv_2611.14483v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.14483v1](http://arxiv.org/abs/2611.14483v1)
+
+## Benchmarking Multilingual Document Understanding in Vision-Language Models
+- **ID**: arxiv_2611.14758v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.14758v2](http://arxiv.org/abs/2611.14758v2)
 
 ## Shortcuts or Memorisation? Revisiting Data Corruption in Natural Language Understanding with Large Language Models
 - **ID**: arxiv_2611.16843v2
@@ -5754,6 +5774,11 @@
 - **ID**: arxiv_2611.27973v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.27973v1](http://arxiv.org/abs/2611.27973v1)
+
+## Grammar-as-a-Drafter: More Tokens per Speculative Decoding Step on Grammar-Constrained Structured Outputs
+- **ID**: arxiv_2611.28349v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.28349v3](http://arxiv.org/abs/2611.28349v3)
 
 ## MERIT: Experience-Guided Memory for Long-Horizon Persona-Specific Persuasive Dialogue
 - **ID**: arxiv_2611.29679v1
@@ -6110,6 +6135,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.13684v1](http://arxiv.org/abs/2612.13684v1)
 
+## HyperLean: Beyond Isolated Proofs via Multi-Corpus Proof Hypergraphs
+- **ID**: arxiv_2612.15368v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.15368v3](http://arxiv.org/abs/2612.15368v3)
+
 ## MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing
 - **ID**: arxiv_2612.15402v1
 - **Source**: ArXiv
@@ -6144,4 +6174,34 @@
 - **ID**: arxiv_2612.19027v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.19027v1](http://arxiv.org/abs/2612.19027v1)
+
+## DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving
+- **ID**: arxiv_2612.22714v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22714v1](http://arxiv.org/abs/2612.22714v1)
+
+## LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages
+- **ID**: arxiv_2612.22722v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22722v1](http://arxiv.org/abs/2612.22722v1)
+
+## ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution
+- **ID**: arxiv_2612.22756v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22756v1](http://arxiv.org/abs/2612.22756v1)
+
+## Recognition Without Refusal: Latent-Gated Safety Repair for Romanized Hindi and Hinglish in Tiny Aya
+- **ID**: arxiv_2612.22788v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22788v1](http://arxiv.org/abs/2612.22788v1)
+
+## When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri
+- **ID**: arxiv_2612.22789v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22789v1](http://arxiv.org/abs/2612.22789v1)
+
+## KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents
+- **ID**: arxiv_2612.22802v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22802v1](http://arxiv.org/abs/2612.22802v1)
 

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2606.31160v2",
+  "schema_version": "1.0",
+  "name": "VLAs acceleration with Reasoning-Aware Speculative Decoding",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2606.31160v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2606.31160v2",
+    "updated": "2026-12-14T17:02:29Z",
+    "published": "2026-06-30T05:41:25Z",
+    "title": "VLAs acceleration with Reasoning-Aware Speculative Decoding",
+    "summary": "Modern Vision-Language-Action (VLA) planners for autonomous driving emit a long autoregressive reasoning trace before producing a trajectory, incurring latency that is untenable under real-time driving constraints. We observe that driving reasoning has two qualitatively different modes: routine situations yield short, highly predictable traces, while unusual cases demand genuine grounding in visual context. We therefore split reasoning into two specialized paths cooperating under a speculative decoding framework which are a routine reasoner (draft) that predicts the continuation from trajectory history and text prompt, and a heavy reasoner (the unmodified VLA target) that resolves novel cases from current visual evidence. Unlike standard speculative decoding, the draft is not a smaller replica of the target. The two are trained to read information differently. We realize this with FlatRoPE, a 1D rotary embedding that breaks the rotational symmetry of the target's 3D M-RoPE to redirect draft attention from visual tokens onto trajectory history, and Action-aware RL (AARL), a post-training stage whose action-quality reward raises draft acceptance rates. Across four driving VLAs, Alpamayo-R1, Alpamayo-R1.5, AutoVLA and ORION, we obtain a $3.47\\times$ reduction in reasoning latency without loosing reasoning quality.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-15T07:20:18Z",
+  "last_updated": "2026-12-14T17:02:29Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2606.31160v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}
