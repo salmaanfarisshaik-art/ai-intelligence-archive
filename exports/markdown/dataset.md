@@ -1436,7 +1436,7 @@
 - **ID**: hf_ds_6a3d953ee3489523c584cddf
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv](https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv)
-- **Tags**: region:us
+- **Tags**: format:parquet, library:dask, library:datasets, library:mlcroissant, library:polars, modality:tabular, modality:text, region:us, size_categories:100K<n<1M
 
 ## 3dcodeverse/3dcodeverse-2m
 - **ID**: hf_ds_6a409561222ffbb14f69924c

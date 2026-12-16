@@ -500,6 +500,10 @@
 - **ID**: model_atomicchat_deepseek_v4_1_flash_1017_uncensored_gsq_rco_gguf
 - **Source**: 
 
+## AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF
+- **ID**: model_atomicchat_deepseek_v4_1_flash_1214_uncensored_gsq_rco_gguf
+- **Source**: 
+
 ## AtomicChat/DeepSeek-V4-Flash-0731-GGUF
 - **ID**: model_atomicchat_deepseek_v4_flash_0731_gguf
 - **Source**: 
@@ -708,6 +712,10 @@
 - **ID**: model_bartowski_cognitivecomputations_dolphin_mistral_24b_venice_edition_gguf
 - **Source**: 
 
+## bartowski/cognitivecomputations_Qwen3-72B-Embiggened-GGUF
+- **ID**: model_bartowski_cognitivecomputations_qwen3_72b_embiggened_gguf
+- **Source**: 
+
 ## bartowski/DarkIdol-Llama-3.1-8B-Instruct-1.2-Uncensored-GGUF
 - **ID**: model_bartowski_darkidol_llama_3_1_8b_instruct_1_2_uncensored_gguf
 - **Source**: 
@@ -722,6 +730,10 @@
 
 ## bartowski/DeepSeek-R1-Distill-Llama-70B-GGUF
 - **ID**: model_bartowski_deepseek_r1_distill_llama_70b_gguf
+- **Source**: 
+
+## bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF
+- **ID**: model_bartowski_deepseek_r1_distill_llama_8b_gguf
 - **Source**: 
 
 ## bartowski/DeepSeek-R1-Distill-Qwen-14B-GGUF
@@ -1672,6 +1684,10 @@
 - **ID**: model_decart_ai_kimi_k2_7_code_nvfp4
 - **Source**: 
 
+## decentfuture/DeepSeek-V4.1-Flash-1017-dsx-t16
+- **ID**: model_decentfuture_deepseek_v4_1_flash_1017_dsx_t16
+- **Source**: 
+
 ## deep-principle/Hydrogen-1.0
 - **ID**: model_deep_principle_hydrogen_1_0
 - **Source**: 
@@ -1818,6 +1834,10 @@
 
 ## deepseek-ai/DeepSeek-V4.1-Flash-1017
 - **ID**: model_deepseek_ai_deepseek_v4_1_flash_1017
+- **Source**: 
+
+## deepseek-ai/DeepSeek-V4.1-Flash-1214
+- **ID**: model_deepseek_ai_deepseek_v4_1_flash_1214
 - **Source**: 
 
 ## deepseek-ai/DeepSeek-V4-Flash
@@ -2640,6 +2660,10 @@
 - **ID**: model_haoranxu_alma_7b_r
 - **Source**: 
 
+## Harsha001/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-StrixHalo-GGUF
+- **ID**: model_harsha001_deepseek_v4_1_flash_1017_uncensored_gsq_rco_strixhalo_gguf
+- **Source**: 
+
 ## HerrHruby/MR_midtrain_9B_v3
 - **ID**: model_herrhruby_mr_midtrain_9b_v3
 - **Source**: 
@@ -3244,6 +3268,10 @@
 - **ID**: model_jartine_phi_2_llamafile
 - **Source**: 
 
+## Jaython/Qwen4-35B-A3B-FP8-Uncensored
+- **ID**: model_jaython_qwen4_35b_a3b_fp8_uncensored
+- **Source**: 
+
 ## JetBrains/Mellum2-12B-A2.5B-Instruct-GGUF-Q4_K_M
 - **ID**: model_jetbrains_mellum2_12b_a2_5b_instruct_gguf_q4_k_m
 - **Source**: 
@@ -3306,6 +3334,10 @@
 
 ## JonathanColetti/Qwen3.8-27B-Uncensored-GGUF
 - **ID**: model_jonathancoletti_qwen3_8_27b_uncensored_gguf
+- **Source**: 
+
+## joshuaswarren/SelfForge-35B
+- **ID**: model_joshuaswarren_selfforge_35b
 - **Source**: 
 
 ## JSon-AI/Qwen3.8-Flash-Next-Basalt-Uncensored
@@ -3378,6 +3410,10 @@
 
 ## KBlueLeaf/TIPO-v2.1-1B-A200M
 - **ID**: model_kblueleaf_tipo_v2_1_1b_a200m
+- **Source**: 
+
+## KeinNiemand/DeepSeek-V4-Flash-0731-IK_GGUF
+- **ID**: model_keinniemand_deepseek_v4_flash_0731_ik_gguf
 - **Source**: 
 
 ## KeinNiemand/SuperDeepseek-V4-Flash-abliterated-IK_GGUF
@@ -4130,6 +4166,10 @@
 
 ## LSX-UniWue/LLaMmlein_1B_prerelease
 - **ID**: model_lsx_uniwue_llammlein_1b_prerelease
+- **Source**: 
+
+## Lucebox/DeepSeek-V4.1-Flash-1214-ROCMFP-GGUF
+- **ID**: model_lucebox_deepseek_v4_1_flash_1214_rocmfp_gguf
 - **Source**: 
 
 ## Lucebox/LuceLoop-26B-Fast-GGUF
@@ -5488,6 +5528,10 @@
 - **ID**: model_nytopop_qwen3_8b_w8a8
 - **Source**: 
 
+## Oathbreaker-AI/oathbreaker-qwen4-35b-a3b-abliterated-GGUF
+- **ID**: model_oathbreaker_ai_oathbreaker_qwen4_35b_a3b_abliterated_gguf
+- **Source**: 
+
 ## OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated
 - **ID**: model_obliteratus_deepseek_v4_1_flash_1017_obliterated
 - **Source**: 
@@ -5970,6 +6014,10 @@
 
 ## peasantsmith/DeepSeek-V4.1-Flash-1017-Maya-GGUF
 - **ID**: model_peasantsmith_deepseek_v4_1_flash_1017_maya_gguf
+- **Source**: 
+
+## peasantsmith/DeepSeek-V4.1-Flash-1214-Maya-GGUF
+- **ID**: model_peasantsmith_deepseek_v4_1_flash_1214_maya_gguf
 - **Source**: 
 
 ## peasantsmith/GLM-5.3-Flash-Maya-GGUF
@@ -7150,6 +7198,10 @@
 
 ## RedHatAI/Qwen2.5-1.5B-quantized.w8a8
 - **ID**: model_redhatai_qwen2_5_1_5b_quantized_w8a8
+- **Source**: 
+
+## RedHatAI/Qwen2.5-3B-FP8-dynamic
+- **ID**: model_redhatai_qwen2_5_3b_fp8_dynamic
 - **Source**: 
 
 ## RedHatAI/Qwen2.5-7B-Instruct-FP8-dynamic

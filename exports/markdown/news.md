@@ -386,6 +386,11 @@
 - **URL**: [https://openai.com/business/customer-stories/blue-j](https://openai.com/business/customer-stories/blue-j)
 
 ## 
+- **ID**: rss_https://openai.com/business/customer-stories/brex-daybreak-security-reviews
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/customer-stories/brex-daybreak-security-reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews)
+
+## 
 - **ID**: rss_https://openai.com/business/customer-stories/clay-plugins-openai
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/customer-stories/clay-plugins-openai](https://openai.com/business/customer-stories/clay-plugins-openai)

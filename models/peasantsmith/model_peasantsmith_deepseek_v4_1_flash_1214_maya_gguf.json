@@ -1,7 +1,7 @@
 {
   "_id": "6b20079a98efe18a4a2201fd",
   "id": "peasantsmith/DeepSeek-V4.1-Flash-1214-Maya-GGUF",
-  "likes": 58,
+  "likes": 60,
   "private": false,
   "downloads": 47390,
   "tags": [
@@ -14,7 +14,9 @@
     "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "license:mit",
-    "region:us"
+    "endpoints_compatible",
+    "region:us",
+    "conversational"
   ],
   "pipeline_tag": "text-generation",
   "createdAt": "2026-12-14T15:13:30.000Z",

@@ -7082,7 +7082,15 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "region:us"
+      "format:parquet",
+      "library:dask",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:polars",
+      "modality:tabular",
+      "modality:text",
+      "region:us",
+      "size_categories:100K<n<1M"
     ],
     "links": {
       "related_models": [],

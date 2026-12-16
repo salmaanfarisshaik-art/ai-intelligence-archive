@@ -132851,6 +132851,13 @@
       "score": 1.0
     }
   ],
+  "requi": [
+    {
+      "entity_id": "rss_https://openai.com/index/fine-tuning-gpt-2",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "requiem": [
     {
       "entity_id": "alpaca_-73630998340719995",
@@ -133869,11 +133876,6 @@
       "score": 2.0
     },
     {
-      "entity_id": "rss_https://openai.com/index/fine-tuning-gpt-2",
-      "match_type": "exact",
-      "score": 2.0
-    },
-    {
       "entity_id": "alpaca_-1036068619039482687",
       "match_type": "exact",
       "score": 1.0
@@ -134335,6 +134337,11 @@
     },
     {
       "entity_id": "dataset_torc_robotics_truckdrive",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/index/fine-tuning-gpt-2",
       "match_type": "exact",
       "score": 1.0
     }
@@ -169074,6 +169081,11 @@
     },
     {
       "entity_id": "hf_ds_cogsci13_Amazon-Reviews-2023-Books-Meta",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "match_type": "exact",
       "score": 3.0
     },

@@ -117,6 +117,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_abraxasccs_kraken_market_data
+- **Source**: 
+
+## 
 - **ID**: dataset_abtinzandi_obstacle_detection_dataset_yolo
 - **Source**: 
 
@@ -633,6 +637,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_amurbear_suda_400k
+- **Source**: 
+
+## 
 - **ID**: dataset_anamnesis_data_clinical_trials_history
 - **Source**: 
 
@@ -650,6 +658,10 @@
 
 ## 
 - **ID**: dataset_andlyu_public_yam_runs
+- **Source**: 
+
+## 
+- **ID**: dataset_andrelacerda23_cnpj_dados_receita_brasil_2026_12
 - **Source**: 
 
 ## 
@@ -994,6 +1006,10 @@
 
 ## 
 - **ID**: dataset_atokforps_latent_v1_alpha_08
+- **Source**: 
+
+## 
+- **ID**: dataset_atokforps_latent_v1_fullrun_alpha1_13
 - **Source**: 
 
 ## 
@@ -2733,6 +2749,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_ehsanshahbazi_parstg_news
+- **Source**: 
+
+## 
 - **ID**: dataset_eidon_ai_tracker_pov
 - **Source**: 
 
@@ -4254,6 +4274,10 @@
 
 ## 
 - **ID**: dataset_hublabs_hubego_100k
+- **Source**: 
+
+## 
+- **ID**: dataset_hudsonburke_rat_hindlimb_mocap
 - **Source**: 
 
 ## 
@@ -7293,6 +7317,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_lmarena_ai_arena_human_preference_55k
+- **Source**: 
+
+## 
 - **ID**: dataset_lmarena_ai_leaderboard_dataset
 - **Source**: 
 
@@ -8293,6 +8321,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_mustafagwz_myfiles
+- **Source**: 
+
+## 
 - **ID**: dataset_muteapo_realcam_vid
 - **Source**: 
 
@@ -8945,6 +8977,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_objearth_objearth_data
+- **Source**: 
+
+## 
 - **ID**: dataset_occiglot_tokenizer_wiki_bench
 - **Source**: 
 
@@ -9269,6 +9305,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_opendcai_pku_tianwang2
+- **Source**: 
+
+## 
 - **ID**: dataset_opendrivelab_freetacman
 - **Source**: 
 
@@ -9442,6 +9482,10 @@
 
 ## 
 - **ID**: dataset_own2pwn_fr_ctfhoard_corpus
+- **Source**: 
+
+## 
+- **ID**: dataset_oxfengyuan_my_dataset
 - **Source**: 
 
 ## 
@@ -9729,11 +9773,19 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_pjpjq_blofin_oi_data_2026_06
+- **Source**: 
+
+## 
 - **ID**: dataset_pjpjq_bybit_oi_ws_data
 - **Source**: 
 
 ## 
 - **ID**: dataset_pjpjq_bybit_oi_ws_data_2026_06
+- **Source**: 
+
+## 
+- **ID**: dataset_pjpjq_bybit_oi_ws_data_2026_10
 - **Source**: 
 
 ## 
@@ -10445,6 +10497,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_salesforce_3d_optical_flow_droid
+- **Source**: 
+
+## 
 - **ID**: dataset_salesforce_giftevalpretrain
 - **Source**: 
 
@@ -10762,6 +10818,10 @@
 
 ## 
 - **ID**: dataset_shihao1895_bridge_rlds
+- **Source**: 
+
+## 
+- **ID**: dataset_shiivamchauhan_voltaris_energy_corpus
 - **Source**: 
 
 ## 
