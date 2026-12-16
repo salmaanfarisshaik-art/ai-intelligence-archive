@@ -705,3 +705,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.19030v1](http://arxiv.org/abs/2612.19030v1)
 
+## Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation
+- **ID**: arxiv_2612.25038v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25038v1](http://arxiv.org/abs/2612.25038v1)
+

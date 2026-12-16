@@ -3,7 +3,7 @@
   "schema_version": "1.0",
   "name": "Houroux/polymarket-l2-history",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tPolymarket rewarded-market L2 history\n\t\n\nAppend-only archives of public Polymarket CLOB WebSocket messages for markets\neligible for liquidity rewards. The dataset is intended for market\nmicrostructure research, backtests and machine-learning experiments.\nNo wallet data, private keys or authenticated trading information is collected.\nFiles are gzip-compressed JSON Lines and grouped by source and UTC date.\nThe source data comes from Polymarket's public CLOB interfaces and remains… See the full description on the dataset page: https://huggingface.co/datasets/Houroux/polymarket-l2-history.",
-  "size": "479672",
+  "size": "520036",
   "source_url": "https://huggingface.co/datasets/Houroux/polymarket-l2-history",
   "source_name": "HuggingFace Datasets",
   "source_type": "api",
@@ -14,12 +14,12 @@
     "author": "Houroux",
     "disabled": false,
     "gated": false,
-    "lastModified": "2026-12-16T03:23:09.000Z",
-    "likes": 8,
+    "lastModified": "2026-12-16T14:55:43.000Z",
+    "likes": 9,
     "private": false,
-    "sha": "d1014844d543b9b1a4f526d4f7e35d9f85871f16",
+    "sha": "54113f5c263dfe3258c4d2a94e88148a1d8731bd",
     "description": "\n\t\n\t\t\n\t\n\t\n\t\tPolymarket rewarded-market L2 history\n\t\n\nAppend-only archives of public Polymarket CLOB WebSocket messages for markets\neligible for liquidity rewards. The dataset is intended for market\nmicrostructure research, backtests and machine-learning experiments.\nNo wallet data, private keys or authenticated trading information is collected.\nFiles are gzip-compressed JSON Lines and grouped by source and UTC date.\nThe source data comes from Polymarket's public CLOB interfaces and remains… See the full description on the dataset page: https://huggingface.co/datasets/Houroux/polymarket-l2-history.",
-    "downloads": 479672,
+    "downloads": 520036,
     "tags": [
       "task_categories:time-series-forecasting",
       "task_categories:reinforcement-learning",
@@ -33,8 +33,8 @@
     "createdAt": "2026-07-22T16:55:38.000Z",
     "key": ""
   },
-  "retrieval_timestamp": "2026-12-16T03:29:05.355784+00:00",
-  "last_updated": "2026-12-16T03:23:09.000Z",
+  "retrieval_timestamp": "2026-12-16T15:04:55.540933+00:00",
+  "last_updated": "2026-12-16T14:55:43.000Z",
   "links": {
     "related_models": [
       "datasets/Houroux"

@@ -1,0 +1,25 @@
+{
+  "_id": "69a7a927ecdcf5762f686ec8",
+  "id": "hudsonburke/rat-hindlimb-mocap",
+  "author": "hudsonburke",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-10-22T07:42:53.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "48478107212aaa6f608ca19ec4d944cfed7e139a",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tRat Hindlimb Motion Capture Data\n\t\n\nProcessed motion capture data from rat hindlimb gait analysis experiments.\nThe installable rat_hindlimb_mocap package owns session naming and dataset\nmeasurements. Source recordings are ordinary expanded C3D session directories.\nThe editable prepare_dataset.py\nnotebook makes recording assignments visible. MoveDB owns C3D/ENF conversion,\nflat trial storage, conversion progress, catalog querying and the optional explorer.\nOpenSim file conversion… See the full description on the dataset page: https://huggingface.co/datasets/hudsonburke/rat-hindlimb-mocap.",
+  "downloads": 60747,
+  "tags": [
+    "license:mit",
+    "region:us",
+    "biomechanics",
+    "motion-capture",
+    "gait-analysis",
+    "openmuscle"
+  ],
+  "createdAt": "2026-03-04T03:38:15.000Z",
+  "key": "",
+  "unique_id": "dataset_hudsonburke_rat_hindlimb_mocap",
+  "schema_version": "1.0"
+}

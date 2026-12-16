@@ -9,7 +9,7 @@
   "private": false,
   "sha": "abfb5852189f49e81255c38d98287df29ae53658",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tSai on OSWorld v2.1 — reference-VM runs\n\t\n\nEvery clean run of Sai (agent model anthropic/claude-opus-5, thinking effort max) on the 108 tasks of the\nosworld-v2.1 release, on a cocoon microVM built from the official v2.1 reference image (Ubuntu 22.04.3).\n134 runs across 108 tasks: some tasks ran more than once, and every clean run is here.\n\n\t\n\t\t\n\t\n\t\n\t\tResults\n\t\n\n\n108/108 tasks have at least one clean run.\nHeadline (mean over tasks of each task's mean clean score): 0.7731.\nFirst… See the full description on the dataset page: https://huggingface.co/datasets/simular-ai/sai-osworld-v21-reference-runs.",
-  "downloads": 60895,
+  "downloads": 60816,
   "tags": [
     "region:us"
   ],

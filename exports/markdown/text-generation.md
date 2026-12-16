@@ -922,6 +922,12 @@
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/OBLITERATUS/gemma-4-E4B-it-OBLITERATED](https://huggingface.co/OBLITERATUS/gemma-4-E4B-it-OBLITERATED)
 
+## OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF
+- **ID**: hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF
+- **Source**: Hugging Face
+- **URL**: [https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF)
+- **Tags**: abliterated, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, decensored, en, gguf, heretic, ja, license:apache-2.0, llama.cpp, moe, qwen4, region:us, text-generation, uncensored
+
 ## OpenPipe/Qwen3-14B-Instruct
 - **ID**: hf_OpenPipe_Qwen3-14B-Instruct
 - **Source**: Hugging Face

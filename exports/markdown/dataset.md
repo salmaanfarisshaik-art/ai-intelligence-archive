@@ -1048,6 +1048,12 @@
 - **URL**: [https://huggingface.co/datasets/GAIR/Darwin-CC](https://huggingface.co/datasets/GAIR/Darwin-CC)
 - **Tags**: format:json, library:dask, library:datasets, library:mlcroissant, library:polars, license:cc-by-4.0, modality:text, region:us, size_categories:1B<n<10B
 
+## pablerdo/koichi_eval_data
+- **ID**: hf_ds_69a7c454c6caa8d508b8428b
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/pablerdo/koichi_eval_data](https://huggingface.co/datasets/pablerdo/koichi_eval_data)
+- **Tags**: region:us
+
 ## IPEC-COMMUNITY/FastUMI_100k_lerobot
 - **ID**: hf_ds_69aeca98da1fe7c6cd62840f
 - **Source**: HuggingFace Datasets
@@ -1076,6 +1082,12 @@
 - **ID**: hf_ds_69b169093bb915e5a938f797
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/chuhaojie/MELD](https://huggingface.co/datasets/chuhaojie/MELD)
+- **Tags**: region:us
+
+## Jiaxuannn/LLM-as-Reviewer
+- **ID**: hf_ds_69b24164d77b87bf05fa3a51
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/Jiaxuannn/LLM-as-Reviewer](https://huggingface.co/datasets/Jiaxuannn/LLM-as-Reviewer)
 - **Tags**: region:us
 
 ## pjpjq/blofin-oi-data
@@ -1179,6 +1191,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/nyarlathotep12/MXStuff](https://huggingface.co/datasets/nyarlathotep12/MXStuff)
 - **Tags**: format:text, library:datasets, library:mlcroissant, modality:text, region:us, size_categories:n<1K
+
+## superkaiba1/explore-persona-space-data
+- **ID**: hf_ds_69deab64237ca5f065c4486c
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/superkaiba1/explore-persona-space-data](https://huggingface.co/datasets/superkaiba1/explore-persona-space-data)
+- **Tags**: region:us
 
 ## gyung/LFM2-Terminal-SFT-Processed
 - **ID**: hf_ds_69e2200384095e8257fe5be2

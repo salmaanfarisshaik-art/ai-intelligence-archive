@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.25136v1",
+  "schema_version": "1.0",
+  "name": "OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.25136v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.25136v1",
+    "updated": "2026-12-15T18:57:27Z",
+    "published": "2026-12-15T18:57:27Z",
+    "title": "OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy",
+    "summary": "Animal pose estimation typically localizes predefined anatomical landmarks, but the diversity of animal anatomy makes this assumption limiting. Different animals require different landmarks, connections, and skeletal representations. We introduce open-schema skeleton construction, a task in which the anatomical skeleton itself must be inferred from a single image, including which landmarks are applicable, how they connect, where they lie, and whether their locations can be reliably established. We propose OSKA, a training-free agentic framework that leverages the anatomical knowledge of vision-language models (VLMs) to construct image-specific skeletons. Rather than predicting the entire skeleton at once, OSKA first identifies anatomical parts and their connections, then progressively grounds individual landmarks using local visual evidence and previously established structure, withholding coordinates that the image does not support. We further introduce VerteSkel, an expert-adjudicated benchmark spanning 100 vertebrate species across ten body plans. Our experiments reveal that directly prompting a frontier VLM frequently fails to localize anatomical joints, even when their identities are provided. Without a predefined landmark schema, OSKA achieves 58.7% joint coverage, compared with 47.2% for direct prediction using the same VLM and 57.9% for individual annotators scored against the adjudicated reference. With the reference landmark inventory provided, OSKA improves joint coverage from 48.4% to 61.2%. Project website: https://jerrygcding.github.io/oska/",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-16T15:04:49Z",
+  "last_updated": "2026-12-15T18:57:27Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.25136v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

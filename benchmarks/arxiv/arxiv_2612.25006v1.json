@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.25006v1",
+  "schema_version": "1.0",
+  "name": "TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.25006v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.25006v1",
+    "updated": "2026-12-15T18:06:54Z",
+    "published": "2026-12-15T18:06:54Z",
+    "title": "TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization",
+    "summary": "Cross-view geo-localization is commonly learned by matching independently encoded global representations from paired training data, an approach that breaks down in a strictly zero-shot setting where no paired UAV-satellite images of the target region are available. To address this, we propose TokenGeo, a fully training-free framework that reformulates UAV-satellite retrieval as dense token-field matching over frozen foundation model features. First, a frozen feed-forward 3D model canonicalizes multi-frame UAV observations into a weak bird's-eye view, geometrically aligning the UAV token field with satellite imagery without any view synthesis training. Second, we construct a signed Differential Token Field (DTF) from final-layer DINO patch tokens, capturing locally distinctive semantic-textural changes that suppress the ambiguity caused by repetitive visual content. Finally, Reciprocal Correspondence Verification (RCV) and Neighborhood Displacement Consensus (NDC) are proposed to filter spurious matches, converting the dense affinity field into a reliable image-level retrieval score. Extensive experiments on University-1652, SUES-200, and UAV-VisLoc benchmarks demonstrate that TokenGeo achieves performance competitive with, and in several settings surpassing, fully supervised methods, while generalizing directly across datasets without retraining.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-16T15:04:49Z",
+  "last_updated": "2026-12-15T18:06:54Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.25006v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

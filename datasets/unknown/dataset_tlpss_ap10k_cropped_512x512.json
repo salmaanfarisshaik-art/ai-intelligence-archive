@@ -9,7 +9,7 @@
   "private": false,
   "sha": "3b07d365fdec4c014142be3c1434754517bc1c0d",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tAP-10K, instance-cropped to 512x512\n\t\n\nA repackaging of AP-10K for use in\n2D-keypoints-benchmark. The images and annotations are\nthose of AP-10K; only the packaging differs.\n\n\t\n\t\t\n\t\n\t\n\t\tWhat was changed\n\t\n\nThe upstream dataset declares 54 categories (one per species) that all share the same 17-keypoint quadruped\nskeleton, and contains ~1.3 annotated animals per image. Two transformations were applied:\n\nThe 54 species categories were collapsed into a single animal category, keeping… See the full description on the dataset page: https://huggingface.co/datasets/tlpss/ap10k-cropped-512x512.",
-  "downloads": 64440,
+  "downloads": 64111,
   "tags": [
     "task_categories:keypoint-detection",
     "license:cc-by-4.0",

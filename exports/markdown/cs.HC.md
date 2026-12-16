@@ -295,3 +295,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.22758v1](http://arxiv.org/abs/2612.22758v1)
 
+## Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study
+- **ID**: arxiv_2612.25037v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25037v1](http://arxiv.org/abs/2612.25037v1)
+

@@ -556,6 +556,10 @@
 - **ID**: model_atomicchat_qwen4_35b_a3b_uncensored_gsq_rco_gguf
 - **Source**: 
 
+## AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO
+- **ID**: model_atomicchat_qwen4_35b_a3b_uncensored_strata_gsq_rco
+- **Source**: 
+
 ## AtomicChat/Ripple-65B-Preview-GGUF
 - **ID**: model_atomicchat_ripple_65b_preview_gguf
 - **Source**: 
@@ -670,6 +674,10 @@
 
 ## banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF
 - **ID**: model_banyohavlusu23_qwen4_35b_a3b_fable_5_coding_distilled_gguf
+- **Source**: 
+
+## bartowski/ai21labs_AI21-Jamba2-Mini-GGUF
+- **ID**: model_bartowski_ai21labs_ai21_jamba2_mini_gguf
 - **Source**: 
 
 ## bartowski/allenai_Olmo-3.1-32B-Think-GGUF
@@ -1070,6 +1078,10 @@
 
 ## bartowski/rednote-hilab_dots.llm1.inst-GGUF
 - **ID**: model_bartowski_rednote_hilab_dots_llm1_inst_gguf
+- **Source**: 
+
+## bartowski/SEMIKONG-70B-GGUF
+- **ID**: model_bartowski_semikong_70b_gguf
 - **Source**: 
 
 ## bartowski/SmolLM2-135M-Instruct-GGUF
@@ -2408,6 +2420,10 @@
 - **ID**: model_generalanalysis_ga_guard_thinking
 - **Source**: 
 
+## ggml-org/Ergo-GGUF
+- **ID**: model_ggml_org_ergo_gguf
+- **Source**: 
+
 ## ggml-org/Flint-GGUF
 - **ID**: model_ggml_org_flint_gguf
 - **Source**: 
@@ -3362,6 +3378,10 @@
 
 ## KBlueLeaf/TIPO-v2.1-1B-A200M
 - **ID**: model_kblueleaf_tipo_v2_1_1b_a200m
+- **Source**: 
+
+## KeinNiemand/SuperDeepseek-V4-Flash-abliterated-IK_GGUF
+- **ID**: model_keinniemand_superdeepseek_v4_flash_abliterated_ik_gguf
 - **Source**: 
 
 ## kelsey1337/Ternary-Bonsai-2.5-27B-Uncensored-MTP-GGUF
@@ -5890,6 +5910,10 @@
 
 ## OS-Software/Ternary-Bonsai-2-27B-Uncensored-Heretic-v2-GGUF
 - **ID**: model_os_software_ternary_bonsai_2_27b_uncensored_heretic_v2_gguf
+- **Source**: 
+
+## OS-Software/Ternary-Bonsai-2.5-27B-Uncensored-Heretic-GGUF
+- **ID**: model_os_software_ternary_bonsai_2_5_27b_uncensored_heretic_gguf
 - **Source**: 
 
 ## OsaurusAI/Diplodocus-preview-GGUF
@@ -8436,6 +8460,10 @@
 - **ID**: model_unsloth_nvidia_nemotron_3_nano_4b_gguf
 - **Source**: 
 
+## unsloth/NVIDIA-Nemotron-3-Nano-Omni-30B-A3B-Reasoning-GGUF
+- **ID**: model_unsloth_nvidia_nemotron_3_nano_omni_30b_a3b_reasoning_gguf
+- **Source**: 
+
 ## unsloth/Ornith-1.0-35B-GGUF
 - **ID**: model_unsloth_ornith_1_0_35b_gguf
 - **Source**: 
@@ -8970,6 +8998,10 @@
 
 ## YanissAmz/Hy3-295B-A21B-GGUF
 - **ID**: model_yanissamz_hy3_295b_a21b_gguf
+- **Source**: 
+
+## Yanyun233/Qwen4-35B-A3B-Pi-Agent-v4-Mixed-GGUF
+- **ID**: model_yanyun233_qwen4_35b_a3b_pi_agent_v4_mixed_gguf
 - **Source**: 
 
 ## yentinglin/Llama-3-Taiwan-8B-Instruct

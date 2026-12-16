@@ -1185,6 +1185,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.15267v1](http://arxiv.org/abs/2607.15267v1)
 
+## Pretraining Data Can Be Poisoned through Computational Propaganda
+- **ID**: arxiv_2607.15267v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.15267v2](http://arxiv.org/abs/2607.15267v2)
+
 ## Cura 1T: Healthcare Foundation Model via Recursive Self-Improvement
 - **ID**: arxiv_2607.15314v3
 - **Source**: ArXiv
@@ -5665,6 +5670,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.24932v1](http://arxiv.org/abs/2611.24932v1)
 
+## Knowing What You Know: A Trait Theory of Reviewer Value in Human-AI Cognitive Systems
+- **ID**: arxiv_2611.24932v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.24932v2](http://arxiv.org/abs/2611.24932v2)
+
 ## LLM GerryMandering: Separating Interactions from Additive Effects in LLM Audits
 - **ID**: arxiv_2611.26538v1
 - **Source**: ArXiv
@@ -6399,4 +6409,44 @@
 - **ID**: arxiv_2612.24231v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.24231v1](http://arxiv.org/abs/2612.24231v1)
+
+## Sentience Engineering: How to Stop Worrying About AI Consciousness
+- **ID**: arxiv_2612.25026v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25026v1](http://arxiv.org/abs/2612.25026v1)
+
+## Measuring AI Abilities to Conceal and Detect Off Task Actions
+- **ID**: arxiv_2612.25063v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25063v1](http://arxiv.org/abs/2612.25063v1)
+
+## From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics
+- **ID**: arxiv_2612.25066v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25066v1](http://arxiv.org/abs/2612.25066v1)
+
+## AnchorOpt: Structured Runtime Optimization in Agent Harnesses
+- **ID**: arxiv_2612.25069v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25069v1](http://arxiv.org/abs/2612.25069v1)
+
+## Computing, or Even Approximating, Planning Width Is Hard, Really
+- **ID**: arxiv_2612.25088v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25088v1](http://arxiv.org/abs/2612.25088v1)
+
+## CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context
+- **ID**: arxiv_2612.25099v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25099v1](http://arxiv.org/abs/2612.25099v1)
+
+## Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking
+- **ID**: arxiv_2612.25108v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25108v1](http://arxiv.org/abs/2612.25108v1)
+
+## The Case for Machine Cognition
+- **ID**: arxiv_2612.25135v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25135v1](http://arxiv.org/abs/2612.25135v1)
 

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.25069v1",
+  "schema_version": "1.0",
+  "name": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.25069v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.25069v1",
+    "updated": "2026-12-15T18:36:47Z",
+    "published": "2026-12-15T18:36:47Z",
+    "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+    "summary": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies must be designed together, and local modifications interact through downstream trajectories. We introduce AnchorOpt, a structured runtime optimization framework that decomposes this coupled runtime-control problem into tractable local decisions within a fixed agent loop. First, backward localization identifies consequential decisions from residual failures, while runtime boundaries constrain observable signals and feasible interventions. Second, the optimizer searches for local policies under available signals and expands the signal representation when search stalls. Third, accepted controllers are installed sequentially, with residuals re-mined and candidates evaluated against the evolving incumbent by their downstream task value. The resulting controllers have explicit runtime activation and execution semantics. Experiments on BFCL Agent Memory and AppWorld demonstrate improvements across multiple host models and environments. We further show that local runtime optimization can complement global prompt optimization, yielding additional gains when composed with GEPA. Finally, we evaluate optimization and deployment costs, cross-host transfer, repeated-execution reliability, and constraint-mitigation trade-offs.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-16T15:04:49Z",
+  "last_updated": "2026-12-15T18:36:47Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.25069v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

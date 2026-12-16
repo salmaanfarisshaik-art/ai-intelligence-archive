@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2402.08156v9",
+  "schema_version": "1.0",
+  "name": "Differentially Private Distributed Inference for Multicenter Clinical Studies",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2402.08156v9",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2402.08156v9",
+    "updated": "2026-12-15T18:15:19Z",
+    "published": "2024-02-13T01:38:01Z",
+    "title": "Differentially Private Distributed Inference for Multicenter Clinical Studies",
+    "summary": "Extracting reliable conclusions from data distributed across institutions is a core problem in healthcare: pooling patient records would improve inference, but privacy regulations and the lack of a trusted central authority frequently delay multicenter studies. We develop a framework for differentially private distributed inference in which institutions repeatedly exchange log belief-ratio statistics subject to differential privacy (DP). With arithmetic and geometric averaging of beliefs, we control the false-negative and false-positive rates as functions of the privacy budget, communication rounds, and statistical separation between hypotheses, exposing a three-way trade-off among accuracy, communication, and privacy. We derive finite-sample bounds on the Type I and Type II error probabilities that allow distributed hypothesis testing at a target significance level. For distributed online learning from data streams (e.g., epidemiological surveillance or rolling recruitment), privacy noise vanishes asymptotically and online learning admits similar finite-sample guarantees. On simulated multicenter survival analyses using the AIDS Clinical Trials Group and an advanced-cancer cohort, and a simulated genetic association study over New York City hospitals, our method approaches the non-private baseline at a moderate privacy budget around 10, runs 10x to 1000x faster than homomorphic-encryption methods, and incurs up to 100x lower error than first-order private optimization methods. Finally, the level of aggregation is a primary design choice: federating at the organizational rather than the hospital level strengthens privacy, raises statistical power, and lowers communication and administrative burden, so data should be pooled within organizations before setting up federated analytics.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-16T15:04:49Z",
+  "last_updated": "2026-12-15T18:15:19Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2402.08156v9"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

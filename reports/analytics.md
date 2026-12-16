@@ -1,29 +1,29 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 95372
+**Total Entities Tracked**: 95447
 
 ## Category Distribution
 
 - **skills**: 31000
 - **prompts**: 27178
 - **instruction_tuning**: 21000
-- **datasets**: 3273
-- **models**: 2304
-- **cs.CV**: 2115
-- **news**: 1518
-- **dataset**: 1297
-- **cs.AI**: 1280
-- **cs.CL**: 1244
-- **text-generation**: 1026
-- **cs.LG**: 771
-- **cs.RO**: 322
-- **cs.CR**: 141
+- **datasets**: 3285
+- **models**: 2312
+- **cs.CV**: 2138
+- **news**: 1519
+- **dataset**: 1300
+- **cs.AI**: 1290
+- **cs.CL**: 1247
+- **text-generation**: 1027
+- **cs.LG**: 777
+- **cs.RO**: 325
+- **cs.CR**: 142
 - **cs.SE**: 108
 - **cs.IR**: 66
+- **cs.HC**: 60
 - **tool**: 60
-- **cs.HC**: 59
-- **cs.SD**: 53
-- **cs.CY**: 45
+- **cs.SD**: 54
+- **cs.CY**: 46
 - **cs.MA**: 34
 - **eess.IV**: 31
 - **quant-ph**: 25
@@ -37,8 +37,8 @@
 - **cs.GR**: 13
 - **cs.NI**: 13
 - **math.OC**: 13
+- **cs.NE**: 12
 - **cs.IT**: 11
-- **cs.NE**: 11
 - **stat.ME**: 11
 - **Backend**: 10
 - **Database**: 10
@@ -107,11 +107,11 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 32755
-- **ArXiv**: 6608
-- **Hugging Face**: 2034
-- **OpenAI Blog**: 1489
-- **HuggingFace Datasets**: 297
+- ****: 32775
+- **ArXiv**: 6658
+- **Hugging Face**: 2035
+- **OpenAI Blog**: 1490
+- **HuggingFace Datasets**: 300
 - **GitHub Trending**: 60
 - **BAIR Blog**: 29
 - **Backend**: 10
@@ -151,13 +151,13 @@
 
 ## Top Tags
 
-- **region:us**: 400
+- **region:us**: 404
 - **library:datasets**: 129
 - **library:mlcroissant**: 129
 - **modality:text**: 109
-- **text-generation**: 105
+- **text-generation**: 106
 - **language:en**: 98
-- **license:apache-2.0**: 92
+- **license:apache-2.0**: 93
 - **endpoints_compatible**: 88
 - **conversational**: 85
 - **library:polars**: 82
@@ -170,7 +170,7 @@
 - **library:dask**: 41
 - **text-generation-inference**: 40
 - **deploy:azure**: 39
-- **en**: 38
+- **en**: 39
 - **license:other**: 38
 - **task_categories:text-generation**: 38
 - **modality:tabular**: 36
@@ -182,7 +182,7 @@
 - **size_categories:100K<n<1M**: 29
 - **license:cc-by-4.0**: 28
 - **enterprise**: 25
-- **gguf**: 23
+- **gguf**: 24
 - **qwen3**: 23
 - **task_categories:robotics**: 23
 - **size_categories:1M<n<10M**: 18

@@ -396,6 +396,11 @@
 - **URL**: [https://openai.com/business/customer-stories/coderabbit-design-production-codex](https://openai.com/business/customer-stories/coderabbit-design-production-codex)
 
 ## 
+- **ID**: rss_https://openai.com/business/customer-stories/deutsche-telekom-iaw
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/customer-stories/deutsche-telekom-iaw](https://openai.com/business/customer-stories/deutsche-telekom-iaw)
+
+## 
 - **ID**: rss_https://openai.com/business/customer-stories/godaddy
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/customer-stories/godaddy](https://openai.com/business/customer-stories/godaddy)

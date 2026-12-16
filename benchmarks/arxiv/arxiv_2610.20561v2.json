@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.20561v2",
+  "schema_version": "1.0",
+  "name": "A$^3$PreCore: Gradient-Informed Rigid Registration Refinement for Native FLAIR-Space Brain-Mask Transfer",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.20561v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.20561v2",
+    "updated": "2026-12-15T18:20:13Z",
+    "published": "2026-10-14T17:48:44Z",
+    "title": "A$^3$PreCore: Gradient-Informed Rigid Registration Refinement for Native FLAIR-Space Brain-Mask Transfer",
+    "summary": "Accurate transfer of T$_1$-derived brain masks into native fluid-attenuated inversion recovery (FLAIR) space requires reliable registration. We propose A$^3$PreCore, a training-free, two-stage rigid-registration strategy aligning full-head, bias-corrected T$_1$-weighted images with native FLAIR. Mutual-information-based FLIRT initialization is followed by constrained local refinement integrating normalized mutual information (NMI), sign-invariant normalized gradient fields, and rigid-motion regularization. The final transformation propagates the unchanged anatomical source mask. Extended quantitative quality control (E-QC) characterizes mask geometry, image support, regional extent, and inter-method disagreement without composite scoring.\n  A$^3$PreCore was evaluated in 78 participants against fsl_anat, BET, ANTs Rigid, and SynthStrip. Gross misregistration occurred in 21/78 fsl_anat outputs (26.9%) versus 0/78 A$^3$PreCore outputs (95% confidence interval, 0-4.62%; exact McNemar $p=9.54\\times10^{-7}$). Ablation analysis showed a reduction from 12/78 failures with initialization alone to 0/78 with complete refinement. Among 57 cases without gross comparator misregistration, spatial agreement remained high (median Dice = 0.995). In method-blinded expert assessments, A$^3$PreCore ranked first in 35/40 participants (87.5%).\n  External reference-based validation in MRBrainS13 ($n=5$) and MRBrainS18 ($n=30$), using independently generated anatomical annotations, yielded the most favorable median volumetric and surface agreement for A$^3$PreCore, with median Dice coefficients of 0.911 and 0.898, respectively. Neither external dataset was used for method development or parameter selection. These findings support improved rigid mask-transfer reliability, while E-QC reveals complementary geometric discrepancies beyond conventional overlap measures.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-16T15:04:49Z",
+  "last_updated": "2026-12-15T18:20:13Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.20561v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

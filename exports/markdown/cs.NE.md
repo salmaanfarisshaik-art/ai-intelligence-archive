@@ -55,3 +55,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02426v1](http://arxiv.org/abs/2612.02426v1)
 
+## Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales
+- **ID**: arxiv_2612.25084v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25084v1](http://arxiv.org/abs/2612.25084v1)
+

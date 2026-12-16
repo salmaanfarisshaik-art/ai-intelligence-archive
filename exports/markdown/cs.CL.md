@@ -6145,6 +6145,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.13684v1](http://arxiv.org/abs/2612.13684v1)
 
+## AfricanHealth Lingual: A 546-Hour Parallel Scripted Maternal and Child Health Speech Corpus for Four Nigerian Languages
+- **ID**: arxiv_2612.14539v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.14539v2](http://arxiv.org/abs/2612.14539v2)
+
 ## ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization
 - **ID**: arxiv_2612.14550v2
 - **Source**: ArXiv
@@ -6219,4 +6224,14 @@
 - **ID**: arxiv_2612.22802v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.22802v1](http://arxiv.org/abs/2612.22802v1)
+
+## ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models
+- **ID**: arxiv_2612.24974v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24974v1](http://arxiv.org/abs/2612.24974v1)
+
+## Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory
+- **ID**: arxiv_2612.25039v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25039v1](http://arxiv.org/abs/2612.25039v1)
 

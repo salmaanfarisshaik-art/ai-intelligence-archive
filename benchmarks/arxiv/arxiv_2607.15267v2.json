@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2607.15267v2",
+  "schema_version": "1.0",
+  "name": "Pretraining Data Can Be Poisoned through Computational Propaganda",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2607.15267v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2607.15267v2",
+    "updated": "2026-12-15T18:49:08Z",
+    "published": "2026-07-16T17:56:05Z",
+    "title": "Pretraining Data Can Be Poisoned through Computational Propaganda",
+    "summary": "We demonstrate the feasibility of poisoning attacks on the massive and heterogeneous open web via the existing infrastructure of webpages. Specifically, we show that third-party content injection through public discussion interfaces can scalably poison scraped web data, the dominant data source of modern pretraining. To do this, we introduce HalfLife, a measurement framework for estimating pretraining data vulnerability through analysis of injection opportunities and poison survival through data pipelines. Applying HalfLife to Common Crawl webpages, we estimate that up to 3.5% of final web training documents can be affected by this poison. At web scale, this can affect more documents than all of Wikipedia as a contributing data source. Finally, we pretrain a ladder of 65M to 1.3B parameter models on web pages with small rates of comment poisoning, and find consistent shifts in model behavior across scale. The feasibility of poisoning beyond the limited data sources explored by prior work emphasizes the threat that pretraining data poisoning can pose, especially since attacks can be difficult to detect and potentially irrecoverable.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-16T15:04:49Z",
+  "last_updated": "2026-12-15T18:49:08Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2607.15267v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

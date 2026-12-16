@@ -1885,6 +1885,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_decentfuture_deepseek_v4_1_flash_1017_dsx_t16",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_lxe_deepseek_v4_1_flash_1017_dsx_t16",
       "match_type": "exact",
       "score": 1.5
@@ -2530,11 +2535,6 @@
       "entity_id": "alpaca_4537972107420623030",
       "match_type": "exact",
       "score": 1.0
-    },
-    {
-      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
-      "match_type": "exact",
-      "score": 1.0
     }
   ],
   "5258": [
@@ -2677,6 +2677,13 @@
   "530s": [
     {
       "entity_id": "alpaca_6958430667770014267",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
+  "531": [
+    {
+      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
       "match_type": "exact",
       "score": 1.0
     }
@@ -3088,6 +3095,11 @@
   ],
   "546": [
     {
+      "entity_id": "arxiv_2612.14539v2",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "alpaca_3222681582142133907",
       "match_type": "exact",
       "score": 1.0
@@ -3221,6 +3233,11 @@
     },
     {
       "entity_id": "alpaca_7228851699775941161",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_lmarena_ai_arena_human_preference_55k",
       "match_type": "exact",
       "score": 1.0
     },
@@ -3368,6 +3385,13 @@
       "score": 1.0
     }
   ],
+  "556": [
+    {
+      "entity_id": "dataset_amurbear_suda_400k",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "557": [
     {
       "entity_id": "alpaca_-289406653926204979",
@@ -3405,6 +3429,11 @@
     }
   ],
   "55k": [
+    {
+      "entity_id": "dataset_lmarena_ai_arena_human_preference_55k",
+      "match_type": "exact",
+      "score": 1.0
+    },
     {
       "entity_id": "dataset_nvidia_physicalai_robotics_manipulation_kitchen_demos",
       "match_type": "exact",
@@ -3825,6 +3854,11 @@
   "573": [
     {
       "entity_id": "alpaca_5035877290739277038",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
       "match_type": "exact",
       "score": 1.0
     }
@@ -4717,6 +4751,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_replicaverse_replica_predictors",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_togethercomputer_coderforge_preview",
       "match_type": "exact",
       "score": 1.0
@@ -4829,13 +4868,6 @@
     },
     {
       "entity_id": "dataset_ipec_community_fractal20220817_data_lerobot",
-      "match_type": "exact",
-      "score": 1.0
-    }
-  ],
-  "5996": [
-    {
-      "entity_id": "dataset_beketov027_soccer_eval_clips",
       "match_type": "exact",
       "score": 1.0
     }

@@ -1610,3 +1610,18 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.24235v1](http://arxiv.org/abs/2612.24235v1)
 
+## Hierarchical Policy Learning for Dexterous Manipulation: Status and Future
+- **ID**: arxiv_2612.24999v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24999v1](http://arxiv.org/abs/2612.24999v1)
+
+## RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents
+- **ID**: arxiv_2612.25122v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25122v1](http://arxiv.org/abs/2612.25122v1)
+
+## PokeBot: Physics-Ready Digital Twins from a Phone and a Poke
+- **ID**: arxiv_2612.25144v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25144v1](http://arxiv.org/abs/2612.25144v1)
+

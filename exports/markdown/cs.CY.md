@@ -225,3 +225,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.04312v1](http://arxiv.org/abs/2612.04312v1)
 
+## Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs
+- **ID**: arxiv_2612.25052v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25052v1](http://arxiv.org/abs/2612.25052v1)
+

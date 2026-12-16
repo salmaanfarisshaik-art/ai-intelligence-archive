@@ -1,0 +1,32 @@
+{
+  "_id": "6633e2b7ef552142ec3958c8",
+  "id": "lmarena-ai/arena-human-preference-55k",
+  "author": "lmarena-ai",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2024-05-17T03:04:04.000Z",
+  "likes": 164,
+  "private": false,
+  "sha": "18c298340948c0e7f7727399fd459cca6ce0ca6f",
+  "description": "Dataset for Kaggle competition on predicting human preference on Chatbot Arena battles. \nThe training dataset includes over 55,000 real-world user and LLM conversations and user preferences across over 70 state-of-the-art LLMs, such as GPT-4, Claude 2, Llama 2, Gemini, and Mistral models.\nEach sample represents a battle consisting of 2 LLMs which answer the same question, with a user label of either prefer model A, prefer model B, tie, or tie (both bad).\n\n\t\n\t\t\n\t\n\t\n\t\tCitation\n\t\n\nPlease cite the… See the full description on the dataset page: https://huggingface.co/datasets/lmarena-ai/arena-human-preference-55k.",
+  "downloads": 58779,
+  "tags": [
+    "task_categories:text-classification",
+    "language:en",
+    "license:apache-2.0",
+    "size_categories:10K<n<100K",
+    "format:csv",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2403.04132",
+    "region:us"
+  ],
+  "createdAt": "2024-05-02T19:00:07.000Z",
+  "key": "",
+  "unique_id": "dataset_lmarena_ai_arena_human_preference_55k",
+  "schema_version": "1.0"
+}

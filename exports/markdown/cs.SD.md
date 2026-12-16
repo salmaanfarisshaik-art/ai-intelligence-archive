@@ -265,3 +265,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.17263v1](http://arxiv.org/abs/2612.17263v1)
 
+## Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry
+- **ID**: arxiv_2612.25128v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25128v1](http://arxiv.org/abs/2612.25128v1)
+

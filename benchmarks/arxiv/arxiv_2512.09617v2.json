@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2512.09617v2",
+  "schema_version": "1.0",
+  "name": "FROMAT: Tri-Stream Feature Routing for Material Appearance Transfer in Generative Novel View Synthesis",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2512.09617v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2512.09617v2",
+    "updated": "2026-12-15T18:52:36Z",
+    "published": "2025-12-10T13:06:40Z",
+    "title": "FROMAT: Tri-Stream Feature Routing for Material Appearance Transfer in Generative Novel View Synthesis",
+    "summary": "We present Tri-Stream Feature Routing, a lightweight adaptation framework that enables precise appearance control, including textures, materials, and lighting, within 3D-consistent novel view synthesis (NVS) diffusion models. As generative models increasingly produce frame sequences along complex camera trajectories, the ability to manipulate an object's appearance without compromising its underlying structure becomes critical. Existing frame-based diffusion approaches struggle to decouple appearance from identity, often yielding distorted geometries or failing to reflect visual cues from an appearance exemplar. Our method addresses these limitations through a self-attention-based adaptation mechanism that learns to route appearance features from a reference image and identity features from the input object, fusing them via a lightweight optimization. This guides the diffusion model to generate faithful, 3D-consistent images of a target object with the desired appearance. Notably, our method learns this generalized routing mechanism from only a few positive examples and generalizes to novel objects and materials. We demonstrate high-quality visual outputs with complex appearance modifications when integrated with state-of-the-art NVS models such as Stable Virtual Camera and Era3D.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-16T15:04:49Z",
+  "last_updated": "2026-12-15T18:52:36Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2512.09617v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

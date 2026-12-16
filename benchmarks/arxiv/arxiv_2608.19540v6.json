@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2608.19540v6",
+  "schema_version": "1.0",
+  "name": "Continuous Adversarial MeanFlow for Few-Step Generative Adaptation from Any Parameterization",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2608.19540v6",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2608.19540v6",
+    "updated": "2026-12-15T18:01:07Z",
+    "published": "2026-08-20T01:20:31Z",
+    "title": "Continuous Adversarial MeanFlow for Few-Step Generative Adaptation from Any Parameterization",
+    "summary": "Training fast generators on new domains with limited data remains challenging for two reasons. First, adapting a pretrained diffusion or flow model leaves its costly multi-step sampling intact, and existing acceleration methods are tied to specific source parameterizations (x, epsilon, v, or u). Second, while adversarial post-training sharpens generation quality, existing criteria each cover only one end of the step range. Discrete criteria lose their signal as the jump shrinks, while continuous criteria misjudge the large jumps of few-step sampling. Neither fits MeanFlow (MF) models, which predict average velocities over intervals of any length. We propose MeanFlow-Transfer (MF-T), which adapts a source domain model of any parameterization and compresses it into a few-step MF generator through a common velocity map. We then introduce Continuous Adversarial MeanFlow (CAMF), which scores the change of a learned potential along each predicted interval jump of MF. CAMF needs no gradient penalty or Jacobian-vector product (JVP), and remains well-conditioned across all interval lengths. Adapting four ImageNet-based source models (DiT-epsilon, SiT-v, JiT-x, iMF-u) to five target domains, MF-T+CAMF approaches or exceeds the fine-tuned many-step teacher in FID and FDD at up to 125x fewer Neural Function Evaluations (NFEs). Further, CAMF improves MF-T's few-step FID by ~30% on average, outperforming prior adversarial post-training on iMF at every NFE.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-16T15:04:49Z",
+  "last_updated": "2026-12-15T18:01:07Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2608.19540v6"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

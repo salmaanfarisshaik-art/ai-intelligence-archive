@@ -290,6 +290,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2508.01312v6](http://arxiv.org/abs/2508.01312v6)
 
+## Rethinking Key-frame-based Micro-expression Recognition: A Robust and Accurate Framework Against Key-frame Errors
+- **ID**: arxiv_2508.06640v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2508.06640v2](http://arxiv.org/abs/2508.06640v2)
+
 ## DOD-SA: Infrared-Visible Decoupled Object Detection with Single-Modality Annotations
 - **ID**: arxiv_2508.10445v2
 - **Source**: ArXiv
@@ -549,6 +554,11 @@
 - **ID**: arxiv_2512.09373v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2512.09373v3](http://arxiv.org/abs/2512.09373v3)
+
+## FROMAT: Tri-Stream Feature Routing for Material Appearance Transfer in Generative Novel View Synthesis
+- **ID**: arxiv_2512.09617v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2512.09617v2](http://arxiv.org/abs/2512.09617v2)
 
 ## PoseGAM: Robust Unseen Object Pose Estimation via Geometry-Aware Multi-View Reasoning
 - **ID**: arxiv_2512.10840v2
@@ -864,6 +874,11 @@
 - **ID**: arxiv_2603.13652v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2603.13652v3](http://arxiv.org/abs/2603.13652v3)
+
+## FreeTalk: Emotional Topology-Free 3D Talking Heads
+- **ID**: arxiv_2603.15512v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2603.15512v2](http://arxiv.org/abs/2603.15512v2)
 
 ## Self-Distillation of Hidden Layers for Self-Supervised Representation Learning
 - **ID**: arxiv_2603.15553v2
@@ -6840,6 +6855,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.20561v1](http://arxiv.org/abs/2610.20561v1)
 
+## A$^3$PreCore: Gradient-Informed Rigid Registration Refinement for Native FLAIR-Space Brain-Mask Transfer
+- **ID**: arxiv_2610.20561v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.20561v2](http://arxiv.org/abs/2610.20561v2)
+
 ## Any Time, Any Space: A World-State-Centric Framework for Agentic Video Generation
 - **ID**: arxiv_2610.20571v1
 - **Source**: ArXiv
@@ -10445,6 +10465,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.19038v1](http://arxiv.org/abs/2612.19038v1)
 
+## PowerCAR: Power Diagrams for Convex Approximate Reconstruction
+- **ID**: arxiv_2612.20341v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.20341v2](http://arxiv.org/abs/2612.20341v2)
+
 ## FoldGI: Folding Iterative Optimization into Feedforward Prediction and Learned Refinement for Fast 2D Gaussian Image Representation
 - **ID**: arxiv_2612.22691v1
 - **Source**: ArXiv
@@ -10574,4 +10599,94 @@
 - **ID**: arxiv_2612.24253v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.24253v1](http://arxiv.org/abs/2612.24253v1)
+
+## MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation
+- **ID**: arxiv_2612.24963v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24963v1](http://arxiv.org/abs/2612.24963v1)
+
+## Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links
+- **ID**: arxiv_2612.24993v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24993v1](http://arxiv.org/abs/2612.24993v1)
+
+## TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization
+- **ID**: arxiv_2612.25006v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25006v1](http://arxiv.org/abs/2612.25006v1)
+
+## CSVR: Code as a World Simulator, Video Models as Real-Time Renderers
+- **ID**: arxiv_2612.25010v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25010v1](http://arxiv.org/abs/2612.25010v1)
+
+## BADAS-3-Edge: A Driving World Model That Runs on the Dashcam
+- **ID**: arxiv_2612.25011v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25011v1](http://arxiv.org/abs/2612.25011v1)
+
+## IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing
+- **ID**: arxiv_2612.25016v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25016v1](http://arxiv.org/abs/2612.25016v1)
+
+## Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning
+- **ID**: arxiv_2612.25035v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25035v1](http://arxiv.org/abs/2612.25035v1)
+
+## NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models
+- **ID**: arxiv_2612.25045v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25045v1](http://arxiv.org/abs/2612.25045v1)
+
+## Understanding and Computing Spatial Frequency Masks in SASNet
+- **ID**: arxiv_2612.25056v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25056v1](http://arxiv.org/abs/2612.25056v1)
+
+## Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation
+- **ID**: arxiv_2612.25124v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25124v1](http://arxiv.org/abs/2612.25124v1)
+
+## KAAN: Kolmogorov-Arnold attention network for medical image segmentation
+- **ID**: arxiv_2612.25130v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25130v1](http://arxiv.org/abs/2612.25130v1)
+
+## OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy
+- **ID**: arxiv_2612.25136v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25136v1](http://arxiv.org/abs/2612.25136v1)
+
+## SELFPro: Single Image to Editable Element-Level Facade Programs
+- **ID**: arxiv_2612.25137v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25137v1](http://arxiv.org/abs/2612.25137v1)
+
+## BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget
+- **ID**: arxiv_2612.25139v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25139v1](http://arxiv.org/abs/2612.25139v1)
+
+## Tour the World Using Internet Photos
+- **ID**: arxiv_2612.25140v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25140v1](http://arxiv.org/abs/2612.25140v1)
+
+## SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards
+- **ID**: arxiv_2612.25141v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25141v1](http://arxiv.org/abs/2612.25141v1)
+
+## MapSplat: Feed-Forward Geometry Beyond Visible Surfaces
+- **ID**: arxiv_2612.25145v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25145v1](http://arxiv.org/abs/2612.25145v1)
+
+## ReSight: Agentic Tracking for Referring Video Object Segmentation
+- **ID**: arxiv_2612.25148v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25148v1](http://arxiv.org/abs/2612.25148v1)
 

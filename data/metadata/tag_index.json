@@ -222,7 +222,8 @@
     "hf_ds_67e58fa6625f0f6c8447f37c"
   ],
   "abliterated": [
-    "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+    "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
   ],
   "abliteration": [
     "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF"
@@ -1095,6 +1096,7 @@
     "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF"
   ],
   "base_model:Qwen/Qwen4-35B-A3B": [
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_strata-engine_Qwen4-35B-A3B-Strata"
   ],
   "base_model:deepseek-ai/DeepSeek-V3.2-Exp-Base": [
@@ -1244,6 +1246,7 @@
     "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF"
   ],
   "base_model:quantized:Qwen/Qwen4-35B-A3B": [
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_strata-engine_Qwen4-35B-A3B-Strata"
   ],
   "base_model:quantized:deepseek-ai/DeepSeek-V4-Flash": [
@@ -1768,6 +1771,9 @@
     "hf_nvidia_NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4",
     "hf_nvidia_NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4"
   ],
+  "decensored": [
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
+  ],
   "decision-engine": [
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit"
   ],
@@ -2048,6 +2054,7 @@
     "hf_HuggingFaceTB_SmolLM2-135M",
     "hf_HuggingFaceTB_SmolLM2-135M-Instruct",
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_OsaurusAI_Diplodocus-preview-GGUF",
     "hf_Qwen_Qwen-72B",
     "hf_Qwen_Qwen2-1.5B-Instruct",
@@ -2562,6 +2569,7 @@
     "hf_DavidAU_LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF",
     "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_OsaurusAI_Diplodocus-preview-GGUF",
     "hf_antirez_deepseek-v4-gguf",
     "hf_deepreinforce-ai_Ornith-1.0-9B-GGUF",
@@ -2689,7 +2697,8 @@
     "hf_ds_69cf1925c61c6c0fbb866b5d"
   ],
   "heretic": [
-    "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+    "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
   ],
   "hi": [
     "hf_DavidAU_LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF",
@@ -2822,6 +2831,7 @@
     "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF",
     "hf_CMSManhattan_JiRackUltra_1b",
     "hf_DavidAU_LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF",
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_nvidia_NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
     "hf_nvidia_NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4",
     "hf_nvidia_NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4"
@@ -5316,6 +5326,7 @@
     "hf_HuggingFaceTB_SmolLM2-135M",
     "hf_HuggingFaceTB_SmolLM2-135M-Instruct",
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_OsaurusAI_Diplodocus-preview-GGUF",
     "hf_Qwen_Qwen2-1.5B-Instruct",
     "hf_Qwen_Qwen2.5-0.5B-Instruct",
@@ -5673,6 +5684,7 @@
   "llama.cpp": [
     "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF",
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_OsaurusAI_Diplodocus-preview-GGUF",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
@@ -6110,6 +6122,7 @@
     "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF",
     "hf_DavidAU_LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF",
     "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_antirez_deepseek-v4-gguf",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
     "hf_kindlingai_glm-5.3-exlr8-k2-k3-k4",
@@ -6610,6 +6623,7 @@
     "hf_unsloth_Qwen3-Coder-Next-GGUF"
   ],
   "qwen4": [
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_strata-engine_Qwen4-35B-A3B-Strata"
   ],
   "rag": [
@@ -6671,6 +6685,7 @@
     "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
     "hf_MiniMaxAI_MiniMax-M2.7",
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_OsaurusAI_Diplodocus-preview-GGUF",
     "hf_Qwen_Qwen-72B",
     "hf_Qwen_Qwen2-1.5B-Instruct",
@@ -6886,11 +6901,13 @@
     "hf_ds_69a389155b0ec60eb1032f67",
     "hf_ds_69a471da5b0ec60eb113b4c1",
     "hf_ds_69a64e75c02ff4af5432f62a",
+    "hf_ds_69a7c454c6caa8d508b8428b",
     "hf_ds_69aeca98da1fe7c6cd62840f",
     "hf_ds_69af8a70d620f76274dcd367",
     "hf_ds_69af8aeeec432ae4abac9fd4",
     "hf_ds_69b0d60653fc22f5d5d3c07f",
     "hf_ds_69b169093bb915e5a938f797",
+    "hf_ds_69b24164d77b87bf05fa3a51",
     "hf_ds_69b2bde899b45e116cbdf862",
     "hf_ds_69b3d79d63e7af41d98f1fd5",
     "hf_ds_69b53151d3cc52f95d53bcbb",
@@ -6908,6 +6925,7 @@
     "hf_ds_69d94b0139920e2fc8631756",
     "hf_ds_69dae1cf769d72f81f71c82c",
     "hf_ds_69dea0a636a3f56ff6f91b7f",
+    "hf_ds_69deab64237ca5f065c4486c",
     "hf_ds_69e2200384095e8257fe5be2",
     "hf_ds_69e6aa6a6c2bdbeca4448187",
     "hf_ds_69e7409e244b695efe87097a",
@@ -8020,6 +8038,7 @@
     "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
     "hf_MiniMaxAI_MiniMax-M2.7",
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_OsaurusAI_Diplodocus-preview-GGUF",
     "hf_Qwen_Qwen-72B",
     "hf_Qwen_Qwen2-1.5B-Instruct",
@@ -8338,7 +8357,8 @@
   "uncensored": [
     "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
     "hf_Andycurrent_Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_GGUF",
-    "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF"
+    "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
   ],
   "unsloth": [
     "hf_unsloth_Qwen3-Coder-30B-A3B-Instruct-GGUF",

@@ -5,6 +5,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2311.18029v2](http://arxiv.org/abs/2311.18029v2)
 
+## Differentially Private Distributed Inference for Multicenter Clinical Studies
+- **ID**: arxiv_2402.08156v9
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2402.08156v9](http://arxiv.org/abs/2402.08156v9)
+
 ## Implicit Regularization via Spectral Neural Networks and Non-linear Matrix Sensing
 - **ID**: arxiv_2402.17595v2
 - **Source**: ArXiv
@@ -1665,6 +1670,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.19181v1](http://arxiv.org/abs/2608.19181v1)
 
+## Continuous Adversarial MeanFlow for Few-Step Generative Adaptation from Any Parameterization
+- **ID**: arxiv_2608.19540v6
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.19540v6](http://arxiv.org/abs/2608.19540v6)
+
 ## Credit Without Ground Truth: Auditing Step-Level Credit Assignment in LLM Agents Against Executed Replay
 - **ID**: arxiv_2608.19760v2
 - **Source**: ArXiv
@@ -3310,6 +3320,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.19218v1](http://arxiv.org/abs/2611.19218v1)
 
+## LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transformers
+- **ID**: arxiv_2611.19649v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.19649v2](http://arxiv.org/abs/2611.19649v2)
+
 ## Differentiable Exact Learning
 - **ID**: arxiv_2611.21486v1
 - **Source**: ArXiv
@@ -3854,4 +3869,19 @@
 - **ID**: arxiv_2612.24203v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.24203v1](http://arxiv.org/abs/2612.24203v1)
+
+## Relay or Counterweight? Downstream Responses to Hidden-Unit and Attention-Head Ablation
+- **ID**: arxiv_2612.25014v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25014v1](http://arxiv.org/abs/2612.25014v1)
+
+## Theta: A Foundation Model of Neural Networks
+- **ID**: arxiv_2612.25075v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25075v1](http://arxiv.org/abs/2612.25075v1)
+
+## Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models
+- **ID**: arxiv_2612.25092v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25092v1](http://arxiv.org/abs/2612.25092v1)
 
