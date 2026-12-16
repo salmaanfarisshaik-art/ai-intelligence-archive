@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.24253v1",
+  "schema_version": "1.0",
+  "name": "Boundary and Fixture Guided Floorplan Refinement for 3D Indoor Reconstruction",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.24253v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.24253v1",
+    "updated": "2026-12-15T11:18:12Z",
+    "published": "2026-12-15T11:18:12Z",
+    "title": "Boundary and Fixture Guided Floorplan Refinement for 3D Indoor Reconstruction",
+    "summary": "Reconstructing compact and editable 3D indoor models from multi-view RGB images remains challenging because noisy and incomplete scene geometry often leads to missing rooms and incorrectly merged regions. This paper presents a floorplan-mediated reconstruction framework that refines an initial vectorized layout using architectural openings and interior fixtures as complementary structural evidence. Fixture-guided room proposal uses the spatial extents of furnishings outside the predicted layout to recover omitted rooms, while opening-guided region partitioning introduces wall separators to divide incorrectly merged regions. The resulting floorplan explicitly represents architectural structures and fixtures, enabling direct conversion into a compact and editable 3D model. Experiments on the HouseLayout3D benchmark demonstrate improved 3D structural accuracy over representative baselines using only RGB observations. Further evaluation shows that the refinement mitigates the degradation caused by RGB-derived geometry. Component-wise ablations confirm that both refinement stages independently improve floorplan accuracy, with their combination achieving the highest F1 scores.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-16T03:28:59Z",
+  "last_updated": "2026-12-15T11:18:12Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.24253v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.24193v1",
+  "schema_version": "1.0",
+  "name": "UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.24193v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.24193v1",
+    "updated": "2026-12-15T10:39:43Z",
+    "published": "2026-12-15T10:39:43Z",
+    "title": "UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction",
+    "summary": "Streaming video interaction requires a model to keep perceiving an evolving video while deciding when to respond and generating complete answers. Existing single-model approaches place perception and generation inside one sequence, forcing a trade-off between blocking new frames until an answer ends and splitting answers across interleaved frames in a way that breaks offline complete-answer supervision, whereas multi-model systems split parameters across roles. We present UniVIA, a unified video intelligence architecture that serves offline video understanding and full-duplex streaming interaction with one shared vision-language model by decoupling perception and generation in execution state rather than in weights. At inference, an asynchronous fork-and-commit mechanism keeps a persistent parent stream watching incoming frames while each trigger forks a child stream over shared KV-cache pages to decode a complete answer from a fixed causal snapshot and commit it back as memory. To align training and data with this boundary, we build a causal streaming pipeline with coarse-to-fine onset localization and prefix-only answer generation, reorder offline video QA into question-first sequences (QVA), split episodes into response-ended delayed-commit samples, and optimize sparse triggers with a Segment-Balanced Focal Loss (SBFL). Across StreamingBench, OVO-Bench, OmniMMI, and eleven offline video metrics, our 8B model improves over its base VLM on every comparable streaming metric and eight of eleven offline metrics, while our 9B model ranks first among open-source models on seven of ten streaming tasks and nine of eleven offline metrics. Meanwhile, asynchronous forking keeps the added perception delay from answering within 63-94 ms at 1 FPS for answers up to 1,024 tokens.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-16T03:28:59Z",
+  "last_updated": "2026-12-15T10:39:43Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.24193v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

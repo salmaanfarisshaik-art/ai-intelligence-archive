@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.09642v2",
+  "schema_version": "1.0",
+  "name": "Persona Lives in the Window: Activation Forgets, Text Remembers",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.09642v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.09642v2",
+    "updated": "2026-12-15T09:58:48Z",
+    "published": "2026-12-06T11:32:35Z",
+    "title": "Persona Lives in the Window: Activation Forgets, Text Remembers",
+    "summary": "When a conversational persona slides, does the slide live in a hidden state the model carries forward or in the text of the window? By intervention, the answer is the window. Force applied to the activations leaves no vector-specific trace and is forgotten within a turn. Escalating text in the window carries the persona; neutral text overwrites it; a slid persona resets when writes stop -- the window carries what was written, not what was asked for. On reset trajectories a one-parameter tracking law x_{t+1} = alpha x* + (1-alpha) x_t (setpoint measured, fit per architecture, validated leave-one-trajectory-out) separates architectures by 4x (alpha-hat = 0.98 +/- 0.05 vs 0.22 +/- 0.04). Refitted on escalation trajectories the law collapses to history-only for Qwen (0.03) while Llama's rate is unchanged (0.22): tracking is protocol-dependent, and on this pair the architecture difference sits in reset speed -- Qwen resets in one turn but follows its own history under escalation; Llama tracks slowly in both. A twelve-tier scale ladder (Qwen3.5 0.8B-35B-A3B with base pairs, Llama-3.2-3B, a 4-bit bridge anchor) reproduces the escalation side at most tiers (alpha-hat_esc ~ 0) but the reset rate is not a family constant and Qwen2.5-0.5B's one-turn reset does not reappear on the Qwen3.5 ladder. No activation-inertia term survives out-of-sample falsification. Self-stabilization -- own replies halving persona drift -- replicates across 3 seeds on both aligned architectures and inverts or vanishes in base checkpoints: trained, not architectural. Overwriting assistant-history residuals collapses the written persona in 3/3 tests, and survives at 7B under a quantization-matched comparison. Prompt anchoring is partial and silent in failure; a generation-time counter-vector holds all architectures. Trait geometry is conserved cross-architecture (rho = 0.90) while function is family-local.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-16T03:28:59Z",
+  "last_updated": "2026-12-15T09:58:48Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.09642v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

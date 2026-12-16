@@ -290,6 +290,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.04167v1](http://arxiv.org/abs/2609.04167v1)
 
+## Building a research-software catalog with a coding agent: from hackathon prototype to public deployment
+- **ID**: arxiv_2609.04711v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.04711v2](http://arxiv.org/abs/2609.04711v2)
+
 ## From Reading Code to Reading Spec: A Verified Layer for LLM-Driven Codebase Maintenance
 - **ID**: arxiv_2609.06383v2
 - **Source**: ArXiv
@@ -529,4 +534,9 @@
 - **ID**: arxiv_2612.11660v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.11660v1](http://arxiv.org/abs/2612.11660v1)
+
+## Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis
+- **ID**: arxiv_2612.24182v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24182v1](http://arxiv.org/abs/2612.24182v1)
 

@@ -115,6 +115,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.11662v1](http://arxiv.org/abs/2612.11662v1)
 
+## Quantum Memory beyond Classical Bounds for Long-Context Language Models
+- **ID**: arxiv_2612.16703v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.16703v2](http://arxiv.org/abs/2612.16703v2)
+
 ## AI-enhanced sampling efficiency in sample-based quantum diagonalization for Hamiltonian simulations demonstrated on a large-scale molecule dataset
 - **ID**: arxiv_2612.18880v1
 - **Source**: ArXiv

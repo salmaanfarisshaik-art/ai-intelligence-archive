@@ -130,6 +130,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2510.04399v3](http://arxiv.org/abs/2510.04399v3)
 
+## From Search to Policy: Thompson Sampling Trees for Robust LLM Code Refinement
+- **ID**: arxiv_2510.06878v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2510.06878v2](http://arxiv.org/abs/2510.06878v2)
+
 ## Learning to Make Friends: Coaching LLM Agents toward Emergent Social Ties
 - **ID**: arxiv_2510.19299v2
 - **Source**: ArXiv
@@ -1115,6 +1120,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.11436v2](http://arxiv.org/abs/2607.11436v2)
 
+## In-Context Reinforcement Learning under Non-Stationarity: A Survey
+- **ID**: arxiv_2607.11906v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.11906v2](http://arxiv.org/abs/2607.11906v2)
+
 ## Atomic Units of X: The Compression Layer of Intelligence
 - **ID**: arxiv_2607.12634v2
 - **Source**: ArXiv
@@ -1704,6 +1714,11 @@
 - **ID**: arxiv_2608.02879v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.02879v2](http://arxiv.org/abs/2608.02879v2)
+
+## Analysis of Inverse Relation Directionality in Large Language Models
+- **ID**: arxiv_2608.03512v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.03512v3](http://arxiv.org/abs/2608.03512v3)
 
 ## When Outputs Disperse, Does Epistemic Revision Follow? A Black-Box Diagnostic for Machine Collectives
 - **ID**: arxiv_2608.03722v2
@@ -5000,6 +5015,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.03641v1](http://arxiv.org/abs/2611.03641v1)
 
+## Large Language Model-Assisted Adaptive Heuristic Search for Agile Earth Observation Satellite Scheduling
+- **ID**: arxiv_2611.04458v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.04458v2](http://arxiv.org/abs/2611.04458v2)
+
 ## JHiMA-WebRL: A Joint Hierarchical Multi-Agent Reinforcement Learning Framework for Long-Horizon Web Tasks
 - **ID**: arxiv_2611.05263v1
 - **Source**: ArXiv
@@ -6349,4 +6369,34 @@
 - **ID**: arxiv_2612.22815v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.22815v1](http://arxiv.org/abs/2612.22815v1)
+
+## Reasoning Geometry Guides Agentic Reinforcement Learning
+- **ID**: arxiv_2612.24136v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24136v1](http://arxiv.org/abs/2612.24136v1)
+
+## Complete Conflict-Based Search for Multi-Agent Path Finding
+- **ID**: arxiv_2612.24166v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24166v1](http://arxiv.org/abs/2612.24166v1)
+
+## Learning Notions of Responsibility: From PAC Learnability to Neural Networks and LLMs
+- **ID**: arxiv_2612.24168v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24168v1](http://arxiv.org/abs/2612.24168v1)
+
+## Expert Modulated Safety Shields
+- **ID**: arxiv_2612.24183v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24183v1](http://arxiv.org/abs/2612.24183v1)
+
+## SPOT: Spotting Product incOnsistencies Through Multimodal Representation Learning
+- **ID**: arxiv_2612.24215v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24215v1](http://arxiv.org/abs/2612.24215v1)
+
+## AISS: An Ontology for Aircraft Turnaround Operations and Event Confirmation
+- **ID**: arxiv_2612.24231v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24231v1](http://arxiv.org/abs/2612.24231v1)
 

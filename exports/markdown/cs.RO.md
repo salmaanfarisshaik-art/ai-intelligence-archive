@@ -1525,6 +1525,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.06308v1](http://arxiv.org/abs/2612.06308v1)
 
+## Multi-Evidence Attention for Autonomous Driving Planners
+- **ID**: arxiv_2612.07348v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.07348v2](http://arxiv.org/abs/2612.07348v2)
+
 ## A Simple World Action Model
 - **ID**: arxiv_2612.07966v1
 - **Source**: ArXiv
@@ -1594,4 +1599,14 @@
 - **ID**: arxiv_2612.22782v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.22782v1](http://arxiv.org/abs/2612.22782v1)
+
+## Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality
+- **ID**: arxiv_2612.24210v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24210v1](http://arxiv.org/abs/2612.24210v1)
+
+## ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree
+- **ID**: arxiv_2612.24235v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24235v1](http://arxiv.org/abs/2612.24235v1)
 

@@ -1,0 +1,20 @@
+{
+  "_id": "6ab4280033ecb3e010e3d101",
+  "id": "ShoaibSSM/hallucination-portability-revision",
+  "author": "ShoaibSSM",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-10-10T17:06:12.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "545db8f5542a32e4a248b0030d336f392d5f2ee1",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tHallucination probe portability revision\n\t\n\nFirst GPU round is ready: new representation corpora for Ministral-3-8B-Base-2512 and Qwen3-8B, using pinned model/dataset revisions. Each has 5,000 training, 1,000 development, and 1,000 test SQuAD v2 examples. Development/test contexts do not overlap. This is a new controlled training/adaptation dataset, not a claim to reproduce the old split.\nRun in your independent terminal:\ncd /home/jovyan/hallucination-portability\nexport… See the full description on the dataset page: https://huggingface.co/datasets/ShoaibSSM/hallucination-portability-revision.",
+  "downloads": 58280,
+  "tags": [
+    "region:us"
+  ],
+  "createdAt": "2026-09-23T19:26:56.000Z",
+  "key": "",
+  "unique_id": "dataset_shoaibssm_hallucination_portability_revision",
+  "schema_version": "1.0"
+}

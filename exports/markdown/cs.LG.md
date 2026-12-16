@@ -505,6 +505,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.15613v4](http://arxiv.org/abs/2604.15613v4)
 
+## Late Fusion Neural Operators for Extrapolation Across Parameter Space in Partial Differential Equations
+- **ID**: arxiv_2604.16721v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.16721v2](http://arxiv.org/abs/2604.16721v2)
+
 ## AutoOR: Scalably Post-training LLMs to Autoformalize Operations Research Problems
 - **ID**: arxiv_2604.16804v3
 - **Source**: ArXiv
@@ -764,6 +769,11 @@
 - **ID**: arxiv_2606.02134v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.02134v2](http://arxiv.org/abs/2606.02134v2)
+
+## FederatedSkill: Federated Learning for Agentic Skill Evolution
+- **ID**: arxiv_2606.03143v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.03143v2](http://arxiv.org/abs/2606.03143v2)
 
 ## CaliDist: Calibrating Large Language Models via Behavioral Robustness to Distraction
 - **ID**: arxiv_2606.05799v2
@@ -3680,6 +3690,16 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.09363v2](http://arxiv.org/abs/2612.09363v2)
 
+## When There Is No Task: The Default Assistant Mode of Instruction-Tuned LLMs
+- **ID**: arxiv_2612.09633v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.09633v2](http://arxiv.org/abs/2612.09633v2)
+
+## Persona Lives in the Window: Activation Forgets, Text Remembers
+- **ID**: arxiv_2612.09642v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.09642v2](http://arxiv.org/abs/2612.09642v2)
+
 ## What Learned KV-Cache Compensation Actually Repairs
 - **ID**: arxiv_2612.11620v1
 - **Source**: ArXiv
@@ -3699,6 +3719,11 @@
 - **ID**: arxiv_2612.11691v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.11691v1](http://arxiv.org/abs/2612.11691v1)
+
+## The Nature of Optimization in Deep Learning
+- **ID**: arxiv_2612.12284v5
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.12284v5](http://arxiv.org/abs/2612.12284v5)
 
 ## Recovery, Transfer and Forgetting with On-Policy Distillation
 - **ID**: arxiv_2612.13544v1
@@ -3809,4 +3834,24 @@
 - **ID**: arxiv_2612.22806v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.22806v1](http://arxiv.org/abs/2612.22806v1)
+
+## The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models
+- **ID**: arxiv_2612.24159v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24159v1](http://arxiv.org/abs/2612.24159v1)
+
+## From Offline Trajectories to Online Adaptation: A Multimodal JEPA Pretraining Study on Pokemon Red
+- **ID**: arxiv_2612.24160v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24160v1](http://arxiv.org/abs/2612.24160v1)
+
+## A Scalable Autoregressive Foundation Model for Versatile Cardiovascular Signal Generation
+- **ID**: arxiv_2612.24164v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24164v1](http://arxiv.org/abs/2612.24164v1)
+
+## AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity
+- **ID**: arxiv_2612.24203v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24203v1](http://arxiv.org/abs/2612.24203v1)
 

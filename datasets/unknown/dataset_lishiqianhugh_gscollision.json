@@ -1,0 +1,22 @@
+{
+  "_id": "68f1dde0be8496d90bc9e1a2",
+  "id": "lishiqianhugh/GSCollision",
+  "author": "lishiqianhugh",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2025-11-11T01:50:36.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "4db8e745c1c4f77cdfd74334110ba1156ac8270e",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tGSCollision dataset\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tData structure\n\t\n\nThe data is organized as:\nGSCollision/        # Root folder of the dataset\n│── objects/        # Individual object Gaussian splats (PLY files)\n│   ├── bear/       # Gaussian splats of \"bear\" object\n│   ├── can/        # Gaussian splats of \"can\" object\n│   └── soccer/     # Gaussian splats of \"soccer\" object\n│   └── ...\n│\n│── backgrounds/    # Background Gaussian splats (PLY files)\n│   ├── table/      # e.g., table background\n│… See the full description on the dataset page: https://huggingface.co/datasets/lishiqianhugh/GSCollision.",
+  "downloads": 57244,
+  "tags": [
+    "license:cc-by-nc-sa-4.0",
+    "modality:video",
+    "region:us"
+  ],
+  "createdAt": "2025-10-17T06:10:40.000Z",
+  "key": "",
+  "unique_id": "dataset_lishiqianhugh_gscollision",
+  "schema_version": "1.0"
+}

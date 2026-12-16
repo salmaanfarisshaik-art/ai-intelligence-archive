@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2609.09356v2",
+  "schema_version": "1.0",
+  "name": "Auditable Emergency Triage for Maternal and Newborn Care in India",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2609.09356v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2609.09356v2",
+    "updated": "2026-12-15T10:28:30Z",
+    "published": "2026-09-08T18:45:01Z",
+    "title": "Auditable Emergency Triage for Maternal and Newborn Care in India",
+    "summary": "At Noora Health, our nurses answer more than 50,000 medical queries per month on our WhatsApp-based service that provides caregivers with on-demand support. Their most time-critical task is emergency triage: deciding which queries need immediate in-person attention. To support them, we built a system that uses a large language model (LLM) to classify whether a message is an emergency and provide a rationale for interpretability. Nurses can flag whether the system missed an emergency or incorrectly labeled it as one, giving us a live measure of missed emergencies and false alarms. But the system was opaque: analyzing mistakes meant reading reasoning chains for each message, which is infeasible at our scale. Prompt changes meant re-running a full evaluation to prevent regressions, which was both costly and operationally challenging. Clinicians follow a decision tree to make this call, but it was never documented or passed to the model, which relied on a flat list of danger signs. We decomposed triage into two steps: an LLM extracts canonical symptoms and patient context from the query using a clinician-authored vocabulary, and a deterministic rule engine captures the scenarios that indicate an emergency. On a held-out test set, the new system raised recall from 0.565 to 0.810 and F1 from 0.606 to 0.702. Structured rules drive most of the accuracy gain, and the decomposition provides auditability: clinical experts can inspect each stage to see whether the query was mistranslated, symptoms were incorrectly extracted, patient context was wrongly inferred, or the necessary rules were missing. Clinicians can change the rules without changing the LLM step, and a rule change can be checked on stored extractions instead of a full LLM evaluation. Since deployment, the system has triaged 152,421 queries and flagged 28,535 (18.7%) as emergencies, of which nurses marked 17.8% as over-escalations.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-16T03:28:59Z",
+  "last_updated": "2026-12-15T10:28:30Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2609.09356v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

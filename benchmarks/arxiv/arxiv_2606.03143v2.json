@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2606.03143v2",
+  "schema_version": "1.0",
+  "name": "FederatedSkill: Federated Learning for Agentic Skill Evolution",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2606.03143v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2606.03143v2",
+    "updated": "2026-12-15T10:01:58Z",
+    "published": "2026-06-02T04:38:05Z",
+    "title": "FederatedSkill: Federated Learning for Agentic Skill Evolution",
+    "summary": "Modern LLM agents increasingly rely on skill libraries to handle complex tasks, making skill evolution a primary driver of self-improvement. However, isolated single-user task streams lack the diversity required to build comprehensive skills. While cross-user collaboration can overcome this data bottleneck, current trajectory-sharing approaches compromise user privacy and impose a uniform global library that fails to accommodate client heterogeneity. We introduce FederatedSkill, a privacy-preserving framework for collaborative agent evolution. Moving beyond raw trajectory sharing, FederatedSkill utilizes semantic skill diffs, structured patches over local libraries, as the fundamental unit of communication. On the server side, an evolution agent aggregates these patches to dynamically model client-specific capability boundaries, facilitating strictly personalized skill evolution rather than a suboptimal global average. Evaluated across 20 distinct agent task families, FederatedSkill demonstrates substantial gains over self-evolving baselines, achieving up to a 44.4% increase in success rate and a 37.5% reduction in computational cost. Our code is available at https://github.com/UCSB-NLP-Chang/FederatedSkill.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-16T03:28:59Z",
+  "last_updated": "2026-12-15T10:01:58Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2606.03143v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

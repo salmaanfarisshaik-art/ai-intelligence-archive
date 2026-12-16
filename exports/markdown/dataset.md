@@ -1418,7 +1418,7 @@
 - **ID**: hf_ds_6a3d953ee3489523c584cddf
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv](https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv)
-- **Tags**: format:parquet, library:dask, library:datasets, library:mlcroissant, library:polars, modality:tabular, modality:text, region:us, size_categories:100K<n<1M
+- **Tags**: region:us
 
 ## 3dcodeverse/3dcodeverse-2m
 - **ID**: hf_ds_6a409561222ffbb14f69924c
@@ -1504,6 +1504,12 @@
 - **URL**: [https://huggingface.co/datasets/scorpionjacketguy/physics-course-vids](https://huggingface.co/datasets/scorpionjacketguy/physics-course-vids)
 - **Tags**: modality:document, modality:text, region:us, size_categories:n<1K
 
+## Houroux/polymarket-l2-history
+- **ID**: hf_ds_6a60f60a2ba28c2abe73a24a
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/Houroux/polymarket-l2-history](https://huggingface.co/datasets/Houroux/polymarket-l2-history)
+- **Tags**: license:other, market-microstructure, order-book, polymarket, prediction-markets, region:us, task_categories:reinforcement-learning, task_categories:time-series-forecasting
+
 ## HuggingFaceCode/stack-v3-train
 - **ID**: hf_ds_6a615c95fb10b1093e0ea9ed
 - **Source**: HuggingFace Datasets
@@ -1562,7 +1568,7 @@
 - **ID**: hf_ds_6a6941268f214bd8f2a1221a
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/PNNL/NEPATEC3.0](https://huggingface.co/datasets/PNNL/NEPATEC3.0)
-- **Tags**: environment, geoai, gis, language:en, license:cc0-1.0, nepa, permitting, region:us, size_categories:100K<n<1M, task_categories:image-classification, task_categories:text-classification, task_categories:text-generation
+- **Tags**: environment, format:imagefolder, geoai, gis, language:en, library:datasets, library:mlcroissant, license:cc0-1.0, modality:image, nepa, permitting, region:us, size_categories:1K<n<10K, task_categories:image-classification, task_categories:text-classification, task_categories:text-generation
 
 ## anilili/anilili-apk
 - **ID**: hf_ds_6a702b9b89beb4ee925c3e28

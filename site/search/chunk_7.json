@@ -598,6 +598,11 @@
       "score": 5.0
     },
     {
+      "entity_id": "model_bartowski_semikong_70b_gguf",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
       "entity_id": "model_casperhansen_llama_3_3_70b_instruct_awq",
       "match_type": "exact",
       "score": 5.0
@@ -1580,6 +1585,11 @@
       "entity_id": "dataset_mcosarinsky_nsd_images",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "dataset_phields_a_share_l2_trades",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "730": [
@@ -2023,6 +2033,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_x_square_robot_xrzero_g1_data_preview_100h",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_xaira_therapeutics_x_atlas_orion",
       "match_type": "exact",
       "score": 1.0
@@ -2204,11 +2219,6 @@
     },
     {
       "entity_id": "dataset_ntsrigaud_hagrid_subset",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_phields_a_share_l2_trades",
       "match_type": "exact",
       "score": 1.0
     },
@@ -2551,6 +2561,16 @@
       "entity_id": "alpaca_2147206415106453803",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "77b": [
@@ -2732,6 +2752,13 @@
     },
     {
       "entity_id": "dataset_joey234_globaltrace",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
+  "788": [
+    {
+      "entity_id": "dataset_lumineresearch_lumine2_data",
       "match_type": "exact",
       "score": 1.0
     }

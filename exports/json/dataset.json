@@ -7029,15 +7029,7 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "format:parquet",
-      "library:dask",
-      "library:datasets",
-      "library:mlcroissant",
-      "library:polars",
-      "modality:tabular",
-      "modality:text",
-      "region:us",
-      "size_categories:100K<n<1M"
+      "region:us"
     ],
     "links": {
       "related_models": [],
@@ -7431,6 +7423,32 @@
     "local_path": "datasets/scorpionjacketguy/hf_ds_6a60568ac2d6c31b7f81bdc8.json"
   },
   {
+    "id": "hf_ds_6a60f60a2ba28c2abe73a24a",
+    "title": "Houroux/polymarket-l2-history",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "license:other",
+      "market-microstructure",
+      "order-book",
+      "polymarket",
+      "prediction-markets",
+      "region:us",
+      "task_categories:reinforcement-learning",
+      "task_categories:time-series-forecasting"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/Houroux"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/Houroux/polymarket-l2-history",
+    "local_path": "datasets/houroux/hf_ds_6a60f60a2ba28c2abe73a24a.json"
+  },
+  {
     "id": "hf_ds_6a615c95fb10b1093e0ea9ed",
     "title": "HuggingFaceCode/stack-v3-train",
     "category": "dataset",
@@ -7680,14 +7698,18 @@
     "source": "HuggingFace Datasets",
     "tags": [
       "environment",
+      "format:imagefolder",
       "geoai",
       "gis",
       "language:en",
+      "library:datasets",
+      "library:mlcroissant",
       "license:cc0-1.0",
+      "modality:image",
       "nepa",
       "permitting",
       "region:us",
-      "size_categories:100K<n<1M",
+      "size_categories:1K<n<10K",
       "task_categories:image-classification",
       "task_categories:text-classification",
       "task_categories:text-generation"

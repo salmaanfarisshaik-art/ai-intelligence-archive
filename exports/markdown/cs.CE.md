@@ -30,3 +30,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.24810v1](http://arxiv.org/abs/2611.24810v1)
 
+## Discovering conditioned inelastic neural materials by finite element model updating: Designing hydrogels with desired mechanical functions
+- **ID**: arxiv_2612.24137v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24137v1](http://arxiv.org/abs/2612.24137v1)
+

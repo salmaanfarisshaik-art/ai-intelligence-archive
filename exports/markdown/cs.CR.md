@@ -20,6 +20,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2505.21636v3](http://arxiv.org/abs/2505.21636v3)
 
+## HeavyWater and SimplexWater: Distortion-Free LLM Watermarks for Low-Entropy Next-Token Predictions
+- **ID**: arxiv_2506.06409v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2506.06409v3](http://arxiv.org/abs/2506.06409v3)
+
 ## Mitigating Watermark Forgery in Generative Models via Randomized Key Selection
 - **ID**: arxiv_2507.07871v5
 - **Source**: ArXiv

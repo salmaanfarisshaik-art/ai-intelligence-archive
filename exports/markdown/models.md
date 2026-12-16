@@ -324,6 +324,10 @@
 - **ID**: model_allenai_olmo_3_7b_think
 - **Source**: 
 
+## allenai/Olmo-3-7B-Think-DPO
+- **ID**: model_allenai_olmo_3_7b_think_dpo
+- **Source**: 
+
 ## allenai/OLMo-7B
 - **ID**: model_allenai_olmo_7b
 - **Source**: 
@@ -664,6 +668,10 @@
 - **ID**: model_baidu_ernie_4_5_21b_a3b_thinking
 - **Source**: 
 
+## banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF
+- **ID**: model_banyohavlusu23_qwen4_35b_a3b_fable_5_coding_distilled_gguf
+- **Source**: 
+
 ## bartowski/allenai_Olmo-3.1-32B-Think-GGUF
 - **ID**: model_bartowski_allenai_olmo_3_1_32b_think_gguf
 - **Source**: 
@@ -674,6 +682,10 @@
 
 ## bartowski/c4ai-command-r7b-12-2024-GGUF
 - **ID**: model_bartowski_c4ai_command_r7b_12_2024_gguf
+- **Source**: 
+
+## bartowski/cerebras_GLM-4.7-REAP-218B-A32B-GGUF
+- **ID**: model_bartowski_cerebras_glm_4_7_reap_218b_a32b_gguf
 - **Source**: 
 
 ## bartowski/Codestral-22B-v0.1-GGUF
@@ -1556,6 +1568,10 @@
 - **ID**: model_cyberneurova_cyberneurova_deepseek_v4_flash_abliterated_gguf
 - **Source**: 
 
+## Cypherfox/GLM-5.3-Flash-dealignai-orcarouter-merge
+- **ID**: model_cypherfox_glm_5_3_flash_dealignai_orcarouter_merge
+- **Source**: 
+
 ## CypherTroopers/CPH-Community-7B
 - **ID**: model_cyphertroopers_cph_community_7b
 - **Source**: 
@@ -2026,6 +2042,10 @@
 
 ## Efficient-Large-Model/gemma-2-2b-it
 - **ID**: model_efficient_large_model_gemma_2_2b_it
+- **Source**: 
+
+## ego-ai/Gemma-4-31B-Persona-Voice-GGUF
+- **ID**: model_ego_ai_gemma_4_31b_persona_voice_gguf
 - **Source**: 
 
 ## ekwek/Soprano-1.1-80M
@@ -3424,6 +3444,10 @@
 - **ID**: model_kujira_underdog_saluki_27b_1_0_mtp_gguf
 - **Source**: 
 
+## Kujirachan/Inkling-2-Mini-CHiPS-Abliterated-GGUF
+- **ID**: model_kujirachan_inkling_2_mini_chips_abliterated_gguf
+- **Source**: 
+
 ## Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF
 - **ID**: model_kujirachan_qwen4_35b_a3b_chips_abliterated_gguf
 - **Source**: 
@@ -3722,6 +3746,10 @@
 
 ## livekit/turn-detector
 - **ID**: model_livekit_turn_detector
+- **Source**: 
+
+## ljingjing/deepseek-v4-gguf
+- **ID**: model_ljingjing_deepseek_v4_gguf
 - **Source**: 
 
 ## llamafactory/tiny-random-Llama-3
@@ -5852,6 +5880,10 @@
 - **ID**: model_os_software_qwen4_35b_a3b_uncensored_heretic_v3_gguf
 - **Source**: 
 
+## OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF
+- **ID**: model_os_software_swift_qwen4_35b_a3b_uncensored_heretic_gguf
+- **Source**: 
+
 ## OS-Software/Ternary-Bonsai-2-27B-Uncensored-Heretic-GGUF
 - **ID**: model_os_software_ternary_bonsai_2_27b_uncensored_heretic_gguf
 - **Source**: 
@@ -6234,6 +6266,10 @@
 
 ## QuantTrio/Qwen3-VL-30B-A3B-Thinking-AWQ
 - **ID**: model_quanttrio_qwen3_vl_30b_a3b_thinking_awq
+- **Source**: 
+
+## QUASAR-QAT/Qwen4-35B-A3B-GGUF
+- **ID**: model_quasar_qat_qwen4_35b_a3b_gguf
 - **Source**: 
 
 ## QuixiAI/Qwen3-30B-A3B-AWQ
@@ -6944,6 +6980,10 @@
 - **ID**: model_ravichandranj_dolphin3_cyber_8b_gguf
 - **Source**: 
 
+## rcorvohan/Qwen3.5-122B-A10B-Opus-Reasoning-GGUF
+- **ID**: model_rcorvohan_qwen3_5_122b_a10b_opus_reasoning_gguf
+- **Source**: 
+
 ## ReadyArt/gemma-4-31B-it-scotoma-2-GGUF
 - **ID**: model_readyart_gemma_4_31b_it_scotoma_2_gguf
 - **Source**: 
@@ -7466,6 +7506,10 @@
 
 ## speakleash/Bielik-11B-v3.0-Instruct-awq
 - **ID**: model_speakleash_bielik_11b_v3_0_instruct_awq
+- **Source**: 
+
+## SPK1337/Qwen4-35B-A3B-Uncensored-Unsloth-NInfer-v3
+- **ID**: model_spk1337_qwen4_35b_a3b_uncensored_unsloth_ninfer_v3
 - **Source**: 
 
 ## squ11z1/Mythos-nano
@@ -8918,6 +8962,10 @@
 
 ## Xylolabs/ERNIE-5.5-Flash-Preview-GGUF
 - **ID**: model_xylolabs_ernie_5_5_flash_preview_gguf
+- **Source**: 
+
+## Xylolabs/Qwen3.5-2B-GGUF
+- **ID**: model_xylolabs_qwen3_5_2b_gguf
 - **Source**: 
 
 ## YanissAmz/Hy3-295B-A21B-GGUF

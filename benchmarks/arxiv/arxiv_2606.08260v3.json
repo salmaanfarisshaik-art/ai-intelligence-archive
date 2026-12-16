@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2606.08260v3",
+  "schema_version": "1.0",
+  "name": "TIDE: Task-Isolated Diffusion for Unified Video Editing and Generation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2606.08260v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2606.08260v3",
+    "updated": "2026-12-15T10:32:50Z",
+    "published": "2026-06-06T17:11:13Z",
+    "title": "TIDE: Task-Isolated Diffusion for Unified Video Editing and Generation",
+    "summary": "Recent advances in Diffusion Transformers have driven rapid progress in video generation and editing, yet these capabilities are still handled by separate, task-specific models. Building a unified framework that supports diverse video tasks remains an open challenge: existing unified attempts either require dedicated auxiliary encoders or lack explicit mechanisms to distinguish heterogeneous conditioning tokens, struggling when the number and type of visual conditions vary across tasks. We propose TIDE, a unified framework that integrates instruction-based editing, reference-guided editing, and multi-reference generation. At its core, we introduce per-token task embeddings that assign each input token a task-specific identifier, enabling the model to explicitly disambiguate target, source, and reference tokens. To simultaneously capture high-level semantic understanding and fine-graine",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-16T03:28:59Z",
+  "last_updated": "2026-12-15T10:32:50Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2606.08260v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

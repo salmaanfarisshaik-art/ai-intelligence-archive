@@ -795,6 +795,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2602.21141v3](http://arxiv.org/abs/2602.21141v3)
 
+## Contextual Reasoning and Modeling for the Operative Zone in Surgical Videos
+- **ID**: arxiv_2602.21706v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2602.21706v2](http://arxiv.org/abs/2602.21706v2)
+
 ## Latent Gaussian Splatting for 4D Panoptic Occupancy Tracking
 - **ID**: arxiv_2602.23172v2
 - **Source**: ArXiv
@@ -1389,6 +1394,11 @@
 - **ID**: arxiv_2606.08206v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.08206v3](http://arxiv.org/abs/2606.08206v3)
+
+## TIDE: Task-Isolated Diffusion for Unified Video Editing and Generation
+- **ID**: arxiv_2606.08260v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.08260v3](http://arxiv.org/abs/2606.08260v3)
 
 ## G2G: Exploiting Intra-Group Geometry for Inter-Group Pose Estimation
 - **ID**: arxiv_2606.08284v3
@@ -3834,6 +3844,11 @@
 - **ID**: arxiv_2608.16793v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.16793v1](http://arxiv.org/abs/2608.16793v1)
+
+## PixRestore: Unified Image Restoration via Pixel Diffusion Transformer
+- **ID**: arxiv_2608.16793v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.16793v2](http://arxiv.org/abs/2608.16793v2)
 
 ## Diagnosing Dense Same-Class Attribute Misbinding in Large Vision-Language Models
 - **ID**: arxiv_2608.16805v1
@@ -10015,6 +10030,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.07985v1](http://arxiv.org/abs/2612.07985v1)
 
+## From Carrot to Soup: Tracing Ingredients Across Long Procedural Videos
+- **ID**: arxiv_2612.08147v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.08147v2](http://arxiv.org/abs/2612.08147v2)
+
 ## GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion
 - **ID**: arxiv_2612.08438v2
 - **Source**: ArXiv
@@ -10345,6 +10365,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.17794v2](http://arxiv.org/abs/2612.17794v2)
 
+## Adaptive Frame-Rate for Real-Time Streaming Vision-Language Models
+- **ID**: arxiv_2612.18710v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.18710v2](http://arxiv.org/abs/2612.18710v2)
+
 ## Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry
 - **ID**: arxiv_2612.18840v1
 - **Source**: ArXiv
@@ -10474,4 +10499,79 @@
 - **ID**: arxiv_2612.22795v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.22795v1](http://arxiv.org/abs/2612.22795v1)
+
+## NavHumans: Safety-Critical Pedestrian Scenarios for Post-Training and Closed-Loop Evaluation
+- **ID**: arxiv_2612.24126v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24126v1](http://arxiv.org/abs/2612.24126v1)
+
+## Discrete-to-Continuous Latent Mapping for Autoregressive Text Rendering
+- **ID**: arxiv_2612.24132v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24132v1](http://arxiv.org/abs/2612.24132v1)
+
+## Weakly Supervised Detection of Motor Tics in Whole-Body Video Using Clip-Level Labels
+- **ID**: arxiv_2612.24135v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24135v1](http://arxiv.org/abs/2612.24135v1)
+
+## CountField: Counting Occluded Objects via 3D Density Field
+- **ID**: arxiv_2612.24165v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24165v1](http://arxiv.org/abs/2612.24165v1)
+
+## What Validation Misses: Evaluating Low-Rank Adaptation of DINOv2 for Aerial Semantic Segmentation
+- **ID**: arxiv_2612.24184v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24184v1](http://arxiv.org/abs/2612.24184v1)
+
+## ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation
+- **ID**: arxiv_2612.24190v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24190v1](http://arxiv.org/abs/2612.24190v1)
+
+## UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction
+- **ID**: arxiv_2612.24193v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24193v1](http://arxiv.org/abs/2612.24193v1)
+
+## UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body
+- **ID**: arxiv_2612.24195v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24195v1](http://arxiv.org/abs/2612.24195v1)
+
+## FATE-GCD: Auditing How Re-Clustering Changes Method Comparisons in Generalized Category Discovery
+- **ID**: arxiv_2612.24202v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24202v1](http://arxiv.org/abs/2612.24202v1)
+
+## DRUM: Dense Reliability Utilization Module for Robust Autonomous Driving Perception
+- **ID**: arxiv_2612.24207v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24207v1](http://arxiv.org/abs/2612.24207v1)
+
+## Bee: Budget-Constrained Execution for Multimodal Agents
+- **ID**: arxiv_2612.24218v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24218v1](http://arxiv.org/abs/2612.24218v1)
+
+## DeCo: Training-Free Basis Maps for Depth Correction
+- **ID**: arxiv_2612.24222v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24222v1](http://arxiv.org/abs/2612.24222v1)
+
+## Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models
+- **ID**: arxiv_2612.24234v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24234v1](http://arxiv.org/abs/2612.24234v1)
+
+## Temporal Context for Robust Echocardiographic Key-Frame Segmentation
+- **ID**: arxiv_2612.24249v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24249v1](http://arxiv.org/abs/2612.24249v1)
+
+## Boundary and Fixture Guided Floorplan Refinement for 3D Indoor Reconstruction
+- **ID**: arxiv_2612.24253v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24253v1](http://arxiv.org/abs/2612.24253v1)
 

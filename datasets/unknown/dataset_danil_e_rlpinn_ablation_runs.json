@@ -9,7 +9,7 @@
   "private": false,
   "sha": "d421c472c0cb44e9e381f055c185a1d785bb0c33",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tRLPINN ablation runs\n\t\n\nЛоги и результаты запусков абляции DQN-стека RL-агента (PINNacle).\nБуферы для этих запусков лежат в\ndanil-e/rlpinn-ablation-buffers.\n\n\t\n\t\t\n\t\n\t\n\t\tСтруктура\n\t\n\nruns/<pde>/<ablation>/<run_tag>/\n    params.json               # гиперпараметры запуска\n    metrics.jsonl             # по строке на лог метрик (шаг + ~30 метрик агента)\n    others.json\n    log.txt                   # полный stdout/stderr запуска\n    rl_model_snapshots/       # веса агента по шагам… See the full description on the dataset page: https://huggingface.co/datasets/danil-e/rlpinn-ablation-runs.",
-  "downloads": 66213,
+  "downloads": 84133,
   "tags": [
     "license:mit",
     "size_categories:10K<n<100K",

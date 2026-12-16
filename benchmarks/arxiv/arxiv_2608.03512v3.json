@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2608.03512v3",
+  "schema_version": "1.0",
+  "name": "Analysis of Inverse Relation Directionality in Large Language Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2608.03512v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2608.03512v3",
+    "updated": "2026-12-15T10:49:41Z",
+    "published": "2026-08-04T11:56:02Z",
+    "title": "Analysis of Inverse Relation Directionality in Large Language Models",
+    "summary": "Large language models (LLMs) have achieved strong performance on text-to-knowledge graph generation and related tasks. Nevertheless, it is still unclear whether they accurately model the direction-dependent semantics of inverse relations, in which reversing the order of the arguments alters the meaning of a relation (e.g., \\textit{mother} versus \\textit{child}). To the best of our knowledge, this work presents the first systematic study of inverse relation directionality in LLMs, using a benchmark consisting of 5,457 instances spanning 27 distinct inverse relation labels. We evaluate five open-source LLMs under a multiple-choice prompting framework and further examine the influence of relation descriptions and entity representations by substituting the original entities with synthetic and masked entities. Our findings reveal systematic asymmetries in inverse relation classification across LLMs, indicate that relation descriptions do not consistently improve performance, and show that model performance can be sensitive to variations in entity representations.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-16T03:28:59Z",
+  "last_updated": "2026-12-15T10:49:41Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2608.03512v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

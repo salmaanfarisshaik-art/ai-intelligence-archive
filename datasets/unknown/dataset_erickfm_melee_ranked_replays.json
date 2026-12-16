@@ -9,7 +9,7 @@
   "private": false,
   "sha": "ef54ddc230e01373ff2a179b49a7e559af788081",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tMelee Ranked Replays\n\t\n\nAnonymized Slippi ranked replays (platinum+) from Super Smash Bros. Melee,\nsharded by character and rank pair. Built for behavior-cloning and other\nreplay-driven ML work on Melee — notably MIMIC.\n\n\t\n\t\t\n\t\n\t\n\t\tContents\n\t\n\nRaw .slp files grouped into tarballs by (character, rank_pair, source_archive),\norganized into per-character folders:\n{CHAR}/\n  {CHAR}_{rank_pair}_a{N}.tar.gz\nmetadata/\n  metadata_a{N}.json\n\n\nCharacters (25): BOWSER, CPTFALCON, DK, DOC, FALCO… See the full description on the dataset page: https://huggingface.co/datasets/erickfm/melee-ranked-replays.",
-  "downloads": 59897,
+  "downloads": 60360,
   "tags": [
     "task_categories:reinforcement-learning",
     "task_categories:other",

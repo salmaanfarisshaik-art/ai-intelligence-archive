@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2607.06507v4",
+  "schema_version": "1.0",
+  "name": "DynaKRAG: A Unified Framework for Learnable Evidence Control in Multi-Hop Retrieval-Augmented Generation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2607.06507v4",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2607.06507v4",
+    "updated": "2026-12-15T10:43:50Z",
+    "published": "2026-07-07T17:09:36Z",
+    "title": "DynaKRAG: A Unified Framework for Learnable Evidence Control in Multi-Hop Retrieval-Augmented Generation",
+    "summary": "Multi-hop retrieval-augmented generation (RAG) acquires evidence sequentially, with each document contributing supporting facts, bridge entities, query refinements, or sufficient evidence for answering. We introduce DynaKRAG, a unified evidence-action framework that learns a shared state-conditioned policy for coordinating retrieval, reformulation, and evidence assessment. At each step, a deterministic validity layer constructs the executable action set. A learned continuation gate decides whether acquisition should continue. The advantage scorer then ranks feasible evidence operations by their predicted gain relative to immediate answering. Across HotpotQA, 2Wiki, and MuSiQue with three answer backbones, the full system ranks first among the compared methods in EM and F1 in all nine settings. Relative to matched-backbone S2G-RAG, it achieves higher F1 with 10.1--34.3% fewer total tokens and 15.1--43.4% fewer retrieval calls. In the three-fit Raw evaluation, GPT-4o-mini outperforms the compared baselines on all three datasets. Qwen and Llama win 33 of 36 comparisons on HotpotQA and 2Wiki. Without target-dataset labels, a controller trained on HotpotQA and 2Wiki achieves 31.41 Full F1 on MuSiQue versus 30.86 in-domain. Training on HotpotQA and MuSiQue yields 54.87 on 2Wiki versus 54.64 in-domain. Terminal compression reduces the final answer-generation context by 54.4--71.5% in the Qwen experiments. Together, these results demonstrate that the learned evidence controller transfers across the evaluated answer backbones and datasets.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-16T03:28:59Z",
+  "last_updated": "2026-12-15T10:43:50Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2607.06507v4"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

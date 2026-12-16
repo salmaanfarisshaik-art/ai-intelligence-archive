@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.24222v1",
+  "schema_version": "1.0",
+  "name": "DeCo: Training-Free Basis Maps for Depth Correction",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.24222v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.24222v1",
+    "updated": "2026-12-15T10:57:48Z",
+    "published": "2026-12-15T10:57:48Z",
+    "title": "DeCo: Training-Free Basis Maps for Depth Correction",
+    "summary": "Feed-forward models can now predict dense depth directly from images, either from a single image (monodepth) or multiple views (feed-forward reconstruction). While robust, the predicted depth maps are not always multi-view consistent. The common approach of correcting them with an affine transform per image is often insufficient as depth errors depend nonlinearly on depth and vary across image regions. Alternatives either refine the depth densely, with millions of parameters per image, or train a dedicated network to predict a low-dimensional depth basis. We show that such a basis can instead be extracted from off-the-shelf depth networks without any training. Since these networks typically predict log depth as a linear combination of the features entering their last layer, dimensionality reduction on these features yields a compact, spatially varying depth parameterization, which we call DeCo. We evaluate DeCo on depth completion using several monodepth models and integrate it into EPO, MP-SfM, and BLASt3R, improving depth accuracy with only a few parameters per image.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-16T03:28:59Z",
+  "last_updated": "2026-12-15T10:57:48Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.24222v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

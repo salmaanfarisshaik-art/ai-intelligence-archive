@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2608.16793v2",
+  "schema_version": "1.0",
+  "name": "PixRestore: Unified Image Restoration via Pixel Diffusion Transformer",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2608.16793v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2608.16793v2",
+    "updated": "2026-12-15T10:10:01Z",
+    "published": "2026-08-17T16:49:55Z",
+    "title": "PixRestore: Unified Image Restoration via Pixel Diffusion Transformer",
+    "summary": "Unified image restoration (UIR) aims to recover high-quality (HQ) content from low-quality (LQ) images with diverse degradations using a single model. Recent methods adapt large pretrained text-to-image (T2I) latent diffusion models; however, the variational autoencoder (VAE) can discard restoration-sensitive details, and the open-ended synthesis prior may introduce inconsistent artifacts. We present \\textbf{PixRestore}, a VAE-free pixel-space Diffusion Transformer (DiT) for UIR trained entirely from scratch without T2I pretraining, which performs flow matching directly on patchified pixels to preserve fine details while keeping the token sequence tractable. To adapt to different degradations, PixRestore introduces an adaptive layer router regularized by a soft reliability prior derived from paired LQ--HQ DINO feature similarity. The router aggregates complementary multi-layer features into dense conditioning, while a complementary similarity-weighted hierarchical loss places stronger HQ-feature supervision on DINO layers affected more by degradation. We train PixRestore on a large-scale multi-degradation corpus and finetune it into a one-step generator via DINO-based adversarial objectives. Experiments on public and real-world benchmarks show that, with only about 50M parameters and single-step inference, PixRestore achieves the best overall fidelity, perceptual quality, and degradation robustness with far higher efficiency, and it scales well to larger variants. Code and the curated benchmark can be found at https://github.com/csslc/PixRestore.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-16T03:28:59Z",
+  "last_updated": "2026-12-15T10:10:01Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2608.16793v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

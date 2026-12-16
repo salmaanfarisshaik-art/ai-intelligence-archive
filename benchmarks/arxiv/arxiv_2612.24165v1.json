@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.24165v1",
+  "schema_version": "1.0",
+  "name": "CountField: Counting Occluded Objects via 3D Density Field",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.24165v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.24165v1",
+    "updated": "2026-12-15T10:19:51Z",
+    "published": "2026-12-15T10:19:51Z",
+    "title": "CountField: Counting Occluded Objects via 3D Density Field",
+    "summary": "Most visual counting methods assume that every object is at least partially visible. This is not true for objects stored in bulk, which are packed into containers or piled into stacks so that most of them are hidden. We introduce a feed-forward method that can count such objects from even a single image, without knowing a priori the volume of an individual object. We reformulate counting as the estimation of a 3D density field, expressed in objects per unit volume, whose integral is the total count. We supervise this field directly in 3D, producing an interpretable estimate of where objects lie. When additional views or object exemplars are available, they can be used to refine the prediction. Trained only on physically simulated scenes, our approach generalizes to real images and unseen object categories. It outperforms the previous 3D counting method, a feed-forward variant of it, state-of-the-art vision-language models, and human annotators, while being faster and requiring far fewer views.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-16T03:28:59Z",
+  "last_updated": "2026-12-15T10:19:51Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.24165v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1535,6 +1535,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.05364v4](http://arxiv.org/abs/2607.05364v4)
 
+## DynaKRAG: A Unified Framework for Learnable Evidence Control in Multi-Hop Retrieval-Augmented Generation
+- **ID**: arxiv_2607.06507v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.06507v4](http://arxiv.org/abs/2607.06507v4)
+
 ## How Do I Know What to Say Next? Barenholtz's Autogenerative Theory as an Enrichment of Harrisean Integrationism
 - **ID**: arxiv_2607.07891v2
 - **Source**: ArXiv
@@ -3294,6 +3299,11 @@
 - **ID**: arxiv_2609.09156v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.09156v1](http://arxiv.org/abs/2609.09156v1)
+
+## Auditable Emergency Triage for Maternal and Newborn Care in India
+- **ID**: arxiv_2609.09356v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.09356v2](http://arxiv.org/abs/2609.09356v2)
 
 ## Improving Cross-Lingual Token Representations by Adding a Pinch of SALT
 - **ID**: arxiv_2609.09953v2
@@ -6134,6 +6144,11 @@
 - **ID**: arxiv_2612.13684v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.13684v1](http://arxiv.org/abs/2612.13684v1)
+
+## ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization
+- **ID**: arxiv_2612.14550v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.14550v2](http://arxiv.org/abs/2612.14550v2)
 
 ## HyperLean: Beyond Isolated Proofs via Multi-Corpus Proof Hypergraphs
 - **ID**: arxiv_2612.15368v3
