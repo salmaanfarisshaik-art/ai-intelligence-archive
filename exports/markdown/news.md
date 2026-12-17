@@ -3116,6 +3116,11 @@
 - **URL**: [https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media](https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media)
 
 ## 
+- **ID**: rss_https://openai.com/index/global-post-election-report
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/global-post-election-report](https://openai.com/index/global-post-election-report)
+
+## 
 - **ID**: rss_https://openai.com/index/glow
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/glow](https://openai.com/index/glow)

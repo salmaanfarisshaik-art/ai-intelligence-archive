@@ -384,6 +384,10 @@
 - **ID**: model_amd_pard_llama_3_2_1b
 - **Source**: 
 
+## andrebadini/Qwen3-Embedding-4B-NVFP4
+- **ID**: model_andrebadini_qwen3_embedding_4b_nvfp4
+- **Source**: 
+
 ## Andycurrent/Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_GGUF
 - **ID**: model_andycurrent_gemma_3_1b_it_glm_4_7_flash_heretic_uncensored_thinking_gguf
 - **Source**: 
@@ -498,6 +502,10 @@
 
 ## AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF
 - **ID**: model_atomicchat_deepseek_v4_1_flash_1017_uncensored_gsq_rco_gguf
+- **Source**: 
+
+## AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-DwarfStar-GGUF
+- **ID**: model_atomicchat_deepseek_v4_1_flash_1214_uncensored_dwarfstar_gguf
 - **Source**: 
 
 ## AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF
@@ -1402,6 +1410,10 @@
 
 ## Cdfee/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
 - **ID**: model_cdfee_qwen3_8_27b_heretic_abliterated_uncensored_gguf
+- **Source**: 
+
+## cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF
+- **ID**: model_cdiamond_qwen4_35b_a3b_1m_operator_imatrix_nvfp4_mtp_gguf
 - **Source**: 
 
 ## ChantalPellegrini/RaDialog-interactive-radiology-report-generation
@@ -3292,6 +3304,10 @@
 - **ID**: model_jhu_clsp_rank1_7b
 - **Source**: 
 
+## ji-farthing/Qwen4-35B-A3B-ik-llama-GGUF
+- **ID**: model_ji_farthing_qwen4_35b_a3b_ik_llama_gguf
+- **Source**: 
+
 ## jialinyyzz/humanizer
 - **ID**: model_jialinyyzz_humanizer
 - **Source**: 
@@ -3888,6 +3904,10 @@
 - **ID**: model_llmsafety_qwen2_5_math_7b_4bit
 - **Source**: 
 
+## llmsforall/Millie-2-Q3
+- **ID**: model_llmsforall_millie_2_q3
+- **Source**: 
+
 ## lmms-lab/llava-onevision-qwen2-7b-ov
 - **ID**: model_lmms_lab_llava_onevision_qwen2_7b_ov
 - **Source**: 
@@ -4158,6 +4178,10 @@
 
 ## LordNeel/Agents-A1-GGUF
 - **ID**: model_lordneel_agents_a1_gguf
+- **Source**: 
+
+## LoyalAI/loyal-6gb
+- **ID**: model_loyalai_loyal_6gb
 - **Source**: 
 
 ## LoyalAI/Underdog-Saluki-27B-1.0
@@ -6344,6 +6368,10 @@
 - **ID**: model_quasar_qat_qwen4_35b_a3b_gguf
 - **Source**: 
 
+## QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF
+- **ID**: model_quasar_qat_swift_qwen4_35b_a3b_gguf
+- **Source**: 
+
 ## QuixiAI/Qwen3-30B-A3B-AWQ
 - **ID**: model_quixiai_qwen3_30b_a3b_awq
 - **Source**: 
@@ -7444,6 +7472,10 @@
 - **ID**: model_sc117_spark_x2_6_4b_abliterated_fit_gguf
 - **Source**: 
 
+## SC117/Swift-Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF
+- **ID**: model_sc117_swift_qwen4_35b_a3b_abliterated_gsq_rco_gguf
+- **Source**: 
+
 ## scottgl/MiniMax-M2.7-REAP-172B-A10B-NVFP4-GB10
 - **ID**: model_scottgl_minimax_m2_7_reap_172b_a10b_nvfp4_gb10
 - **Source**: 
@@ -8478,6 +8510,10 @@
 
 ## unsloth/Meta-Llama-3.1-8B-Instruct-unsloth-bnb-4bit
 - **ID**: model_unsloth_meta_llama_3_1_8b_instruct_unsloth_bnb_4bit
+- **Source**: 
+
+## unsloth/MiniMax-M2-GGUF
+- **ID**: model_unsloth_minimax_m2_gguf
 - **Source**: 
 
 ## unsloth/mistral-7b-instruct-v0.3-bnb-4bit

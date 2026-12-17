@@ -577,6 +577,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_allenai_wilddet3d_data
+- **Source**: 
+
+## 
 - **ID**: dataset_allenai_winogrande
 - **Source**: 
 
@@ -890,6 +894,10 @@
 
 ## 
 - **ID**: dataset_argilla_databricks_dolly_15k_curated_en
+- **Source**: 
+
+## 
+- **ID**: dataset_arko007_zenyx_agentic_loops
 - **Source**: 
 
 ## 
@@ -2201,6 +2209,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_csoai_evidence_index
+- **Source**: 
+
+## 
 - **ID**: dataset_ctmedtech_ddr_dataset
 - **Source**: 
 
@@ -2646,6 +2658,10 @@
 
 ## 
 - **ID**: dataset_dvijayan_vilhyra_vision_dataset
+- **Source**: 
+
+## 
+- **ID**: dataset_dwarkesh_clocktower_games
 - **Source**: 
 
 ## 
@@ -4070,6 +4086,10 @@
 
 ## 
 - **ID**: dataset_hhu_2026_output
+- **Source**: 
+
+## 
+- **ID**: dataset_hhyyjj_egoexo
 - **Source**: 
 
 ## 
@@ -8725,6 +8745,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_noeflandre_pampa_photos
+- **Source**: 
+
+## 
 - **ID**: dataset_noryxxxx_44_set_available
 - **Source**: 
 
@@ -9777,7 +9801,15 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_pjpjq_blofin_oi_data_2026_07
+- **Source**: 
+
+## 
 - **ID**: dataset_pjpjq_bybit_oi_ws_data
+- **Source**: 
+
+## 
+- **ID**: dataset_pjpjq_bybit_oi_ws_data_2026_05
 - **Source**: 
 
 ## 
@@ -10342,6 +10374,10 @@
 
 ## 
 - **ID**: dataset_rocky93_brats_segmentation
+- **Source**: 
+
+## 
+- **ID**: dataset_rodnee_br_recomp_assets
 - **Source**: 
 
 ## 
@@ -11077,6 +11113,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_sqls1_dota2_models
+- **Source**: 
+
+## 
 - **ID**: dataset_squarefk_fractal
 - **Source**: 
 
@@ -11158,6 +11198,10 @@
 
 ## 
 - **ID**: dataset_stringfellow_fusion_dw
+- **Source**: 
+
+## 
+- **ID**: dataset_strutf_future_space
 - **Source**: 
 
 ## 
@@ -11734,6 +11778,10 @@
 
 ## 
 - **ID**: dataset_time_series_transformers_splitted_pretraingifteval
+- **Source**: 
+
+## 
+- **ID**: dataset_timeseventeen_polymarket_l2
 - **Source**: 
 
 ## 
@@ -12866,6 +12914,10 @@
 
 ## 
 - **ID**: dataset_yunncheng_gamewam_minecraft
+- **Source**: 
+
+## 
+- **ID**: dataset_yunyundi_c2p_dataset
 - **Source**: 
 
 ## 

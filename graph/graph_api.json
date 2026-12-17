@@ -35706,7 +35706,7 @@
       "target": "2610.07168"
     }
   ],
-  "generated_at": "2026-12-17T16:18:03.883945+00:00",
+  "generated_at": "2026-12-17T20:57:58.328339+00:00",
   "generated_by": "AI Intelligence Archive",
   "generator_phase": "phase_5",
   "nodes": [
@@ -175297,6 +175297,11 @@
     },
     {
       "category": "datasets",
+      "id": "dataset_allenai_wilddet3d_data",
+      "label": ""
+    },
+    {
+      "category": "datasets",
       "id": "dataset_allenai_winogrande",
       "label": ""
     },
@@ -175688,6 +175693,11 @@
     {
       "category": "datasets",
       "id": "dataset_argilla_databricks_dolly_15k_curated_en",
+      "label": ""
+    },
+    {
+      "category": "datasets",
+      "id": "dataset_arko007_zenyx_agentic_loops",
       "label": ""
     },
     {
@@ -177327,6 +177337,11 @@
     },
     {
       "category": "datasets",
+      "id": "dataset_csoai_evidence_index",
+      "label": ""
+    },
+    {
+      "category": "datasets",
       "id": "dataset_ctmedtech_ddr_dataset",
       "label": ""
     },
@@ -177883,6 +177898,11 @@
     {
       "category": "datasets",
       "id": "dataset_dvijayan_vilhyra_vision_dataset",
+      "label": ""
+    },
+    {
+      "category": "datasets",
+      "id": "dataset_dwarkesh_clocktower_games",
       "label": ""
     },
     {
@@ -179663,6 +179683,11 @@
     {
       "category": "datasets",
       "id": "dataset_hhu_2026_output",
+      "label": ""
+    },
+    {
+      "category": "datasets",
+      "id": "dataset_hhyyjj_egoexo",
       "label": ""
     },
     {
@@ -185482,6 +185507,11 @@
     },
     {
       "category": "datasets",
+      "id": "dataset_noeflandre_pampa_photos",
+      "label": ""
+    },
+    {
+      "category": "datasets",
       "id": "dataset_noryxxxx_44_set_available",
       "label": ""
     },
@@ -186797,7 +186827,17 @@
     },
     {
       "category": "datasets",
+      "id": "dataset_pjpjq_blofin_oi_data_2026_07",
+      "label": ""
+    },
+    {
+      "category": "datasets",
       "id": "dataset_pjpjq_bybit_oi_ws_data",
+      "label": ""
+    },
+    {
+      "category": "datasets",
+      "id": "dataset_pjpjq_bybit_oi_ws_data_2026_05",
       "label": ""
     },
     {
@@ -187503,6 +187543,11 @@
     {
       "category": "datasets",
       "id": "dataset_rocky93_brats_segmentation",
+      "label": ""
+    },
+    {
+      "category": "datasets",
+      "id": "dataset_rodnee_br_recomp_assets",
       "label": ""
     },
     {
@@ -188422,6 +188467,11 @@
     },
     {
       "category": "datasets",
+      "id": "dataset_sqls1_dota2_models",
+      "label": ""
+    },
+    {
+      "category": "datasets",
       "id": "dataset_squarefk_fractal",
       "label": ""
     },
@@ -188523,6 +188573,11 @@
     {
       "category": "datasets",
       "id": "dataset_stringfellow_fusion_dw",
+      "label": ""
+    },
+    {
+      "category": "datasets",
+      "id": "dataset_strutf_future_space",
       "label": ""
     },
     {
@@ -189243,6 +189298,11 @@
     {
       "category": "datasets",
       "id": "dataset_time_series_transformers_splitted_pretraingifteval",
+      "label": ""
+    },
+    {
+      "category": "datasets",
+      "id": "dataset_timeseventeen_polymarket_l2",
       "label": ""
     },
     {
@@ -190658,6 +190718,11 @@
     {
       "category": "datasets",
       "id": "dataset_yunncheng_gamewam_minecraft",
+      "label": ""
+    },
+    {
+      "category": "datasets",
+      "id": "dataset_yunyundi_c2p_dataset",
       "label": ""
     },
     {
@@ -195328,12 +195393,12 @@
     {
       "category": "dataset",
       "id": "hf_ds_6a409561222ffbb14f69924c",
-      "label": "3dcodeverse/3dcodeverse-2m"
+      "label": "ilabai/3dcodeverse"
     },
     {
       "category": "dataset",
       "id": "hf_ds_6a409561222ffbb14f69924c",
-      "label": "ilabai/3dcodeverse"
+      "label": "3dcodeverse/3dcodeverse-2m"
     },
     {
       "category": "dataset",
@@ -203732,6 +203797,11 @@
     },
     {
       "category": "models",
+      "id": "model_andrebadini_qwen3_embedding_4b_nvfp4",
+      "label": "andrebadini/Qwen3-Embedding-4B-NVFP4"
+    },
+    {
+      "category": "models",
       "id": "model_andycurrent_gemma_3_1b_it_glm_4_7_flash_heretic_uncensored_thinking_gguf",
       "label": "Andycurrent/Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_GGUF"
     },
@@ -203874,6 +203944,11 @@
       "category": "models",
       "id": "model_atomicchat_deepseek_v4_1_flash_1017_uncensored_gsq_rco_gguf",
       "label": "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_atomicchat_deepseek_v4_1_flash_1214_uncensored_dwarfstar_gguf",
+      "label": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-DwarfStar-GGUF"
     },
     {
       "category": "models",
@@ -205004,6 +205079,11 @@
       "category": "models",
       "id": "model_cdfee_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
       "label": "Cdfee/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_cdiamond_qwen4_35b_a3b_1m_operator_imatrix_nvfp4_mtp_gguf",
+      "label": "cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF"
     },
     {
       "category": "models",
@@ -207367,6 +207447,11 @@
     },
     {
       "category": "models",
+      "id": "model_ji_farthing_qwen4_35b_a3b_ik_llama_gguf",
+      "label": "ji-farthing/Qwen4-35B-A3B-ik-llama-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_jialinyyzz_humanizer",
       "label": "jialinyyzz/humanizer"
     },
@@ -208112,6 +208197,11 @@
     },
     {
       "category": "models",
+      "id": "model_llmsforall_millie_2_q3",
+      "label": "llmsforall/Millie-2-Q3"
+    },
+    {
+      "category": "models",
       "id": "model_lmms_lab_llava_onevision_qwen2_7b_ov",
       "label": "lmms-lab/llava-onevision-qwen2-7b-ov"
     },
@@ -208449,6 +208539,11 @@
       "category": "models",
       "id": "model_lordneel_agents_a1_gguf",
       "label": "LordNeel/Agents-A1-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_loyalai_loyal_6gb",
+      "label": "LoyalAI/loyal-6gb"
     },
     {
       "category": "models",
@@ -211182,6 +211277,11 @@
     },
     {
       "category": "models",
+      "id": "model_quasar_qat_swift_qwen4_35b_a3b_gguf",
+      "label": "QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_quixiai_qwen3_30b_a3b_awq",
       "label": "QuixiAI/Qwen3-30B-A3B-AWQ"
     },
@@ -212557,6 +212657,11 @@
     },
     {
       "category": "models",
+      "id": "model_sc117_swift_qwen4_35b_a3b_abliterated_gsq_rco_gguf",
+      "label": "SC117/Swift-Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_scottgl_minimax_m2_7_reap_172b_a10b_nvfp4_gb10",
       "label": "scottgl/MiniMax-M2.7-REAP-172B-A10B-NVFP4-GB10"
     },
@@ -213849,6 +213954,11 @@
       "category": "models",
       "id": "model_unsloth_meta_llama_3_1_8b_instruct_unsloth_bnb_4bit",
       "label": "unsloth/Meta-Llama-3.1-8B-Instruct-unsloth-bnb-4bit"
+    },
+    {
+      "category": "models",
+      "id": "model_unsloth_minimax_m2_gguf",
+      "label": "unsloth/MiniMax-M2-GGUF"
     },
     {
       "category": "models",
@@ -353998,6 +354108,11 @@
     {
       "category": "news",
       "id": "rss_https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media",
+      "label": ""
+    },
+    {
+      "category": "news",
+      "id": "rss_https://openai.com/index/global-post-election-report",
       "label": ""
     },
     {
@@ -513603,5 +513718,5 @@
   ],
   "schema_version": "1.0",
   "total_edges": 7141,
-  "total_nodes": 95578
+  "total_nodes": 95601
 }
