@@ -120,6 +120,11 @@
   ],
   "q3": [
     {
+      "entity_id": "model_llmsforall_millie_2_q3",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "model_pipenetwork_glm_5_2_reap50_q3_k_m_gguf",
       "match_type": "exact",
       "score": 2.0
@@ -941,6 +946,11 @@
     },
     {
       "entity_id": "model_quasar_qat_qwen4_35b_a3b_gguf",
+      "match_type": "exact",
+      "score": 3.5
+    },
+    {
+      "entity_id": "model_quasar_qat_swift_qwen4_35b_a3b_gguf",
       "match_type": "exact",
       "score": 3.5
     },
@@ -2122,6 +2132,11 @@
     },
     {
       "entity_id": "alpaca_4470286886816229760",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_allenai_wilddet3d_data",
       "match_type": "exact",
       "score": 1.0
     }
@@ -6280,6 +6295,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_quasar_qat_swift_qwen4_35b_a3b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_sc117_agents_a1_uncensored_mtp_apex_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -7509,6 +7529,11 @@
       "score": 3.0
     },
     {
+      "entity_id": "model_quasar_qat_swift_qwen4_35b_a3b_gguf",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "model_r0b0tlab_agents_a1_nvfp4",
       "match_type": "exact",
       "score": 3.0
@@ -8584,6 +8609,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_cdiamond_qwen4_35b_a3b_1m_operator_imatrix_nvfp4_mtp_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_codemastercody3d_taardis_27b_full_ternary",
       "match_type": "exact",
       "score": 1.5
@@ -9214,6 +9244,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_ji_farthing_qwen4_35b_a3b_ik_llama_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_jica98_qwen3_5_4b_super_coder",
       "match_type": "exact",
       "score": 1.5
@@ -9470,6 +9505,11 @@
     },
     {
       "entity_id": "model_llmfan46_qwythos_9b_claude_mythos_5_1m_uncensored_heretic_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_llmsforall_millie_2_q3",
       "match_type": "exact",
       "score": 1.5
     },
@@ -9755,6 +9795,11 @@
     },
     {
       "entity_id": "model_lord_h4d3zs_qwen3_8_distill_35b_a3b_coder_abliterated",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_loyalai_loyal_6gb",
       "match_type": "exact",
       "score": 1.5
     },
@@ -11064,6 +11109,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_sc117_swift_qwen4_35b_a3b_abliterated_gsq_rco_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_scottgl_minimax_m2_7_reap_172b_a10b_nvfp4_gb10",
       "match_type": "exact",
       "score": 1.5
@@ -11575,6 +11625,11 @@
     },
     {
       "entity_id": "model_unsloth_meta_llama_3_1_8b_instruct_unsloth_bnb_4bit",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_unsloth_minimax_m2_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -12744,6 +12799,11 @@
   "quasar": [
     {
       "entity_id": "model_quasar_qat_qwen4_35b_a3b_gguf",
+      "match_type": "exact",
+      "score": 3.5
+    },
+    {
+      "entity_id": "model_quasar_qat_swift_qwen4_35b_a3b_gguf",
       "match_type": "exact",
       "score": 3.5
     },
@@ -22916,6 +22976,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_csoai_evidence_index",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_ecastillot_utdquake",
       "match_type": "exact",
       "score": 1.0
@@ -24538,12 +24603,12 @@
   ],
   "quran": [
     {
-      "entity_id": "dataset_zaibihassan_quranic_recitation_data",
+      "entity_id": "dataset_zaibihassan_quranic_translation_audio_data",
       "match_type": "exact",
-      "score": 2.5
+      "score": 3.5
     },
     {
-      "entity_id": "dataset_zaibihassan_quranic_translation_audio_data",
+      "entity_id": "dataset_zaibihassan_quranic_recitation_data",
       "match_type": "exact",
       "score": 2.5
     },
@@ -24570,6 +24635,11 @@
   ],
   "quranic": [
     {
+      "entity_id": "dataset_zaibihassan_quranic_translation_audio_data",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "hf_ds_zaibihassan_Quranic-Recitation-Data",
       "match_type": "exact",
       "score": 3.0
@@ -24586,11 +24656,6 @@
     },
     {
       "entity_id": "dataset_zaibihassan_quranic_recitation_data",
-      "match_type": "exact",
-      "score": 2.0
-    },
-    {
-      "entity_id": "dataset_zaibihassan_quranic_translation_audio_data",
       "match_type": "exact",
       "score": 2.0
     },
@@ -25806,6 +25871,11 @@
       "score": 4.5
     },
     {
+      "entity_id": "model_cdiamond_qwen4_35b_a3b_1m_operator_imatrix_nvfp4_mtp_gguf",
+      "match_type": "exact",
+      "score": 4.5
+    },
+    {
       "entity_id": "model_droplychee_droplychee_1_0_27b",
       "match_type": "exact",
       "score": 4.5
@@ -26586,6 +26656,11 @@
       "score": 3.0
     },
     {
+      "entity_id": "model_ji_farthing_qwen4_35b_a3b_ik_llama_gguf",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "model_jica98_qwen3_5_4b_super_coder",
       "match_type": "exact",
       "score": 3.0
@@ -26652,6 +26727,11 @@
     },
     {
       "entity_id": "model_livekit_turn_detector",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
+      "entity_id": "model_llmsforall_millie_2_q3",
       "match_type": "exact",
       "score": 3.0
     },
@@ -26772,6 +26852,11 @@
     },
     {
       "entity_id": "model_lord_h4d3zs_qwen3_8_distill_35b_a3b_coder_abliterated",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
+      "entity_id": "model_loyalai_loyal_6gb",
       "match_type": "exact",
       "score": 3.0
     },
@@ -28807,6 +28892,11 @@
     },
     {
       "entity_id": "model_peasantsmith_cyber_frost_3_8_ps_guff",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_quasar_qat_swift_qwen4_35b_a3b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -32814,6 +32904,11 @@
       "score": 3.5
     },
     {
+      "entity_id": "model_andrebadini_qwen3_embedding_4b_nvfp4",
+      "match_type": "exact",
+      "score": 3.5
+    },
+    {
       "entity_id": "model_deepseek_ai_deepseek_r1_0528_qwen3_8b",
       "match_type": "exact",
       "score": 3.5
@@ -33075,6 +33170,16 @@
     },
     {
       "entity_id": "model_jackrong_qwopus3_8_27b_flash_v2_gguf",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
+      "entity_id": "model_llmsforall_millie_2_q3",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
+      "entity_id": "model_loyalai_loyal_6gb",
       "match_type": "exact",
       "score": 3.0
     },
@@ -34847,6 +34952,11 @@
       "score": 9.5
     },
     {
+      "entity_id": "model_quasar_qat_swift_qwen4_35b_a3b_gguf",
+      "match_type": "exact",
+      "score": 9.5
+    },
+    {
       "entity_id": "model_banyohavlusu23_qwen4_35b_a3b_fable_5_coding_distilled_gguf",
       "match_type": "exact",
       "score": 8.0
@@ -34897,12 +35007,22 @@
       "score": 6.5
     },
     {
+      "entity_id": "model_cdiamond_qwen4_35b_a3b_1m_operator_imatrix_nvfp4_mtp_gguf",
+      "match_type": "exact",
+      "score": 6.5
+    },
+    {
       "entity_id": "model_cudecnik_qwen4_35b_a3b_steering_matrix",
       "match_type": "exact",
       "score": 6.5
     },
     {
       "entity_id": "model_dmognie_qwen4_35b_a3b_obliterated_gguf",
+      "match_type": "exact",
+      "score": 6.5
+    },
+    {
+      "entity_id": "model_ji_farthing_qwen4_35b_a3b_ik_llama_gguf",
       "match_type": "exact",
       "score": 6.5
     },
@@ -34968,6 +35088,11 @@
     },
     {
       "entity_id": "model_sc117_qwen4_35b_a3b_abliterated_gsq_rco_gguf",
+      "match_type": "exact",
+      "score": 6.5
+    },
+    {
+      "entity_id": "model_sc117_swift_qwen4_35b_a3b_abliterated_gsq_rco_gguf",
       "match_type": "exact",
       "score": 6.5
     },
@@ -35100,6 +35225,11 @@
     },
     {
       "entity_id": "model_quasar_qat_qwen4_35b_a3b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_quasar_qat_swift_qwen4_35b_a3b_gguf",
       "match_type": "exact",
       "score": 1.5
     },

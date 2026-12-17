@@ -9,7 +9,7 @@
   "private": false,
   "sha": "d492ad4d6c43af64c27bad62a1cdd6a39c6efaa7",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tFineOpenimages — Open Images V7 boxed subset in the unified detection format\n\t\n\nSource: official Open Images bbox CSVs + CVDF-hosted image tars (open-images-dataset S3 bucket).\nConverted by the finedet project into a unified, AutoTrain-compatible layout:\nimage / width / height / objects{bbox, category} with COCO-format\n[x, y, w, h] boxes in absolute pixels. Boxes are clipped to the image and\nempty boxes dropped; category ids are densified per the category tables\nbelow.… See the full description on the dataset page: https://huggingface.co/datasets/finedet/openimages.",
-  "downloads": 101398,
+  "downloads": 101181,
   "tags": [
     "task_categories:object-detection",
     "license:cc-by-4.0",

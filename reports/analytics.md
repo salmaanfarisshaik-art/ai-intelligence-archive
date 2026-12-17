@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 95577
+**Total Entities Tracked**: 95578
 
 ## Category Distribution
 
@@ -12,7 +12,7 @@
 - **cs.CV**: 2174
 - **news**: 1521
 - **cs.AI**: 1307
-- **dataset**: 1300
+- **dataset**: 1301
 - **cs.CL**: 1261
 - **text-generation**: 1027
 - **cs.LG**: 786
@@ -112,7 +112,7 @@
 - **ArXiv**: 6758
 - **Hugging Face**: 2035
 - **OpenAI Blog**: 1492
-- **HuggingFace Datasets**: 300
+- **HuggingFace Datasets**: 301
 - **GitHub Trending**: 60
 - **BAIR Blog**: 29
 - **Backend**: 10
@@ -152,10 +152,10 @@
 
 ## Top Tags
 
-- **region:us**: 404
+- **region:us**: 405
 - **library:datasets**: 129
 - **library:mlcroissant**: 129
-- **modality:text**: 109
+- **modality:text**: 110
 - **text-generation**: 106
 - **language:en**: 98
 - **license:apache-2.0**: 93
@@ -165,7 +165,7 @@
 - **safetensors**: 81
 - **transformers**: 79
 - **format:parquet**: 65
-- **license:mit**: 62
+- **license:mit**: 63
 - **modality:image**: 49
 - **library:pandas**: 42
 - **library:dask**: 41
@@ -174,8 +174,8 @@
 - **en**: 39
 - **license:other**: 38
 - **task_categories:text-generation**: 38
-- **modality:tabular**: 36
-- **size_categories:n<1K**: 35
+- **modality:tabular**: 37
+- **size_categories:n<1K**: 36
 - **size_categories:10K<n<100K**: 31
 - **deploy:sagemaker**: 30
 - **modality:video**: 30

@@ -9,7 +9,7 @@
   "private": false,
   "sha": "6172f68d8f27340e52065f32b3382e12e468458c",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tarch-math-multimodal-dataset\n\t\n\nA collection of math- and chart-related OCR/vision datasets, combined for training multimodal math models. Seven sources, roughly 25–30GB total, covering handwritten math OCR, printed math OCR, chart QA/instruction data, and chart/graph images.\n\n\t\n\t\t\n\t\n\t\n\t\tRepo structure\n\t\n\narch-math-multimodal-dataset/\n├── mathwriting/\n│   └── png/\n│       ├── test/      (individual PNGs, browsable)\n│       ├── valid/     (individual PNGs, browsable)\n│       └──… See the full description on the dataset page: https://huggingface.co/datasets/Samrachana-1/arch-math-multimodal-dataset.",
-  "downloads": 105541,
+  "downloads": 106607,
   "tags": [
     "task_categories:image-to-text",
     "task_categories:visual-question-answering",

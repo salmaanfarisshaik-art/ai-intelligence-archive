@@ -9,7 +9,7 @@
   "private": false,
   "sha": "d6b78c6c2af35f9223369c4618aaf58f28943ba2",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\t3D Optical Flow DROID Dataset\n\t\n\nProcessed DROID robotics dataset with optical flow and scene flow annotations.\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Structure\n\t\n\nOrganized by lab, each trajectory in separate tar.gz archive:\nIPRL/IPRL+2023-06-19+Mon_Jun_19_23:27:48_2023.tar.gz\nCLVR/CLVR+2023-...tar.gz\n... (15 labs, ~33K trajectories)\n\nEach trajectory contains:\n\nmetadata.json - Trajectory metadata\ntrajectory.h5 - Robot state and actions\ncamera_left/, camera_right/ - Camera data\nrgb/ - RGB images… See the full description on the dataset page: https://huggingface.co/datasets/Salesforce/3d_optical_flow_droid.",
-  "downloads": 59485,
+  "downloads": 65884,
   "tags": [
     "task_categories:robotics",
     "license:mit",

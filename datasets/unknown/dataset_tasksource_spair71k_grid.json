@@ -9,7 +9,7 @@
   "private": false,
   "sha": "8348f09dbd8c5a6c02924eb9f5eab6a3f54337c9",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tspair71k-grid\n\t\n\nSPair-71k native correspondences: mark the source, classify the target 7x7 cell.\nNative train/validation/test image sets must be disjoint. Every supplied\nkeypoint correspondence is eligible; a bounded mirror samples keypoints\nuniformly rather than selecting one fixed point per pair. Target images\nretain their original encoded bytes. PASCAL/Flickr source terms apply.\nOriginal data: 0jl/SPair-71k. Repackaged as parquet for tasksource by… See the full description on the dataset page: https://huggingface.co/datasets/tasksource/spair71k-grid.",
-  "downloads": 296634,
+  "downloads": 294422,
   "tags": [
     "source_datasets:0jl/SPair-71k",
     "license:other",

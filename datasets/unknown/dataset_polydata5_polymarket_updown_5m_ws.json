@@ -9,7 +9,7 @@
   "private": false,
   "sha": "e82419e13e119c54c3263ad0e5796c6f17cd67af",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tPolymarket Crypto Up/Down 5-Minute Markets: Raw WebSocket Capture\n\t\n\n\nA continuous recording of Polymarket's public WebSocket feeds for the rolling 5-minute \"Up or Down\"\ncrypto markets: the full order book and every trade of each market, plus Polymarket's live crypto price\nfeed (the Chainlink price the markets settle on until 2026-11-30, Binance and Pyth prices since\n2026-12-16). Every frame is stored exactly as received with a local receive timestamp. Nothing\nis filtered… See the full description on the dataset page: https://huggingface.co/datasets/polydata5/polymarket-updown-5m-ws.",
-  "downloads": 138926,
+  "downloads": 131498,
   "tags": [
     "task_categories:time-series-forecasting",
     "license:cc-by-4.0",

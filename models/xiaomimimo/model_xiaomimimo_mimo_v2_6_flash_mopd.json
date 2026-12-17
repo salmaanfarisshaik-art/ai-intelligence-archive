@@ -3,7 +3,7 @@
   "id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
   "likes": 91,
   "private": false,
-  "downloads": 48026,
+  "downloads": 47880,
   "tags": [
     "transformers",
     "safetensors",
@@ -23,7 +23,8 @@
     "eval-results",
     "8-bit",
     "fp8",
-    "region:us"
+    "region:us",
+    "deploy:azure"
   ],
   "pipeline_tag": "text-generation",
   "library_name": "transformers",

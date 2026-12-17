@@ -1744,6 +1744,12 @@
 - **URL**: [https://huggingface.co/datasets/google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam)
 - **Tags**: agents, arxiv:2610.30537, benchmark, benchmark:eval-yaml, benchmark:official, civil-engineering, electrical-engineering, engineering, format:parquet, harbor, language:en, library:datasets, library:harbor, library:mlcroissant, library:pandas, library:polars, license:cc-by-4.0, mechanical-engineering, modality:document, modality:tabular, modality:text, region:us, size_categories:n<1K, structural-engineering, task_categories:question-answering, task_categories:text-generation
 
+## jinofy-corp/jora_corpus2_tokenized_128k
+- **ID**: hf_ds_6ad48fac2b4bd6a9513925c4
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/jinofy-corp/jora_corpus2_tokenized_128k](https://huggingface.co/datasets/jinofy-corp/jora_corpus2_tokenized_128k)
+- **Tags**: license:mit, modality:tabular, modality:text, region:us, size_categories:n<1K
+
 ## sjkhfuk1/foffo
 - **ID**: hf_ds_6ad73b2611ffd4dabac49e74
 - **Source**: HuggingFace Datasets

@@ -9,7 +9,7 @@
   "private": false,
   "sha": "23761eb4fc995af40ffeba0e35d7a5c28044b3ce",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tPixelWorld: generated videos and agent traces\n\t\n\nDashboard ·\nCode and current protocol ·\nUpload guide\nCoding agents write Python and emit RGB video frames directly. The current\nmain suite contains Physics-IQ Verified (198 I2V cases), RBench Common\nManipulation (50 I2V cases), PhyGenBench (160 T2V prompts), and PCVE-RigidBench\n(129 V2V edits). Main quality is 720p at 24 FPS; PCVE retains its 4-second\nediting timeline, the other tasks use 5 seconds. The code repository documents… See the full description on the dataset page: https://huggingface.co/datasets/HuggingFriends/PixelWorld.",
-  "downloads": 73111,
+  "downloads": 77433,
   "tags": [
     "task_categories:image-to-video",
     "task_categories:text-to-video",
