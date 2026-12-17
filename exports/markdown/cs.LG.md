@@ -3915,3 +3915,18 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25762v1](http://arxiv.org/abs/2612.25762v1)
 
+## NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex
+- **ID**: arxiv_2612.27110v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27110v1](http://arxiv.org/abs/2612.27110v1)
+
+## Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels
+- **ID**: arxiv_2612.27149v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27149v1](http://arxiv.org/abs/2612.27149v1)
+
+## Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development
+- **ID**: arxiv_2612.27214v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27214v1](http://arxiv.org/abs/2612.27214v1)
+

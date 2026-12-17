@@ -715,3 +715,13 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25781v1](http://arxiv.org/abs/2612.25781v1)
 
+## When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI
+- **ID**: arxiv_2612.27093v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27093v1](http://arxiv.org/abs/2612.27093v1)
+
+## PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking
+- **ID**: arxiv_2612.27116v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27116v1](http://arxiv.org/abs/2612.27116v1)
+

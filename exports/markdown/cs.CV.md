@@ -10780,3 +10780,93 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25821v1](http://arxiv.org/abs/2612.25821v1)
 
+## OccSum: Occurrence-Based Keyframe Selection for Video Summarization
+- **ID**: arxiv_2612.27054v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27054v1](http://arxiv.org/abs/2612.27054v1)
+
+## Towards Performance Evaluation of Object Tracking for Rapid Drone Motion in LWIR
+- **ID**: arxiv_2612.27072v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27072v1](http://arxiv.org/abs/2612.27072v1)
+
+## BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI
+- **ID**: arxiv_2612.27086v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27086v1](http://arxiv.org/abs/2612.27086v1)
+
+## Segmenting What Isn't There: Local Evidence Gating for Absent-Target Hallucination in Medical Segmentation
+- **ID**: arxiv_2612.27097v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27097v1](http://arxiv.org/abs/2612.27097v1)
+
+## Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations
+- **ID**: arxiv_2612.27099v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27099v1](http://arxiv.org/abs/2612.27099v1)
+
+## CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning
+- **ID**: arxiv_2612.27114v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27114v1](http://arxiv.org/abs/2612.27114v1)
+
+## Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning
+- **ID**: arxiv_2612.27115v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27115v1](http://arxiv.org/abs/2612.27115v1)
+
+## Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration
+- **ID**: arxiv_2612.27150v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27150v1](http://arxiv.org/abs/2612.27150v1)
+
+## SSUP3R: Geometric 3D Vision That Surpasses Its Supervision
+- **ID**: arxiv_2612.27153v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27153v1](http://arxiv.org/abs/2612.27153v1)
+
+## Quantifying the Violin Channel of Minima to Assess Potential Length Reduction
+- **ID**: arxiv_2612.27155v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27155v1](http://arxiv.org/abs/2612.27155v1)
+
+## Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking
+- **ID**: arxiv_2612.27166v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27166v1](http://arxiv.org/abs/2612.27166v1)
+
+## InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance
+- **ID**: arxiv_2612.27171v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27171v1](http://arxiv.org/abs/2612.27171v1)
+
+## LidarCity: LiDAR Simulation in a Procedurally Generated World
+- **ID**: arxiv_2612.27206v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27206v1](http://arxiv.org/abs/2612.27206v1)
+
+## Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness
+- **ID**: arxiv_2612.27210v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27210v1](http://arxiv.org/abs/2612.27210v1)
+
+## Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation
+- **ID**: arxiv_2612.27215v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27215v1](http://arxiv.org/abs/2612.27215v1)
+
+## NanoRelive: Interactive Video Replay in Real Time
+- **ID**: arxiv_2612.27224v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27224v1](http://arxiv.org/abs/2612.27224v1)
+
+## OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning
+- **ID**: arxiv_2612.27228v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27228v1](http://arxiv.org/abs/2612.27228v1)
+
+## Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis
+- **ID**: arxiv_2612.27231v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27231v1](http://arxiv.org/abs/2612.27231v1)
+

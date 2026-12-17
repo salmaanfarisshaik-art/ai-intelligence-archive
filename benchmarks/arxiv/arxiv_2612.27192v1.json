@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.27192v1",
+  "schema_version": "1.0",
+  "name": "Perceptually Uniform Sliders for 3D Editing",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.27192v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.GR",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.27192v1",
+    "updated": "2026-12-16T18:52:14Z",
+    "published": "2026-12-16T18:52:14Z",
+    "title": "Perceptually Uniform Sliders for 3D Editing",
+    "summary": "Instruction-based methods let users edit 3D assets from a text prompt but return a single edited asset, leaving users no control over how strongly the instruction is applied. We present perceptually uniform sliders for 3D editing, a training-free method that turns a 3D asset and a text instruction into a continuous sequence of assets, where equal slider steps produce equal perceptual change. Our method has two parts. First, an image-guided editor builds the maximum-strength endpoint. We lift the edited render of the asset to 3D and merge with the input, so that only the regions touched by the edit are regenerated. Second, we recast 3D morphing as a slider rather than interpolation. Each intermediate asset is generated independently and anchored to both endpoints. Reproducing both endpoints exactly preserves object identity and removes jumps between adjacent steps. Because each intermediate asset is generated independently of its neighbors, stops can be placed at perceptually uniform intervals. We further introduce the first benchmark for continuous 3D editing, where our sliders show improved uniformity and monotonicity over existing methods, while achieving the highest edit fidelity among compared 3D editors. Finally, our sliders are composable, meaning several instructions can be combined, and can be easily ported to other 3D generators.",
+    "primary_category": "cs.GR"
+  },
+  "retrieval_timestamp": "2026-12-17T09:36:33Z",
+  "last_updated": "2026-12-16T18:52:14Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.27192v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

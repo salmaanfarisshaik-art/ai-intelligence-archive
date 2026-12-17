@@ -70,3 +70,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25751v1](http://arxiv.org/abs/2612.25751v1)
 
+## Perceptually Uniform Sliders for 3D Editing
+- **ID**: arxiv_2612.27192v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27192v1](http://arxiv.org/abs/2612.27192v1)
+

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.27206v1",
+  "schema_version": "1.0",
+  "name": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.27206v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.27206v1",
+    "updated": "2026-12-16T18:55:19Z",
+    "published": "2026-12-16T18:55:19Z",
+    "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+    "summary": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which require large training budgets, extensive tuning, and have unclear failure modes. In contrast, LidarCity uses LLM agents to tune a procedural generator, which then creates new scenes without any further LLM inference. Our approach mimics how humans build simulators: (1) real driving sequences are reconstructed as 3D scenes, (2) high-quality assets are extracted from these reconstructions, and (3) the procedural generator is automatically tuned for each region. To produce a LiDAR scan, we generate a static scene with the tuned procedural model, insert animated dynamic assets, and perform raycasting. We validate our results on the KITTI-360 and Waymo Open datasets and demonstrate that our approach achieves competitive results while being significantly faster at inference time and using less than 4% of the training data. Our source code and video visualizations are available at https://zyrianov.org/lidarcity.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-17T09:36:33Z",
+  "last_updated": "2026-12-16T18:55:19Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.27206v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

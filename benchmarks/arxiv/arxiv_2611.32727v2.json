@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.32727v2",
+  "schema_version": "1.0",
+  "name": "Support2Sim: Visually Faithful Real2Sim with Stable Object Supports",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.32727v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.RO",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.32727v2",
+    "updated": "2026-12-16T18:40:33Z",
+    "published": "2026-11-24T14:45:15Z",
+    "title": "Support2Sim: Visually Faithful Real2Sim with Stable Object Supports",
+    "summary": "Reconstructing a scene for physics simulation requires recovering its spatial layout and the support relationships that govern its behavior. We present Support2Sim, a Real2Sim system that reconstructs simulation-ready scenes from a single RGB image. Our design objective is to maximize source fidelity, support realization, and stability within a practical time budget for scene generation. Support2Sim infers a support graph, which a contact-guided pose initializer uses to propose poses for objects with multiple supports. The initializer generates and ranks candidates by geometric fit and source-image agreement. A coarse-to-fine refiner allocates a fixed search budget across supported objects and evaluates pose updates with physics rollouts. After an accepted update, it searches from the new pose at a finer translation and rotation scale. We benchmark our method on 50 scenes spanning four datasets. Compared with the strongest baseline, Support2Sim improves source-mask IoU after 10 seconds by 21.4 pp, realizes 87.1% versus 73.2% of intended supports, and reduces mean object drift from 79.6 to 45.3 mm. See our project page at https://support2sim.github.io for more details.",
+    "primary_category": "cs.RO"
+  },
+  "retrieval_timestamp": "2026-12-17T09:36:33Z",
+  "last_updated": "2026-12-16T18:40:33Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.32727v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

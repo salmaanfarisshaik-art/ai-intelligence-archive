@@ -6250,6 +6250,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25039v1](http://arxiv.org/abs/2612.25039v1)
 
+## Concession Aversion: Why Skeptical Language Model Personas Reject True Claims
+- **ID**: arxiv_2612.25095v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25095v2](http://arxiv.org/abs/2612.25095v2)
+
 ## PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis
 - **ID**: arxiv_2612.25716v1
 - **Source**: ArXiv
@@ -6274,4 +6279,29 @@
 - **ID**: arxiv_2612.25822v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25822v1](http://arxiv.org/abs/2612.25822v1)
+
+## SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages
+- **ID**: arxiv_2612.27083v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27083v1](http://arxiv.org/abs/2612.27083v1)
+
+## Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering
+- **ID**: arxiv_2612.27085v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27085v1](http://arxiv.org/abs/2612.27085v1)
+
+## Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech
+- **ID**: arxiv_2612.27098v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27098v1](http://arxiv.org/abs/2612.27098v1)
+
+## Object-side Representation Engineering: Social Representations and their Function in Large Language Models
+- **ID**: arxiv_2612.27167v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27167v1](http://arxiv.org/abs/2612.27167v1)
+
+## Conformal Prediction Under Calibration Data Leakage in Language Models
+- **ID**: arxiv_2612.27189v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27189v1](http://arxiv.org/abs/2612.27189v1)
 

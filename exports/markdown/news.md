@@ -481,6 +481,11 @@
 - **URL**: [https://openai.com/business/customer-stories/ollive-ai-decisions-api](https://openai.com/business/customer-stories/ollive-ai-decisions-api)
 
 ## 
+- **ID**: rss_https://openai.com/business/customer-stories/perfectted
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/customer-stories/perfectted](https://openai.com/business/customer-stories/perfectted)
+
+## 
 - **ID**: rss_https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)

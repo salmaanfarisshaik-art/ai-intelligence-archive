@@ -5,3 +5,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.11618v1](http://arxiv.org/abs/2612.11618v1)
 
+## Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability
+- **ID**: arxiv_2612.27143v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27143v1](http://arxiv.org/abs/2612.27143v1)
+

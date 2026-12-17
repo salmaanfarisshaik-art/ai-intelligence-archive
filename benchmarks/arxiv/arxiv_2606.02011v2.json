@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2606.02011v2",
+  "schema_version": "1.0",
+  "name": "Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2606.02011v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2606.02011v2",
+    "updated": "2026-12-16T18:05:53Z",
+    "published": "2026-06-01T10:04:09Z",
+    "title": "Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery",
+    "summary": "Large Reasoning Models (LRMs) generate long reasoning traces before producing an answer, making inference expensive. Quantization is a natural way to cut this cost. However, aggressive compression breaks models in qualitatively different ways that require different solutions. We study full reasoning traces under 2-bit quantization and find two distinct failure modes: path-finding failure, where the model loops over unproductive steps without ever reaching a valid answer, and commitment failure, where it reaches a correct answer mid-trace but keeps going instead of stopping. We propose one targeted intervention for each - FP16 planning, which provides a high-precision outline that keeps the 2-bit model on track, and loop rescue, which detects repetition and either commits to the current answer or reruns the example at full precision. On Qwen3-8B, loop rescue recovers MATH-500 accuracy from 17.2% to 74.2% and reduces average trace length by 92%. On Qwen3-32B, combining both interventions closes 22.2 accuracy points over direct 2-bit execution. These results show that 2-bit reasoning models can serve as reliable inference backends - not despite their failure modes, but by explicitly accounting for them. Our code is open-sourced.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-17T09:36:33Z",
+  "last_updated": "2026-12-16T18:05:53Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2606.02011v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

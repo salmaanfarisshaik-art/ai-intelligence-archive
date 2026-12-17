@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 95526
+**Total Entities Tracked**: 95577
 
 ## Category Distribution
 
@@ -9,15 +9,15 @@
 - **instruction_tuning**: 21000
 - **datasets**: 3300
 - **models**: 2325
-- **cs.CV**: 2156
-- **news**: 1520
+- **cs.CV**: 2174
+- **news**: 1521
+- **cs.AI**: 1307
 - **dataset**: 1300
-- **cs.AI**: 1296
-- **cs.CL**: 1255
+- **cs.CL**: 1261
 - **text-generation**: 1027
-- **cs.LG**: 783
-- **cs.RO**: 330
-- **cs.CR**: 143
+- **cs.LG**: 786
+- **cs.RO**: 336
+- **cs.CR**: 145
 - **cs.SE**: 109
 - **cs.IR**: 67
 - **cs.HC**: 60
@@ -32,8 +32,8 @@
 - **cs.DB**: 17
 - **cs.GT**: 17
 - **API**: 15
+- **cs.GR**: 15
 - **cs.DC**: 14
-- **cs.GR**: 14
 - **cs.AR**: 13
 - **cs.NI**: 13
 - **math.OC**: 13
@@ -64,6 +64,7 @@
 - **cs.DL**: 4
 - **econ.TH**: 4
 - **feature-extraction**: 3
+- **hep-th**: 3
 - **image-text-to-text**: 3
 - **physics.flu-dyn**: 3
 - **physics.med-ph**: 3
@@ -71,8 +72,9 @@
 - **astro-ph.IM**: 2
 - **cs.CC**: 2
 - **cs.DS**: 2
+- **cs.OS**: 2
 - **cs.SI**: 2
-- **hep-th**: 2
+- **math.ST**: 2
 - **physics.chem-ph**: 2
 - **q-fin.PM**: 2
 - **q-fin.TR**: 2
@@ -82,7 +84,6 @@
 - **astro-ph.SR**: 1
 - **cond-mat.soft**: 1
 - **cs.DM**: 1
-- **cs.OS**: 1
 - **cs.PF**: 1
 - **cs.SC**: 1
 - **econ.EM**: 1
@@ -92,7 +93,6 @@
 - **math.MG**: 1
 - **math.NA**: 1
 - **math.NT**: 1
-- **math.ST**: 1
 - **physics.acc-ph**: 1
 - **physics.comp-ph**: 1
 - **physics.geo-ph**: 1
@@ -109,9 +109,9 @@
 
 - **Stanford Alpaca**: 52000
 - ****: 32803
-- **ArXiv**: 6708
+- **ArXiv**: 6758
 - **Hugging Face**: 2035
-- **OpenAI Blog**: 1491
+- **OpenAI Blog**: 1492
 - **HuggingFace Datasets**: 300
 - **GitHub Trending**: 60
 - **BAIR Blog**: 29

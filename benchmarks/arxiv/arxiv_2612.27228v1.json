@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.27228v1",
+  "schema_version": "1.0",
+  "name": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.27228v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.27228v1",
+    "updated": "2026-12-16T18:59:37Z",
+    "published": "2026-12-16T18:59:37Z",
+    "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+    "summary": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., multi-view representations can be learned from abundant videos without 3D annotations, and then adapted for 3D prediction with a modest amount of labeled data. Specifically, we pre-train a multi-view transformer on millions of clips from existing video datasets using dense correspondence prediction as the sole objective, and find that the learned features match or outperform those from other pre-training objectives across several downstream tasks e.g. scene flow and robot action prediction. We then adapt this backbone using only 50K publicly available 3D-labeled sequences, and the resulting model, OpenVGL, matches or outperforms state-of-the-art models trained on millions of 3D-labeled sequences. OpenVGL thus provides a fully open and efficient recipe for visual geometry learning, which we hope allows the community to better study and improve these models.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-17T09:36:33Z",
+  "last_updated": "2026-12-16T18:59:37Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.27228v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

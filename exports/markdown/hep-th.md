@@ -10,3 +10,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.23225v1](http://arxiv.org/abs/2611.23225v1)
 
+## Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory
+- **ID**: arxiv_2612.27063v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27063v1](http://arxiv.org/abs/2612.27063v1)
+

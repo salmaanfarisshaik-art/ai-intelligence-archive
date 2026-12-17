@@ -645,6 +645,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.00831v2](http://arxiv.org/abs/2606.00831v2)
 
+## Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery
+- **ID**: arxiv_2606.02011v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.02011v2](http://arxiv.org/abs/2606.02011v2)
+
 ## LEAP: Supercharging LLMs for Formal Mathematics with Agentic Frameworks
 - **ID**: arxiv_2606.03303v3
 - **Source**: ArXiv
@@ -4330,6 +4335,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.18860v1](http://arxiv.org/abs/2610.18860v1)
 
+## Transparent Context Compaction Improves Commitment Adherence and Reduces Confident Errors in Coding Agents
+- **ID**: arxiv_2610.20116v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.20116v2](http://arxiv.org/abs/2610.20116v2)
+
 ## The Wealth of Agents: Scaling Agentic AI Across Developers
 - **ID**: arxiv_2610.20518v1
 - **Source**: ArXiv
@@ -6015,6 +6025,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02014v2](http://arxiv.org/abs/2612.02014v2)
 
+## HomePeace: A Family-Conflict AI Helper Built on an 8B Model Trained with RL
+- **ID**: arxiv_2612.02335v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02335v2](http://arxiv.org/abs/2612.02335v2)
+
 ## AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training
 - **ID**: arxiv_2612.02354v1
 - **Source**: ArXiv
@@ -6479,4 +6494,44 @@
 - **ID**: arxiv_2612.25814v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25814v1](http://arxiv.org/abs/2612.25814v1)
+
+## TrialCopilot: An agentic AI system for target trial emulation using real-world data
+- **ID**: arxiv_2612.27064v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27064v1](http://arxiv.org/abs/2612.27064v1)
+
+## MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning
+- **ID**: arxiv_2612.27067v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27067v1](http://arxiv.org/abs/2612.27067v1)
+
+## Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning
+- **ID**: arxiv_2612.27068v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27068v1](http://arxiv.org/abs/2612.27068v1)
+
+## Are we aligned yet?
+- **ID**: arxiv_2612.27075v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27075v1](http://arxiv.org/abs/2612.27075v1)
+
+## From Actions to Agents: Constructing canonical percept-action loops from causal models
+- **ID**: arxiv_2612.27078v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27078v1](http://arxiv.org/abs/2612.27078v1)
+
+## CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents
+- **ID**: arxiv_2612.27096v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27096v1](http://arxiv.org/abs/2612.27096v1)
+
+## Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design
+- **ID**: arxiv_2612.27211v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27211v1](http://arxiv.org/abs/2612.27211v1)
+
+## Sampling a Language Model by Perturbing Its Weights
+- **ID**: arxiv_2612.27227v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27227v1](http://arxiv.org/abs/2612.27227v1)
 

@@ -1380,6 +1380,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.31126v1](http://arxiv.org/abs/2611.31126v1)
 
+## Support2Sim: Visually Faithful Real2Sim with Stable Object Supports
+- **ID**: arxiv_2611.32727v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.32727v2](http://arxiv.org/abs/2611.32727v2)
+
 ## iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction
 - **ID**: arxiv_2611.33141v1
 - **Source**: ArXiv
@@ -1649,4 +1654,29 @@
 - **ID**: arxiv_2612.25825v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25825v1](http://arxiv.org/abs/2612.25825v1)
+
+## Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems
+- **ID**: arxiv_2612.27056v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27056v1](http://arxiv.org/abs/2612.27056v1)
+
+## Act to See: Evolving Articulated Memory for Vision-Language Manipulation
+- **ID**: arxiv_2612.27082v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27082v1](http://arxiv.org/abs/2612.27082v1)
+
+## You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models
+- **ID**: arxiv_2612.27170v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27170v1](http://arxiv.org/abs/2612.27170v1)
+
+## MOSAIC: Benchmarking Late-Bound Robotic Manipulation
+- **ID**: arxiv_2612.27226v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27226v1](http://arxiv.org/abs/2612.27226v1)
+
+## Cardea: Learning How Much Robot Policies Should Rely on Imagination
+- **ID**: arxiv_2612.27229v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27229v1](http://arxiv.org/abs/2612.27229v1)
 

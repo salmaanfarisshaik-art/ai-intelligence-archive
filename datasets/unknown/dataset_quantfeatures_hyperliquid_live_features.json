@@ -4,10 +4,10 @@
   "author": "QuantFeatures",
   "disabled": false,
   "gated": "auto",
-  "lastModified": "2026-12-17T02:53:31.000Z",
+  "lastModified": "2026-12-17T09:32:39.000Z",
   "likes": 0,
   "private": false,
-  "sha": "2c1303d64dddcf3daae36b57776fab8c31cd7293",
+  "sha": "e209ed5ed2d495873c1bcdeb0248fc5a6893f98f",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tQuantFeatures Hyperliquid Live 10-Minute Features (Sample)\n\t\n\n10-minute features for Hyperliquid perpetuals, computed as each interval ends: trade activity and flow, trade\ndistributions, top of book, funding rate and open interest. The dataset holds the last 7 UTC days, today\nincluded. For every day of 2026, hourly and 10-minute, see\nQuantFeatures/hyperliquid-features.\n\n\t\n\t\t\nAttribute\nValue\n\n\n\t\t\nInstruments\nBCH, BNB, BTC, ETH, HYPE, XRP (quoted in USDC; the quote column reads usdt)… See the full description on the dataset page: https://huggingface.co/datasets/QuantFeatures/hyperliquid-live-features.",
   "downloads": 102164,
   "tags": [
