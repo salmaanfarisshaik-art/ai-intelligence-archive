@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.25778v1",
+  "schema_version": "1.0",
+  "name": "HistoRefiner: Environment Reasoning on Cross-Patch Tissue Structures for Histopathology Segmentation Refinement",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.25778v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.25778v1",
+    "updated": "2026-12-16T02:41:06Z",
+    "published": "2026-12-16T02:41:06Z",
+    "title": "HistoRefiner: Environment Reasoning on Cross-Patch Tissue Structures for Histopathology Segmentation Refinement",
+    "summary": "Histopathological tissue segmentation suffers from class confusion due to inter-class similarity and intra-class heterogeneity, while patch-based inference disrupts predicted tissue continuity and limits surrounding tissue context, causing cross-patch inconsistencies. We propose HistoRefiner, a segmenter-agnostic post-hoc framework for structure-level semantic refinement. Specifically, HistoRefiner identifies priority-ordered confusion groups from visual affinity and confusion rates, constructs topology-aware cross-patch structural units through group-specific merging or separation, and refines predictions by combining each unit's intrinsic representation with multi-scale environmental context. Experiments on 11-class pancreatic cancer segmentation demonstrate consistent improvements across six base segmenters on one internal cohort and strong generalization to two external cohorts, with an average Dice gain of 11.77 percentage points on confusable ductal epithelial classes---tumor, pancreatic intraepithelial neoplasia (PanIN), and duct---across the three cohorts. Evaluation on the public TIGER breast cancer benchmark further supports cross-organ applicability.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-17T03:00:36Z",
+  "last_updated": "2026-12-16T02:41:06Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.25778v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

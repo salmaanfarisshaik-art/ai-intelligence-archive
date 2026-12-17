@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.25821v1",
+  "schema_version": "1.0",
+  "name": "It's the Decoder, Not the Representation: Frozen Generalist Transformers for 3D Medical Segmentation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.25821v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.25821v1",
+    "updated": "2026-12-16T03:26:40Z",
+    "published": "2026-12-16T03:26:40Z",
+    "title": "It's the Decoder, Not the Representation: Frozen Generalist Transformers for 3D Medical Segmentation",
+    "summary": "In natural images, vision foundation models (FMs) have converged on three observations. A single frozen backbone serves many tasks with light heads, vision transformers (ViTs) perform on par with convolutional networks (CNNs), and a generalist matches domain specialists. 3D medical FMs follow this recipe, but in segmentation the observations have not held. ViT FMs trail CNN FMs, frozen FMs trail nnU-Net trained from scratch, and generalists often trail modality specialists. We show that the decoder rather than the representation is largely responsible. We introduce GRAFF (Grid-Resolved Aggregation of Frozen Features), a decoder for frozen plain ViTs that fuses all tapped depths on one token grid, aggregates context before restoring resolution and reads the shallow depths through per-token linear lifts. It handles tokens of any size and shape and is matched in size to standard decoders. With GRAFF, all three observations hold. On the CNN and the ViT of nnFoundation, which share their corpus and objective, GRAFF reverses the ranking on ten MRI tasks, so that the frozen ViT exceeds the frozen CNN in mean Dice, and closes 47\\% to 71\\% of the gap to nnU-Net that existing decoders leave. To test whether a stronger representation closes the remaining 3.2 points, we read VoxForge, a recent generalist ViT, with the same decoder, and it comes within 0.4 points of nnU-Net. Read by GRAFF, both frozen generalists outperform modality-specialist FMs on MRI and on CT.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-17T03:00:36Z",
+  "last_updated": "2026-12-16T03:26:40Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.25821v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.25790v1",
+  "schema_version": "1.0",
+  "name": "Lifting with Nothing: Do We Need Complex Architectures for 2D-to-3D Lifting?",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.25790v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.25790v1",
+    "updated": "2026-12-16T02:56:47Z",
+    "published": "2026-12-16T02:56:47Z",
+    "title": "Lifting with Nothing: Do We Need Complex Architectures for 2D-to-3D Lifting?",
+    "summary": "Recovering 3D structure from 2D landmarks without 3D supervision is fundamentally ill-posed. Classical non-rigid reconstruction methods address this ambiguity through explicit structural priors, yet modern neural 2D-to-3D lifting approaches succeed largely without them. This raises a fundamental question: what inductive biases enable neural networks to learn meaningful 3D structure from 2D observations alone? We investigate this question through deep linear networks, showing that depth alone can provide a powerful inductive bias for unsupervised 3D lifting. We relate this behaviour to the spectral properties of both the input 2D landmarks and predicted 3D shapes, connecting the effectiveness of deep linear networks to their implicit low-rank bias. Leveraging these insights, we train a linear model with only 1,785 parameters on Human3.6M and no explicit 3D supervision that outperforms several RGB-based foundation models with billions of parameters, demonstrating exceptional parameter efficiency. We introduce endpoint activated networks, with a retained deep linear core to incorporate limited nonlinearity in improving lifting across more diverse object categories. On PASCAL3D+, these models significantly outperform established nonlinear lifting approaches such as PAUL and even get close to 2DLFM-level performance using a fraction of the parameters. Our findings establish deep linear networks as an effective foundation for parameter-efficient unsupervised 3D lifting, with limited nonlinearity extending their performance when greater expressivity is required.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-17T03:00:36Z",
+  "last_updated": "2026-12-16T02:56:47Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.25790v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

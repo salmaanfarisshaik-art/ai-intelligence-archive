@@ -430,6 +430,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.16723v2](http://arxiv.org/abs/2604.16723v2)
 
+## Inference Headroom Ratio: A Proposed Framework for Inference Stability Under Constraint - An Exploratory Simulation Study
+- **ID**: arxiv_2604.19760v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.19760v2](http://arxiv.org/abs/2604.19760v2)
+
 ## Interval POMDP Shielding for Imperfect-Perception Agents
 - **ID**: arxiv_2604.20728v2
 - **Source**: ArXiv
@@ -5940,6 +5945,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.37957v1](http://arxiv.org/abs/2611.37957v1)
 
+## AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?
+- **ID**: arxiv_2611.38800v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.38800v2](http://arxiv.org/abs/2611.38800v2)
+
 ## Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs
 - **ID**: arxiv_2611.41784v1
 - **Source**: ArXiv
@@ -6330,6 +6340,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.19022v1](http://arxiv.org/abs/2612.19022v1)
 
+## AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming
+- **ID**: arxiv_2612.21586v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.21586v2](http://arxiv.org/abs/2612.21586v2)
+
 ## A file-level catalog of cells and test conditions for leakage-aware machine learning on public battery data
 - **ID**: arxiv_2612.22685v1
 - **Source**: ArXiv
@@ -6449,4 +6464,19 @@
 - **ID**: arxiv_2612.25135v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25135v1](http://arxiv.org/abs/2612.25135v1)
+
+## An evidence-traceable knowledge graph of dengue research cases
+- **ID**: arxiv_2612.25748v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25748v1](http://arxiv.org/abs/2612.25748v1)
+
+## What Is in a Likelihood? Format, Confidence and Knowledge in Models of Human Behaviour
+- **ID**: arxiv_2612.25787v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25787v1](http://arxiv.org/abs/2612.25787v1)
+
+## CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers
+- **ID**: arxiv_2612.25814v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25814v1](http://arxiv.org/abs/2612.25814v1)
 

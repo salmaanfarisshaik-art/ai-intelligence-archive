@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2604.04443v2",
+  "schema_version": "1.0",
+  "name": "DeonticBench: A Benchmark for Reasoning over Rules",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2604.04443v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2604.04443v2",
+    "updated": "2026-12-16T02:03:46Z",
+    "published": "2026-04-06T05:41:02Z",
+    "title": "DeonticBench: A Benchmark for Reasoning over Rules",
+    "summary": "Reasoning with complex, context-specific rules remains challenging for large language models (LLMs). In legal and policy settings, this manifests as deontic reasoning: applying explicit rules to case-specific facts to answer questions directly or indirectly regarding obligations, permissions, and prohibitions. Despite growing interest in reasoning benchmarks, long-context deontic reasoning grounded in complex, real-world rules remains underexplored. To address this gap, we introduce DeonticBench, a benchmark of 1,942 tasks across U.S. federal taxes, airline baggage policies, U.S. immigration administration, and U.S. state housing law. DeonticBench supports both direct deontic reasoning in natural language and an optional solver-based workflow. In the solver-based setting, models translate statutes and case facts into executable Prolog, producing a formal problem representation and an explicit execution trace. We release reference Prolog programs for all instances. Across frontier LLMs and coding models, the best hard-subset performance reaches only 74.4% accuracy on numerical tax reasoning and 72.6 macro-F1 on state housing law. We further study training with supervised fine-tuning and reinforcement learning for symbolic program generation. In our experiments, these methods do not improve on the base model, so better training methods for deontic reasoning are still needed. Overall, DeonticBench provides a benchmark for studying context-grounded rule reasoning in real-world domains under both symbolic and non-symbolic settings.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-17T03:00:36Z",
+  "last_updated": "2026-12-16T02:03:46Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2604.04443v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

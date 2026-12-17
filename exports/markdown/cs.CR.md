@@ -710,3 +710,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25038v1](http://arxiv.org/abs/2612.25038v1)
 
+## Sensitive Data Retrieval and Transfer in Agents: The Role of Additional Tool Parameters
+- **ID**: arxiv_2612.25781v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25781v1](http://arxiv.org/abs/2612.25781v1)
+

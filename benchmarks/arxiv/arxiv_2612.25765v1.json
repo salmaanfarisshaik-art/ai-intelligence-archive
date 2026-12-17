@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.25765v1",
+  "schema_version": "1.0",
+  "name": "PPOC-LL: Prototype Learning-based Progressive Offset Correction for Landmark Localization in Medical Images",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.25765v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.25765v1",
+    "updated": "2026-12-16T02:30:55Z",
+    "published": "2026-12-16T02:30:55Z",
+    "title": "PPOC-LL: Prototype Learning-based Progressive Offset Correction for Landmark Localization in Medical Images",
+    "summary": "Accurate anatomical landmark localization in medical images is essential for quantitative clinical measurements. Although multi-stage refinement offers a promising solution to anatomical ambiguity, achieving accurate and reliable landmark correction with limited computational overhead remains challenging. In this work, we propose PPOC-LL, a prototype learning-based progressive offset correction framework for medical landmark localization. First, we develop a multi-scale dynamic perception strategy that progressively samples landmark-centered patches from shared feature pyramids, enabling coarse-to-fine refinement without repeated global feature extraction. Second, we introduce a similarity-driven prototype learning mechanism that matches local features with learnable landmark-specific prototypes for accurate offset estimation. Third, we incorporate error-aware reliability regularization to encourage consistency between local matching confidence and actual localization errors. Experiments on three datasets demonstrate that PPOC-LL outperforms all evaluated fully supervised methods in terms of mean radial error (MRE), achieving 1.09 mm and 1.43 mm on CE-Test1 and CE-Test2, 7.34 pixels on FHU, and 12.28 pixels on IUGC. These results highlight the effectiveness of PPOC-LL in achieving accurate medical landmark localization while maintaining a compact model architecture.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-17T03:00:36Z",
+  "last_updated": "2026-12-16T02:30:55Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.25765v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

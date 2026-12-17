@@ -4,10 +4,10 @@
   "author": "mzx",
   "disabled": false,
   "gated": false,
-  "lastModified": "2026-12-16T22:38:57.000Z",
+  "lastModified": "2026-12-17T02:31:28.000Z",
   "likes": 1,
   "private": false,
-  "sha": "24ccc69872d9f7d2cd719ed8419b48aaf4fa2f17",
+  "sha": "5d85e7f3e50b5968c553b06596ff596dc78253b4",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tDilutionRisk ASX Dataset\n\t\n\nVersioned public tables and search indexes for\ndilutionrisk.com.\nStatus: foundation only — no production data has been migrated yet.\nPlanned release contents:\n\ncompanies and dated company snapshots;\nASX announcement metadata and public artifact URLs;\ncapital instruments and instrument events;\nscreener snapshots; and\na revision-matched SQLite full-text index.\n\nEach release will identify its exact Hub commit, source watermark, table counts,\nfile hashes… See the full description on the dataset page: https://huggingface.co/datasets/mzx/dilutionrisk-data.",
   "downloads": 141292,
   "tags": [

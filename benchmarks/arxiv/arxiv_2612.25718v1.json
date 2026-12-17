@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.25718v1",
+  "schema_version": "1.0",
+  "name": "DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.25718v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.RO",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.25718v1",
+    "updated": "2026-12-16T01:25:08Z",
+    "published": "2026-12-16T01:25:08Z",
+    "title": "DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design",
+    "summary": "Designing high-performing artifacts under hard validity constraints and expensive evaluations remains challenging. LLM-based methods often spend substantial tokens on low-level design edits, whereas specialized optimizers typically require offline data collection and model training. We present DesignAgent, a model-agnostic agentic search framework that separates strategic reasoning from low-level design operations. At each iteration, the LLM formulates a testable design hypothesis and selects a high-level search action with explicit arguments, while grammar-aware tools generate, validate, and evaluate candidate designs. We instantiate DesignAgent for robot morphology design in RoboGrammar and introduce DesignArena, a controlled benchmark that compares methods under a shared grammar, controller, terrain, and evaluation budget. On the Flat terrain, the best DesignAgent runs with Claude Opus 4.8 and with the best-performing open-weight model reach rewards of 6.12 and 6.07, compared with 5.70 for GLSO, the strongest baseline, without offline data collection or model pretraining. DesignAgent runs approximately $18\\times$ faster than GLSO including its offline setup and uses approximately $17\\times$ fewer LLM tokens per simulation than a RoboMorph-style re-prompting loop. A learned experience gate further improves reward by up to 0.56 over the ungated variant and reaches 99.0% of the full-budget performance using only one-tenth of the simulation budget.",
+    "primary_category": "cs.RO"
+  },
+  "retrieval_timestamp": "2026-12-17T03:00:36Z",
+  "last_updated": "2026-12-16T01:25:08Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.25718v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

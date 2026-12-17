@@ -530,6 +530,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.04234v1](http://arxiv.org/abs/2612.04234v1)
 
+## Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It
+- **ID**: arxiv_2612.04613v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04613v2](http://arxiv.org/abs/2612.04613v2)
+
 ## Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe
 - **ID**: arxiv_2612.11660v1
 - **Source**: ArXiv

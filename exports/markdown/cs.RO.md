@@ -1625,3 +1625,28 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25144v1](http://arxiv.org/abs/2612.25144v1)
 
+## RoboQuiz 1.0: Towards General Physical Agents
+- **ID**: arxiv_2612.25717v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25717v1](http://arxiv.org/abs/2612.25717v1)
+
+## DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design
+- **ID**: arxiv_2612.25718v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25718v1](http://arxiv.org/abs/2612.25718v1)
+
+## ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation
+- **ID**: arxiv_2612.25728v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25728v1](http://arxiv.org/abs/2612.25728v1)
+
+## Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos
+- **ID**: arxiv_2612.25745v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25745v1](http://arxiv.org/abs/2612.25745v1)
+
+## Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs
+- **ID**: arxiv_2612.25825v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25825v1](http://arxiv.org/abs/2612.25825v1)
+

@@ -65,3 +65,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.33117v1](http://arxiv.org/abs/2611.33117v1)
 
+## Realistic Composite Fabrics
+- **ID**: arxiv_2612.25751v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25751v1](http://arxiv.org/abs/2612.25751v1)
+

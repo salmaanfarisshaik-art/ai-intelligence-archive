@@ -160,6 +160,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2509.23937v5](http://arxiv.org/abs/2509.23937v5)
 
+## Reweighted Flow Matching via Unbalanced Optimal Transport for Label-free Long-tailed Generation
+- **ID**: arxiv_2509.25713v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2509.25713v2](http://arxiv.org/abs/2509.25713v2)
+
 ## Perseus: Interactive Time Series Segmentation with Sparse Supervision via Stateful Memory
 - **ID**: arxiv_2510.09930v2
 - **Source**: ArXiv
@@ -229,6 +234,11 @@
 - **ID**: arxiv_2511.12265v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2511.12265v2](http://arxiv.org/abs/2511.12265v2)
+
+## Finding Needles in the Haystack: Long-Tail Data Valuation in Real-Synthetic Mixtures
+- **ID**: arxiv_2511.13640v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2511.13640v2](http://arxiv.org/abs/2511.13640v2)
 
 ## Parameter Importance-Driven Continual Learning for Foundation Models
 - **ID**: arxiv_2511.15375v2
@@ -1994,6 +2004,11 @@
 - **ID**: arxiv_2609.16071v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.16071v2](http://arxiv.org/abs/2609.16071v2)
+
+## Beyond Token-Local Imitation: Reward-Compatible Temporal Credit Assignment for On-Policy Distillation
+- **ID**: arxiv_2609.16937v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.16937v4](http://arxiv.org/abs/2609.16937v4)
 
 ## CLARE: Scalable Class-Incremental Continual Learning via a Sparsity-Based Framework
 - **ID**: arxiv_2609.17026v1
@@ -3835,6 +3850,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.18878v1](http://arxiv.org/abs/2612.18878v1)
 
+## Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models
+- **ID**: arxiv_2612.22051v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22051v2](http://arxiv.org/abs/2612.22051v2)
+
 ## Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation
 - **ID**: arxiv_2612.22753v1
 - **Source**: ArXiv
@@ -3884,4 +3904,14 @@
 - **ID**: arxiv_2612.25092v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25092v1](http://arxiv.org/abs/2612.25092v1)
+
+## Numeral Base Determines the Fourier Features of Language Models
+- **ID**: arxiv_2612.25743v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25743v1](http://arxiv.org/abs/2612.25743v1)
+
+## ResLorB: Residual Connections with Nonlinear Low-rank Branches
+- **ID**: arxiv_2612.25762v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25762v1](http://arxiv.org/abs/2612.25762v1)
 

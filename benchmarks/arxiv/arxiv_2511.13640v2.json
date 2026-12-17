@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2511.13640v2",
+  "schema_version": "1.0",
+  "name": "Finding Needles in the Haystack: Long-Tail Data Valuation in Real-Synthetic Mixtures",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2511.13640v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2511.13640v2",
+    "updated": "2026-12-16T01:58:55Z",
+    "published": "2025-11-17T17:53:12Z",
+    "title": "Finding Needles in the Haystack: Long-Tail Data Valuation in Real-Synthetic Mixtures",
+    "summary": "Large language models (LLMs) have achieved strong performance on common and well-represented concepts, but they still struggle with rare concepts that appear infrequently in real-world data. This issue reflects a common long-tail distribution in the real world, arising in financial fraud detection, e-commerce recommendation, scientific discovery, and rare disease diagnosis, where rare concepts are often important but difficult to learn. This issue becomes more complex when LLM training corpora mix real and synthetic data, because generative models tend to reproduce high-probability patterns and overlook rare patterns, thereby weakening the learning signals available for tail concepts. These effects pose fundamental challenges for understanding the behavior of LLMs trained on long-tail distributions with real-synthetic mixtures. In this paper, we first identify a three-phase scaling behavior as training data increases: the model improves rapidly by observing head concepts, enters a plateau once head concepts are largely saturated while tail concepts remain insufficiently covered, and improves again after enough real observations of tail concepts accumulate. These phases are characterized by two breakpoints that reflect transitions in model behavior across learning head and tail concepts. We further derive an LLM generalization bound designed for real-synthetic mixtures, revealing key factors governing generalization performance. Building on our theoretical findings, we propose an effective data valuation method that estimates data contributions without retraining. We conduct extensive experiments across four tasks and three evaluation metrics, which demonstrate that our method generally outperforms state-of-the-art baselines in data valuation.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-17T03:00:36Z",
+  "last_updated": "2026-12-16T01:58:55Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2511.13640v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

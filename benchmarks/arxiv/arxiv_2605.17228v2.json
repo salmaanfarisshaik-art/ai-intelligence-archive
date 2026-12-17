@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2605.17228v2",
+  "schema_version": "1.0",
+  "name": "Artificial Intolerance: Stigmatizing Language in Clinical Documentation Skews Large Language Model Decision-Making",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2605.17228v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2605.17228v2",
+    "updated": "2026-12-16T01:35:19Z",
+    "published": "2026-05-17T02:28:25Z",
+    "title": "Artificial Intolerance: Stigmatizing Language in Clinical Documentation Skews Large Language Model Decision-Making",
+    "summary": "Stigmatizing language in clinical notes has been shown to negatively influence the decisions of clinicians who read them. We tested whether large language models (LLMs), which are increasingly used in clinical care, are similarly biased. Nine frontier LLMs responded to simulated notes for patients with sickle cell disease, obesity, cirrhosis, or fibromyalgia that had identical clinical data but contained 0 to 21 instances of language doubting, blaming, or maligning the patient (69,120 queries). Mean care intensity scores (0-100) declined monotonically as stigmatizing language increased, from 80.6 with neutral notes to 46.5 with 21 instances (difference, -34.1; 95% CI, -42.7 to -26.2), and declined for all 9 LLMs. Simulated attitudes toward the patient declined in all 36 model-condition combinations. A single instance significantly lowered both outcomes, and stigmatizing language affected decisions more than patient demographics. Chain-of-thought reasoning reduced but did not eliminate the decline in care intensity, and self-debiasing performed worse than chain-of-thought. These findings suggest that, like human readers, LLMs are negatively influenced by stigmatizing language in clinical notes, which may undermine health equity in ways that demographic fairness testing does not detect.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-17T03:00:36Z",
+  "last_updated": "2026-12-16T01:35:19Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2605.17228v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

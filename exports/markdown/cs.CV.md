@@ -605,6 +605,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2601.00913v2](http://arxiv.org/abs/2601.00913v2)
 
+## Vision-language models lag human performance on physical dynamics and intent reasoning
+- **ID**: arxiv_2601.01547v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2601.01547v4](http://arxiv.org/abs/2601.01547v4)
+
 ## Quantum Implicit Neural Representations for Novel View Synthesis
 - **ID**: arxiv_2601.05250v2
 - **Source**: ArXiv
@@ -1499,6 +1504,11 @@
 - **ID**: arxiv_2606.13673v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.13673v1](http://arxiv.org/abs/2606.13673v1)
+
+## SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning
+- **ID**: arxiv_2606.13673v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.13673v2](http://arxiv.org/abs/2606.13673v2)
 
 ## RepWAM: World Action Modeling with Representation Visual-Action Tokenizers
 - **ID**: arxiv_2606.13674v1
@@ -4004,6 +4014,11 @@
 - **ID**: arxiv_2608.19177v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.19177v1](http://arxiv.org/abs/2608.19177v1)
+
+## CVSD-Reg: Cross-Modal Visual Semantic Prior Distillation for Robust LiDAR Registration
+- **ID**: arxiv_2608.19536v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.19536v4](http://arxiv.org/abs/2608.19536v4)
 
 ## RoMAN-Flow: Taming Autoregressive Normalizing Flows for Offline Reinforcement Learning in Robotic Manipulation
 - **ID**: arxiv_2608.20208v1
@@ -8540,6 +8555,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.17336v1](http://arxiv.org/abs/2611.17336v1)
 
+## More Genes, Faster Inference: Efficient Large-Panel Spatial Transcriptomics Prediction from Histology
+- **ID**: arxiv_2611.17899v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.17899v2](http://arxiv.org/abs/2611.17899v2)
+
 ## CoPre-MoE: Consolidating and Preserving MoE for Multimodal Continual Instruction Tuning
 - **ID**: arxiv_2611.18417v1
 - **Source**: ArXiv
@@ -8914,6 +8934,11 @@
 - **ID**: arxiv_2611.24941v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.24941v1](http://arxiv.org/abs/2611.24941v1)
+
+## Query-Aware vs. Query-Agnostic Training-Free Video Token Pruning in Multimodal LLMs
+- **ID**: arxiv_2611.25537v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.25537v2](http://arxiv.org/abs/2611.25537v2)
 
 ## Interpreting DeepStack-Style Vision-Language Models: Do Input or Deeper-Layer Visual Tokens Drive Answers?
 - **ID**: arxiv_2611.25713v2
@@ -9659,6 +9684,11 @@
 - **ID**: arxiv_2612.02370v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02370v1](http://arxiv.org/abs/2612.02370v1)
+
+## Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs
+- **ID**: arxiv_2612.02370v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02370v4](http://arxiv.org/abs/2612.02370v4)
 
 ## $\mathbf{D^4}$: Dense Depth from Differential Defocus
 - **ID**: arxiv_2612.02375v1
@@ -10465,10 +10495,20 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.19038v1](http://arxiv.org/abs/2612.19038v1)
 
+## VRef-STG: Precise Spatio-Temporal Grounding with Visual Reference
+- **ID**: arxiv_2612.20330v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.20330v2](http://arxiv.org/abs/2612.20330v2)
+
 ## PowerCAR: Power Diagrams for Convex Approximate Reconstruction
 - **ID**: arxiv_2612.20341v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.20341v2](http://arxiv.org/abs/2612.20341v2)
+
+## UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation
+- **ID**: arxiv_2612.20349v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.20349v2](http://arxiv.org/abs/2612.20349v2)
 
 ## FoldGI: Folding Iterative Optimization into Feedforward Prediction and Learned Refinement for Fast 2D Gaussian Image Representation
 - **ID**: arxiv_2612.22691v1
@@ -10689,4 +10729,54 @@
 - **ID**: arxiv_2612.25148v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25148v1](http://arxiv.org/abs/2612.25148v1)
+
+## Riemannian Orthogonal Residual Updates with Radial Forgetting for Deep Neural Networks
+- **ID**: arxiv_2612.25721v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25721v1](http://arxiv.org/abs/2612.25721v1)
+
+## Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning
+- **ID**: arxiv_2612.25726v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25726v1](http://arxiv.org/abs/2612.25726v1)
+
+## PhenoGen: Per-Genotype 4D Plant Generation from Reconstructed Plants
+- **ID**: arxiv_2612.25749v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25749v1](http://arxiv.org/abs/2612.25749v1)
+
+## PPOC-LL: Prototype Learning-based Progressive Offset Correction for Landmark Localization in Medical Images
+- **ID**: arxiv_2612.25765v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25765v1](http://arxiv.org/abs/2612.25765v1)
+
+## Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models
+- **ID**: arxiv_2612.25768v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25768v1](http://arxiv.org/abs/2612.25768v1)
+
+## ASUKA: Aligned Semantics and Unified Karyology Architecture for Pathology-Grounded Coarse-to-Fine Nuclei Instance Segmentation
+- **ID**: arxiv_2612.25777v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25777v1](http://arxiv.org/abs/2612.25777v1)
+
+## HistoRefiner: Environment Reasoning on Cross-Patch Tissue Structures for Histopathology Segmentation Refinement
+- **ID**: arxiv_2612.25778v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25778v1](http://arxiv.org/abs/2612.25778v1)
+
+## Lifting with Nothing: Do We Need Complex Architectures for 2D-to-3D Lifting?
+- **ID**: arxiv_2612.25790v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25790v1](http://arxiv.org/abs/2612.25790v1)
+
+## Demand-Aware Mixed Resolution Diffusion for Scene Text Image Restoration
+- **ID**: arxiv_2612.25817v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25817v1](http://arxiv.org/abs/2612.25817v1)
+
+## It's the Decoder, Not the Representation: Frozen Generalist Transformers for 3D Medical Segmentation
+- **ID**: arxiv_2612.25821v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25821v1](http://arxiv.org/abs/2612.25821v1)
 

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2602.02486v2",
+  "schema_version": "1.0",
+  "name": "RE-TRAC: REcursive TRAjectory Compression for Deep Search Agents",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2602.02486v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2602.02486v2",
+    "updated": "2026-12-16T01:37:52Z",
+    "published": "2026-02-02T18:58:07Z",
+    "title": "RE-TRAC: REcursive TRAjectory Compression for Deep Search Agents",
+    "summary": "LLM-based deep research agents are largely built on the ReAct framework. This linear design makes it difficult to revisit earlier states, branch into alternative search directions, or maintain global awareness under long contexts, often leading to local optima, redundant exploration, and inefficient search. We propose Re-TRAC, an agentic framework that performs cross-trajectory exploration by generating a structured state representation after each trajectory to summarize evidence, uncertainties, failures, and future plans, and conditioning subsequent trajectories on this state representation. This enables iterative reflection and globally informed planning, reframing research as a progressive process. Empirical results show that Re-TRAC consistently outperforms ReAct by 15-20% on BrowseComp with frontier LLMs. For smaller models, we introduce Re-TRAC-aware supervised fine-tuning, achieving state-of-the-art performance at comparable scales. Notably, Re-TRAC shows a monotonic reduction in tool calls and token usage across rounds, indicating progressively targeted exploration driven by cross-trajectory reflection rather than redundant search.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-17T03:00:36Z",
+  "last_updated": "2026-12-16T01:37:52Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2602.02486v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

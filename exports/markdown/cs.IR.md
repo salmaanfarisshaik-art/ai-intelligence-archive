@@ -330,3 +330,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.11688v1](http://arxiv.org/abs/2612.11688v1)
 
+## Disagree to Deploy: Discordance Retrieval for Sparse Evaluation of LLMs
+- **ID**: arxiv_2612.25779v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25779v1](http://arxiv.org/abs/2612.25779v1)
+

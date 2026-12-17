@@ -455,6 +455,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2602.01161v2](http://arxiv.org/abs/2602.01161v2)
 
+## RE-TRAC: REcursive TRAjectory Compression for Deep Search Agents
+- **ID**: arxiv_2602.02486v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2602.02486v2](http://arxiv.org/abs/2602.02486v2)
+
 ## Modular Expert Merging for Biomedical Retrieval
 - **ID**: arxiv_2602.04731v3
 - **Source**: ArXiv
@@ -669,6 +674,11 @@
 - **ID**: arxiv_2604.03136v5
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.03136v5](http://arxiv.org/abs/2604.03136v5)
+
+## DeonticBench: A Benchmark for Reasoning over Rules
+- **ID**: arxiv_2604.04443v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.04443v2](http://arxiv.org/abs/2604.04443v2)
 
 ## When to Call an Apple Red: Humans Follow Introspective Rules, VLMs Don't
 - **ID**: arxiv_2604.06422v2
@@ -934,6 +944,11 @@
 - **ID**: arxiv_2605.15607v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.15607v2](http://arxiv.org/abs/2605.15607v2)
+
+## Artificial Intolerance: Stigmatizing Language in Clinical Documentation Skews Large Language Model Decision-Making
+- **ID**: arxiv_2605.17228v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.17228v2](http://arxiv.org/abs/2605.17228v2)
 
 ## How Loud Rumbles Hit Newsstands: A Data Analysis of Coverage and Spatial Bias in German News about Landslides Around the World
 - **ID**: arxiv_2605.18105v3
@@ -6234,4 +6249,29 @@
 - **ID**: arxiv_2612.25039v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25039v1](http://arxiv.org/abs/2612.25039v1)
+
+## PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis
+- **ID**: arxiv_2612.25716v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25716v1](http://arxiv.org/abs/2612.25716v1)
+
+## From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation
+- **ID**: arxiv_2612.25729v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25729v1](http://arxiv.org/abs/2612.25729v1)
+
+## Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models
+- **ID**: arxiv_2612.25816v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25816v1](http://arxiv.org/abs/2612.25816v1)
+
+## People selectively humanize AI speakers during speech comprehension
+- **ID**: arxiv_2612.25820v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25820v1](http://arxiv.org/abs/2612.25820v1)
+
+## On Tradies and Durries: Modelling Semantic Shift in New Zealand English Hypocoristics
+- **ID**: arxiv_2612.25822v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25822v1](http://arxiv.org/abs/2612.25822v1)
 

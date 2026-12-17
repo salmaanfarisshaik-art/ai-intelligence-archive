@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2603.10701v3",
+  "schema_version": "1.0",
+  "name": "AlphaFlowTSE: One-Step Generative Target Speaker Extraction via Conditional AlphaFlow",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2603.10701v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.SD",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2603.10701v3",
+    "updated": "2026-12-16T03:05:12Z",
+    "published": "2026-03-11T12:14:25Z",
+    "title": "AlphaFlowTSE: One-Step Generative Target Speaker Extraction via Conditional AlphaFlow",
+    "summary": "Target speaker extraction (TSE) aims to recover the speech of a specified speaker from a multi-talker mixture using a short enrollment utterance from that speaker. Real conversational applications require both high extraction quality and low-latency inference across complex mixture conditions. Existing generative TSE approaches improve speech fidelity, but diffusion and flow-based models usually rely on multi-step sampling. One-step variants reduce iterative inference cost, yet often require estimating a trajectory coordinate related to the mixing ratio, introducing an additional dependency. We propose AlphaFlowTSE, which formulates TSE as finite-interval transport from the observed mixture to clean target speech. AlphaFlowTSE learns a conditional mean velocity along a mixture-to-target trajectory and uses a JVP-free AlphaFlow objective that combines local trajectory matching with interval-consistent teacher--student supervision. This parameterization supports predictor-free inference while remaining compatible with an optional MR-enabled configuration. At separator NFE$=1$, the MR-enabled configuration attains the highest PESQ, ESTOI, and SI-SDR among the compared one-step systems on Libri2Mix; under predictor-free inference on REAL-T PRIMARY, AlphaFlowTSE yields lower downstream ASR error rates and higher target-speaker similarity.",
+    "primary_category": "cs.SD"
+  },
+  "retrieval_timestamp": "2026-12-17T03:00:36Z",
+  "last_updated": "2026-12-16T03:05:12Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2603.10701v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

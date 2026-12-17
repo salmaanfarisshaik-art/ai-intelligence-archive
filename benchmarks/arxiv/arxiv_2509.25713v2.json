@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2509.25713v2",
+  "schema_version": "1.0",
+  "name": "Reweighted Flow Matching via Unbalanced Optimal Transport for Label-free Long-tailed Generation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2509.25713v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2509.25713v2",
+    "updated": "2026-12-16T02:04:38Z",
+    "published": "2025-09-30T03:19:52Z",
+    "title": "Reweighted Flow Matching via Unbalanced Optimal Transport for Label-free Long-tailed Generation",
+    "summary": "Flow matching has recently emerged as a powerful framework for continuous-time generative modeling. However, when applied to long-tailed distributions, standard flow matching frameworks are susceptible to majority bias, over-representing dominant modes at the expense of tail-class fidelity and distributional accuracy. In this work, we propose Unbalanced Optimal Transport Reweighted Flow Matching (UOT-RFM), a novel framework for generative modeling under class-imbalanced (long-tailed) distributions that operates without any class label information. Our method constructs the conditional vector field using mini-batch Unbalanced Optimal Transport (UOT) and mitigates majority bias through a principled inverse reweighting strategy. The reweighting relies on a label-free majority score, defined as the density ratio between the target distribution and the UOT marginal. This score quantifies the degree of majority based on the geometric structure of the data, without requiring class labels. By incorporating this score into the training objective, UOT-RFM theoretically recovers the target distribution with first-order correction ($k=1$) and empirically improves tail-class generation through higher-order corrections ($k > 1$). Our model outperforms existing flow matching baselines on long-tailed benchmarks, while maintaining competitive performance on balanced datasets.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-17T03:00:36Z",
+  "last_updated": "2026-12-16T02:04:38Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2509.25713v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

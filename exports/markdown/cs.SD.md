@@ -25,6 +25,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2602.22710v4](http://arxiv.org/abs/2602.22710v4)
 
+## AlphaFlowTSE: One-Step Generative Target Speaker Extraction via Conditional AlphaFlow
+- **ID**: arxiv_2603.10701v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2603.10701v3](http://arxiv.org/abs/2603.10701v3)
+
 ## Causal Tracing of Audio-Text Fusion in Large Audio Language Models
 - **ID**: arxiv_2603.13768v2
 - **Source**: ArXiv

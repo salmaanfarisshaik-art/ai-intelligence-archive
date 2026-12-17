@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.25779v1",
+  "schema_version": "1.0",
+  "name": "Disagree to Deploy: Discordance Retrieval for Sparse Evaluation of LLMs",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.25779v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.IR",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.25779v1",
+    "updated": "2026-12-16T02:42:55Z",
+    "published": "2026-12-16T02:42:55Z",
+    "title": "Disagree to Deploy: Discordance Retrieval for Sparse Evaluation of LLMs",
+    "summary": "Evaluating every new LLM on every benchmark is costly. Sparse evaluation instead estimates a model's full score from a few answers, learning from public leaderboard records of past models. These estimates lean towards past models and underestimate strong new models in particular. We trace this bias to retrieving the scores of similar past models, and show theoretically and empirically that retrieving their corrections, or discordance, reduces it. We propose DiscoRD (Discordance Retrieval for Deployment), a framework that reads these records as an evaluation memory and learns how far to trust the discordance of similar past models. Across the Open LLM Leaderboard, WILD, DataDecide and AlpacaEval benchmark collections, DiscoRD is more accurate than the baselines in nearly all settings and ranks strong models more reliably. Trusting discordance also improves some other published methods. We also find that combining methods that choose their own questions costs several times the reported budget, while DiscoRD is more accurate at equal cost. These results show that public leaderboards can serve as an evaluation memory, where discordance helps sparse evaluation recognise models that move beyond the past. Code is available at https://github.com/LiZaiyuan0619/DiscoRD.",
+    "primary_category": "cs.IR"
+  },
+  "retrieval_timestamp": "2026-12-17T03:00:36Z",
+  "last_updated": "2026-12-16T02:42:55Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.25779v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

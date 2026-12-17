@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.20330v2",
+  "schema_version": "1.0",
+  "name": "VRef-STG: Precise Spatio-Temporal Grounding with Visual Reference",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.20330v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.20330v2",
+    "updated": "2026-12-16T03:12:32Z",
+    "published": "2026-12-13T00:47:16Z",
+    "title": "VRef-STG: Precise Spatio-Temporal Grounding with Visual Reference",
+    "summary": "Existing video grounding methods mostly rely on textual descriptions to specify target entities. However, human subjects usually separate identity from intent: using an image to refer to the entity while using language to specify the intent. Thus, we introduce Visual Reference-based Spatio-Temporal Grounding ({\\textbf{VRef-STG}}), a task in which a reference image indicates the target entity and a textual query specifies the event of interest. Given a video and the image-text inputs, the model needs to determine whether the referenced entity participates in the queried event and predict its temporal interval and spatial locations at the interval endpoints. To enable learning and evaluation, we construct \\textbf{VRef-STG-55K}, a training corpus featuring identity-preserving, pixel-disjoint reference images, and VRef-STG-Bench, a human-curated benchmark comprising 325 challenging positive cases with independently collected reference images, each paired with a negative case. We then develop VRef-STG-9B, a 9B vision-language baseline model through supervised cold-start training followed by reinforcement learning with verifiable rewards (RLVR), complemented by systematic empirical analyses of reference modalities, sources, and transfer for VRef-STG. On VRef-STG-Bench, VRef-STG-9B achieves the highest Joint Grounding Score (JGS), a newly proposed metric coupling temporal IoU with box IoU, yielding an 8.95\\% relative improvement over the strongest proprietary model. On OmniCompass, a recent benchmark including visual-reference-based STG, it surpasses all reported open-source models in TG mIoU (35.04) and SG mIoU (38.14) using up to 448 frames.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-17T03:00:36Z",
+  "last_updated": "2026-12-16T03:12:32Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.20330v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}
