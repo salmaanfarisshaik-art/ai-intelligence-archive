@@ -1310,6 +1310,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.14470v1](http://arxiv.org/abs/2611.14470v1)
 
+## EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming
+- **ID**: arxiv_2611.16728v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.16728v3](http://arxiv.org/abs/2611.16728v3)
+
 ## ProtoVis-Nav: Prototypical Visual Imagination for Visual-Spatial Aligned UAV Navigation
 - **ID**: arxiv_2611.17330v1
 - **Source**: ArXiv
@@ -1679,4 +1684,24 @@
 - **ID**: arxiv_2612.27229v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.27229v1](http://arxiv.org/abs/2612.27229v1)
+
+## SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation
+- **ID**: arxiv_2612.29342v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29342v1](http://arxiv.org/abs/2612.29342v1)
+
+## DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies
+- **ID**: arxiv_2612.29367v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29367v1](http://arxiv.org/abs/2612.29367v1)
+
+## WAMology: What Matters in World Action Modeling
+- **ID**: arxiv_2612.29375v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29375v1](http://arxiv.org/abs/2612.29375v1)
+
+## What Your Policy Cannot See: Robot Data Curation via Observability Estimation
+- **ID**: arxiv_2612.29411v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29411v1](http://arxiv.org/abs/2612.29411v1)
 

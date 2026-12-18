@@ -3930,3 +3930,33 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.27214v1](http://arxiv.org/abs/2612.27214v1)
 
+## To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges
+- **ID**: arxiv_2612.29341v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29341v1](http://arxiv.org/abs/2612.29341v1)
+
+## In-Context Learning as a Rehearsal of Recovery for Depth Pruning
+- **ID**: arxiv_2612.29360v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29360v1](http://arxiv.org/abs/2612.29360v1)
+
+## Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint
+- **ID**: arxiv_2612.29385v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29385v1](http://arxiv.org/abs/2612.29385v1)
+
+## EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration
+- **ID**: arxiv_2612.29397v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29397v1](http://arxiv.org/abs/2612.29397v1)
+
+## Executable annotations of SAE features
+- **ID**: arxiv_2612.29416v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29416v1](http://arxiv.org/abs/2612.29416v1)
+
+## Joint Discrete Diffusion
+- **ID**: arxiv_2612.29437v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29437v1](http://arxiv.org/abs/2612.29437v1)
+

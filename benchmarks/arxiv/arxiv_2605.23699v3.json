@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2605.23699v3",
+  "schema_version": "1.0",
+  "name": "CRONOS: Benchmarking Counterfactual Physical Consistency in Video Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2605.23699v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2605.23699v3",
+    "updated": "2026-12-17T18:46:11Z",
+    "published": "2026-05-22T14:51:22Z",
+    "title": "CRONOS: Benchmarking Counterfactual Physical Consistency in Video Models",
+    "summary": "Video prediction is increasingly viewed as a path toward generalizable world models, yet it remains unclear whether these systems learn underlying causal structure or merely exploit superficial visual correlations for future prediction. We introduce CRONOS, an intervention-based benchmark to evaluate counterfactual physical consistency: whether a model's predictions of physical events respond appropriately to controlled changes in the visual input. Built in a photorealistic Unreal Engine environment, CRONOS enables controlled, high-fidelity generation of videos across diverse scenes and dynamics, including sampling multiple physically plausible outcomes of the same physical event. In contrast to previous benchmarks, CRONOS systematically intervenes on four factors -- camera viewpoint, scene, object category, and object appearance -- while keeping the underlying physical event type, such as a fall, collision, or occlusion, fixed. Our evaluation of recent open-source video generators reveals substantial failures in counterfactual physical consistency: while predictions are relatively consistent under object appearance changes, scene, viewpoint and object class interventions have a higher impact than re-seeding on output quality. CRONOS provides a controlled and reproducible testbed for diagnosing how generated video quality changes across interventions, establishing a concrete target for developing models that perform consistently under such changes. The dataset and evaluation code are available on the project page: https://genintel.github.io/CRONOS/",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-18T06:14:41Z",
+  "last_updated": "2026-12-17T18:46:11Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2605.23699v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

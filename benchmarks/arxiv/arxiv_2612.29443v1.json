@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.29443v1",
+  "schema_version": "1.0",
+  "name": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.29443v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.29443v1",
+    "updated": "2026-12-17T18:59:51Z",
+    "published": "2026-12-17T18:59:51Z",
+    "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
+    "summary": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient occlusion, or diverse source-view configurations, while differences in evaluation protocols complicate comparisons. We introduce the Wild-NVS dataset and benchmark, curated from internet photo collections, with a sampling strategy that constructs source--target view sets using bidirectional covisibility, joint target coverage, and viewpoint diversity. The benchmark provides scene-level splits and fixed evaluation protocols across multiple source-view counts. We also propose Wild-NVS, a feed-forward model that synthesizes target views from latent representations. It combines bottlenecked appearance conditioning with a learned transient prediction head that guides source-feature suppression before decoding. Experiments on Wild-NVS and PhotoTourism demonstrate consistent improvements over existing deterministic feed-forward methods for in-the-wild NVS, with improved appearance modeling and reduced transient artifacts. Our models and dataset will be made public.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-18T06:14:41Z",
+  "last_updated": "2026-12-17T18:59:51Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.29443v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

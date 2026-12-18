@@ -5775,6 +5775,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.29989v2](http://arxiv.org/abs/2611.29989v2)
 
+## Auditing SHAP-Guided Rule Learning in Lung Adenocarcinoma Proteomics
+- **ID**: arxiv_2611.29989v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.29989v3](http://arxiv.org/abs/2611.29989v3)
+
 ## OWE-Bench: A long-horizon benchmark for measuring real-world engineering
 - **ID**: arxiv_2611.30017v2
 - **Source**: ArXiv
@@ -6534,4 +6539,39 @@
 - **ID**: arxiv_2612.27227v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.27227v1](http://arxiv.org/abs/2612.27227v1)
+
+## Training Thermodynamic Language Models for Code by Semantic Mutational Learning
+- **ID**: arxiv_2612.29391v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29391v1](http://arxiv.org/abs/2612.29391v1)
+
+## Benchmarking Embodied Fluid Intelligence
+- **ID**: arxiv_2612.29393v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29393v1](http://arxiv.org/abs/2612.29393v1)
+
+## Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility
+- **ID**: arxiv_2612.29395v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29395v1](http://arxiv.org/abs/2612.29395v1)
+
+## Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt
+- **ID**: arxiv_2612.29398v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29398v1](http://arxiv.org/abs/2612.29398v1)
+
+## Curse of Corpus: Do Models Reason Beyond Counting and Composition?
+- **ID**: arxiv_2612.29403v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29403v1](http://arxiv.org/abs/2612.29403v1)
+
+## Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion
+- **ID**: arxiv_2612.29405v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29405v1](http://arxiv.org/abs/2612.29405v1)
+
+## FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation
+- **ID**: arxiv_2612.29424v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29424v1](http://arxiv.org/abs/2612.29424v1)
 

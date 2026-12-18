@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.16728v3",
+  "schema_version": "1.0",
+  "name": "EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.16728v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.RO",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.16728v3",
+    "updated": "2026-12-17T18:52:12Z",
+    "published": "2026-11-12T12:40:24Z",
+    "title": "EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming",
+    "summary": "Generalist manipulation policies can benefit from the complementary experience of humans, real robots, and simulated agents. However, differences in morphology, sensing, and control interfaces make it difficult to learn effectively from their combined demonstrations. We introduce EgoX, an egocentric cross-embodiment learning framework that shares manipulation structure through fine-grained, semantically corresponding observation and action modalities while keeping sensing and control interfaces embodiment-specific. EgoX pretrains a Modular Embodiment Dreamer (MED) on this mixture and fine-tunes it on target-embodiment demonstrations. Within each embodiment, MED assigns a dedicated tokenizer to each observation modality and a dedicated expert to each action modality, with a Transformer trunk shared across embodiments. A training-only embodiment-dreaming objective predicts latent representations of future visual and proprioceptive states, encouraging the shared trunk to model each embodiment's dynamics. Across 13 task-embodiment pairs spanning five tasks and six robot embodiments, including five physical robots and one simulated humanoid, cross-embodiment pretraining raises MED's average normalized task progress from 0.63 to 0.80 over training from scratch. The gains are particularly pronounced under out-of-distribution conditions, where average task progress increases from 0.53 to 0.77. On the five physical robots, pretraining raises the out-of-distribution success rate from 16% to 53%. Ablations demonstrate the benefits of broader pretraining mixtures, modular interfaces, and embodiment dreaming, with dreaming producing more similar latent geometry across embodiments. Project page: egox-dream.github.io.",
+    "primary_category": "cs.RO"
+  },
+  "retrieval_timestamp": "2026-12-18T06:14:41Z",
+  "last_updated": "2026-12-17T18:52:12Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.16728v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

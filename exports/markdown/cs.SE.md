@@ -280,6 +280,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.01603v1](http://arxiv.org/abs/2609.01603v1)
 
+## Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives
+- **ID**: arxiv_2609.01736v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.01736v2](http://arxiv.org/abs/2609.01736v2)
+
 ## SWE-Gate: Passing Functional Tests Is Not Enough for Software Engineering Agents
 - **ID**: arxiv_2609.04167v1
 - **Source**: ArXiv
@@ -535,6 +540,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.04613v2](http://arxiv.org/abs/2612.04613v2)
 
+## SAFE-IR: Evidence-Constrained Authorization for Agentic Incident Recovery
+- **ID**: arxiv_2612.05996v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.05996v2](http://arxiv.org/abs/2612.05996v2)
+
 ## Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe
 - **ID**: arxiv_2612.11660v1
 - **Source**: ArXiv
@@ -544,4 +554,9 @@
 - **ID**: arxiv_2612.24182v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.24182v1](http://arxiv.org/abs/2612.24182v1)
+
+## Self-Induced Livelock in LLM Agent Harnesses
+- **ID**: arxiv_2612.29384v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29384v1](http://arxiv.org/abs/2612.29384v1)
 

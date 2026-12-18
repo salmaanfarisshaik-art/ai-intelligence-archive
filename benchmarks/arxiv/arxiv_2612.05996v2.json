@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.05996v2",
+  "schema_version": "1.0",
+  "name": "SAFE-IR: Evidence-Constrained Authorization for Agentic Incident Recovery",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.05996v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.SE",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.05996v2",
+    "updated": "2026-12-17T18:56:11Z",
+    "published": "2026-12-03T16:10:45Z",
+    "title": "SAFE-IR: Evidence-Constrained Authorization for Agentic Incident Recovery",
+    "summary": "When Orders reports errors because Inventory has failed, should an incident response agent restart Orders? We study this question in SAFE-IR, a containerized laboratory that separates proposals, authorization, execution and verification. We compared a permissive baseline, an action allowlist and Evidence-Constrained Remediation Authorization (ECRA) across twelve designed scenario families. Each family fixed the proposed operation and target. All three policies authorized the wrong restart in the dependency case. The controller recorded local health, but the policy input omitted it. ECRA made an inappropriate change in one family and each comparator in five. Of seven degraded families, three recovered under ECRA and six under each comparator. Two of the three recovery differences arose because a simulated restart cleared faults even when the rubric rejected the action. A scripted revision change invalidated approval in the third. These results characterize the chosen cases and laboratory mechanisms. They do not estimate agent error rates or production recovery costs.",
+    "primary_category": "cs.SE"
+  },
+  "retrieval_timestamp": "2026-12-18T06:14:41Z",
+  "last_updated": "2026-12-17T18:56:11Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.05996v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

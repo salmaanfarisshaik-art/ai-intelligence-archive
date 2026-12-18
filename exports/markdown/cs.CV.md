@@ -1310,6 +1310,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.23656v2](http://arxiv.org/abs/2605.23656v2)
 
+## CRONOS: Benchmarking Counterfactual Physical Consistency in Video Models
+- **ID**: arxiv_2605.23699v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.23699v3](http://arxiv.org/abs/2605.23699v3)
+
 ## Diff-Instruct with Diffused Reward: Towards Principled One-step Generator RL
 - **ID**: arxiv_2605.24001v3
 - **Source**: ArXiv
@@ -3094,6 +3099,11 @@
 - **ID**: arxiv_2608.04575v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.04575v2](http://arxiv.org/abs/2608.04575v2)
+
+## STEP-OPD: Rethinking Output Targets and Internal Dynamics in On-Policy Distillation for Diffusion Models
+- **ID**: arxiv_2608.04887v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.04887v2](http://arxiv.org/abs/2608.04887v2)
 
 ## Towards Physics of Multimodal Pretraining: Knowledge Flow, Modality Synergy, Early Unification, and Recipes
 - **ID**: arxiv_2608.05000v2
@@ -10869,4 +10879,99 @@
 - **ID**: arxiv_2612.27231v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.27231v1](http://arxiv.org/abs/2612.27231v1)
+
+## CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image
+- **ID**: arxiv_2612.29328v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29328v1](http://arxiv.org/abs/2612.29328v1)
+
+## When does noise sensitivity reveal head-accessible shortcuts?
+- **ID**: arxiv_2612.29343v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29343v1](http://arxiv.org/abs/2612.29343v1)
+
+## PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models
+- **ID**: arxiv_2612.29356v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29356v1](http://arxiv.org/abs/2612.29356v1)
+
+## CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion
+- **ID**: arxiv_2612.29373v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29373v1](http://arxiv.org/abs/2612.29373v1)
+
+## LatentSurflo: Generative Model of Consistent 3D Surface Flows
+- **ID**: arxiv_2612.29386v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29386v1](http://arxiv.org/abs/2612.29386v1)
+
+## AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?
+- **ID**: arxiv_2612.29408v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29408v1](http://arxiv.org/abs/2612.29408v1)
+
+## CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination
+- **ID**: arxiv_2612.29413v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29413v1](http://arxiv.org/abs/2612.29413v1)
+
+## HierGeo: Place-Aware Image-Text Retrieval for Earth Observation
+- **ID**: arxiv_2612.29418v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29418v1](http://arxiv.org/abs/2612.29418v1)
+
+## Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding
+- **ID**: arxiv_2612.29421v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29421v1](http://arxiv.org/abs/2612.29421v1)
+
+## Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes
+- **ID**: arxiv_2612.29435v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29435v1](http://arxiv.org/abs/2612.29435v1)
+
+## MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning
+- **ID**: arxiv_2612.29441v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29441v1](http://arxiv.org/abs/2612.29441v1)
+
+## DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language
+- **ID**: arxiv_2612.29442v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29442v1](http://arxiv.org/abs/2612.29442v1)
+
+## Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images
+- **ID**: arxiv_2612.29443v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29443v1](http://arxiv.org/abs/2612.29443v1)
+
+## Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
+- **ID**: arxiv_2612.29444v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29444v1](http://arxiv.org/abs/2612.29444v1)
+
+## OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation
+- **ID**: arxiv_2612.29445v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29445v1](http://arxiv.org/abs/2612.29445v1)
+
+## What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models
+- **ID**: arxiv_2612.29446v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29446v1](http://arxiv.org/abs/2612.29446v1)
+
+## Self-Sparsifying Representations in Joint-Embedding Predictive Architectures
+- **ID**: arxiv_2612.29447v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29447v1](http://arxiv.org/abs/2612.29447v1)
+
+## RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking
+- **ID**: arxiv_2612.29448v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29448v1](http://arxiv.org/abs/2612.29448v1)
+
+## AMoMo: The Future as a Query for World Motion Models
+- **ID**: arxiv_2612.29449v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29449v1](http://arxiv.org/abs/2612.29449v1)
 

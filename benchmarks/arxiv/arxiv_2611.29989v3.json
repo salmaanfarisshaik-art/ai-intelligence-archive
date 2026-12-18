@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.29989v3",
+  "schema_version": "1.0",
+  "name": "Auditing SHAP-Guided Rule Learning in Lung Adenocarcinoma Proteomics",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.29989v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.29989v3",
+    "updated": "2026-12-17T18:38:29Z",
+    "published": "2026-11-23T03:51:10Z",
+    "title": "Auditing SHAP-Guided Rule Learning in Lung Adenocarcinoma Proteomics",
+    "summary": "We assessed whether SHapley Additive exPlanations (SHAP) change the Horn rules learned to distinguish lung adeno- carcinoma from adjacent-normal tissue. We compared mean absolute linear SHAP with absolute coefficients from the same sparse logistic model on matched patient-grouped folds. The audit used 213 Clinical Proteomic Tumor Analy- sis Consortium (CPTAC) tissues from 111 patients and two independent label-free cohorts, CNHPP (103 pairs) and PXD020423 (58 pairs). With a 14-protein candidate cap, the two methods selected the same candidate sets in every fold. They also produced identical clause signatures and held-out predictions in 50/50 CPTAC folds across the overlapping full and paired analyses, 23/25 CNHPP folds, and 25/25 PXD020423 folds. Restricting candidates to proteins that met the selective attribution cutoff preserved these prediction agreement counts. Disabling the attribution predicate with the SHAP candidate list fixed changed held-out predictions in 16/50, 4/25, and 2/25 folds, respectively. In the full CPTAC cohort, tandem mass tag channel alone achieved F1 of 0.9911, limiting the biological interpretation of tissue classification. Coefficient magnitude closely reproduced SHAP-guided rule learning across cohorts, with reproducible exceptions in CNHPP",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-18T06:14:41Z",
+  "last_updated": "2026-12-17T18:38:29Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.29989v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

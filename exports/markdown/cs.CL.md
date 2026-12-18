@@ -6305,3 +6305,38 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.27189v1](http://arxiv.org/abs/2612.27189v1)
 
+## Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation
+- **ID**: arxiv_2612.29327v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29327v1](http://arxiv.org/abs/2612.29327v1)
+
+## Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values
+- **ID**: arxiv_2612.29329v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29329v1](http://arxiv.org/abs/2612.29329v1)
+
+## Entropy-Weighted Window Coverage for Auditing Language Model Watermarks
+- **ID**: arxiv_2612.29372v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29372v1](http://arxiv.org/abs/2612.29372v1)
+
+## CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness
+- **ID**: arxiv_2612.29399v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29399v1](http://arxiv.org/abs/2612.29399v1)
+
+## Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation
+- **ID**: arxiv_2612.29410v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29410v1](http://arxiv.org/abs/2612.29410v1)
+
+## DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models
+- **ID**: arxiv_2612.29415v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29415v1](http://arxiv.org/abs/2612.29415v1)
+
+## On Post-Hoc Dimensionality Reduction of Text Embeddings
+- **ID**: arxiv_2612.29450v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.29450v1](http://arxiv.org/abs/2612.29450v1)
+

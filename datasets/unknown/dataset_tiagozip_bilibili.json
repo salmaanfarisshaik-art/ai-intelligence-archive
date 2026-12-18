@@ -4,10 +4,10 @@
   "author": "tiagozip",
   "disabled": false,
   "gated": "auto",
-  "lastModified": "2026-12-18T00:16:07.000Z",
-  "likes": 190,
+  "lastModified": "2026-12-18T05:28:44.000Z",
+  "likes": 196,
   "private": false,
-  "sha": "94c25cf81ca9d1e7d52b442495ac8449ef9d738d",
+  "sha": "2e32076fa6f9891bb3f6f5ab94d30f903056d226",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tBilibili scrape\n\t\n\npublic videos, comments, comment threads and danmaku from Bilibili. comments, danmaku and stats history are exported every day, videos and the stats snapshot every Tuesday. tiago.zip/datasets\nfrom datasets import load_dataset\n\ndanmaku = load_dataset(\"tiagozip/bilibili\", \"danmaku\", split=\"train\", streaming=True)\nvideos = load_dataset(\"tiagozip/bilibili\", \"videos\", split=\"train\", streaming=True)\n\n\n\t\n\t\t\n\t\n\t\n\t\tformat\n\t\n\n\n\t\n\t\t\nconfig\nnotes\n\n\n\t\t\nvideos\none file per… See the full description on the dataset page: https://huggingface.co/datasets/tiagozip/bilibili.",
   "downloads": 87407,
   "tags": [
