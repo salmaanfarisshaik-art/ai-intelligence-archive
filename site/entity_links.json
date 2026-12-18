@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:40:06Z",
+  "generated_at": "2026-12-18T22:39:47Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -4458,17 +4458,27 @@
     },
     {
       "source_id": "model_ifm_k2_horizon_3_7b_gguf",
+      "target_id": "hf_IFM_Code-Reasoning",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_ifm_k2_horizon_3_7b_gguf",
       "target_id": "hf_IFM_K2-Horizon-3.7B",
       "type": "derived_from"
     },
     {
       "source_id": "model_ifm_k2_horizon_3_7b_gguf",
-      "target_id": "hf_IFM_K2-Horizon-Midtrain-Data",
+      "target_id": "hf_IFM_Math-Reasoning",
       "type": "trained_on"
     },
     {
       "source_id": "model_ifm_k2_horizon_3_7b_gguf",
-      "target_id": "hf_IFM_K2-Horizon-Pretrain-Data",
+      "target_id": "hf_IFM_Pretrain-Behaviors",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_ifm_k2_horizon_3_7b_gguf",
+      "target_id": "hf_IFM_TxT360-v2",
       "type": "trained_on"
     },
     {
@@ -4479,6 +4489,11 @@
     {
       "source_id": "model_ifm_k2_horizon_7b",
       "target_id": "hf_IFM_K2-Horizon-Pretrain-Data",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_ifm_k2_horizon_7b_gguf",
+      "target_id": "hf_IFM_Code-Reasoning",
       "type": "trained_on"
     },
     {
@@ -4488,12 +4503,17 @@
     },
     {
       "source_id": "model_ifm_k2_horizon_7b_gguf",
-      "target_id": "hf_IFM_K2-Horizon-Midtrain-Data",
+      "target_id": "hf_IFM_Math-Reasoning",
       "type": "trained_on"
     },
     {
       "source_id": "model_ifm_k2_horizon_7b_gguf",
-      "target_id": "hf_IFM_K2-Horizon-Pretrain-Data",
+      "target_id": "hf_IFM_Pretrain-Behaviors",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_ifm_k2_horizon_7b_gguf",
+      "target_id": "hf_IFM_TxT360-v2",
       "type": "trained_on"
     },
     {

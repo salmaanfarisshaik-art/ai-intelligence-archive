@@ -2921,6 +2921,11 @@
 - **URL**: [https://openai.com/index/fanatics-streamline-fan-experience](https://openai.com/index/fanatics-streamline-fan-experience)
 
 ## 
+- **ID**: rss_https://openai.com/index/faster-inference-with-etched
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/faster-inference-with-etched](https://openai.com/index/faster-inference-with-etched)
+
+## 
 - **ID**: rss_https://openai.com/index/faster-physics-in-python
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/faster-physics-in-python](https://openai.com/index/faster-physics-in-python)
@@ -3764,6 +3769,11 @@
 - **ID**: rss_https://openai.com/index/hugging-face-model-evaluation-security-incident
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/hugging-face-model-evaluation-security-incident](https://openai.com/index/hugging-face-model-evaluation-security-incident)
+
+## 
+- **ID**: rss_https://openai.com/index/human-oversight-of-ai-research
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/human-oversight-of-ai-research](https://openai.com/index/human-oversight-of-ai-research)
 
 ## 
 - **ID**: rss_https://openai.com/index/hyatt-advances-ai-with-chatgpt-enterprise

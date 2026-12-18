@@ -375125,13 +375125,20 @@
     "source": "HuggingFace Datasets",
     "tags": [
       "data-catalog",
+      "format:parquet",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:pandas",
+      "library:polars",
       "license:cc0-1.0",
       "manifest",
+      "modality:tabular",
+      "modality:text",
       "post-training",
       "pre-training",
       "provenance",
       "region:us",
-      "size_categories:1B<n<10B",
+      "size_categories:10K<n<100K",
       "training-data",
       "urls"
     ],
@@ -696530,6 +696537,21 @@
     "local_path": "prompts/openai-blog/rss_https___openai.com_index_fanatics-streamline-fan-experience.json"
   },
   {
+    "id": "rss_https://openai.com/index/faster-inference-with-etched",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/index/faster-inference-with-etched",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_index_faster-inference-with-etched.json"
+  },
+  {
     "id": "rss_https://openai.com/index/faster-physics-in-python",
     "title": "",
     "category": "news",
@@ -699063,6 +699085,21 @@
     },
     "source_url": "https://openai.com/index/hugging-face-model-evaluation-security-incident",
     "local_path": "prompts/openai-blog/rss_https___openai.com_index_hugging-face-model-evaluation-security-incident.json"
+  },
+  {
+    "id": "rss_https://openai.com/index/human-oversight-of-ai-research",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_index_human-oversight-of-ai-research.json"
   },
   {
     "id": "rss_https://openai.com/index/hyatt-advances-ai-with-chatgpt-enterprise",

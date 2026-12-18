@@ -3617,6 +3617,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_behavior_1k_2025_challenge_demos",
       "match_type": "exact",
       "score": 1.5
@@ -79075,11 +79080,6 @@
       "score": 1.5
     },
     {
-      "entity_id": "dataset_akderekaan_de_power_forecast_data",
-      "match_type": "exact",
-      "score": 1.5
-    },
-    {
       "entity_id": "dataset_akhadangi_noisefit_lm_eval_results",
       "match_type": "exact",
       "score": 1.5
@@ -79421,6 +79421,11 @@
     },
     {
       "entity_id": "dataset_baber_piqa",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
       "match_type": "exact",
       "score": 1.5
     },
@@ -208757,6 +208762,11 @@
       "score": 3.0
     },
     {
+      "entity_id": "rss_https://openai.com/index/human-oversight-of-ai-research",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/image-generation-api",
       "match_type": "exact",
       "score": 3.0
@@ -262462,6 +262472,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "rss_https://openai.com/index/human-oversight-of-ai-research",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/instruction-following",
       "match_type": "exact",
       "score": 1.0
@@ -284833,6 +284848,11 @@
     },
     {
       "entity_id": "rss_https://openai.com/index/consistency-models",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/index/faster-inference-with-etched",
       "match_type": "exact",
       "score": 1.0
     },
@@ -380401,6 +380421,11 @@
       "score": 3.0
     },
     {
+      "entity_id": "rss_https://openai.com/index/faster-inference-with-etched",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/figma-david-kossnick",
       "match_type": "exact",
       "score": 3.0
@@ -458264,6 +458289,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "rss_https://openai.com/index/human-oversight-of-ai-research",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/model-misalignment-reporting-framework",
       "match_type": "exact",
       "score": 1.0
@@ -476495,17 +476525,7 @@
       "score": 1.5
     },
     {
-      "entity_id": "model_ifm_k2_horizon_3_7b_gguf",
-      "match_type": "exact",
-      "score": 1.5
-    },
-    {
       "entity_id": "model_ifm_k2_horizon_7b",
-      "match_type": "exact",
-      "score": 1.5
-    },
-    {
-      "entity_id": "model_ifm_k2_horizon_7b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -625970,6 +625990,16 @@
       "entity_id": "hf_ds_LLM360_TxT360",
       "match_type": "exact",
       "score": 3.0
+    },
+    {
+      "entity_id": "model_ifm_k2_horizon_3_7b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_ifm_k2_horizon_7b_gguf",
+      "match_type": "exact",
+      "score": 1.5
     },
     {
       "entity_id": "dataset_ifm_code_reasoning",

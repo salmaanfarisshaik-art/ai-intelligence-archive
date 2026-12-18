@@ -103296,16 +103296,6 @@
       "score": 9.5
     },
     {
-      "entity_id": "model_ifm_k2_horizon_3_7b_gguf",
-      "match_type": "exact",
-      "score": 9.5
-    },
-    {
-      "entity_id": "model_ifm_k2_horizon_7b_gguf",
-      "match_type": "exact",
-      "score": 9.5
-    },
-    {
       "entity_id": "model_ifm_k2_horizon_mova_36b_a4b_gguf",
       "match_type": "exact",
       "score": 9.5
@@ -103314,6 +103304,16 @@
       "entity_id": "model_ifm_k2_horizon_7b",
       "match_type": "exact",
       "score": 8.0
+    },
+    {
+      "entity_id": "model_ifm_k2_horizon_3_7b_gguf",
+      "match_type": "exact",
+      "score": 6.5
+    },
+    {
+      "entity_id": "model_ifm_k2_horizon_7b_gguf",
+      "match_type": "exact",
+      "score": 6.5
     },
     {
       "entity_id": "model_nani_nithin_k2_horizon_mova_36b_a4b_gguf",
@@ -108817,6 +108817,11 @@
     },
     {
       "entity_id": "rss_https://openai.com/index/endava",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/index/faster-inference-with-etched",
       "match_type": "exact",
       "score": 1.0
     },
@@ -120899,6 +120904,11 @@
     },
     {
       "entity_id": "rss_https://openai.com/index/honoring-human-rights-defenders",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/index/human-oversight-of-ai-research",
       "match_type": "exact",
       "score": 1.0
     },
@@ -148536,6 +148546,11 @@
     },
     {
       "entity_id": "rss_https://openai.com/index/gathering-human-feedback",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/index/human-oversight-of-ai-research",
       "match_type": "exact",
       "score": 3.0
     },
