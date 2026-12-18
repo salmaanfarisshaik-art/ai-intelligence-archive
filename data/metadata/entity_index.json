@@ -368752,12 +368752,8 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "format:imagefolder",
-      "library:datasets",
-      "library:mlcroissant",
-      "modality:image",
       "region:us",
-      "size_categories:n<1K"
+      "size_categories:n>1T"
     ],
     "links": {
       "related_models": [
@@ -375550,6 +375546,39 @@
     },
     "source_url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K",
     "local_path": "datasets/hublabs/hf_ds_6af5ee05f9e1e18cb55478eb.json"
+  },
+  {
+    "id": "hf_ds_6b2091e67e6b6edf8047b7ac",
+    "title": "andrelacerda23/cnpj-dados-receita-brasil-2026-12",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "brasil",
+      "cnpj",
+      "dados-abertos",
+      "empresas",
+      "format:parquet",
+      "language:pt",
+      "library:dask",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:polars",
+      "license:other",
+      "modality:text",
+      "receita-federal",
+      "region:us",
+      "size_categories:100M<n<1B"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/andrelacerda23"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/andrelacerda23/cnpj-dados-receita-brasil-2026-12",
+    "local_path": "datasets/andrelacerda23/hf_ds_6b2091e67e6b6edf8047b7ac.json"
   },
   {
     "id": "hf_ds_ACCC1380_private-model",

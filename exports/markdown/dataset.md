@@ -278,7 +278,7 @@
 - **ID**: hf_ds_657f09ec3e3b5bea663e53c3
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/banned-historical-archives/banned-historical-archives](https://huggingface.co/datasets/banned-historical-archives/banned-historical-archives)
-- **Tags**: format:imagefolder, library:datasets, library:mlcroissant, modality:image, region:us, size_categories:n<1K
+- **Tags**: region:us, size_categories:n>1T
 
 ## osv5m/osv5m
 - **ID**: hf_ds_6582e9185b0dec368695b712
@@ -1815,6 +1815,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/HubLabs/HubEgo-100K](https://huggingface.co/datasets/HubLabs/HubEgo-100K)
 - **Tags**: LeRobot, arxiv:2611.21938, datasets, dexterous-manipulation, egocentric, egocentric-video, embodied-ai, first-person, format:parquet, hand-object-interaction, human-demonstrations, imitation-learning, imu, language:en, lerobot, library:dask, library:datasets, library:lerobot, library:mlcroissant, library:polars, license:cc-by-4.0, manipulation, manual-work, modality:tabular, modality:text, modality:timeseries, modality:video, physical-ai, region:eu, robot-learning, robotics, size_categories:1B<n<10B, skilled-work, source_datasets:original, task_categories:robotics, task_categories:video-classification, task_categories:video-text-to-text, video, vla, world-model
+
+## andrelacerda23/cnpj-dados-receita-brasil-2026-12
+- **ID**: hf_ds_6b2091e67e6b6edf8047b7ac
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/andrelacerda23/cnpj-dados-receita-brasil-2026-12](https://huggingface.co/datasets/andrelacerda23/cnpj-dados-receita-brasil-2026-12)
+- **Tags**: brasil, cnpj, dados-abertos, empresas, format:parquet, language:pt, library:dask, library:datasets, library:mlcroissant, library:polars, license:other, modality:text, receita-federal, region:us, size_categories:100M<n<1B
 
 ## ACCC1380/private-model
 - **ID**: hf_ds_ACCC1380_private-model

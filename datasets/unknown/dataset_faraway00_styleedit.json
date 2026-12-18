@@ -9,7 +9,7 @@
   "private": false,
   "sha": "ecf29a228efbbfbed7121c38bc7e951048b00f14",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\t当前训练数据：不拉伸版 v2\n\t\n\n当前新批次使用不拉伸DINO筛选，距离阈值保持0.05；训练准备也保持宽高比。旧版v1记录保留但不混入新版。\n新版数据与下载训练说明 · 可下载样本索引\n\n\t\n\t\t\n\t\n\t\n\t\t可下载训练数据（2026-10-27增量批次）\n\t\n\n新增批次包含实际原视频、编辑视频和对应深度视频，不只是筛选记录。共享源视频及深度全局去重，采用约1GB分包并持续上传；清单仅收录素材已上传完成的样本。\n\n下载与训练说明\n当前可下载样本与分包索引\n可训练清单\n实际视频与深度分包\n原视频预览 · 深度预览 · 编辑视频预览\n\n下面的旧版8400条默认集保留不变，新批次请使用上述目录及下载脚本。\n\n\t\n\t\t\n\t\n\t\n\t\tStyleEdit: Ditto + DA3\n\t\n\nTuples: original video, original-video depth, style video, and the unchanged editing instruction.\nCurrent verified tuples: 8400. Target: 8,400… See the full description on the dataset page: https://huggingface.co/datasets/faraway00/StyleEdit.",
-  "downloads": 89911,
+  "downloads": 96006,
   "tags": [
     "task_categories:video-to-video",
     "language:en",

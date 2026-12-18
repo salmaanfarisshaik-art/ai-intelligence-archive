@@ -2,8 +2,8 @@
 # Repository Integrity Report
 
 **Status:** unhealthy
-**Generated:** 2026-12-18T06:15:00.860729+00:00
-**Warnings:** 7192
+**Generated:** 2026-12-18T13:39:33.146726+00:00
+**Warnings:** 7193
 **Errors:** 331
 
 ## Issues
@@ -7391,6 +7391,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/DAGroup-PKU
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/OpenFinMind
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/HubLabs
+- **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/andrelacerda23
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2312.17673
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2404.13208
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2410.09102

@@ -160246,6 +160246,11 @@
       "category": "dataset"
     },
     {
+      "id": "hf_ds_6b2091e67e6b6edf8047b7ac",
+      "label": "andrelacerda23/cnpj-dados-receita-brasil-2026-12",
+      "category": "dataset"
+    },
+    {
       "id": "hf_ds_ACCC1380_private-model",
       "label": "ACCC1380/private-model",
       "category": "dataset"
@@ -513515,6 +513520,11 @@
     {
       "source": "hf_ds_6af5ee05f9e1e18cb55478eb",
       "target": "datasets/HubLabs",
+      "relationship": "related_models"
+    },
+    {
+      "source": "hf_ds_6b2091e67e6b6edf8047b7ac",
+      "target": "datasets/andrelacerda23",
       "relationship": "related_models"
     },
     {

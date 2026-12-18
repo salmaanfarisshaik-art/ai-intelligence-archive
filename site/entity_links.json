@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:16:03Z",
+  "generated_at": "2026-12-18T13:40:25Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -614,6 +614,11 @@
     {
       "source_id": "model_aaditya_llama3_openbiollm_8b",
       "target_id": "hf_meta-llama_Meta-Llama-3-8B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_aaryank_mistral_small_4_119b_2603_gguf",
+      "target_id": "hf_mistralai_Mistral-Small-4-119B-2603",
       "type": "derived_from"
     },
     {
@@ -2262,6 +2267,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_bartowski_smollm2_360m_instruct_gguf",
+      "target_id": "hf_HuggingFaceTB_SmolLM2-360M-Instruct",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_bartowski_spark_x2_6_4b_gguf",
       "target_id": "hf_XHToken_Spark-X2.6-4B",
       "type": "derived_from"
@@ -2319,6 +2329,11 @@
     {
       "source_id": "model_belluxx_base_models_lib",
       "target_id": "hf_01-ai_Yi-1.5-34B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_benkdover_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
+      "target_id": "hf_Qwen_Qwen3.8-27B",
       "type": "derived_from"
     },
     {
@@ -3689,6 +3704,11 @@
     {
       "source_id": "model_esatapedico_qwen3_8_27b_nvfp4_mtp_gguf",
       "target_id": "hf_unsloth_Qwen3.8-27B-NVFP4",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_esatapedico_qwen4_35b_a3b_nvfp4_mtp_gguf",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
       "type": "derived_from"
     },
     {
@@ -10497,6 +10517,11 @@
       "type": "trained_on"
     },
     {
+      "source_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_11_4gb",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_14_7gb",
       "target_id": "hf_Qwen_Qwen4-35B-A3B",
       "type": "derived_from"
@@ -12364,6 +12389,11 @@
     {
       "source_id": "model_vishva007_qwen3_8_27b_w4a16_autoround_gptq",
       "target_id": "hf_Qwen_Qwen3.8-27B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_vultr_ling_3_1_flash_gguf",
+      "target_id": "hf_inclusionAI_Ling-3.1-flash",
       "type": "derived_from"
     },
     {
