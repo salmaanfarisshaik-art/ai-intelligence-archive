@@ -32,6 +32,10 @@
 - **ID**: model_aaditya_llama3_openbiollm_8b
 - **Source**: 
 
+## AaryanK/Mistral-Small-4-119B-2603-GGUF
+- **ID**: model_aaryank_mistral_small_4_119b_2603_gguf
+- **Source**: 
+
 ## abeja/gpt-neox-japanese-2.7b
 - **ID**: model_abeja_gpt_neox_japanese_2_7b
 - **Source**: 
@@ -1032,6 +1036,10 @@
 - **ID**: model_bartowski_qwen2_5_coder_32b_instruct_gguf
 - **Source**: 
 
+## bartowski/Qwen2.5-Coder-3B-Instruct-abliterated-GGUF
+- **ID**: model_bartowski_qwen2_5_coder_3b_instruct_abliterated_gguf
+- **Source**: 
+
 ## bartowski/Qwen2.5-Coder-7B-Instruct-abliterated-GGUF
 - **ID**: model_bartowski_qwen2_5_coder_7b_instruct_abliterated_gguf
 - **Source**: 
@@ -1112,6 +1120,10 @@
 - **ID**: model_bartowski_smollm2_1_7b_instruct_gguf
 - **Source**: 
 
+## bartowski/SmolLM2-360M-Instruct-GGUF
+- **ID**: model_bartowski_smollm2_360m_instruct_gguf
+- **Source**: 
+
 ## bartowski/Spark-X2.6-4B-GGUF
 - **ID**: model_bartowski_spark_x2_6_4b_gguf
 - **Source**: 
@@ -1170,6 +1182,10 @@
 
 ## Belluxx/base-models-lib
 - **ID**: model_belluxx_base_models_lib
+- **Source**: 
+
+## BenKDover/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
+- **ID**: model_benkdover_qwen3_8_27b_heretic_abliterated_uncensored_gguf
 - **Source**: 
 
 ## bg-digitalservices/Gemma-4-26B-A4B-it-NVFP4
@@ -2254,6 +2270,10 @@
 
 ## esatapedico/Qwen3.8-27B-NVFP4-MTP-GGUF
 - **ID**: model_esatapedico_qwen3_8_27b_nvfp4_mtp_gguf
+- **Source**: 
+
+## esatapedico/Qwen4-35B-A3B-NVFP4-MTP-GGUF
+- **ID**: model_esatapedico_qwen4_35b_a3b_nvfp4_mtp_gguf
 - **Source**: 
 
 ## EssentialAI/rnj-1
@@ -7516,6 +7536,10 @@
 - **ID**: model_shibing624_macbert4csc_base_chinese
 - **Source**: 
 
+## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-11.4GB
+- **ID**: model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_11_4gb
+- **Source**: 
+
 ## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB
 - **ID**: model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_14_7gb
 - **Source**: 
@@ -8916,6 +8940,10 @@
 - **ID**: model_voyageai_voyage_4_nano
 - **Source**: 
 
+## vultr/Ling-3.1-flash-GGUF
+- **ID**: model_vultr_ling_3_1_flash_gguf
+- **Source**: 
+
 ## vultr/Ornith-1.5-397B-GGUF
 - **ID**: model_vultr_ornith_1_5_397b_gguf
 - **Source**: 
@@ -8994,6 +9022,10 @@
 
 ## XCurOS/XCurOS0.1-8B-Instruct
 - **ID**: model_xcuros_xcuros0_1_8b_instruct
+- **Source**: 
+
+## Xenova/llama2.c-stories15M
+- **ID**: model_xenova_llama2_c_stories15m
 - **Source**: 
 
 ## Xenova/sweep-next-edit-1.5B

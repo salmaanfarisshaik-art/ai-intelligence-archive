@@ -4,10 +4,10 @@
   "author": "AmurBear",
   "disabled": false,
   "gated": "manual",
-  "lastModified": "2026-12-08T01:09:34.000Z",
+  "lastModified": "2026-12-18T17:12:01.000Z",
   "likes": 0,
   "private": false,
-  "sha": "f563b5d32c7529acb75554684dd589d64dd7335b",
+  "sha": "a1adf1803d5963f00fa669a8062bdd893bedfbfb",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tSUDA-400K\n\t\n\n轨迹数量按 SUDA 实际执行统计。上游专家示范用于内部重放，三种光照是同一条无风执行的多个视觉观测。\n使用 SUDA-Bench 评估时，所有训练视图都须排除 官方留出路线。下载脚本默认从 selection.json 的入选回合中排除这些路线，实际下载的整分片可能含同一文件里的留出回合。训练加载器须使用入选的回合索引。旧版本的哈希训练划分可能含官方测试路线。\nSUDA-400K 收录无人机在仿真环境中执行的 201,361 组有风／无风配对，共 402,722 条动力学序列。要研究风对控制的影响，从动力学索引选配对；要训练使用前视图像的策略，从视频索引选场景和光照。仓库按批发布，两份索引各行都指向一个已经上传、可独立读取的 LeRobot v3 分片。动力学索引 · 视频索引 · English guide\n\n\t\n\t\t\n来源\n动力学序列数，含配对两侧\n无风视觉子集选用的路线数\n\n\n\t\t\nFLIGHT\n164,184\n6,841\n\n\nUAV-FLOW++\n216,160\n9,556\n\n\nDowntownWest… See the full description on the dataset page: https://huggingface.co/datasets/AmurBear/SUDA-400K.",
   "downloads": 64547,
   "tags": [
