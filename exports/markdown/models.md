@@ -784,6 +784,10 @@
 - **ID**: model_bartowski_dolphin3_0_llama3_1_8b_gguf
 - **Source**: 
 
+## bartowski/Dolphin3.0-Llama3.2-3B-GGUF
+- **ID**: model_bartowski_dolphin3_0_llama3_2_3b_gguf
+- **Source**: 
+
 ## bartowski/EVA-Qwen2.5-14B-v0.2-GGUF
 - **ID**: model_bartowski_eva_qwen2_5_14b_v0_2_gguf
 - **Source**: 
@@ -1912,6 +1916,18 @@
 - **ID**: model_dendriteholdings_ingot_27b_dflash2
 - **Source**: 
 
+## dendriteholdings/Ingot-I-Affine-9B
+- **ID**: model_dendriteholdings_ingot_i_affine_9b
+- **Source**: 
+
+## dendriteholdings/Ingot-II-Affine-9B
+- **ID**: model_dendriteholdings_ingot_ii_affine_9b
+- **Source**: 
+
+## dendriteholdings/Ingot-III-Affine-9B
+- **ID**: model_dendriteholdings_ingot_iii_affine_9b
+- **Source**: 
+
 ## desert-ant-labs/title
 - **ID**: model_desert_ant_labs_title
 - **Source**: 
@@ -2512,6 +2528,10 @@
 - **ID**: model_ggml_org_stories15m_moe
 - **Source**: 
 
+## gkraker04/Nanbeige4.2-3B-GGUF
+- **ID**: model_gkraker04_nanbeige4_2_3b_gguf
+- **Source**: 
+
 ## gnani/gnani-evon-v3.3-30B-A3B
 - **ID**: model_gnani_gnani_evon_v3_3_30b_a3b
 - **Source**: 
@@ -2698,6 +2718,10 @@
 
 ## Harsha001/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-StrixHalo-GGUF
 - **ID**: model_harsha001_deepseek_v4_1_flash_1017_uncensored_gsq_rco_strixhalo_gguf
+- **Source**: 
+
+## harvardok/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
+- **ID**: model_harvardok_qwen3_8_27b_heretic_abliterated_uncensored_gguf
 - **Source**: 
 
 ## HerrHruby/MR_midtrain_9B_v3
@@ -7532,6 +7556,10 @@
 - **ID**: model_sh0wie_qwen3_8_flash_next_reap_288_gguf
 - **Source**: 
 
+## shafire/ZBA-Large-Qwen4-35B-A3B-GGUF
+- **ID**: model_shafire_zba_large_qwen4_35b_a3b_gguf
+- **Source**: 
+
 ## shafire/Zero-Gemma4-E4B-OpenZero-GGUF
 - **ID**: model_shafire_zero_gemma4_e4b_openzero_gguf
 - **Source**: 
@@ -7550,6 +7578,10 @@
 
 ## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB
 - **ID**: model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_3_5_10_6gb
+- **Source**: 
+
+## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB
+- **ID**: model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_3_5_17_1gb
 - **Source**: 
 
 ## shoemoney/qwen4-35b-a3b-shoemoney-ai-gguf-uncensored-nsfw
@@ -7734,6 +7766,10 @@
 
 ## SupraLabs/Supra-50M-Reasoning
 - **ID**: model_supralabs_supra_50m_reasoning
+- **Source**: 
+
+## svpak/Qwen4-35B-A3B-Abliterated-STQ-2.25bpw-8GB-Basalt
+- **ID**: model_svpak_qwen4_35b_a3b_abliterated_stq_2_25bpw_8gb_basalt
 - **Source**: 
 
 ## swiss-ai/Apertus-70B-2509
@@ -9366,6 +9402,10 @@
 
 ## Zyphra/Zamba2-7B-Instruct
 - **ID**: model_zyphra_zamba2_7b_instruct
+- **Source**: 
+
+## Zyphra/ZAYA1.5-8B-Diffusion-GGUF
+- **ID**: model_zyphra_zaya1_5_8b_diffusion_gguf
 - **Source**: 
 
 ## Zyphra/ZAYA1-VL-8B

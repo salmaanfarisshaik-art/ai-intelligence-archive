@@ -265,6 +265,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_ai_dynamo_aisim_data
+- **Source**: 
+
+## 
 - **ID**: dataset_ai_for_good_lab_ai4g_flood_dataset
 - **Source**: 
 
@@ -1189,6 +1193,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_aweai_team_calibforge
+- **Source**: 
+
+## 
 - **ID**: dataset_awwaawwa_babeldoc_assets
 - **Source**: 
 
@@ -1214,6 +1222,10 @@
 
 ## 
 - **ID**: dataset_ayuo_hd_tmp
+- **Source**: 
+
+## 
+- **ID**: dataset_ayushkhaire_all_stock_market_data_daily_updates
 - **Source**: 
 
 ## 
@@ -2053,6 +2065,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_codepawl_kenney_glb
+- **Source**: 
+
+## 
 - **ID**: dataset_codepawl_objaverse_clean_glb
 - **Source**: 
 
@@ -2502,6 +2518,10 @@
 
 ## 
 - **ID**: dataset_devon018_franka_datasets_v2
+- **Source**: 
+
+## 
+- **ID**: dataset_devvmuhammad_pashto_printed_ocr_lines
 - **Source**: 
 
 ## 
@@ -3630,6 +3650,10 @@
 
 ## 
 - **ID**: dataset_google_research_datasets_paws
+- **Source**: 
+
+## 
+- **ID**: dataset_google_smol
 - **Source**: 
 
 ## 
@@ -8257,6 +8281,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_moonshine_ai_audio_samples_1k
+- **Source**: 
+
+## 
 - **ID**: dataset_moravskyi_public_drones
 - **Source**: 
 
@@ -8578,6 +8606,10 @@
 
 ## 
 - **ID**: dataset_nganvo31032_nganvo31032
+- **Source**: 
+
+## 
+- **ID**: dataset_nghiaump_viosce
 - **Source**: 
 
 ## 
@@ -10369,6 +10401,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_robbyant_research_bidex_100
+- **Source**: 
+
+## 
 - **ID**: dataset_robbyant_research_humangen
 - **Source**: 
 
@@ -10842,6 +10878,10 @@
 
 ## 
 - **ID**: dataset_shengyouduan_swarmevo
+- **Source**: 
+
+## 
+- **ID**: dataset_shenyunhang_aishell_1
 - **Source**: 
 
 ## 
@@ -13201,6 +13241,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_zhutengjie_locoman
+- **Source**: 
+
+## 
 - **ID**: dataset_zihao334_swisscube
 - **Source**: 
 
@@ -13266,6 +13310,10 @@
 
 ## 
 - **ID**: dataset_zwhe99_deepmath_103k
+- **Source**: 
+
+## 
+- **ID**: dataset_zwpro_omniview
 - **Source**: 
 
 ## 
