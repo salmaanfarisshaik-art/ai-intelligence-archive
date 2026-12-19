@@ -9,7 +9,7 @@
   "private": false,
   "sha": "4c6d1f393bc561ee4c1c63d925804f125e5c6ef5",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tPolymarket L2 order-book history\n\t\n\nThis dataset contains hourly extracts from PMXT, mirrored\nby the Polymarket Orderbook Archive.\nThe PMXT source data and these extracts are licensed under\nCC BY 4.0.\nTimeSeventeen filters Polymarket conditions using public market metadata.\nThe extracts exclude sports, esports, cryptocurrency, Up/Down markets,\nand markets whose metadata could not be resolved. The source's order-book\ncolumns are retained. In overlap hours, the V2 source takes… See the full description on the dataset page: https://huggingface.co/datasets/TimeSeventeen/Polymarket-L2.",
-  "downloads": 64381,
+  "downloads": 66607,
   "tags": [
     "license:cc-by-4.0",
     "size_categories:100B<n<1T",

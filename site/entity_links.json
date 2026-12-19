@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:29:17Z",
+  "generated_at": "2026-12-19T13:53:39Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -1742,6 +1742,76 @@
       "type": "trained_on"
     },
     {
+      "source_id": "model_bartowski_dolphin3_0_llama3_2_3b_gguf",
+      "target_id": "hf_AI-MO_NuminaMath-CoT",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_bartowski_dolphin3_0_llama3_2_3b_gguf",
+      "target_id": "hf_AI-MO_NuminaMath-TIR",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_bartowski_dolphin3_0_llama3_2_3b_gguf",
+      "target_id": "hf_HuggingFaceTB_smoltalk",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_bartowski_dolphin3_0_llama3_2_3b_gguf",
+      "target_id": "hf_NousResearch_hermes-function-calling-v1",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_bartowski_dolphin3_0_llama3_2_3b_gguf",
+      "target_id": "hf_OpenCoder-LLM_opc-sft-stage1",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_bartowski_dolphin3_0_llama3_2_3b_gguf",
+      "target_id": "hf_OpenCoder-LLM_opc-sft-stage2",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_bartowski_dolphin3_0_llama3_2_3b_gguf",
+      "target_id": "hf_allenai_tulu-3-sft-mixture",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_bartowski_dolphin3_0_llama3_2_3b_gguf",
+      "target_id": "hf_cognitivecomputations_dolphin-coder",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_bartowski_dolphin3_0_llama3_2_3b_gguf",
+      "target_id": "hf_cognitivecomputations_samantha-data",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_bartowski_dolphin3_0_llama3_2_3b_gguf",
+      "target_id": "hf_dphn_Dolphin3.0-Llama3.2-3B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_bartowski_dolphin3_0_llama3_2_3b_gguf",
+      "target_id": "hf_m-a-p_Code-Feedback",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_bartowski_dolphin3_0_llama3_2_3b_gguf",
+      "target_id": "hf_m-a-p_CodeFeedback-Filtered-Instruction",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_bartowski_dolphin3_0_llama3_2_3b_gguf",
+      "target_id": "hf_microsoft_orca-agentinstruct-1M-v1",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_bartowski_dolphin3_0_llama3_2_3b_gguf",
+      "target_id": "hf_microsoft_orca-math-word-problems-200k",
+      "type": "trained_on"
+    },
+    {
       "source_id": "model_bartowski_eva_qwen2_5_14b_v0_2_gguf",
       "target_id": "hf_EVA-UNIT-01_EVA-Qwen2.5-14B-v0.2",
       "type": "derived_from"
@@ -3202,6 +3272,21 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_dendriteholdings_ingot_i_affine_9b",
+      "target_id": "hf_dendriteholdings_Affine-9B-head",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_dendriteholdings_ingot_ii_affine_9b",
+      "target_id": "hf_dendriteholdings_Affine-9B-head",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_dendriteholdings_ingot_iii_affine_9b",
+      "target_id": "hf_dendriteholdings_Affine-9B-head",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_devquasar_13_thudm_glm_z1_32b_0414_gguf",
       "target_id": "hf_zai-org_GLM-Z1-32B-0414",
       "type": "derived_from"
@@ -3982,6 +4067,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_gkraker04_nanbeige4_2_3b_gguf",
+      "target_id": "hf_Nanbeige_Nanbeige4.2-3B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_gnlolot_minicpm5_1b_claude_opus_fable5_thinking_gguf",
       "target_id": "hf_GnLOLot_MiniCPM5-1B-Claude-Opus-Fable5-Thinking",
       "type": "derived_from"
@@ -4064,6 +4154,11 @@
     {
       "source_id": "model_harsha001_deepseek_v4_1_flash_1017_uncensored_gsq_rco_strixhalo_gguf",
       "target_id": "hf_deepseek-ai_DeepSeek-V4.1-Flash-1017",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_harvardok_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
+      "target_id": "hf_Qwen_Qwen3.8-27B",
       "type": "derived_from"
     },
     {
@@ -10532,6 +10627,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_shafire_zba_large_qwen4_35b_a3b_gguf",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_shafire_zero_gemma4_e4b_openzero_gguf",
       "target_id": "hf_unsloth_gemma-4-E4B-it",
       "type": "derived_from"
@@ -10553,6 +10653,11 @@
     },
     {
       "source_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_3_5_10_6gb",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_3_5_17_1gb",
       "target_id": "hf_Qwen_Qwen4-35B-A3B",
       "type": "derived_from"
     },
@@ -10900,6 +11005,11 @@
       "source_id": "model_supralabs_supra_50m_reasoning",
       "target_id": "hf_SupraLabs_SupraThink-Dataset-500x",
       "type": "trained_on"
+    },
+    {
+      "source_id": "model_svpak_qwen4_35b_a3b_abliterated_stq_2_25bpw_8gb_basalt",
+      "target_id": "hf_orcarouter_Qwen4-35B-A3B-abliterated",
+      "type": "derived_from"
     },
     {
       "source_id": "model_swiss_ai_apertus_70b_instruct_2509",
@@ -12814,6 +12924,11 @@
     {
       "source_id": "model_zyphra_zamba2_7b_instruct",
       "target_id": "hf_Zyphra_Zamba2-7B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_zyphra_zaya1_5_8b_diffusion_gguf",
+      "target_id": "hf_Zyphra_ZAYA1.5-8B-Diffusion",
       "type": "derived_from"
     },
     {

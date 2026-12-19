@@ -488,13 +488,6 @@
       "score": 1.0
     }
   ],
-  "802": [
-    {
-      "entity_id": "dataset_anamnesis_data_clinical_trials_history",
-      "match_type": "exact",
-      "score": 1.0
-    }
-  ],
   "8041": [
     {
       "entity_id": "dataset_tanganke_stanford_cars",
@@ -1576,6 +1569,18 @@
     },
     {
       "entity_id": "hf_ds_6aed4ceaf1e7b1fa855ce572",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
+  "852": [
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
       "match_type": "exact",
       "score": 1.0
     }
@@ -3081,6 +3086,11 @@
       "score": 5.0
     },
     {
+      "entity_id": "model_zyphra_zaya1_5_8b_diffusion_gguf",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
       "entity_id": "model_avitotech_avibe",
       "match_type": "exact",
       "score": 3.0
@@ -4270,6 +4280,11 @@
     }
   ],
   "8gb": [
+    {
+      "entity_id": "model_svpak_qwen4_35b_a3b_abliterated_stq_2_25bpw_8gb_basalt",
+      "match_type": "exact",
+      "score": 3.5
+    },
     {
       "entity_id": "alpaca_4103232948382973036",
       "match_type": "exact",

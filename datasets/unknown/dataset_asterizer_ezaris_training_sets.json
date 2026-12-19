@@ -9,7 +9,7 @@
   "private": false,
   "sha": "6bb95bef8199efa82937c5a0f09013294be17d8a",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tEzaris-Training-Sets\n\t\n\nComplete training data, checkpoints, code and provenance for the Ezaris-1B program (formerly LUNA-1B) — a 1.2B-parameter Llama-style model trained from scratch by ASTERIZER.\n\n\t\n\t\t\n\t\n\t\n\t\tLayout\n\t\n\n\n\t\n\t\t\nPath\nContents\n\n\n\t\t\npretrain_raw_datasets/\nRaw pretraining sources (SmolLM-corpus, fineweb-edu, OpenWebMath, Finemath, Wiki, code)\n\n\npretrain_cleaned_datasets/\nCleaned / deduplicated / tokenized pretrain sets + phase-2 exact & near-dedup outputs… See the full description on the dataset page: https://huggingface.co/datasets/ASTERIZER/Ezaris-Training-Sets.",
-  "downloads": 88594,
+  "downloads": 89431,
   "tags": [
     "language:en",
     "language:hi",

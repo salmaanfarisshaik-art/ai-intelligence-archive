@@ -1696,6 +1696,12 @@
 - **URL**: [https://huggingface.co/datasets/andrzejnovak/higgs-4l-measurement-data](https://huggingface.co/datasets/andrzejnovak/higgs-4l-measurement-data)
 - **Tags**: benchmark, high-energy-physics, license:other, physics, region:us
 
+## BitRobot/robomocap
+- **ID**: hf_ds_6abf27cf538879d81e0ea733
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/BitRobot/robomocap](https://huggingface.co/datasets/BitRobot/robomocap)
+- **Tags**: 3d, arxiv:2611.10994, egocentric, format:text, humanoid, library:datasets, library:mlcroissant, license:cc-by-4.0, modality:3d, modality:text, modality:video, region:us, robot-learning, robotics, size_categories:1K<n<10K, whole-body-motion
+
 ## Battam/training-data-foundation
 - **ID**: hf_ds_6ac0c8249057bb51ee0f006b
 - **Source**: HuggingFace Datasets

@@ -428,6 +428,10 @@
 - **ID**: model_ansulev_darwin_9b_neg
 - **Source**: 
 
+## answerdotai/llama3-8b-instruct-CLA-2
+- **ID**: model_answerdotai_llama3_8b_instruct_cla_2
+- **Source**: 
+
 ## antirez/deepseek-v4-gguf
 - **ID**: model_antirez_deepseek_v4_gguf
 - **Source**: 

@@ -363,11 +363,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_benchcad_benchcad",
       "match_type": "exact",
       "score": 1.0
@@ -379,11 +374,6 @@
     },
     {
       "entity_id": "dataset_voilaj_swiss_caselaw",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
       "match_type": "exact",
       "score": 1.0
     }
@@ -847,6 +837,16 @@
     },
     {
       "entity_id": "dataset_avocahdoe_slanext_wired_raw_datasets",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
       "match_type": "exact",
       "score": 1.0
     }
@@ -1364,6 +1364,13 @@
       "score": 2.0
     }
   ],
+  "957": [
+    {
+      "entity_id": "dataset_anamnesis_data_clinical_trials_history",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "959": [
     {
       "entity_id": "dataset_muennighoff_xwinograd",
@@ -1717,13 +1724,6 @@
       "entity_id": "dataset_james_ra_henry_rosetta_activations",
       "match_type": "exact",
       "score": 1.5
-    }
-  ],
-  "973": [
-    {
-      "entity_id": "dataset_anamnesis_data_clinical_trials_history",
-      "match_type": "exact",
-      "score": 1.0
     }
   ],
   "975": [
@@ -2331,6 +2331,21 @@
     },
     {
       "entity_id": "model_cyankiwi_ornith_1_0_9b_awq_int4",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
+      "entity_id": "model_dendriteholdings_ingot_i_affine_9b",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
+      "entity_id": "model_dendriteholdings_ingot_ii_affine_9b",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
+      "entity_id": "model_dendriteholdings_ingot_iii_affine_9b",
       "match_type": "exact",
       "score": 5.0
     },

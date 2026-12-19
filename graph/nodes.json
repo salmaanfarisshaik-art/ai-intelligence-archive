@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:28:35.214667+00:00",
+  "generated_at": "2026-12-19T13:52:30.534676+00:00",
   "generated_by": "AI Intelligence Archive",
   "generator_phase": "phase_5",
   "nodes": [
@@ -160195,6 +160195,11 @@
     },
     {
       "category": "dataset",
+      "id": "hf_ds_6abf27cf538879d81e0ea733",
+      "label": "BitRobot/robomocap"
+    },
+    {
+      "category": "dataset",
       "id": "hf_ds_6ac0c8249057bb51ee0f006b",
       "label": "Battam/training-data-foundation"
     },
@@ -168447,6 +168452,11 @@
       "category": "models",
       "id": "model_ansulev_darwin_9b_neg",
       "label": "ansulev/Darwin-9B-NEG"
+    },
+    {
+      "category": "models",
+      "id": "model_answerdotai_llama3_8b_instruct_cla_2",
+      "label": "answerdotai/llama3-8b-instruct-CLA-2"
     },
     {
       "category": "models",
@@ -478390,5 +478400,5 @@
     }
   ],
   "schema_version": "1.0",
-  "total_nodes": 95677
+  "total_nodes": 95679
 }

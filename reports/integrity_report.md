@@ -2,8 +2,8 @@
 # Repository Integrity Report
 
 **Status:** unhealthy
-**Generated:** 2026-12-19T07:28:36.875113+00:00
-**Warnings:** 7193
+**Generated:** 2026-12-19T13:52:32.930192+00:00
+**Warnings:** 7194
 **Errors:** 331
 
 ## Issues
@@ -7383,6 +7383,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/XiaomiMiMo
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/Sharpa-Robotics
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/andrzejnovak
+- **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/BitRobot
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/Battam
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/lerobot
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/spark-school

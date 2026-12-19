@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 95677
+**Total Entities Tracked**: 95679
 
 ## Category Distribution
 
@@ -8,11 +8,11 @@
 - **prompts**: 27178
 - **instruction_tuning**: 21000
 - **datasets**: 3322
-- **models**: 2342
+- **models**: 2343
 - **cs.CV**: 2195
 - **news**: 1529
 - **cs.AI**: 1315
-- **dataset**: 1302
+- **dataset**: 1303
 - **cs.CL**: 1268
 - **text-generation**: 1028
 - **cs.LG**: 792
@@ -108,11 +108,11 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 32842
+- ****: 32843
 - **ArXiv**: 6808
 - **Hugging Face**: 2036
 - **OpenAI Blog**: 1500
-- **HuggingFace Datasets**: 302
+- **HuggingFace Datasets**: 303
 - **GitHub Trending**: 60
 - **BAIR Blog**: 29
 - **Backend**: 10
@@ -152,10 +152,10 @@
 
 ## Top Tags
 
-- **region:us**: 407
-- **library:datasets**: 129
-- **library:mlcroissant**: 129
-- **modality:text**: 111
+- **region:us**: 408
+- **library:datasets**: 130
+- **library:mlcroissant**: 130
+- **modality:text**: 112
 - **text-generation**: 107
 - **language:en**: 98
 - **license:apache-2.0**: 93
@@ -176,22 +176,22 @@
 - **task_categories:text-generation**: 38
 - **modality:tabular**: 37
 - **size_categories:n<1K**: 35
+- **modality:video**: 31
 - **size_categories:10K<n<100K**: 31
 - **deploy:sagemaker**: 30
-- **modality:video**: 30
 - **eval-results**: 29
+- **license:cc-by-4.0**: 29
 - **size_categories:100K<n<1M**: 29
-- **license:cc-by-4.0**: 28
 - **enterprise**: 25
 - **gguf**: 25
 - **qwen3**: 23
 - **task_categories:robotics**: 23
 - **size_categories:1M<n<10M**: 18
+- **robotics**: 17
 - **api**: 16
 - **arxiv:2505.09388**: 16
 - **format:imagefolder**: 16
 - **fp8**: 16
-- **robotics**: 16
 - **language:zh**: 15
 - **license:odc-by**: 15
 - **source_datasets:original**: 15
@@ -199,6 +199,6 @@
 - **pytorch**: 14
 - **size_categories:100M<n<1B**: 14
 - **size_categories:10M<n<100M**: 14
+- **size_categories:1K<n<10K**: 14
 - **format:json**: 13
-- **modality:audio**: 13
-- **size_categories:1K<n<10K**: 13
+- **modality:3d**: 13

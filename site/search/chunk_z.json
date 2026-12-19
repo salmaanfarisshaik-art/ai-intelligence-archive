@@ -809,6 +809,11 @@
   ],
   "zap": [
     {
+      "entity_id": "dataset_google_smol",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "alpaca_-58778250821300855",
       "match_type": "exact",
       "score": 1.0
@@ -958,9 +963,21 @@
   ],
   "zaya1": [
     {
+      "entity_id": "model_zyphra_zaya1_5_8b_diffusion_gguf",
+      "match_type": "exact",
+      "score": 6.5
+    },
+    {
       "entity_id": "model_zyphra_zaya1_vl_8b",
       "match_type": "exact",
       "score": 6.5
+    }
+  ],
+  "zba": [
+    {
+      "entity_id": "model_shafire_zba_large_qwen4_35b_a3b_gguf",
+      "match_type": "exact",
+      "score": 2.0
     }
   ],
   "zbw001": [
@@ -2698,6 +2715,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_google_smol",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_google_xtreme",
       "match_type": "exact",
       "score": 1.5
@@ -3694,6 +3716,11 @@
     },
     {
       "entity_id": "model_gbuzhf_minicpm_v_4_7_35b_a3b_uncensored_sangreal_ice",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_gkraker04_nanbeige4_2_3b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -5703,6 +5730,13 @@
       "score": 1.0
     }
   ],
+  "zhutengjie": [
+    {
+      "entity_id": "dataset_zhutengjie_locoman",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "zi": [
     {
       "entity_id": "dataset_refvideo6m_refvideo6m",
@@ -7028,6 +7062,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_google_smol",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_helsinki_nlp_opus_100",
       "match_type": "exact",
       "score": 1.5
@@ -7337,6 +7376,13 @@
       "score": 1.0
     }
   ],
+  "zwpro": [
+    {
+      "entity_id": "dataset_zwpro_omniview",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "zxai": [
     {
       "entity_id": "dataset_zxai_gsmodel60",
@@ -7417,6 +7463,11 @@
       "score": 5.0
     },
     {
+      "entity_id": "model_zyphra_zaya1_5_8b_diffusion_gguf",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
       "entity_id": "model_zyphra_zaya1_vl_8b",
       "match_type": "exact",
       "score": 5.0
@@ -7467,6 +7518,13 @@
       "entity_id": "hf_ds_6abe7b0d6fa702d077c7dadf",
       "match_type": "exact",
       "score": 1.0
+    }
+  ],
+  "zza": [
+    {
+      "entity_id": "dataset_google_smol",
+      "match_type": "exact",
+      "score": 1.5
     }
   ],
   "zzliang": [

@@ -9,7 +9,7 @@
   "private": false,
   "sha": "16d94324a45814e68e1a27443a726fb9484a7737",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tWildDet3D-Data: Dataset Preparation Guide\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nWildDet3D-Data consists of 3D bounding box annotations for in-the-wild images from COCO, LVIS, Objects365, and V3Det. The dataset is split into:\n\n\t\n\t\t\nSplit\nDescription\nAnnotation Source\nImages\nAnnotations\nCategories\n\n\n\t\t\nTrain (Human)\nHuman-reviewed annotations only\nHuman\n102,979\n229,934\n11,879\n\n\nTrain (Essential)\nHuman + VLM-qualified small objects\nHuman + VLM\n102,979\n412,711\n12,064\n\n\nTrain (Synthetic)\nVLM… See the full description on the dataset page: https://huggingface.co/datasets/allenai/WildDet3D-Data.",
-  "downloads": 81742,
+  "downloads": 82111,
   "tags": [
     "task_categories:object-detection",
     "license:cc-by-4.0",

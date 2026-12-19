@@ -9,7 +9,7 @@
   "private": false,
   "sha": "ee7c013a12e1bd00a5adadbe2b9306f88c3a974e",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tCyberGym-Pro-Go\n\t\n\nGo hardest-200 task slice from the CyberGym-Pro evaluation campaign (v4, rebuilt 2026-12-10).\n\n\t\n\t\t\n\t\n\t\n\t\tLayout\n\t\n\n\ntasks/<CVE-id>/ per-task directories with images (vul/fix tar.gz), docker, poc-private, levels, reports, metadata.json (fully aligned with the Rust slice layout)\nselection.json task list and difficulty criteria\n\n\n\t\n\t\t\n\t\n\t\n\t\tDifficulty (v4)\n\t\n\nRebuilt from two pools: 133 hardest-core tasks unsolved on all six historical legs,\nplus 67 backfilled… See the full description on the dataset page: https://huggingface.co/datasets/Data-Foundation-Lab/CyberGym-Pro-Go.",
-  "downloads": 60239,
+  "downloads": 63626,
   "tags": [
     "size_categories:n<1K",
     "modality:text",
