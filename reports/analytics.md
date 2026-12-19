@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 95676
+**Total Entities Tracked**: 95677
 
 ## Category Distribution
 
@@ -14,7 +14,7 @@
 - **cs.AI**: 1315
 - **dataset**: 1302
 - **cs.CL**: 1268
-- **text-generation**: 1027
+- **text-generation**: 1028
 - **cs.LG**: 792
 - **cs.RO**: 341
 - **cs.CR**: 145
@@ -110,7 +110,7 @@
 - **Stanford Alpaca**: 52000
 - ****: 32842
 - **ArXiv**: 6808
-- **Hugging Face**: 2035
+- **Hugging Face**: 2036
 - **OpenAI Blog**: 1500
 - **HuggingFace Datasets**: 302
 - **GitHub Trending**: 60
@@ -152,20 +152,20 @@
 
 ## Top Tags
 
-- **region:us**: 406
+- **region:us**: 407
 - **library:datasets**: 129
 - **library:mlcroissant**: 129
 - **modality:text**: 111
-- **text-generation**: 106
+- **text-generation**: 107
 - **language:en**: 98
 - **license:apache-2.0**: 93
-- **endpoints_compatible**: 88
-- **conversational**: 85
+- **endpoints_compatible**: 89
+- **conversational**: 86
 - **library:polars**: 83
 - **safetensors**: 81
 - **transformers**: 79
 - **format:parquet**: 66
-- **license:mit**: 63
+- **license:mit**: 64
 - **modality:image**: 48
 - **library:dask**: 42
 - **library:pandas**: 42
@@ -183,7 +183,7 @@
 - **size_categories:100K<n<1M**: 29
 - **license:cc-by-4.0**: 28
 - **enterprise**: 25
-- **gguf**: 24
+- **gguf**: 25
 - **qwen3**: 23
 - **task_categories:robotics**: 23
 - **size_categories:1M<n<10M**: 18

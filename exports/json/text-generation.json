@@ -11589,6 +11589,33 @@
     "local_path": "models/unsloth/hf_unsloth_Nemotron-3-Nano-30B-A3B.json"
   },
   {
+    "id": "hf_unsloth_Ornith-1.5-122B-GGUF",
+    "title": "unsloth/Ornith-1.5-122B-GGUF",
+    "category": "text-generation",
+    "source": "Hugging Face",
+    "tags": [
+      "base_model:ornith-ai/Ornith-1.5-122B",
+      "base_model:quantized:ornith-ai/Ornith-1.5-122B",
+      "conversational",
+      "endpoints_compatible",
+      "gguf",
+      "license:mit",
+      "ornith",
+      "qwen3_5_moe",
+      "region:us",
+      "text-generation",
+      "unsloth"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/unsloth/Ornith-1.5-122B-GGUF",
+    "local_path": "models/unsloth/hf_unsloth_Ornith-1.5-122B-GGUF.json"
+  },
+  {
     "id": "hf_unsloth_Phi-4-mini-instruct-GGUF",
     "title": "unsloth/Phi-4-mini-instruct-GGUF",
     "category": "text-generation",

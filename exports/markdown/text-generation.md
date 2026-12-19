@@ -4840,6 +4840,12 @@
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/unsloth/Nemotron-3-Nano-30B-A3B](https://huggingface.co/unsloth/Nemotron-3-Nano-30B-A3B)
 
+## unsloth/Ornith-1.5-122B-GGUF
+- **ID**: hf_unsloth_Ornith-1.5-122B-GGUF
+- **Source**: Hugging Face
+- **URL**: [https://huggingface.co/unsloth/Ornith-1.5-122B-GGUF](https://huggingface.co/unsloth/Ornith-1.5-122B-GGUF)
+- **Tags**: base_model:ornith-ai/Ornith-1.5-122B, base_model:quantized:ornith-ai/Ornith-1.5-122B, conversational, endpoints_compatible, gguf, license:mit, ornith, qwen3_5_moe, region:us, text-generation, unsloth
+
 ## unsloth/Phi-4-mini-instruct-GGUF
 - **ID**: hf_unsloth_Phi-4-mini-instruct-GGUF
 - **Source**: Hugging Face
