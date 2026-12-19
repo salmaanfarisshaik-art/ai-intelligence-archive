@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 95674
+**Total Entities Tracked**: 95676
 
 ## Category Distribution
 
@@ -10,7 +10,7 @@
 - **datasets**: 3322
 - **models**: 2342
 - **cs.CV**: 2195
-- **news**: 1527
+- **news**: 1529
 - **cs.AI**: 1315
 - **dataset**: 1302
 - **cs.CL**: 1268
@@ -111,7 +111,7 @@
 - ****: 32842
 - **ArXiv**: 6808
 - **Hugging Face**: 2035
-- **OpenAI Blog**: 1498
+- **OpenAI Blog**: 1500
 - **HuggingFace Datasets**: 302
 - **GitHub Trending**: 60
 - **BAIR Blog**: 29

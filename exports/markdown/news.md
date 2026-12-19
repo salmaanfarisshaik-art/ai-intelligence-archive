@@ -371,6 +371,11 @@
 - **URL**: [https://openai.com/ads/customers/vistaprint](https://openai.com/ads/customers/vistaprint)
 
 ## 
+- **ID**: rss_https://openai.com/business/customer-stories/abundance-wealth-counselors
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/customer-stories/abundance-wealth-counselors](https://openai.com/business/customer-stories/abundance-wealth-counselors)
+
+## 
 - **ID**: rss_https://openai.com/business/customer-stories/ada
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/customer-stories/ada](https://openai.com/business/customer-stories/ada)
@@ -494,6 +499,11 @@
 - **ID**: rss_https://openai.com/business/customer-stories/pillsbury
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/customer-stories/pillsbury](https://openai.com/business/customer-stories/pillsbury)
+
+## 
+- **ID**: rss_https://openai.com/business/customer-stories/qodo
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/customer-stories/qodo](https://openai.com/business/customer-stories/qodo)
 
 ## 
 - **ID**: rss_https://openai.com/business/customer-stories/revolut
