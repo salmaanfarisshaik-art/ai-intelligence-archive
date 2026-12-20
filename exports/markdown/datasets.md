@@ -309,6 +309,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_airoa_org_yubi_a0_16k_01_6k6
+- **Source**: 
+
+## 
 - **ID**: dataset_airtrain_ai_fineweb_edu_fortified
 - **Source**: 
 
@@ -770,6 +774,10 @@
 
 ## 
 - **ID**: dataset_anonymcode_trash
+- **Source**: 
+
+## 
+- **ID**: dataset_anonymous245098_omicsbench_questions
 - **Source**: 
 
 ## 
@@ -2113,6 +2121,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_coinco_coinco_dataset
+- **Source**: 
+
+## 
 - **ID**: dataset_colaoverdrive_commacarsegments
 - **Source**: 
 
@@ -2813,6 +2825,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_electricsheepafrica_nigerian_banking_retail_transactions
+- **Source**: 
+
+## 
 - **ID**: dataset_elefantai_p2p_full_data
 - **Source**: 
 
@@ -3393,6 +3409,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_furonghuang_lab_easy2hard_bench
+- **Source**: 
+
+## 
 - **ID**: dataset_futurehouse_bixbench
 - **Source**: 
 
@@ -3894,6 +3914,10 @@
 
 ## 
 - **ID**: dataset_harness_hub_termgrade_train_harbor
+- **Source**: 
+
+## 
+- **ID**: dataset_harness_hub_ultraterminal
 - **Source**: 
 
 ## 
@@ -6793,6 +6817,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_khalp3_ps3_hf2
+- **Source**: 
+
+## 
 - **ID**: dataset_khoahuynh57922_khoahuynh57922
 - **Source**: 
 
@@ -9525,6 +9553,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_osamap3_ps3_hf1
+- **Source**: 
+
+## 
 - **ID**: dataset_osamap3_ps3_ph
 - **Source**: 
 
@@ -10445,6 +10477,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_rogerdehe_klines_binance
+- **Source**: 
+
+## 
 - **ID**: dataset_rogerdehe_mktdata_binance_2026
 - **Source**: 
 
@@ -10909,6 +10945,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_shi0222_idata
+- **Source**: 
+
+## 
 - **ID**: dataset_shi_labs_oneformer_demo
 - **Source**: 
 
@@ -11286,6 +11326,10 @@
 
 ## 
 - **ID**: dataset_subhan1501_fake_face_detection_dataset
+- **Source**: 
+
+## 
+- **ID**: dataset_suchirsalhan_beetle_phase_transition
 - **Source**: 
 
 ## 

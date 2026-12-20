@@ -276,6 +276,10 @@
 - **ID**: model_allenai_molmo_7b_d_0924
 - **Source**: 
 
+## allenai/olmicro-275m-base
+- **ID**: model_allenai_olmicro_275m_base
+- **Source**: 
+
 ## allenai/olmicro-2.7b-base
 - **ID**: model_allenai_olmicro_2_7b_base
 - **Source**: 
@@ -552,6 +556,10 @@
 - **ID**: model_atomicchat_qwen3_5_4b_dflash_gguf
 - **Source**: 
 
+## AtomicChat/Qwen3.5-4B-GGUF
+- **ID**: model_atomicchat_qwen3_5_4b_gguf
+- **Source**: 
+
 ## AtomicChat/Qwen3.5-9B-DFlash-GGUF
 - **ID**: model_atomicchat_qwen3_5_9b_dflash_gguf
 - **Source**: 
@@ -658,6 +666,10 @@
 
 ## BAAI/bge-reranker-v2-minicpm-layerwise
 - **ID**: model_baai_bge_reranker_v2_minicpm_layerwise
+- **Source**: 
+
+## backyardai/magnum-v4-72b-GGUF
+- **ID**: model_backyardai_magnum_v4_72b_gguf
 - **Source**: 
 
 ## badtheorylabs/BTL-4-Compact
@@ -3316,6 +3328,10 @@
 - **ID**: model_jackrong_qwopus_glm_18b_merged_gguf
 - **Source**: 
 
+## jadaspecialist/Qwen4-35B-A3B-Swift-DeepSeekV4.1-FLASH-1214-Distill-Uncensored-Q8_0-BF16PLE
+- **ID**: model_jadaspecialist_qwen4_35b_a3b_swift_deepseekv4_1_flash_1214_distill_uncensored_q8_0_bf16ple
+- **Source**: 
+
 ## jamescallander/DeepSeek-R1-Distill-Qwen-14B_w8a8_g128_rk3588.rkllm
 - **ID**: model_jamescallander_deepseek_r1_distill_qwen_14b_w8a8_g128_rk3588_rkllm
 - **Source**: 
@@ -3338,6 +3354,10 @@
 
 ## JetBrains/Mellum2-12B-A2.5B-Instruct-GGUF-Q8_0
 - **ID**: model_jetbrains_mellum2_12b_a2_5b_instruct_gguf_q8_0
+- **Source**: 
+
+## JetBrains/Mellum2.1-12B-A2.5B-Instruct-GGUF
+- **ID**: model_jetbrains_mellum2_1_12b_a2_5b_instruct_gguf
 - **Source**: 
 
 ## JetBrains/Mellum2.1-12B-A2.5B-Thinking
@@ -4286,6 +4306,10 @@
 
 ## maidacundo/open-mythos-140m
 - **ID**: model_maidacundo_open_mythos_140m
+- **Source**: 
+
+## malvavisc0/Qwen3.8-9B-gptq-int4
+- **ID**: model_malvavisc0_qwen3_8_9b_gptq_int4
 - **Source**: 
 
 ## ManniX-ITA/JackOD-9B-Coder-MTP-GGUF
@@ -6044,6 +6068,10 @@
 - **ID**: model_osllmai_community_llama_3_2_1b
 - **Source**: 
 
+## OSMIA/OSM-IA-Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
+- **ID**: model_osmia_osm_ia_qwen3_8_27b_heretic_abliterated_uncensored_gguf
+- **Source**: 
+
 ## OuteAI/Lite-Oute-1-300M
 - **ID**: model_outeai_lite_oute_1_300m
 - **Source**: 
@@ -7464,6 +7492,10 @@
 - **ID**: model_salesforce_llama_xlam_2_8b_fc_r
 - **Source**: 
 
+## samurai-hps/NemoChonk-Nano-95B-A7B-Uncensored-MXFP4-Basalt
+- **ID**: model_samurai_hps_nemochonk_nano_95b_a7b_uncensored_mxfp4_basalt
+- **Source**: 
+
 ## SanctumAI/gemma-2-9b-it-GGUF
 - **ID**: model_sanctumai_gemma_2_9b_it_gguf
 - **Source**: 
@@ -7554,6 +7586,10 @@
 
 ## sh0wie/Qwen3.8-Flash-Next-REAP-288-GGUF
 - **ID**: model_sh0wie_qwen3_8_flash_next_reap_288_gguf
+- **Source**: 
+
+## shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-GGUF
+- **ID**: model_shafire_spectramind_q_muse_glimmer_1_5_30b_gguf
 - **Source**: 
 
 ## shafire/ZBA-Large-Qwen4-35B-A3B-GGUF
@@ -9150,6 +9186,10 @@
 
 ## Xylolabs/ERNIE-5.5-Flash-Preview-GGUF
 - **ID**: model_xylolabs_ernie_5_5_flash_preview_gguf
+- **Source**: 
+
+## Xylolabs/gemma-4-12B-it-GGUF
+- **ID**: model_xylolabs_gemma_4_12b_it_gguf
 - **Source**: 
 
 ## Xylolabs/Qwen3.5-2B-GGUF
