@@ -23,12 +23,14 @@
       "graph/graph_api.json",
       "graph/nodes.json",
       "models/0bserverx/hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF.json",
+      "models/ista-daslab/hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF.json",
+      "models/meta-llama/hf_meta-llama_Llama-3.1-8B-Instruct.json",
       "models/openai-community/hf_openai-community_gpt2.json",
+      "models/openai/hf_openai_gpt-oss-20b.json",
       "models/os-software/hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF.json",
-      "models/prism-ml/hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF.json",
       "models/qwen/hf_Qwen_Qwen2.5-7B-Instruct.json",
+      "models/qwen/hf_Qwen_Qwen3-Coder-30B-A3B-Instruct.json",
       "models/strata-engine/hf_strata-engine_Qwen4-35B-A3B-Strata.json",
-      "models/vikhyatk/hf_vikhyatk_moondream2.json",
       "releases/CHANGELOG.generated.md",
       "releases/latest_release.json",
       "reports/change_summary.json",
@@ -59,7 +61,6 @@
       "tools/github-trending/gh_1201173969.json",
       "tools/github-trending/gh_1206390571.json",
       "tools/github-trending/gh_1209966933.json",
-      "tools/github-trending/gh_132464395.json",
       "tools/github-trending/gh_193215554.json",
       "tools/github-trending/gh_214587193.json",
       "tools/github-trending/gh_323048702.json",
@@ -88,7 +89,7 @@
       "tools/github-trending/gh_979115477.json"
     ],
     "files_removed": [],
-    "total_changes": 84
+    "total_changes": 85
   },
   "generated_by_phase": 8,
   "generator": "change_detector",
