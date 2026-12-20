@@ -9,7 +9,7 @@
   "private": false,
   "sha": "0f4800e43e6f96cec0794369d78eb4d3c4211ef5",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tIndia Index & Options - 1-minute OHLC\n\t\n\n1-minute OHLCV(+OI) bars for NSE/BSE index spot and option chains: NIFTY, BANKNIFTY, SENSEX (~2021-2026).\nPowers the open-source TradeMarkk backtester (https://thetrademarkk.com).\nEducational use only. Provided as-is, no warranty. Verify against official exchange data before relying on it.\n\n\t\n\t\t\n\t\n\t\n\t\tStructure\n\t\n\n\nindex/{SYMBOL}.parquet - 1-min spot OHLC per index.\noptions/{SYMBOL}/{EXPIRY}.parquet - 1-min OHLC per option contract (with… See the full description on the dataset page: https://huggingface.co/datasets/thetrademarkk/india-index-options-1m.",
-  "downloads": 98392,
+  "downloads": 102552,
   "tags": [
     "language:en",
     "license:cc-by-nc-4.0",

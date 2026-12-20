@@ -14978,9 +14978,19 @@
       "entity_id": "dataset_alphadojo_dojo_stock_kline",
       "match_type": "exact",
       "score": 3.0
+    },
+    {
+      "entity_id": "dataset_rogerdehe_klines_binance",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "klines": [
+    {
+      "entity_id": "dataset_rogerdehe_klines_binance",
+      "match_type": "exact",
+      "score": 3.5
+    },
     {
       "entity_id": "dataset_linxy_usdt_m_perpetual_futures",
       "match_type": "exact",
@@ -18376,6 +18386,11 @@
     },
     {
       "entity_id": "dataset_drt_kqa_pro",
+      "match_type": "exact",
+      "score": 2.5
+    },
+    {
+      "entity_id": "dataset_harness_hub_ultraterminal",
       "match_type": "exact",
       "score": 2.5
     },
@@ -22904,6 +22919,11 @@
     },
     {
       "entity_id": "model_xtools_at_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_xylolabs_gemma_4_12b_it_gguf",
       "match_type": "exact",
       "score": 1.5
     },

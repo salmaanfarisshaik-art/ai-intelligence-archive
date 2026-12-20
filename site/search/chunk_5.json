@@ -1927,6 +1927,11 @@
       "score": 3.0
     },
     {
+      "entity_id": "model_allenai_olmicro_275m_base",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_allenai_olmicro_2_7b_base",
       "match_type": "exact",
       "score": 1.5
@@ -2342,6 +2347,13 @@
       "score": 1.0
     }
   ],
+  "515": [
+    {
+      "entity_id": "dataset_airoa_org_yubi_a0_16k_01_6k6",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "5155": [
     {
       "entity_id": "dataset_jamesqijingsong_chengyu",
@@ -2388,11 +2400,6 @@
     },
     {
       "entity_id": "dataset_aise_tudelft_mosaic_refactoring",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
       "match_type": "exact",
       "score": 1.0
     },
@@ -3361,13 +3368,6 @@
       "score": 1.0
     }
   ],
-  "551": [
-    {
-      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
-      "match_type": "exact",
-      "score": 1.0
-    }
-  ],
   "552": [
     {
       "entity_id": "alpaca_1350412632579793402",
@@ -3450,6 +3450,11 @@
     },
     {
       "entity_id": "alpaca_-3899786287145763945",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
       "match_type": "exact",
       "score": 1.0
     }
@@ -4669,6 +4674,13 @@
       "score": 1.0
     }
   ],
+  "588": [
+    {
+      "entity_id": "dataset_airoa_org_yubi_a0_16k_01_6k6",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "5889": [
     {
       "entity_id": "dataset_aline_gassenn_meddialog_audio",
@@ -4877,6 +4889,13 @@
       "score": 1.0
     }
   ],
+  "593": [
+    {
+      "entity_id": "dataset_allratestoday_central_bank_exchange_rates",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "594": [
     {
       "entity_id": "dataset_meigen_ai_genevolve_data_bench",
@@ -4925,11 +4944,6 @@
     },
     {
       "entity_id": "alpaca_-5891771624009408184",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_anamnesis_data_clinical_trials_history",
       "match_type": "exact",
       "score": 1.0
     },
@@ -5021,6 +5035,11 @@
     },
     {
       "entity_id": "model_jetbrains_mellum2_12b_a2_5b_instruct_gguf_q8_0",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
+      "entity_id": "model_jetbrains_mellum2_1_12b_a2_5b_instruct_gguf",
       "match_type": "exact",
       "score": 5.0
     },
@@ -5940,6 +5959,11 @@
     },
     {
       "entity_id": "dataset_osv5m_osv5m",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "dataset_rogerdehe_klines_binance",
       "match_type": "exact",
       "score": 2.0
     },
