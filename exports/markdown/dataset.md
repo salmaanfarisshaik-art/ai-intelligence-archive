@@ -1436,7 +1436,7 @@
 - **ID**: hf_ds_6a3d953ee3489523c584cddf
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv](https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv)
-- **Tags**: region:us
+- **Tags**: format:parquet, library:dask, library:datasets, library:mlcroissant, library:polars, modality:tabular, modality:text, region:us, size_categories:100K<n<1M
 
 ## ilabai/3dcodeverse
 - **ID**: hf_ds_6a409561222ffbb14f69924c
@@ -1706,7 +1706,7 @@
 - **ID**: hf_ds_6ac0c8249057bb51ee0f006b
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/Battam/training-data-foundation](https://huggingface.co/datasets/Battam/training-data-foundation)
-- **Tags**: data-catalog, format:parquet, library:datasets, library:mlcroissant, library:pandas, library:polars, license:cc0-1.0, manifest, modality:tabular, modality:text, post-training, pre-training, provenance, region:us, size_categories:10K<n<100K, training-data, urls
+- **Tags**: data-catalog, format:parquet, library:datasets, library:mlcroissant, library:pandas, library:polars, license:cc0-1.0, manifest, modality:tabular, modality:text, post-training, pre-training, provenance, region:us, size_categories:100K<n<1M, training-data, urls
 
 ## roisincrtai/ptb-xl-1.0.3
 - **ID**: hf_ds_6ac0e3e0aadad5e0492a39f0
