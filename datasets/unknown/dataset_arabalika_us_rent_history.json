@@ -4,10 +4,10 @@
   "author": "arabalika",
   "disabled": false,
   "gated": "manual",
-  "lastModified": "2026-12-19T02:14:24.000Z",
+  "lastModified": "2026-12-20T02:16:58.000Z",
   "likes": 3,
   "private": false,
-  "sha": "4025106eb2890767831c6b87a74d496045467c54",
+  "sha": "ff0ffba17a0e20186f1b84bcad3d208b6b22a80f",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tUS rent history\n\t\n\nDaily snapshots of US rental listings, down to individual units. One partition per\nday (date=YYYY-MM-DD); rows carry observed_date.\n\n\t\n\t\t\ntable\none row per\nmain columns\n\n\n\t\t\nproperty_obs\nlisting × day\nkey, name, address, city, state, zip, lat, lng, property_type, total_units, units_available, price_min/price_max, deals_json, fees_json, is_unpaid\n\n\nfloorplan_obs\nfloor plan × day\nkey, floorplan_id, bed_count, bath_count, sqft_min/sqft_max… See the full description on the dataset page: https://huggingface.co/datasets/arabalika/us-rent-history.",
   "downloads": 75315,
   "tags": [

@@ -4,10 +4,10 @@
   "author": "eriksarriegui",
   "disabled": false,
   "gated": false,
-  "lastModified": "2026-12-19T11:22:36.000Z",
+  "lastModified": "2026-12-20T05:31:56.000Z",
   "likes": 1,
   "private": false,
-  "sha": "7a181a41c1e9e35ebfb56ba5d440a6959328fba9",
+  "sha": "9c409b769d9ef56b38f5f9a41b2d5fd530843ce2",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tNunc News Dataset\n\t\n\nDataset actualizado cada 24 horas que recopila noticias de los principales medios de comunicación digitales en España (en español y catalán), las agrupa semánticamente en eventos y genera titulares, resúmenes y categorizaciones mediante IA generativa.\nEl pipeline ETL que alimenta este dataset extrae diariamente los registros de GDELT (Global Knowledge Graph v2) en BigQuery, realiza clustering semántico con embeddings en GPU y sintetiza cada acontecimiento… See the full description on the dataset page: https://huggingface.co/datasets/eriksarriegui/nunc-news-dataset.",
   "downloads": 62401,
   "tags": [

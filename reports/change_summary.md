@@ -1,6 +1,6 @@
 # Change Summary
 
-**Total Changes:** 85
+**Total Changes:** 92
 
 ## Added
 None
@@ -11,6 +11,8 @@ None
 - data/metadata/feature_manifest.json
 - data/metadata/repository_manifest.json
 - data/metadata/schema_manifest.json
+- datasets/3dcodeverse/hf_ds_6a409561222ffbb14f69924c.json
+- datasets/actiquest-dev/hf_ds_6a79b653bbedf556ad7b0f1d.json
 - datasets/battam/hf_ds_6ac0c8249057bb51ee0f006b.json
 - datasets/btcusddata/hf_ds_6ab2f38ecd83850711c542c8.json
 - datasets/eddmpython/hf_ds_69c2419dda894d8e5757461f.json
@@ -26,15 +28,19 @@ None
 - graph/edges.json
 - graph/graph_api.json
 - graph/nodes.json
-- models/0bserverx/hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF.json
+- models/deepseek-ai/hf_deepseek-ai_DeepSeek-R1.json
 - models/ista-daslab/hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF.json
 - models/meta-llama/hf_meta-llama_Llama-3.1-8B-Instruct.json
-- models/openai-community/hf_openai-community_gpt2.json
 - models/openai/hf_openai_gpt-oss-20b.json
+- models/ornith-ai/hf_ornith-ai_Ornith-1.5-9B-GGUF.json
 - models/os-software/hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF.json
-- models/qwen/hf_Qwen_Qwen2.5-7B-Instruct.json
-- models/qwen/hf_Qwen_Qwen3-Coder-30B-A3B-Instruct.json
+- models/prism-ml/hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF.json
+- models/qwen/hf_Qwen_Qwen3-0.6B.json
+- models/qwen/hf_Qwen_Qwen3-1.7B.json
+- models/qwen/hf_Qwen_Qwen3-Reranker-4B.json
 - models/strata-engine/hf_strata-engine_Qwen4-35B-A3B-Strata.json
+- models/ukisai/hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF.json
+- models/unsloth/hf_unsloth_Qwen3-Coder-30B-A3B-Instruct-GGUF.json
 - releases/CHANGELOG.generated.md
 - releases/latest_release.json
 - reports/change_summary.json
@@ -65,6 +71,7 @@ None
 - tools/github-trending/gh_1201173969.json
 - tools/github-trending/gh_1206390571.json
 - tools/github-trending/gh_1209966933.json
+- tools/github-trending/gh_132464395.json
 - tools/github-trending/gh_193215554.json
 - tools/github-trending/gh_214587193.json
 - tools/github-trending/gh_323048702.json
