@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.31306v1",
+  "schema_version": "1.0",
+  "name": "IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.31306v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.31306v1",
+    "updated": "2026-12-18T18:37:07Z",
+    "published": "2026-12-18T18:37:07Z",
+    "title": "IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling",
+    "summary": "Generative models characterize full data distributions and support a broad range of downstream tasks, but their performance may deteriorate when the training and testing distributions differ. Existing domain adaptation methods are often developed under covariate shift or label shift assumptions, which may be restrictive under substantial domain shift. We instead consider a more flexible setting in which there exists a representation under which the conditional response distribution is invariant across domains. We propose an importance-weighted conditional variational autoencoder, termed IWCAE, for transferable conditional distribution learning. IWCAE learns the full conditional response distribution through an importance-weighted conditional likelihood objective while using a maximum mean discrepancy penalty to align the marginal representation distributions across the training and testing domains. This design seeks to preserve predictive information while suppressing domain-specific variation. We further develop a sampling-importance-resampling procedure for approximate predictive sampling when direct sampling from the conditional latent prior is difficult. Theoretically, we establish the asymptotic validity of the proposed sampling procedure. Experiments on three medical datasets demonstrate the effectiveness of IWCAE in improving cross-domain predictive performance and quantifying predictive uncertainty under distribution shift.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-21T06:53:41Z",
+  "last_updated": "2026-12-18T18:37:07Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.31306v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

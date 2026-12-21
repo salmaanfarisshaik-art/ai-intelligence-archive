@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2602.17902v3",
+  "schema_version": "1.0",
+  "name": "El Agente Gráfico: A Semantic Execution Runtime for Scientific Agents",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2602.17902v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2602.17902v3",
+    "updated": "2026-12-18T18:18:55Z",
+    "published": "2026-02-19T23:47:05Z",
+    "title": "El Agente Gráfico: A Semantic Execution Runtime for Scientific Agents",
+    "summary": "Scientific agents built on large language models (LLMs) need a consistent way to manage state across computational and experimental tools. We present El Agente Gráfico, a semantic execution runtime that uses typed graphs to enforce admissible transitions, record provenance and place model judgement at explicit decision points. In a quantum chemistry benchmark, one task-level agent with an LLM-routed graph achieved higher observed success rates than the multi-agent architecture, with 71--81% lower LLM API cost and 29--53% shorter mean execution times. Graph execution also reduced token use and fees relative to direct tool use. On recorded routing inputs, Jev, a System One model, matched 99.6% of the LLM router's decisions with lower median request latency and estimated fees. Case studies illustrated typed-state transfer, parallel execution and cross-session persistence in ensemble spectroscopy and metal-organic framework (MOF) design. Open-ended studies of redox chemistry and the vibrational hypothesis of olfaction showed the agent defining the chemical scope and computational pathway. We further distilled a graph-construction skill and demonstrated agents in authoring MOF literature-mining and robotic colour-matching workflows. The MOF study linked execution feedback to graph revision and identified open problems for iterative software improvement, from diagnosing failures and deriving testable requirements to validating changes before reuse. The colour-matching graph was developed against a digital twin and deployed from Toronto to a robot in Tokyo, with laboratory feedback encoded as deterministic constraints.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-21T06:53:41Z",
+  "last_updated": "2026-12-18T18:18:55Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2602.17902v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

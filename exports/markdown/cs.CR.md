@@ -725,3 +725,13 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.27116v1](http://arxiv.org/abs/2612.27116v1)
 
+## Certified Taps: Private White-Box Monitoring for Agentic Supply Chains
+- **ID**: arxiv_2612.31144v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31144v1](http://arxiv.org/abs/2612.31144v1)
+
+## LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions
+- **ID**: arxiv_2612.31206v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31206v1](http://arxiv.org/abs/2612.31206v1)
+

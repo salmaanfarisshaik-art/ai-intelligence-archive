@@ -14,10 +14,10 @@
     "author": "3dcodeverse",
     "disabled": false,
     "gated": false,
-    "lastModified": "2026-11-24T04:47:28.000Z",
+    "lastModified": "2026-12-21T05:17:08.000Z",
     "likes": 103,
     "private": false,
-    "sha": "83f5e6815ed5d2bce6fd4cb6dedcb7743d14fd0e",
+    "sha": "88964f6df7af91e264ee02f5a42946bbd3132172",
     "description": "\n\t\n\t\t\n\t\n\t\n\t\t3DCodeVerse-2M\n\t\n\nA large-scale corpus of standalone, executable 3D code — Blender Python, CadQuery, GLSL, Three.js, OpenSCAD and URDF — released with the paper\n3DCodeVerse: Exploring 3D Worlds as Code.\n📄 Paper · 🤗 Paper page · 🌐 Project page · 💻 Code · 🧩 Collection\nEach program is packaged with the files it needs to run in its declared environment, plus rendered views,\ncaptions (instruction / detailed description / construction procedure) and, where available, meshes and… See the full description on the dataset page: https://huggingface.co/datasets/3dcodeverse/3dcodeverse-2m.",
     "downloads": 710898,
     "tags": [
@@ -27,10 +27,15 @@
       "language:en",
       "license:cc-by-nc-sa-4.0",
       "size_categories:1M<n<10M",
+      "format:parquet",
       "modality:image",
       "modality:tabular",
       "modality:text",
       "modality:3d",
+      "library:datasets",
+      "library:dask",
+      "library:polars",
+      "library:mlcroissant",
       "arxiv:2610.22341",
       "region:us",
       "3d",
@@ -46,8 +51,8 @@
     "createdAt": "2026-06-28T03:30:41.000Z",
     "key": ""
   },
-  "retrieval_timestamp": "2026-12-20T11:39:32.365719+00:00",
-  "last_updated": "2026-11-24T04:47:28.000Z",
+  "retrieval_timestamp": "2026-12-21T06:53:46.958690+00:00",
+  "last_updated": "2026-12-21T05:17:08.000Z",
   "links": {
     "related_models": [
       "datasets/3dcodeverse"

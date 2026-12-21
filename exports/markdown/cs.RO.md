@@ -1705,3 +1705,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.29411v1](http://arxiv.org/abs/2612.29411v1)
 
+## AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
+- **ID**: arxiv_2612.31345v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31345v1](http://arxiv.org/abs/2612.31345v1)
+

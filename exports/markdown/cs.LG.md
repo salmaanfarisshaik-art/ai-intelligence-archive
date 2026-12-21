@@ -385,6 +385,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2602.18182v5](http://arxiv.org/abs/2602.18182v5)
 
+## Does Order Matter : Connecting The Law of Robustness to Robust Generalization
+- **ID**: arxiv_2602.20971v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2602.20971v4](http://arxiv.org/abs/2602.20971v4)
+
 ## Partial recovery of meter-scale surface weather
 - **ID**: arxiv_2602.23146v2
 - **Source**: ArXiv
@@ -729,6 +734,11 @@
 - **ID**: arxiv_2605.21060v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.21060v2](http://arxiv.org/abs/2605.21060v2)
+
+## Towards Coherent Mechanistic Interpretability through Inductive Logic
+- **ID**: arxiv_2605.21303v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.21303v2](http://arxiv.org/abs/2605.21303v2)
 
 ## Amplifying, Not Learning: The Price of Out-of-Distribution Generalization in AI-Text Detection
 - **ID**: arxiv_2605.21653v2
@@ -2255,6 +2265,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.34409v2](http://arxiv.org/abs/2609.34409v2)
 
+## Cyclostationary Phase Conditioning for Medical Time Series Diffusion
+- **ID**: arxiv_2609.34965v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.34965v3](http://arxiv.org/abs/2609.34965v3)
+
 ## From Data to Program: Fast & Direct Generative Program Inference from Empirical Data
 - **ID**: arxiv_2609.35348v2
 - **Source**: ArXiv
@@ -2304,6 +2319,11 @@
 - **ID**: arxiv_2609.35760v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.35760v1](http://arxiv.org/abs/2609.35760v1)
+
+## FLOORA: A Human-Aligned Domain-Specific Language Model for Architectural Design
+- **ID**: arxiv_2609.36064v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.36064v2](http://arxiv.org/abs/2609.36064v2)
 
 ## Reward-rate Policy Gradient for Efficient Machine Learning Engineering Agents
 - **ID**: arxiv_2609.36393v2
@@ -3959,4 +3979,19 @@
 - **ID**: arxiv_2612.29437v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.29437v1](http://arxiv.org/abs/2612.29437v1)
+
+## Easy Scaling with Batched Transformers
+- **ID**: arxiv_2612.31170v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31170v1](http://arxiv.org/abs/2612.31170v1)
+
+## IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling
+- **ID**: arxiv_2612.31306v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31306v1](http://arxiv.org/abs/2612.31306v1)
+
+## SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions
+- **ID**: arxiv_2612.31328v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31328v1](http://arxiv.org/abs/2612.31328v1)
 

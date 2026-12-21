@@ -50,6 +50,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.00497v2](http://arxiv.org/abs/2605.00497v2)
 
+## DECO: Extending Cherished Physical Objects into AI Companion Agents through Dual Embodiment
+- **ID**: arxiv_2605.03882v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.03882v3](http://arxiv.org/abs/2605.03882v3)
+
 ## PersonaTeaming: Supporting Persona-Driven Red-Teaming for Generative AI
 - **ID**: arxiv_2605.05682v3
 - **Source**: ArXiv

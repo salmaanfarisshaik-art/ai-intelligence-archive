@@ -85,3 +85,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.34870v1](http://arxiv.org/abs/2611.34870v1)
 
+## SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution
+- **ID**: arxiv_2612.10198v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.10198v2](http://arxiv.org/abs/2612.10198v2)
+

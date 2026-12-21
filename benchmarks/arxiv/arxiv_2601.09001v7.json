@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2601.09001v7",
+  "schema_version": "1.0",
+  "name": "Entropy Sentinel: Probing Entropy Traces for LLM Monitoring",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2601.09001v7",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2601.09001v7",
+    "updated": "2026-12-18T18:42:32Z",
+    "published": "2026-01-13T21:54:38Z",
+    "title": "Entropy Sentinel: Probing Entropy Traces for LLM Monitoring",
+    "summary": "Monitoring deployed LLMs means finding where a model underperforms without labeling every response. An unsure LLM has high next-token entropy and is more often wrong, but the signal is noisy and no single statistic is reliably best. We introduce Entropy Sentinel, which trains a classifier over the whole entropy profile on a few labeled benchmarks, using only the top-$k$ token probabilities APIs return, and estimates the accuracy of an unlabeled slice as the fraction of responses above a calibrated threshold. On ten STEM benchmarks and nine LLMs, unseen-benchmark estimates are within 8 to 9 points on median, beating the best statistic selectable from training data and tying the best chosen ex post with test labels. This equals judging about 10 responses per slice, or 30 per window for detecting a drop. Drops accompanying a traffic-mix shift are detected more often than by judging 100, at the cost of more false alarms when only the mix shifts, and a real 4-bit quantization regression is caught in every run. Calibration must stay within a task type: the probe transfers across factual QA benchmarks but not from STEM to QA, and on chat traffic agreement with an LLM judge mostly reflects task type.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-21T06:53:41Z",
+  "last_updated": "2026-12-18T18:42:32Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2601.09001v7"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

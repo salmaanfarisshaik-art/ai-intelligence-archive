@@ -25,3 +25,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.31468v1](http://arxiv.org/abs/2609.31468v1)
 
+## AI Negotiators on eBay: Market Data versus General Intelligence
+- **ID**: arxiv_2612.31168v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31168v1](http://arxiv.org/abs/2612.31168v1)
+

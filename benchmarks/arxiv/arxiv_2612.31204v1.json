@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.31204v1",
+  "schema_version": "1.0",
+  "name": "Contact Compensates for Occlusion: Adapting Pose Trackers with Contacts",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.31204v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.31204v1",
+    "updated": "2026-12-18T17:36:07Z",
+    "published": "2026-12-18T17:36:07Z",
+    "title": "Contact Compensates for Occlusion: Adapting Pose Trackers with Contacts",
+    "summary": "6D object pose trackers often fail during hand-object interaction because the hand occludes the object. Yet when the hand pose is known, contact provides a strong 3D cue about the object's pose. We present Contact CO., which fine-tunes FoundationPose to use this information for tracking under occlusion. We represent 3D contact points as an additional input channel aligned with the tracker's RGB-D crops and add a contact loss that aligns the predicted object surface with these points. We derive training contacts from hand and object geometry in existing motion-capture datasets, without collecting additional tactile data. On held-out motion-capture data, Contact CO. achieves 34.3% ADD<0.1d recall in heavily occluded windows, compared to 17.5% for a vision-only tracker fine-tuned on the same data and 3.5% for pretrained FoundationPose. Its performance remains comparable to the vision-only tracker under little occlusion, and the model generalizes to held-out objects and unseen datasets. Finally, we apply the same model to real tactile input in a dataset collected with Wuji gloves and a Meta Quest3 headset. We will open-source our code, and videos of our qualitative results are available at https://contact-co.github.io.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-21T06:53:41Z",
+  "last_updated": "2026-12-18T17:36:07Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.31204v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

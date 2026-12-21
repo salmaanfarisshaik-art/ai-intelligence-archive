@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2606.24068v2",
+  "schema_version": "1.0",
+  "name": "HiREx: Hierarchical Retrieval and Active Observation over Visual Memory for Embodied Exploration and Reasoning",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2606.24068v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2606.24068v2",
+    "updated": "2026-12-18T18:52:10Z",
+    "published": "2026-06-23T02:17:08Z",
+    "title": "HiREx: Hierarchical Retrieval and Active Observation over Visual Memory for Embodied Exploration and Reasoning",
+    "summary": "Embodied exploration and reasoning is the capability to explore an environment to answer questions or reach specified goals. Recent zero-shot methods build a scene representation from observations, over which a vision-language model (VLM) reasons to answer and to decide where to explore. However, existing representations fall short. 3D scene graphs abstract the scene into objects and relations, discarding visual evidence before the task is given. Image-set methods preserve the evidence but often retrieve it through detected classes, inheriting their errors. Both leave exploration separate from retrieved evidence. To address these issues, we propose \\titleshort{}, a scene memory that organizes the image set under room, view, and object layers, on which both retrieval and exploration operate. Views are selected to preserve object co-visibility, rooms index the views as semantic anchors, and object crops supply fine-grained details. Given a task, retrieval narrows the evidence through the layers, and the level at which evidence is found activates exploration options at that level. Across question-answering and goal-navigation benchmarks, our method outperforms all baselines and shows that memory, retrieval, and exploration each contribute to embodied exploration and reasoning.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-21T06:53:41Z",
+  "last_updated": "2026-12-18T18:52:10Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2606.24068v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

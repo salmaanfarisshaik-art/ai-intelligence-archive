@@ -385,6 +385,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.33875v2](http://arxiv.org/abs/2609.33875v2)
 
+## Zero2Repo: A Benchmark for Real-World Vibe Coding
+- **ID**: arxiv_2609.38269v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.38269v4](http://arxiv.org/abs/2609.38269v4)
+
 ## Vibe Coding 3.0: Deleting Code Without Losing Knowledge
 - **ID**: arxiv_2610.17197v2
 - **Source**: ArXiv

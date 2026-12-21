@@ -265,6 +265,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2602.16763v4](http://arxiv.org/abs/2602.16763v4)
 
+## El Agente Gráfico: A Semantic Execution Runtime for Scientific Agents
+- **ID**: arxiv_2602.17902v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2602.17902v3](http://arxiv.org/abs/2602.17902v3)
+
 ## WorkflowPerturb: Calibrated Stress Tests for Evaluating Multi-Agent Workflow Metrics
 - **ID**: arxiv_2602.17990v4
 - **Source**: ArXiv
@@ -5965,6 +5970,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.38800v2](http://arxiv.org/abs/2611.38800v2)
 
+## Moving Away to Think More: Rethinking On-Policy Self-Distillation with Privileged Information
+- **ID**: arxiv_2611.38946v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.38946v2](http://arxiv.org/abs/2611.38946v2)
+
 ## Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs
 - **ID**: arxiv_2611.41784v1
 - **Source**: ArXiv
@@ -6574,4 +6584,54 @@
 - **ID**: arxiv_2612.29424v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.29424v1](http://arxiv.org/abs/2612.29424v1)
+
+## Evidence-Guided Scientific Agents for Molecular Photophysics
+- **ID**: arxiv_2612.31142v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31142v1](http://arxiv.org/abs/2612.31142v1)
+
+## Thaw: A Continuous-Time World for Cooperative AI Research
+- **ID**: arxiv_2612.31169v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31169v1](http://arxiv.org/abs/2612.31169v1)
+
+## Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents
+- **ID**: arxiv_2612.31172v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31172v1](http://arxiv.org/abs/2612.31172v1)
+
+## Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers
+- **ID**: arxiv_2612.31191v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31191v1](http://arxiv.org/abs/2612.31191v1)
+
+## Discovery of Adversarial Endgame Chess Positions
+- **ID**: arxiv_2612.31237v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31237v1](http://arxiv.org/abs/2612.31237v1)
+
+## PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?
+- **ID**: arxiv_2612.31262v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31262v1](http://arxiv.org/abs/2612.31262v1)
+
+## Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?
+- **ID**: arxiv_2612.31265v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31265v1](http://arxiv.org/abs/2612.31265v1)
+
+## QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding
+- **ID**: arxiv_2612.31275v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31275v1](http://arxiv.org/abs/2612.31275v1)
+
+## Can Misalignment Spiral out of Control in AI Agent Teams?
+- **ID**: arxiv_2612.31309v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31309v1](http://arxiv.org/abs/2612.31309v1)
+
+## DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints
+- **ID**: arxiv_2612.31313v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31313v1](http://arxiv.org/abs/2612.31313v1)
 

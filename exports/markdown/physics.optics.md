@@ -5,3 +5,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2602.08406v2](http://arxiv.org/abs/2602.08406v2)
 
+## Emerging new metrics to link Optical Quality and Computer Vision Performance
+- **ID**: arxiv_2612.31153v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31153v1](http://arxiv.org/abs/2612.31153v1)
+

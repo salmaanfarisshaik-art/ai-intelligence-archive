@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2609.38269v4",
+  "schema_version": "1.0",
+  "name": "Zero2Repo: A Benchmark for Real-World Vibe Coding",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2609.38269v4",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.SE",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2609.38269v4",
+    "updated": "2026-12-18T17:53:50Z",
+    "published": "2026-09-29T14:10:23Z",
+    "title": "Zero2Repo: A Benchmark for Real-World Vibe Coding",
+    "summary": "In vibe coding, users describe what they want and delegate implementation to a coding agent. We study a concrete part of this workflow, from agreed requirements to a working repository. In Zero2Repo, the agent starts in an empty directory with a natural-language product specification and a public interface contract. It chooses the architecture, manages dependencies, and delivers the software in its native ecosystem. A fresh offline environment runs hidden acceptance tests on the submitted workspace without repairing it. Only a complete pass earns credit. We evaluate eight model-harness configurations on 43 tasks derived from open-source projects across nine languages, with 9,680 tests and 1,032 runs. The best pass@1 is 35.7 percent, and 24 tasks remain unsolved across all attempts. The most common failure is a missed requirement that the specification states explicitly.",
+    "primary_category": "cs.SE"
+  },
+  "retrieval_timestamp": "2026-12-21T06:53:41Z",
+  "last_updated": "2026-12-18T17:53:50Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2609.38269v4"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

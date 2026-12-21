@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.31170v1",
+  "schema_version": "1.0",
+  "name": "Easy Scaling with Batched Transformers",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.31170v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.31170v1",
+    "updated": "2026-12-18T17:12:45Z",
+    "published": "2026-12-18T17:12:45Z",
+    "title": "Easy Scaling with Batched Transformers",
+    "summary": "Large language models are usually de-risked by training a ladder of smaller models and extrapolating a scaling law, which is computationally costly and not always reliable. In this paper, we present batched transformers, which run several narrow transformer lanes with separate weights and mix their residual streams after every sublayer with a learned doubly stochastic matrix. Lane count adds a second scaling axis: reducing lanes produces a computationally inexpensive slice with the target's lane shape, measuring loss at the target lane size so only a cross-lane ratio is extrapolated. We show that loss is predictable along both axes, that learning rates transfer across lane counts, and that slices can forecast and monitor a large training run. In a pre-registered test at 4.5B non-embedding parameters, a two-lane slice forecasts the final loss within 1.3 milli-nats (68% band) using 2.4% of target training compute after 14% reusable calibration. At matched non-embedding parameters and tokens, 16-lane models match or beat dense baselines across 76M--4.5B.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-21T06:53:41Z",
+  "last_updated": "2026-12-18T17:12:45Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.31170v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

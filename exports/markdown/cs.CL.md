@@ -390,6 +390,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2601.09001v5](http://arxiv.org/abs/2601.09001v5)
 
+## Entropy Sentinel: Probing Entropy Traces for LLM Monitoring
+- **ID**: arxiv_2601.09001v7
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2601.09001v7](http://arxiv.org/abs/2601.09001v7)
+
 ## Beyond Consensus: Perspectivist Modeling and Evaluation of Annotator Disagreement in NLP
 - **ID**: arxiv_2601.09065v3
 - **Source**: ArXiv
@@ -5985,6 +5990,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.37917v1](http://arxiv.org/abs/2611.37917v1)
 
+## NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature
+- **ID**: arxiv_2611.38050v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.38050v4](http://arxiv.org/abs/2611.38050v4)
+
 ## StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models
 - **ID**: arxiv_2611.40377v3
 - **Source**: ArXiv
@@ -6280,6 +6290,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25822v1](http://arxiv.org/abs/2612.25822v1)
 
+## Generative Artificial Intelligence
+- **ID**: arxiv_2612.26960v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.26960v2](http://arxiv.org/abs/2612.26960v2)
+
 ## SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages
 - **ID**: arxiv_2612.27083v1
 - **Source**: ArXiv
@@ -6339,4 +6354,24 @@
 - **ID**: arxiv_2612.29450v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.29450v1](http://arxiv.org/abs/2612.29450v1)
+
+## Villanova-2B: European Open Multilingual and Multimodal Language Models
+- **ID**: arxiv_2612.31152v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31152v1](http://arxiv.org/abs/2612.31152v1)
+
+## jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities
+- **ID**: arxiv_2612.31221v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31221v1](http://arxiv.org/abs/2612.31221v1)
+
+## From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration
+- **ID**: arxiv_2612.31243v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31243v1](http://arxiv.org/abs/2612.31243v1)
+
+## LARVAE: Lightweight Aligned Residual Variational Autoencoders
+- **ID**: arxiv_2612.31244v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31244v1](http://arxiv.org/abs/2612.31244v1)
 

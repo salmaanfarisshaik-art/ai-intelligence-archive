@@ -1190,6 +1190,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.04201v2](http://arxiv.org/abs/2605.04201v2)
 
+## Disentangled Learning Improves Implicit Neural Representations for Medical Reconstruction
+- **ID**: arxiv_2605.04234v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.04234v2](http://arxiv.org/abs/2605.04234v2)
+
 ## FaithfulFaces: Pose-Faithful Facial Identity Preservation for Text-to-Video Generation
 - **ID**: arxiv_2605.04702v2
 - **Source**: ArXiv
@@ -1379,6 +1384,11 @@
 - **ID**: arxiv_2606.03493v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.03493v2](http://arxiv.org/abs/2606.03493v2)
+
+## Low-Frequency Shortcuts in Texture-Driven Visual Learning
+- **ID**: arxiv_2606.03493v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.03493v3](http://arxiv.org/abs/2606.03493v3)
 
 ## OVO-S-Bench: A Hierarchical Benchmark for Streaming Spatial Intelligence in Multimodal LLMs
 - **ID**: arxiv_2606.03890v2
@@ -1899,6 +1909,11 @@
 - **ID**: arxiv_2606.23835v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.23835v3](http://arxiv.org/abs/2606.23835v3)
+
+## HiREx: Hierarchical Retrieval and Active Observation over Visual Memory for Embodied Exploration and Reasoning
+- **ID**: arxiv_2606.24068v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.24068v2](http://arxiv.org/abs/2606.24068v2)
 
 ## Yuvion VL: A Multimodal Foundation Model for Adversarial Content and AI Safety
 - **ID**: arxiv_2606.25034v3
@@ -7065,6 +7080,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.22371v1](http://arxiv.org/abs/2610.22371v1)
 
+## When Evidence Vanishes: Distilling Visual-Evidence Dependency in Medical Vision-Language Models
+- **ID**: arxiv_2610.23469v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.23469v2](http://arxiv.org/abs/2610.23469v2)
+
 ## Agentic Physics-Grounded Video Generation via Memory-Augmented In-Context Reasoning
 - **ID**: arxiv_2610.23677v1
 - **Source**: ArXiv
@@ -9595,6 +9615,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.37956v1](http://arxiv.org/abs/2611.37956v1)
 
+## GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction
+- **ID**: arxiv_2611.41536v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.41536v2](http://arxiv.org/abs/2611.41536v2)
+
 ## StairDrop: Hierarchical Token Dropping for Diffusion Transformers
 - **ID**: arxiv_2611.41748v1
 - **Source**: ArXiv
@@ -10870,6 +10895,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.27224v1](http://arxiv.org/abs/2612.27224v1)
 
+## NanoRelive: Interactive Video Replay in Real Time
+- **ID**: arxiv_2612.27224v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27224v2](http://arxiv.org/abs/2612.27224v2)
+
 ## OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning
 - **ID**: arxiv_2612.27228v1
 - **Source**: ArXiv
@@ -10974,4 +11004,49 @@
 - **ID**: arxiv_2612.29449v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.29449v1](http://arxiv.org/abs/2612.29449v1)
+
+## Hidden Transform Reuse as a Risk Factor for Multi-Exposure Face Template Linkage
+- **ID**: arxiv_2612.31185v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31185v1](http://arxiv.org/abs/2612.31185v1)
+
+## Contact Compensates for Occlusion: Adapting Pose Trackers with Contacts
+- **ID**: arxiv_2612.31204v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31204v1](http://arxiv.org/abs/2612.31204v1)
+
+## WebSfM: photogrammetry in a browser tab
+- **ID**: arxiv_2612.31255v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31255v1](http://arxiv.org/abs/2612.31255v1)
+
+## Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models
+- **ID**: arxiv_2612.31264v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31264v1](http://arxiv.org/abs/2612.31264v1)
+
+## FennecLens: Open Estimation of Age, Sex, Height and Weight from CT
+- **ID**: arxiv_2612.31303v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31303v1](http://arxiv.org/abs/2612.31303v1)
+
+## FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires
+- **ID**: arxiv_2612.31316v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31316v1](http://arxiv.org/abs/2612.31316v1)
+
+## WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion
+- **ID**: arxiv_2612.31360v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31360v1](http://arxiv.org/abs/2612.31360v1)
+
+## Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges
+- **ID**: arxiv_2612.31362v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31362v1](http://arxiv.org/abs/2612.31362v1)
+
+## Delta3R: Delta Memory for Streaming 3D Reconstruction
+- **ID**: arxiv_2612.31363v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31363v1](http://arxiv.org/abs/2612.31363v1)
 

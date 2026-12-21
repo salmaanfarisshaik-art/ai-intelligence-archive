@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.31244v1",
+  "schema_version": "1.0",
+  "name": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.31244v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.31244v1",
+    "updated": "2026-12-18T18:05:12Z",
+    "published": "2026-12-18T18:05:12Z",
+    "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
+    "summary": "The hidden states of large language models (LLMs) encode rich semantic and stylistic attributes, yet these factors are deeply entangled within a single activation space. We introduce a simple and effective framework for isolating and controlling interpretable attributes of documents such as topic and language by adapting a frozen, pretrained LLM. Our approach builds a variational autoencoder (VAE) using lightweight LoRA adapters attached to a frozen Qwen2.5 backbone, which serves as an encoder and a prefix-conditioned decoder. To disentangle specific attributes, we align the latents to external reference distributions. However, instead of using the full adapted hidden state $h_{\\text{LoRA}}$, we align the residual $Δh = h_{\\text{LoRA}} - h_{\\text{base}}$ of the adapted model relative to the frozen base model. As a case study, we show how the proposed LARVAE architecture separates topical information from language information when trained on English documents, enabling zero-shot cross-lingual topic transfer when presented with four unseen languages. The aligned latent also drives the English-only decoder to write on-topic text in four languages it was never trained on, prompted only by a short cue in the target language.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-21T06:53:41Z",
+  "last_updated": "2026-12-18T18:05:12Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.31244v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}
