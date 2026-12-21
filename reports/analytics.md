@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 95772
+**Total Entities Tracked**: 95776
 
 ## Category Distribution
 
@@ -10,9 +10,9 @@
 - **datasets**: 3345
 - **models**: 2363
 - **cs.CV**: 2210
-- **news**: 1529
+- **news**: 1532
 - **cs.AI**: 1327
-- **dataset**: 1303
+- **dataset**: 1304
 - **cs.CL**: 1275
 - **text-generation**: 1028
 - **cs.LG**: 799
@@ -111,8 +111,8 @@
 - ****: 32886
 - **ArXiv**: 6858
 - **Hugging Face**: 2036
-- **OpenAI Blog**: 1500
-- **HuggingFace Datasets**: 303
+- **OpenAI Blog**: 1503
+- **HuggingFace Datasets**: 304
 - **GitHub Trending**: 60
 - **BAIR Blog**: 29
 - **Backend**: 10
@@ -152,15 +152,15 @@
 
 ## Top Tags
 
-- **region:us**: 408
+- **region:us**: 410
 - **library:datasets**: 132
 - **library:mlcroissant**: 132
 - **modality:text**: 113
-- **text-generation**: 107
-- **language:en**: 98
-- **license:apache-2.0**: 93
-- **endpoints_compatible**: 89
-- **conversational**: 86
+- **text-generation**: 108
+- **language:en**: 99
+- **license:apache-2.0**: 94
+- **endpoints_compatible**: 90
+- **conversational**: 87
 - **library:polars**: 85
 - **safetensors**: 81
 - **transformers**: 79
@@ -182,14 +182,14 @@
 - **size_categories:10K<n<100K**: 30
 - **eval-results**: 29
 - **license:cc-by-4.0**: 29
+- **gguf**: 26
 - **enterprise**: 25
-- **gguf**: 25
 - **qwen3**: 23
 - **task_categories:robotics**: 23
 - **size_categories:1M<n<10M**: 18
+- **arxiv:2505.09388**: 17
 - **robotics**: 17
 - **api**: 16
-- **arxiv:2505.09388**: 16
 - **format:imagefolder**: 16
 - **fp8**: 16
 - **language:zh**: 15

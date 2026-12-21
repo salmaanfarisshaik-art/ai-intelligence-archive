@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:54:38Z",
+  "generated_at": "2026-12-21T16:40:13Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -114,6 +114,11 @@
     {
       "source_id": "hf_Qwen_Qwen3-4B",
       "target_id": "hf_Qwen_Qwen3-4B-Base",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "hf_Qwen_Qwen3-4B-GGUF",
+      "target_id": "hf_Qwen_Qwen3-4B",
       "type": "derived_from"
     },
     {
@@ -2399,6 +2404,11 @@
     {
       "source_id": "model_bartowski_thedrummer_magidonia_24b_v4_3_gguf",
       "target_id": "hf_TheDrummer_Magidonia-24B-v4.3",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_bartowski_univa_bllossom_deepseek_llama3_3_bllossom_70b_gguf",
+      "target_id": "hf_UNIVA-Bllossom_DeepSeek-llama3.3-Bllossom-70B",
       "type": "derived_from"
     },
     {
@@ -4722,6 +4732,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_incoai_qwen4_35b_a3b_dflash2",
+      "target_id": "hf_RadixArk_Qwen4-35B-A3B-Dflash2",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_inferact_glm_5_3_nvfp4",
       "target_id": "hf_zai-org_GLM-5.3-BF16",
       "type": "derived_from"
@@ -5279,6 +5294,11 @@
     {
       "source_id": "model_kujirachan_inkling_2_mini_chips_abliterated_gguf",
       "target_id": "hf_unsloth_Inkling-2-Mini-GGUF",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_kujirachan_muse_glimmer_1_5_30b_chips_abliterated_gguf",
+      "target_id": "hf_unsloth_Muse-Glimmer-1.5-30B-GGUF",
       "type": "derived_from"
     },
     {
@@ -6744,6 +6764,16 @@
     {
       "source_id": "model_mconcat_qwopus3_6_27b_v2_awq_4bit",
       "target_id": "hf_Jackrong_Qwopus3.6-27B-v2",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_me_daniel_nemochonk_nano_95b_a7b_preview_gguf",
+      "target_id": "hf_mistralai_NemoChonk-Nano-95B-A7B-Preview",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_me_daniel_qwen4_35b_a3b_abliterated_gguf",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
       "type": "derived_from"
     },
     {
@@ -11592,6 +11622,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_unsloth_deepseek_r1_0528_gguf",
+      "target_id": "hf_deepseek-ai_DeepSeek-R1-0528",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_unsloth_deepseek_r1_0528_qwen3_8b_gguf",
       "target_id": "hf_deepseek-ai_DeepSeek-R1-0528-Qwen3-8B",
       "type": "derived_from"
@@ -12127,6 +12162,21 @@
       "type": "trained_on"
     },
     {
+      "source_id": "model_unsloth_nvidia_nemotron_3_ultra_550b_a55b_gguf",
+      "target_id": "hf_nvidia_NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_unsloth_nvidia_nemotron_3_ultra_550b_a55b_gguf",
+      "target_id": "hf_nvidia_nemotron-post-training-v3",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_unsloth_nvidia_nemotron_3_ultra_550b_a55b_gguf",
+      "target_id": "hf_nvidia_nemotron-pre-training-datasets",
+      "type": "trained_on"
+    },
+    {
       "source_id": "model_unsloth_ornith_1_0_35b_gguf",
       "target_id": "hf_deepreinforce-ai_Ornith-1.0-35B",
       "type": "derived_from"
@@ -12299,6 +12349,11 @@
     {
       "source_id": "model_unsloth_qwen3_1_7b_unsloth_bnb_4bit",
       "target_id": "hf_Qwen_Qwen3-1.7B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_unsloth_qwen3_235b_a22b_128k_gguf",
+      "target_id": "hf_Qwen_Qwen3-235B-A22B",
       "type": "derived_from"
     },
     {
@@ -12762,8 +12817,23 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_xylolabs_gemma_4_12b_gguf",
+      "target_id": "hf_google_gemma-4-12B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_xylolabs_gemma_4_12b_it_gguf",
       "target_id": "hf_google_gemma-4-12B-it",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_xylolabs_gemma_4_e2b_it_gguf",
+      "target_id": "hf_google_gemma-4-E2B-it",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_xylolabs_gemma_4_e4b_it_gguf",
+      "target_id": "hf_google_gemma-4-E4B-it",
       "type": "derived_from"
     },
     {

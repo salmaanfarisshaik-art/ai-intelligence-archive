@@ -298,6 +298,12 @@
 - **URL**: [https://huggingface.co/datasets/jacobbieker/eumetsat-rss](https://huggingface.co/datasets/jacobbieker/eumetsat-rss)
 - **Tags**: license:mit, region:us
 
+## McAuley-Lab/Amazon-Reviews-2023
+- **ID**: hf_ds_65af4645d0a5cc99d51642da
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023](https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023)
+- **Tags**: arxiv:2403.03952, language:en, recommendation, region:us, reviews, size_categories:10B<n<100B
+
 ## open-cn-llm-leaderboard/requests
 - **ID**: hf_ds_65af8a3de50627e40c93389e
 - **Source**: HuggingFace Datasets

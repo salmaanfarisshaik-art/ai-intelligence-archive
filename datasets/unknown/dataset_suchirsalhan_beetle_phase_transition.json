@@ -9,7 +9,7 @@
   "private": false,
   "sha": "a7b3b7e7d96582b353688b8b17e0606e5a52d177",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tInduction-head phase transition in BeetleLM\n\t\n\nPer-checkpoint mechanistic metrics for Beetle language models, tracking how the\ninduction circuit forms during training.\nThe files here have six different schemas, so they are exposed as separate\nconfigs. Loading the directory as a single table fails with a cast error —\nthat is why the configs above exist, not a bug.\nfrom datasets import load_dataset\ntraj = load_dataset(\"suchirsalhan/beetle-phase-transition\", \"trajectories\")\nabl  =… See the full description on the dataset page: https://huggingface.co/datasets/suchirsalhan/beetle-phase-transition.",
-  "downloads": 62448,
+  "downloads": 63848,
   "tags": [
     "task_categories:other",
     "license:apache-2.0",

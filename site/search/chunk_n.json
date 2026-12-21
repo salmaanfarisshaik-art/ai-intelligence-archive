@@ -239,6 +239,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "dataset_cnpjaberto_cnpj_dados_receita_brasil_2026_12",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "dataset_andrelacerda23_cnpj_dados_receita_brasil_2026_12",
       "match_type": "exact",
       "score": 1.0
@@ -8594,6 +8599,11 @@
     },
     {
       "entity_id": "model_maziyarpanahi_nvidia_nemotron_nano_12b_v2_gguf",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
+      "entity_id": "model_me_daniel_nemochonk_nano_95b_a7b_preview_gguf",
       "match_type": "exact",
       "score": 5.0
     },
@@ -18493,6 +18503,16 @@
       "score": 7.5
     },
     {
+      "entity_id": "dataset_common_canvas_commoncatalog_cc_by_nc",
+      "match_type": "exact",
+      "score": 3.5
+    },
+    {
+      "entity_id": "dataset_common_canvas_commoncatalog_cc_by_nc_nd",
+      "match_type": "exact",
+      "score": 3.5
+    },
+    {
       "entity_id": "dataset_common_canvas_commoncatalog_cc_by_nc_sa",
       "match_type": "exact",
       "score": 3.5
@@ -20007,6 +20027,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_cnpjaberto_cnpj_dados_receita_brasil_2026_12",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "hf_ds_6b2091e67e6b6edf8047b7ac",
       "match_type": "exact",
       "score": 1.0
@@ -20109,6 +20134,11 @@
     }
   ],
   "nd": [
+    {
+      "entity_id": "dataset_common_canvas_commoncatalog_cc_by_nc_nd",
+      "match_type": "exact",
+      "score": 3.5
+    },
     {
       "entity_id": "dataset_noeflandre_pampa_photos",
       "match_type": "exact",
@@ -31806,6 +31836,11 @@
   ],
   "nemochonk": [
     {
+      "entity_id": "model_me_daniel_nemochonk_nano_95b_a7b_preview_gguf",
+      "match_type": "exact",
+      "score": 6.5
+    },
+    {
       "entity_id": "model_samurai_hps_nemochonk_nano_95b_a7b_uncensored_mxfp4_basalt",
       "match_type": "exact",
       "score": 6.5
@@ -31933,6 +31968,11 @@
     },
     {
       "entity_id": "model_openyourmind_openyourmind_nvidia_nemotron_3_ultra_550b_a55b_abliterated_uncensored_nvfp4",
+      "match_type": "exact",
+      "score": 11.0
+    },
+    {
+      "entity_id": "model_unsloth_nvidia_nemotron_3_ultra_550b_a55b_gguf",
       "match_type": "exact",
       "score": 11.0
     },
@@ -49569,6 +49609,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "rss_https://openai.com/index/voyager",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/weak-to-strong-generalization",
       "match_type": "exact",
       "score": 1.0
@@ -49681,6 +49726,11 @@
     },
     {
       "entity_id": "dataset_open_spaced_repetition_anki_revlogs_10k",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_65af4645d0a5cc99d51642da",
       "match_type": "exact",
       "score": 1.0
     }
@@ -54589,6 +54639,11 @@
       "score": 1.2
     },
     {
+      "entity_id": "rss_https://openai.com/index/gpt-ada-physics",
+      "match_type": "exact",
+      "score": 1.2
+    },
+    {
       "entity_id": "rss_https://openai.com/index/gpt-oss-model-card",
       "match_type": "exact",
       "score": 1.2
@@ -56305,6 +56360,11 @@
     },
     {
       "entity_id": "rss_https://openai.com/index/next-chapter-of-microsoft-openai-partnership",
+      "match_type": "exact",
+      "score": 1.2
+    },
+    {
+      "entity_id": "rss_https://openai.com/index/next-generation-game-development",
       "match_type": "exact",
       "score": 1.2
     },
@@ -58564,6 +58624,11 @@
       "score": 1.2
     },
     {
+      "entity_id": "rss_https://openai.com/index/voyager",
+      "match_type": "exact",
+      "score": 1.2
+    },
+    {
       "entity_id": "rss_https://openai.com/index/vpt",
       "match_type": "exact",
       "score": 1.2
@@ -60643,6 +60708,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "rss_https://openai.com/index/next-generation-game-development",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/next-phase-of-microsoft-partnership",
       "match_type": "exact",
       "score": 2.0
@@ -61649,6 +61719,11 @@
     },
     {
       "entity_id": "rss_https://openai.com/index/unsupervised-sentiment-neuron",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/index/voyager",
       "match_type": "exact",
       "score": 1.0
     }
@@ -76274,6 +76349,11 @@
   "normalizes": [
     {
       "entity_id": "arxiv_2609.36958v1",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_mbsoft31_agri_foundation_v1",
       "match_type": "exact",
       "score": 1.0
     }
@@ -102193,6 +102273,11 @@
     },
     {
       "entity_id": "model_unsloth_nvidia_nemotron_3_5_lightning_30b_a3b_gguf",
+      "match_type": "exact",
+      "score": 12.5
+    },
+    {
+      "entity_id": "model_unsloth_nvidia_nemotron_3_ultra_550b_a55b_gguf",
       "match_type": "exact",
       "score": 12.5
     },

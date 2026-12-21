@@ -1559,6 +1559,7 @@
 - **ID**: hf_Qwen_Qwen3-4B-GGUF
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/Qwen/Qwen3-4B-GGUF](https://huggingface.co/Qwen/Qwen3-4B-GGUF)
+- **Tags**: arxiv:2309.00071, arxiv:2505.09388, base_model:Qwen/Qwen3-4B, base_model:quantized:Qwen/Qwen3-4B, conversational, endpoints_compatible, gguf, license:apache-2.0, region:us, text-generation
 
 ## Qwen/Qwen3-4B-Instruct-2507
 - **ID**: hf_Qwen_Qwen3-4B-Instruct-2507

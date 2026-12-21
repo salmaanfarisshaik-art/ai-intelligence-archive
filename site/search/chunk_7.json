@@ -608,6 +608,11 @@
       "score": 5.0
     },
     {
+      "entity_id": "model_bartowski_univa_bllossom_deepseek_llama3_3_bllossom_70b_gguf",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
       "entity_id": "model_casperhansen_llama_3_3_70b_instruct_awq",
       "match_type": "exact",
       "score": 5.0
@@ -1831,11 +1836,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_anamnesis_data_clinical_trials_history",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_kmmuleelab_p2mdb",
       "match_type": "exact",
       "score": 1.0
@@ -2341,7 +2341,7 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_battam_training_data_foundation",
+      "entity_id": "dataset_anamnesis_data_clinical_trials_history",
       "match_type": "exact",
       "score": 1.0
     },
@@ -2362,11 +2362,6 @@
     },
     {
       "entity_id": "dataset_tempofunk_tempofunk_sdance",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
       "match_type": "exact",
       "score": 1.0
     }
@@ -2888,18 +2883,6 @@
       "score": 1.0
     }
   ],
-  "790": [
-    {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
-      "match_type": "exact",
-      "score": 1.0
-    }
-  ],
   "790m": [
     {
       "entity_id": "hf_state-spaces_mamba-790m-hf",
@@ -2970,7 +2953,17 @@
   ],
   "795": [
     {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_neigezhu_china_a_share_1min_ohlcv",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
       "match_type": "exact",
       "score": 1.0
     }

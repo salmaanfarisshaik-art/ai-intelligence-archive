@@ -365326,8 +365326,24 @@
     "title": "Qwen/Qwen3-4B-GGUF",
     "category": "text-generation",
     "source": "Hugging Face",
-    "tags": [],
-    "links": {},
+    "tags": [
+      "arxiv:2309.00071",
+      "arxiv:2505.09388",
+      "base_model:Qwen/Qwen3-4B",
+      "base_model:quantized:Qwen/Qwen3-4B",
+      "conversational",
+      "endpoints_compatible",
+      "gguf",
+      "license:apache-2.0",
+      "region:us",
+      "text-generation"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
     "source_url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF",
     "local_path": "models/qwen/hf_Qwen_Qwen3-4B-GGUF.json"
   },
@@ -370003,6 +370019,28 @@
     },
     "source_url": "https://huggingface.co/datasets/jacobbieker/eumetsat-rss",
     "local_path": "datasets/jacobbieker/hf_ds_65a18a266e478287a038a6a6.json"
+  },
+  {
+    "id": "hf_ds_65af4645d0a5cc99d51642da",
+    "title": "McAuley-Lab/Amazon-Reviews-2023",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "arxiv:2403.03952",
+      "language:en",
+      "recommendation",
+      "region:us",
+      "reviews",
+      "size_categories:10B<n<100B"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023",
+    "local_path": "datasets/mcauley-lab/hf_ds_65af4645d0a5cc99d51642da.json"
   },
   {
     "id": "hf_ds_65af8a3de50627e40c93389e",
@@ -699446,6 +699484,21 @@
     "local_path": "prompts/openai-blog/rss_https___openai.com_index_gpt-6-models-demonstrate-intrinsic-protein-design-capabilities.json"
   },
   {
+    "id": "rss_https://openai.com/index/gpt-ada-physics",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/index/gpt-ada-physics",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_index_gpt-ada-physics.json"
+  },
+  {
     "id": "rss_https://openai.com/index/gpt-oss-model-card",
     "title": "",
     "category": "news",
@@ -704679,6 +704732,21 @@
     },
     "source_url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership",
     "local_path": "prompts/openai-blog/rss_https___openai.com_index_next-chapter-of-microsoft-openai-partnership.json"
+  },
+  {
+    "id": "rss_https://openai.com/index/next-generation-game-development",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/index/next-generation-game-development",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_index_next-generation-game-development.json"
   },
   {
     "id": "rss_https://openai.com/index/next-phase-of-enterprise-ai",
@@ -711564,6 +711632,21 @@
     },
     "source_url": "https://openai.com/index/virgin-atlantic/chatgpt-work",
     "local_path": "prompts/openai-blog/rss_https___openai.com_index_virgin-atlantic_chatgpt-work.json"
+  },
+  {
+    "id": "rss_https://openai.com/index/voyager",
+    "title": "",
+    "category": "news",
+    "source": "OpenAI Blog",
+    "tags": [],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://openai.com/index/voyager",
+    "local_path": "prompts/openai-blog/rss_https___openai.com_index_voyager.json"
   },
   {
     "id": "rss_https://openai.com/index/vpt",

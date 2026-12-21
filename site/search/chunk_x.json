@@ -1044,6 +1044,11 @@
       "entity_id": "dataset_rukaway_gs_scenes",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "dataset_sitonggong_gst_egoserve",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "xian": [
@@ -2392,6 +2397,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_sitonggong_gst_egoserve",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_thengbeo_data_v2",
       "match_type": "exact",
       "score": 1.0
@@ -2690,7 +2700,22 @@
       "score": 2.0
     },
     {
+      "entity_id": "model_xylolabs_gemma_4_12b_gguf",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "model_xylolabs_gemma_4_12b_it_gguf",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "model_xylolabs_gemma_4_e2b_it_gguf",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "model_xylolabs_gemma_4_e4b_it_gguf",
       "match_type": "exact",
       "score": 2.0
     },

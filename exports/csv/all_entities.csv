@@ -31610,7 +31610,7 @@ hf_Qwen_Qwen3-4B,Qwen/Qwen3-4B,text-generation,Hugging Face,arxiv:2309.00071|arx
 hf_Qwen_Qwen3-4B-AWQ,Qwen/Qwen3-4B-AWQ,text-generation,Hugging Face,,https://huggingface.co/Qwen/Qwen3-4B-AWQ
 hf_Qwen_Qwen3-4B-Base,Qwen/Qwen3-4B-Base,text-generation,Hugging Face,arxiv:2505.09388|conversational|endpoints_compatible|license:apache-2.0|qwen3|region:us|safetensors|text-generation|text-generation-inference|transformers,https://huggingface.co/Qwen/Qwen3-4B-Base
 hf_Qwen_Qwen3-4B-FP8,Qwen/Qwen3-4B-FP8,text-generation,Hugging Face,,https://huggingface.co/Qwen/Qwen3-4B-FP8
-hf_Qwen_Qwen3-4B-GGUF,Qwen/Qwen3-4B-GGUF,text-generation,Hugging Face,,https://huggingface.co/Qwen/Qwen3-4B-GGUF
+hf_Qwen_Qwen3-4B-GGUF,Qwen/Qwen3-4B-GGUF,text-generation,Hugging Face,arxiv:2309.00071|arxiv:2505.09388|base_model:Qwen/Qwen3-4B|base_model:quantized:Qwen/Qwen3-4B|conversational|endpoints_compatible|gguf|license:apache-2.0|region:us|text-generation,https://huggingface.co/Qwen/Qwen3-4B-GGUF
 hf_Qwen_Qwen3-4B-Instruct-2507,Qwen/Qwen3-4B-Instruct-2507,text-generation,Hugging Face,arxiv:2505.09388|conversational|deploy:azure|deploy:sagemaker|endpoints_compatible|eval-results|license:apache-2.0|qwen3|region:us|safetensors|text-generation|text-generation-inference|transformers,https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507
 hf_Qwen_Qwen3-4B-Instruct-2507-FP8,Qwen/Qwen3-4B-Instruct-2507-FP8,text-generation,Hugging Face,arxiv:2505.09388|base_model:Qwen/Qwen3-4B-Instruct-2507|base_model:quantized:Qwen/Qwen3-4B-Instruct-2507|conversational|deploy:azure|endpoints_compatible|fp8|license:apache-2.0|qwen3|region:us|safetensors|text-generation|text-generation-inference|transformers,https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507-FP8
 hf_Qwen_Qwen3-4B-MLX-4bit,Qwen/Qwen3-4B-MLX-4bit,text-generation,Hugging Face,,https://huggingface.co/Qwen/Qwen3-4B-MLX-4bit
@@ -31877,6 +31877,7 @@ hf_ds_657f09ec3e3b5bea663e53c3,banned-historical-archives/banned-historical-arch
 hf_ds_6582e9185b0dec368695b712,osv5m/osv5m,dataset,HuggingFace Datasets,license:cc-by-sa-4.0|region:us,https://huggingface.co/datasets/osv5m/osv5m
 hf_ds_658570e3bae0736365b32de4,google/IFEval,dataset,HuggingFace Datasets,arxiv:2311.07911|format:json|language:en|library:datasets|library:mlcroissant|library:pandas|library:polars|license:apache-2.0|modality:text|region:us|size_categories:n<1K|task_categories:text-generation,https://huggingface.co/datasets/google/IFEval
 hf_ds_65a18a266e478287a038a6a6,jacobbieker/eumetsat-rss,dataset,HuggingFace Datasets,license:mit|region:us,https://huggingface.co/datasets/jacobbieker/eumetsat-rss
+hf_ds_65af4645d0a5cc99d51642da,McAuley-Lab/Amazon-Reviews-2023,dataset,HuggingFace Datasets,arxiv:2403.03952|language:en|recommendation|region:us|reviews|size_categories:10B<n<100B,https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023
 hf_ds_65af8a3de50627e40c93389e,open-cn-llm-leaderboard/requests,dataset,HuggingFace Datasets,license:apache-2.0|region:us,https://huggingface.co/datasets/open-cn-llm-leaderboard/requests
 hf_ds_65c1411cd4c3b8dff2e5e33c,McGill-NLP/WebLINX-full,dataset,HuggingFace Datasets,arxiv:2402.05930|convAI|conversational|image|image-to-text|language:en|modality:image|modality:text|modality:video|region:us|size_categories:10K<n<100K|text|video|vision,https://huggingface.co/datasets/McGill-NLP/WebLINX-full
 hf_ds_65c7e3da4451e58b8ded6212,espnet/yodas,dataset,HuggingFace Datasets,arxiv:2406.00899|license:cc-by-3.0|region:us,https://huggingface.co/datasets/espnet/yodas
@@ -63907,6 +63908,7 @@ rss_https://openai.com/index/gpt-6-astra,,news,OpenAI Blog,,https://openai.com/i
 rss_https://openai.com/index/gpt-6-astra-next-generation-work,,news,OpenAI Blog,,https://openai.com/index/gpt-6-astra-next-generation-work
 rss_https://openai.com/index/gpt-6-for-everyone,,news,OpenAI Blog,,https://openai.com/index/gpt-6-for-everyone
 rss_https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities,,news,OpenAI Blog,,https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
+rss_https://openai.com/index/gpt-ada-physics,,news,OpenAI Blog,,https://openai.com/index/gpt-ada-physics
 rss_https://openai.com/index/gpt-oss-model-card,,news,OpenAI Blog,,https://openai.com/index/gpt-oss-model-card
 rss_https://openai.com/index/gpt-oss-safeguard-technical-report,,news,OpenAI Blog,,https://openai.com/index/gpt-oss-safeguard-technical-report
 rss_https://openai.com/index/gpts-are-gpts,,news,OpenAI Blog,,https://openai.com/index/gpts-are-gpts
@@ -64256,6 +64258,7 @@ rss_https://openai.com/index/new-ways-to-manage-your-data-in-chatgpt,,news,OpenA
 rss_https://openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership,,news,OpenAI Blog,,https://openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership
 rss_https://openai.com/index/newsroom-ai-catalyst-global-program-with-wan-ifra,,news,OpenAI Blog,,https://openai.com/index/newsroom-ai-catalyst-global-program-with-wan-ifra
 rss_https://openai.com/index/next-chapter-of-microsoft-openai-partnership,,news,OpenAI Blog,,https://openai.com/index/next-chapter-of-microsoft-openai-partnership
+rss_https://openai.com/index/next-generation-game-development,,news,OpenAI Blog,,https://openai.com/index/next-generation-game-development
 rss_https://openai.com/index/next-phase-of-enterprise-ai,,news,OpenAI Blog,,https://openai.com/index/next-phase-of-enterprise-ai
 rss_https://openai.com/index/next-phase-of-microsoft-partnership,,news,OpenAI Blog,,https://openai.com/index/next-phase-of-microsoft-partnership
 rss_https://openai.com/index/nextdoor,,news,OpenAI Blog,,https://openai.com/index/nextdoor
@@ -64715,6 +64718,7 @@ rss_https://openai.com/index/violence-interventions-in-chatgpt,,news,OpenAI Blog
 rss_https://openai.com/index/virgin-atlantic,,news,OpenAI Blog,,https://openai.com/index/virgin-atlantic
 rss_https://openai.com/index/virgin-atlantic-oliver-byers,,news,OpenAI Blog,,https://openai.com/index/virgin-atlantic-oliver-byers
 rss_https://openai.com/index/virgin-atlantic/chatgpt-work,,news,OpenAI Blog,,https://openai.com/index/virgin-atlantic/chatgpt-work
+rss_https://openai.com/index/voyager,,news,OpenAI Blog,,https://openai.com/index/voyager
 rss_https://openai.com/index/vpt,,news,OpenAI Blog,,https://openai.com/index/vpt
 rss_https://openai.com/index/vulnerability-response-with-ai,,news,OpenAI Blog,,https://openai.com/index/vulnerability-response-with-ai
 rss_https://openai.com/index/warp,,news,OpenAI Blog,,https://openai.com/index/warp

@@ -1290,6 +1290,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_mbsoft31_agri_foundation_v1",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_meteolibre_dev_global_sat_metar",
       "match_type": "exact",
       "score": 1.0
@@ -3359,6 +3364,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_unsloth_deepseek_r1_0528_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_unsloth_deepseek_r1_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -3385,6 +3395,11 @@
     },
     {
       "entity_id": "model_unsloth_nvidia_nemotron_3_nano_omni_30b_a3b_reasoning_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_unsloth_nvidia_nemotron_3_ultra_550b_a55b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -26769,6 +26784,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "hf_ds_65af4645d0a5cc99d51642da",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/chatgpt-for-teachers",
       "match_type": "exact",
       "score": 2.0
@@ -27841,6 +27861,11 @@
     },
     {
       "entity_id": "hf_ds_621ffdd236468d709f181dba",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_65af4645d0a5cc99d51642da",
       "match_type": "exact",
       "score": 1.0
     },
@@ -39561,6 +39586,13 @@
       "score": 2.0
     }
   ],
+  "videorag": [
+    {
+      "entity_id": "dataset_sitonggong_gst_egoserve",
+      "match_type": "exact",
+      "score": 3.0
+    }
+  ],
   "videorft": [
     {
       "entity_id": "dataset_qiwang98_videorft_data",
@@ -40752,6 +40784,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_sitonggong_gst_egoserve",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_snupilab_humanoidtoolbench_teleop",
       "match_type": "exact",
       "score": 1.0
@@ -40947,6 +40984,13 @@
       "entity_id": "arxiv_2602.15819v2",
       "match_type": "exact",
       "score": 2.0
+    }
+  ],
+  "videosxubin": [
+    {
+      "entity_id": "dataset_sitonggong_gst_egoserve",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "videounderstanding": [
@@ -45504,6 +45548,11 @@
   "vious": [
     {
       "entity_id": "dataset_mcauley_lab_amazon_reviews_2023",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_65af4645d0a5cc99d51642da",
       "match_type": "exact",
       "score": 1.0
     }
@@ -59895,6 +59944,11 @@
       "entity_id": "dataset_cnpjaberto_cnpj_dados_receita_brasil_2026_11",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "dataset_cnpjaberto_cnpj_dados_receita_brasil_2026_12",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "vocab": [
@@ -64264,6 +64318,11 @@
   "voyager": [
     {
       "entity_id": "alpaca_6007880867167733168",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/index/voyager",
       "match_type": "exact",
       "score": 3.0
     },

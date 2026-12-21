@@ -1,5 +1,6 @@
 {
   "unique_id": "hf_Qwen_Qwen3-4B-GGUF",
+  "schema_version": "1.0",
   "name": "Qwen/Qwen3-4B-GGUF",
   "parameters": "Unknown",
   "license": "Unknown",
@@ -8,8 +9,34 @@
   "source_name": "Hugging Face",
   "source_type": "huggingface",
   "category": "text-generation",
-  "schema_version": "1.0",
-  "retrieval_timestamp": "2026-06-14T13:52:09Z",
-  "last_updated": "2026-06-14T13:52:09Z",
-  "raw_payload": {}
+  "raw_payload": {
+    "_id": "68187b5488dd6c8bce222ee6",
+    "id": "Qwen/Qwen3-4B-GGUF",
+    "likes": 248,
+    "private": false,
+    "downloads": 1372426,
+    "tags": [
+      "gguf",
+      "text-generation",
+      "arxiv:2309.00071",
+      "arxiv:2505.09388",
+      "base_model:Qwen/Qwen3-4B",
+      "base_model:quantized:Qwen/Qwen3-4B",
+      "license:apache-2.0",
+      "endpoints_compatible",
+      "region:us",
+      "conversational"
+    ],
+    "pipeline_tag": "text-generation",
+    "createdAt": "2025-05-05T08:48:20.000Z",
+    "modelId": "Qwen/Qwen3-4B-GGUF"
+  },
+  "retrieval_timestamp": "2026-12-21T16:38:58Z",
+  "last_updated": "",
+  "links": {
+    "related_models": [],
+    "related_papers": [],
+    "related_datasets": [],
+    "related_tools": []
+  }
 }

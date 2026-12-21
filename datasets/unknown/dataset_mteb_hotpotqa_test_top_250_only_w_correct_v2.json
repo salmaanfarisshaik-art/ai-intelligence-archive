@@ -9,7 +9,7 @@
   "private": false,
   "sha": "c35ab010ceabeead189cfa05ff5c415512f90289",
   "description": "\n  HotpotQAHardNegatives\n  An MTEB dataset\n  Massive Text Embedding Benchmark\n\n\nHotpotQA is a question answering dataset featuring natural, multi-hop questions, with strong supervision for supporting facts to enable more explainable question answering systems.  The hard negative version has been created by pooling the 250 top documents per query from BM25, e5-multilingual-large and e5-mistral-instruct.\n\n\t\n\t\t\n\n\n\n\n\t\t\nTask category\nt2t\n\n\nDomains\nWeb, Written\n\n\nReference… See the full description on the dataset page: https://huggingface.co/datasets/mteb/HotpotQA_test_top_250_only_w_correct-v2.",
-  "downloads": 66513,
+  "downloads": 71084,
   "tags": [
     "task_categories:text-retrieval",
     "task_ids:multiple-choice-qa",

@@ -585,6 +585,7 @@
     "hf_Qwen_Qwen3-30B-A3B",
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
+    "hf_Qwen_Qwen3-4B-GGUF",
     "hf_Qwen_Qwen3-8B",
     "hf_Qwen_Qwen3-8B-AWQ"
   ],
@@ -633,6 +634,9 @@
   ],
   "arxiv:2402.19173": [
     "hf_ds_6a615c95fb10b1093e0ea9ed"
+  ],
+  "arxiv:2403.03952": [
+    "hf_ds_65af4645d0a5cc99d51642da"
   ],
   "arxiv:2403.07974": [
     "hf_google_gemma-3-270m"
@@ -770,6 +774,7 @@
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Base",
+    "hf_Qwen_Qwen3-4B-GGUF",
     "hf_Qwen_Qwen3-4B-Instruct-2507",
     "hf_Qwen_Qwen3-4B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-8B",
@@ -1061,6 +1066,9 @@
   "base_model:Qwen/Qwen3-30B-A3B-Instruct-2507": [
     "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8"
   ],
+  "base_model:Qwen/Qwen3-4B": [
+    "hf_Qwen_Qwen3-4B-GGUF"
+  ],
   "base_model:Qwen/Qwen3-4B-Base": [
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-Embedding-4B",
@@ -1227,6 +1235,9 @@
   ],
   "base_model:quantized:Qwen/Qwen3-30B-A3B-Instruct-2507": [
     "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8"
+  ],
+  "base_model:quantized:Qwen/Qwen3-4B": [
+    "hf_Qwen_Qwen3-4B-GGUF"
   ],
   "base_model:quantized:Qwen/Qwen3-4B-Instruct-2507": [
     "hf_Qwen_Qwen3-4B-Instruct-2507-FP8"
@@ -1505,6 +1516,7 @@
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Base",
+    "hf_Qwen_Qwen3-4B-GGUF",
     "hf_Qwen_Qwen3-4B-Instruct-2507",
     "hf_Qwen_Qwen3-4B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-8B",
@@ -2140,6 +2152,7 @@
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Base",
+    "hf_Qwen_Qwen3-4B-GGUF",
     "hf_Qwen_Qwen3-4B-Instruct-2507",
     "hf_Qwen_Qwen3-4B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-8B",
@@ -2599,6 +2612,7 @@
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
     "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_OsaurusAI_Diplodocus-preview-GGUF",
+    "hf_Qwen_Qwen3-4B-GGUF",
     "hf_antirez_deepseek-v4-gguf",
     "hf_deepreinforce-ai_Ornith-1.0-9B-GGUF",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
@@ -3356,6 +3370,7 @@
     "hf_ds_647cdf261c0644de8d2fc307",
     "hf_ds_64980085fa9591cb3dc4d378",
     "hf_ds_658570e3bae0736365b32de4",
+    "hf_ds_65af4645d0a5cc99d51642da",
     "hf_ds_65c1411cd4c3b8dff2e5e33c",
     "hf_ds_65ce59255f233e28db20fe4f",
     "hf_ds_66212f29fb07c3e05ad0432e",
@@ -5387,6 +5402,7 @@
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Base",
+    "hf_Qwen_Qwen3-4B-GGUF",
     "hf_Qwen_Qwen3-4B-Instruct-2507",
     "hf_Qwen_Qwen3-4B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-8B",
@@ -6722,6 +6738,9 @@
   "receita-federal": [
     "hf_ds_6b2091e67e6b6edf8047b7ac"
   ],
+  "recommendation": [
+    "hf_ds_65af4645d0a5cc99d51642da"
+  ],
   "red-hat": [
     "hf_farbodtavakkoli_OTel-2.0-LLM-31B-IT"
   ],
@@ -6766,6 +6785,7 @@
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Base",
+    "hf_Qwen_Qwen3-4B-GGUF",
     "hf_Qwen_Qwen3-4B-Instruct-2507",
     "hf_Qwen_Qwen3-4B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-8B",
@@ -6839,6 +6859,7 @@
     "hf_ds_6582e9185b0dec368695b712",
     "hf_ds_658570e3bae0736365b32de4",
     "hf_ds_65a18a266e478287a038a6a6",
+    "hf_ds_65af4645d0a5cc99d51642da",
     "hf_ds_65af8a3de50627e40c93389e",
     "hf_ds_65c1411cd4c3b8dff2e5e33c",
     "hf_ds_65c7e3da4451e58b8ded6212",
@@ -7158,6 +7179,9 @@
     "enterprise-fastapi-crud-route-generator",
     "fastapi-crud-route-generator"
   ],
+  "reviews": [
+    "hf_ds_65af4645d0a5cc99d51642da"
+  ],
   "rlds": [
     "hf_ds_67b9b84c2eb0080c5fc8c88e",
     "hf_ds_67be7d7b0a1a886d7b5d305d",
@@ -7415,6 +7439,7 @@
   "size_categories:10B<n<100B": [
     "hf_ds_621ffdd236468d709f182a80",
     "hf_ds_63a02c28f3334a6553d23fe0",
+    "hf_ds_65af4645d0a5cc99d51642da",
     "hf_ds_66212f29fb07c3e05ad0432e",
     "hf_ds_6851cac31458ae6b02f8e8e7"
   ],
@@ -8129,6 +8154,7 @@
     "hf_Qwen_Qwen3-32B",
     "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Base",
+    "hf_Qwen_Qwen3-4B-GGUF",
     "hf_Qwen_Qwen3-4B-Instruct-2507",
     "hf_Qwen_Qwen3-4B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-8B",

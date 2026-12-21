@@ -3436,6 +3436,11 @@
 - **URL**: [https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)
 
 ## 
+- **ID**: rss_https://openai.com/index/gpt-ada-physics
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/gpt-ada-physics](https://openai.com/index/gpt-ada-physics)
+
+## 
 - **ID**: rss_https://openai.com/index/gpt-oss-model-card
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/gpt-oss-model-card](https://openai.com/index/gpt-oss-model-card)
@@ -5179,6 +5184,11 @@
 - **ID**: rss_https://openai.com/index/next-chapter-of-microsoft-openai-partnership
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/next-chapter-of-microsoft-openai-partnership](https://openai.com/index/next-chapter-of-microsoft-openai-partnership)
+
+## 
+- **ID**: rss_https://openai.com/index/next-generation-game-development
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/next-generation-game-development](https://openai.com/index/next-generation-game-development)
 
 ## 
 - **ID**: rss_https://openai.com/index/next-phase-of-enterprise-ai
@@ -7474,6 +7484,11 @@
 - **ID**: rss_https://openai.com/index/virgin-atlantic/chatgpt-work
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/virgin-atlantic/chatgpt-work](https://openai.com/index/virgin-atlantic/chatgpt-work)
+
+## 
+- **ID**: rss_https://openai.com/index/voyager
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/voyager](https://openai.com/index/voyager)
 
 ## 
 - **ID**: rss_https://openai.com/index/vpt

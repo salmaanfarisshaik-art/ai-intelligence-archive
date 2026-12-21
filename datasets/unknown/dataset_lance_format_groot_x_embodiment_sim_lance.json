@@ -9,7 +9,7 @@
   "private": false,
   "sha": "b8560dc32c5de47e4f641b675b05896f38cd9774",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tGR00T X-Embodiment Sim in Lance\n\t\n\nThis release converts NVIDIA's GR00T simulation dataset to searchable Lance catalogs. It preserves 132 source subsets across nine robot and task families, including the 50 R1Pro BEHAVIOR subsets present at the pinned revision. All 355,023 original episode metadata records are searchable by subset and episode index. The original frame-level Parquet shards, camera MP4s, and metadata files remain in the same repository at their upstream paths. Lance… See the full description on the dataset page: https://huggingface.co/datasets/lance-format/groot-x-embodiment-sim-lance.",
-  "downloads": 89531,
+  "downloads": 89546,
   "tags": [
     "task_categories:robotics",
     "language:en",
