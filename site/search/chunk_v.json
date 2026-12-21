@@ -3555,6 +3555,13 @@
       "score": 1.0
     }
   ],
+  "v3sr": [
+    {
+      "entity_id": "model_v3sr_nemochonk_nano_95b_a7b_chonk_gguf",
+      "match_type": "exact",
+      "score": 2.0
+    }
+  ],
   "v4": [
     {
       "entity_id": "model_orcarouter_deepseek_v4_1_flash_1017_abliterated_gguf",
@@ -5858,6 +5865,11 @@
     },
     {
       "entity_id": "hf_ds_68b209361fda17d2b03263e4",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
       "match_type": "exact",
       "score": 1.0
     },
@@ -22434,6 +22446,11 @@
       "entity_id": "alpaca_612946937335344322",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "veracruz": [
@@ -27400,6 +27417,11 @@
     },
     {
       "entity_id": "dataset_nghiaump_viosce",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_nihatxp_coc_battle_ticks",
       "match_type": "exact",
       "score": 1.0
     },
@@ -61969,15 +61991,15 @@
     {
       "entity_id": "hf_ds_697716f663bd3f05cc3c7760",
       "match_type": "exact",
-      "score": 7.0
-    },
-    {
-      "entity_id": "dataset_voiceofml_marxists_library",
-      "match_type": "exact",
-      "score": 5.0
+      "score": 8.0
     },
     {
       "entity_id": "dataset_voiceofml_vomebook",
+      "match_type": "exact",
+      "score": 6.0
+    },
+    {
+      "entity_id": "dataset_voiceofml_marxists_library",
       "match_type": "exact",
       "score": 5.0
     }
@@ -63306,12 +63328,12 @@
     {
       "entity_id": "hf_ds_697716f663bd3f05cc3c7760",
       "match_type": "exact",
-      "score": 12.0
+      "score": 11.0
     },
     {
       "entity_id": "dataset_voiceofml_vomebook",
       "match_type": "exact",
-      "score": 10.0
+      "score": 9.0
     },
     {
       "entity_id": "dataset_voiceofml_marxists_library",
@@ -65448,6 +65470,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "rss_https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/cloudflare-cyber",
       "match_type": "exact",
       "score": 2.0
@@ -65554,6 +65581,11 @@
     },
     {
       "entity_id": "rss_https://openai.com/index/gpt-5-5-with-trusted-access-for-cyber",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/index/introducing-gpt-6-2-cyber",
       "match_type": "exact",
       "score": 1.0
     },

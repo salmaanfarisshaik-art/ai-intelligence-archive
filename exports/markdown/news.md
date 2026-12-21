@@ -146,6 +146,16 @@
 - **URL**: [https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/](https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/)
 
 ## 
+- **ID**: rss_https://bair.berkeley.edu/blog/2026/12/21/population-serving/
+- **Source**: BAIR Blog
+- **URL**: [https://bair.berkeley.edu/blog/2026/12/21/population-serving/](https://bair.berkeley.edu/blog/2026/12/21/population-serving/)
+
+## 
+- **ID**: rss_https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/
+- **Source**: BAIR Blog
+- **URL**: [https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
+
+## 
 - **ID**: rss_https://openai.com/academy/applications-of-ai
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/academy/applications-of-ai](https://openai.com/academy/applications-of-ai)
@@ -649,6 +659,11 @@
 - **ID**: rss_https://openai.com/business/learn/fine-tuning-gpt-4o-webinar
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/learn/fine-tuning-gpt-4o-webinar](https://openai.com/business/learn/fine-tuning-gpt-4o-webinar)
+
+## 
+- **ID**: rss_https://openai.com/business/learn/firmware-vulnerability-research-with-codex
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/learn/firmware-vulnerability-research-with-codex](https://openai.com/business/learn/firmware-vulnerability-research-with-codex)
 
 ## 
 - **ID**: rss_https://openai.com/business/learn/gpt-5-our-best-model-for-work
@@ -4169,6 +4184,11 @@
 - **ID**: rss_https://openai.com/index/introducing-gpt-6-2-astra-sol
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/introducing-gpt-6-2-astra-sol](https://openai.com/index/introducing-gpt-6-2-astra-sol)
+
+## 
+- **ID**: rss_https://openai.com/index/introducing-gpt-6-2-cyber
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/introducing-gpt-6-2-cyber](https://openai.com/index/introducing-gpt-6-2-cyber)
 
 ## 
 - **ID**: rss_https://openai.com/index/introducing-gpt-6-3-astra

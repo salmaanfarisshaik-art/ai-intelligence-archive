@@ -20497,11 +20497,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_nihatxp_coc_battle_ticks",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_nodemind_shadow_o_logits_20b",
       "match_type": "exact",
       "score": 1.0
@@ -20653,6 +20648,11 @@
     },
     {
       "entity_id": "hf_ds_6acedd2cf1f835c4a01488b9",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
       "match_type": "exact",
       "score": 1.0
     },
@@ -42046,6 +42046,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_laion_academic_textbook_links",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_localllama_typed_decisions",
       "match_type": "exact",
       "score": 1.0
@@ -42605,11 +42610,6 @@
     },
     {
       "entity_id": "arxiv_2610.23734v1",
-      "match_type": "exact",
-      "score": 2.0
-    },
-    {
-      "entity_id": "dataset_laion_academic_textbook_links",
       "match_type": "exact",
       "score": 2.0
     },
@@ -45991,11 +45991,6 @@
       "score": 2.5
     },
     {
-      "entity_id": "dataset_laion_academic_textbook_links",
-      "match_type": "exact",
-      "score": 2.5
-    },
-    {
       "entity_id": "dataset_shhu2001_scicode_verified",
       "match_type": "exact",
       "score": 2.5
@@ -46612,6 +46607,11 @@
     },
     {
       "entity_id": "dataset_innovatorlab_innovator_vl_instruct_46m",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_laion_academic_textbook_links",
       "match_type": "exact",
       "score": 1.5
     },
@@ -48114,6 +48114,11 @@
       "entity_id": "dataset_wikimedia_wikipedia",
       "match_type": "exact",
       "score": 1.5
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "scodelario": [
@@ -49259,6 +49264,11 @@
       "entity_id": "hf_ds_6a4f0a92e633070a2d287ef9",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "scoredata": [
@@ -49972,11 +49982,6 @@
   "scouting": [
     {
       "entity_id": "alpaca_8233656996244503446",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_nihatxp_coc_battle_ticks",
       "match_type": "exact",
       "score": 1.0
     }
@@ -50891,6 +50896,11 @@
   ],
   "screened": [
     {
+      "entity_id": "dataset_laion_academic_textbook_links",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "alpaca_2588631603938595340",
       "match_type": "exact",
       "score": 1.0
@@ -51143,11 +51153,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_nihatxp_coc_battle_ticks",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_regimes_androidcontrol_cl",
       "match_type": "exact",
       "score": 1.0
@@ -51186,11 +51191,6 @@
     },
     {
       "entity_id": "dataset_hapitz_yanto991",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_nihatxp_coc_battle_ticks",
       "match_type": "exact",
       "score": 1.0
     },
@@ -55483,16 +55483,6 @@
       "score": 4.0
     },
     {
-      "entity_id": "dataset_voiceofml_vomebook",
-      "match_type": "exact",
-      "score": 4.0
-    },
-    {
-      "entity_id": "hf_ds_697716f663bd3f05cc3c7760",
-      "match_type": "exact",
-      "score": 4.0
-    },
-    {
       "entity_id": "alpaca_-429692777864594099",
       "match_type": "exact",
       "score": 3.0
@@ -55573,7 +55563,17 @@
       "score": 3.0
     },
     {
+      "entity_id": "dataset_voiceofml_vomebook",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "gh_1185389803",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
+      "entity_id": "hf_ds_697716f663bd3f05cc3c7760",
       "match_type": "exact",
       "score": 3.0
     },
@@ -65022,6 +65022,11 @@
     },
     {
       "entity_id": "rss_https://openai.com/business/learn/deploying-daybreak-red",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
       "match_type": "exact",
       "score": 1.0
     },
@@ -115711,6 +115716,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/business/customer-stories/smart-biz-it-dots",
       "match_type": "exact",
       "score": 1.0
@@ -115979,6 +115989,11 @@
     },
     {
       "entity_id": "dataset_onboard_coop_starcop_fast_products",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
       "match_type": "exact",
       "score": 1.0
     },
@@ -120768,6 +120783,11 @@
     }
   ],
   "serving": [
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "match_type": "exact",
+      "score": 7.0
+    },
     {
       "entity_id": "alpaca_-7833951197210287333",
       "match_type": "exact",
@@ -171902,11 +171922,6 @@
       "score": 2.5
     },
     {
-      "entity_id": "dataset_nihatxp_coc_battle_ticks",
-      "match_type": "exact",
-      "score": 2.5
-    },
-    {
       "entity_id": "dataset_robbyant_research_bidex_100",
       "match_type": "exact",
       "score": 2.5
@@ -172637,6 +172652,11 @@
     },
     {
       "entity_id": "dataset_mll_lab_embodied_exam_data",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_nihatxp_coc_battle_ticks",
       "match_type": "exact",
       "score": 1.0
     },
@@ -176802,6 +176822,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/codex-maxxing-long-running-work",
       "match_type": "exact",
       "score": 1.0
@@ -180752,6 +180777,11 @@
     },
     {
       "entity_id": "dataset_mvp_lab_llava_onevision_2_data",
+      "match_type": "exact",
+      "score": 2.5
+    },
+    {
+      "entity_id": "dataset_nihatxp_coc_battle_ticks",
       "match_type": "exact",
       "score": 2.5
     },
@@ -187066,11 +187096,6 @@
       "score": 1.5
     },
     {
-      "entity_id": "dataset_keenable_ai_needle_results",
-      "match_type": "exact",
-      "score": 1.5
-    },
-    {
       "entity_id": "dataset_kelvin34501_oakink_v2",
       "match_type": "exact",
       "score": 1.5
@@ -188652,11 +188677,6 @@
     },
     {
       "entity_id": "dataset_nightgoodl_lasa1m_annotate_part_14",
-      "match_type": "exact",
-      "score": 1.5
-    },
-    {
-      "entity_id": "dataset_nihatxp_coc_battle_ticks",
       "match_type": "exact",
       "score": 1.5
     },
@@ -191607,11 +191627,6 @@
     },
     {
       "entity_id": "dataset_vinay_umrethe_trio_image_audio_text",
-      "match_type": "exact",
-      "score": 1.5
-    },
-    {
-      "entity_id": "dataset_vincewin_crest_data",
       "match_type": "exact",
       "score": 1.5
     },
@@ -352741,6 +352756,16 @@
       "entity_id": "alpaca_7678343306267974761",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "dataset_voiceofml_vomebook",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_697716f663bd3f05cc3c7760",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "skipbuck": [
@@ -367460,6 +367485,18 @@
       "entity_id": "dataset_huggingfacefw_fineweb_2",
       "match_type": "exact",
       "score": 1.5
+    }
+  ],
+  "smudge": [
+    {
+      "entity_id": "dataset_voiceofml_vomebook",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_697716f663bd3f05cc3c7760",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "smug": [
@@ -406474,6 +406511,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_laion_academic_textbook_links",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_lakoreai_stgram_mfn_dcase2020_dev",
       "match_type": "exact",
       "score": 1.0
@@ -407080,6 +407122,11 @@
     },
     {
       "entity_id": "hf_ds_6adf714965d27a395f029c31",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
       "match_type": "exact",
       "score": 1.0
     },
@@ -410734,6 +410781,11 @@
       "score": 4.0
     },
     {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "match_type": "exact",
+      "score": 4.0
+    },
+    {
       "entity_id": "dataset_mylyu_m4raw_brain",
       "match_type": "exact",
       "score": 3.5
@@ -412498,6 +412550,11 @@
       "entity_id": "alpaca_6007880867167733168",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "spacecrafts": [
@@ -412995,6 +413052,11 @@
     },
     {
       "entity_id": "alpaca_7668803299514781995",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
       "match_type": "exact",
       "score": 1.0
     }
@@ -428993,6 +429055,11 @@
       "entity_id": "alpaca_8347586232826868840",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "dataset_nihatxp_coc_battle_ticks",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "spellbinding": [
@@ -429365,11 +429432,6 @@
     },
     {
       "entity_id": "alpaca_4020404160015024151",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_nihatxp_coc_battle_ticks",
       "match_type": "exact",
       "score": 1.0
     }
@@ -440149,6 +440211,11 @@
     },
     {
       "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
       "match_type": "exact",
       "score": 1.0
     }
@@ -451812,11 +451879,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_nihatxp_coc_battle_ticks",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_openbmb_ultradata_code",
       "match_type": "exact",
       "score": 1.0
@@ -459233,6 +459295,11 @@
     },
     {
       "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
       "match_type": "exact",
       "score": 1.0
     },
@@ -476582,6 +476649,11 @@
     },
     {
       "entity_id": "hf_ds_6a5057faeddbe6c98682ed1a",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
       "match_type": "exact",
       "score": 1.0
     }
@@ -507167,6 +507239,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_nihatxp_coc_battle_ticks",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_palatialsim_palatial_nv_asset_library",
       "match_type": "exact",
       "score": 1.0
@@ -511231,6 +511308,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_laion_academic_textbook_links",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_lhpku20010120_omni_edu",
       "match_type": "exact",
       "score": 1.0
@@ -511472,6 +511554,11 @@
     },
     {
       "entity_id": "dataset_eleutherai_lambada_openai",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_laion_academic_textbook_links",
       "match_type": "exact",
       "score": 1.0
     },
@@ -514142,11 +514229,6 @@
     },
     {
       "entity_id": "dataset_futurehouse_bixbench",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_laion_academic_textbook_links",
       "match_type": "exact",
       "score": 1.0
     },
@@ -544338,11 +544420,6 @@
       "entity_id": "alpaca_7964516380467040289",
       "match_type": "exact",
       "score": 1.0
-    },
-    {
-      "entity_id": "dataset_ayushkhaire_all_stock_market_data_daily_updates",
-      "match_type": "exact",
-      "score": 1.0
     }
   ],
   "sundial": [
@@ -559220,6 +559297,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/the-instruction-hierarchy",
       "match_type": "exact",
       "score": 1.0
@@ -561385,6 +561467,11 @@
   "svg": [
     {
       "entity_id": "dataset_stanford_star_relbench_v1",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "rss_https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
       "match_type": "exact",
       "score": 1.0
     }
@@ -578832,7 +578919,12 @@
     {
       "entity_id": "dataset_szlholdings_frontier_54_runs",
       "match_type": "exact",
-      "score": 4.5
+      "score": 6.0
+    },
+    {
+      "entity_id": "dataset_szlholdings_killinchu_osint_corpus",
+      "match_type": "exact",
+      "score": 3.0
     },
     {
       "entity_id": "dataset_cis_lmu_glot500",
@@ -578876,11 +578968,6 @@
     },
     {
       "entity_id": "dataset_legacy_datasets_wikipedia",
-      "match_type": "exact",
-      "score": 1.5
-    },
-    {
-      "entity_id": "dataset_szlholdings_killinchu_osint_corpus",
       "match_type": "exact",
       "score": 1.5
     },

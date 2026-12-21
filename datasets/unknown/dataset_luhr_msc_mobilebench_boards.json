@@ -4,10 +4,10 @@
   "author": "luhr",
   "disabled": false,
   "gated": false,
-  "lastModified": "2026-12-21T16:27:12.000Z",
+  "lastModified": "2026-12-21T23:18:32.000Z",
   "likes": 2,
   "private": false,
-  "sha": "1888b1d0ab0cb635553e2cec936f8b8d4e874d2f",
+  "sha": "8757f701736b220f7dfb0494809c8e700aac48ba",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tMobileBench: progress\n\t\n\nUpdated 2026-11-20 03:20 UTC(新鲜度:推送程序每 10 分钟检查一次,没变化时每 30 分钟在 freshness.json 写一次心跳;如果 freshness.json 的时间比现在晚 40 分钟以上,说明推送停了,不要相信这页)。 54 个任务 × 4 个机器人(go2plus 狗+Piper、stretch3、ridgeback_sawyer_umi、g1)= 216 个格子,这里只看 L1(L2/L3 在 index.csv)。\n怎么重建这个页面(给别的 agent 看):HOW_TO_REBUILD.md,生成脚本在 tools/。\n\n\t\n\t\t\n\t\n\t\n\t\tMobileBench：正式验收表格\n\t\n\n经过 owner 两遍人工复检、可以拿去采数据的 task。只按 owner 的原话写入(mobilemanipbench/scripts/formal_accept.py,分支 mobile-long-ready);同一份数据在 正式验收表格.md 和… See the full description on the dataset page: https://huggingface.co/datasets/luhr/MSC-mobilebench-boards.",
   "downloads": 74772,
   "tags": [

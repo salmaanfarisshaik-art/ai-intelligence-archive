@@ -449,6 +449,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_alienkevin_swe_zero_12m_trajectories
+- **Source**: 
+
+## 
 - **ID**: dataset_aline_gassenn_meddialog_audio
 - **Source**: 
 
@@ -2029,6 +2033,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_cnpjaberto_cnpj_dados_receita_brasil_2026_12
+- **Source**: 
+
+## 
 - **ID**: dataset_co_ir_terminal_bench_2_leaderboard
 - **Source**: 
 
@@ -2142,6 +2150,14 @@
 
 ## 
 - **ID**: dataset_common_canvas_commoncatalog_cc_by
+- **Source**: 
+
+## 
+- **ID**: dataset_common_canvas_commoncatalog_cc_by_nc
+- **Source**: 
+
+## 
+- **ID**: dataset_common_canvas_commoncatalog_cc_by_nc_nd
 - **Source**: 
 
 ## 
@@ -2370,6 +2386,10 @@
 
 ## 
 - **ID**: dataset_databricks_officeqa
+- **Source**: 
+
+## 
+- **ID**: dataset_datadog_boom
 - **Source**: 
 
 ## 
@@ -2710,6 +2730,10 @@
 
 ## 
 - **ID**: dataset_dwkpartners_trading_data
+- **Source**: 
+
+## 
+- **ID**: dataset_e12ex2_starplayer_games
 - **Source**: 
 
 ## 
@@ -7325,6 +7349,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_lite_coder_litecoder_terminal_rl_preview
+- **Source**: 
+
+## 
 - **ID**: dataset_lite_coder_litecoder_terminal_sft
 - **Source**: 
 
@@ -7898,6 +7926,10 @@
 
 ## 
 - **ID**: dataset_maynor996_upload2
+- **Source**: 
+
+## 
+- **ID**: dataset_mbsoft31_agri_foundation_v1
 - **Source**: 
 
 ## 
@@ -11062,6 +11094,10 @@
 
 ## 
 - **ID**: dataset_sisap_challenges_sisap2025
+- **Source**: 
+
+## 
+- **ID**: dataset_sitonggong_gst_egoserve
 - **Source**: 
 
 ## 

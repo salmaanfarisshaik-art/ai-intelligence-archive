@@ -2,8 +2,8 @@
 # Repository Integrity Report
 
 **Status:** unhealthy
-**Generated:** 2026-12-21T16:39:18.421147+00:00
-**Warnings:** 7244
+**Generated:** 2026-12-21T23:28:07.109303+00:00
+**Warnings:** 7250
 **Errors:** 331
 
 ## Issues
@@ -7583,3 +7583,9 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2606.03990
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.27252
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.07168
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 1703.03864
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2206.04615
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2509.24372
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2605.30148
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2608.17310
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.27621

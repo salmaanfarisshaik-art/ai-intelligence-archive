@@ -1172,6 +1172,10 @@
 - **ID**: model_bartowski_thudm_glm_4_32b_0414_gguf
 - **Source**: 
 
+## bartowski/UNIVA-Bllossom_DeepSeek-llama3.3-Bllossom-70B-GGUF
+- **ID**: model_bartowski_univa_bllossom_deepseek_llama3_3_bllossom_70b_gguf
+- **Source**: 
+
 ## baseten/Llama-3.2-3B-Instruct-pythonic
 - **ID**: model_baseten_llama_3_2_3b_instruct_pythonic
 - **Source**: 
@@ -2464,6 +2468,10 @@
 - **ID**: model_flywheel_ai_automotive
 - **Source**: 
 
+## fraQtl/Qwen3.6-35B-A3B-Hi-Fi-GGUF
+- **ID**: model_fraqtl_qwen3_6_35b_a3b_hi_fi_gguf
+- **Source**: 
+
 ## frontterrain/HARP-1B
 - **ID**: model_frontterrain_harp_1b
 - **Source**: 
@@ -3168,6 +3176,10 @@
 - **ID**: model_incoai_qwen3_8_flash_next_dflash2
 - **Source**: 
 
+## incoai/Qwen4-35B-A3B-DFlash2
+- **ID**: model_incoai_qwen4_35b_a3b_dflash2
+- **Source**: 
+
 ## Inferact/GLM-5.3-NVFP4
 - **ID**: model_inferact_glm_5_3_nvfp4
 - **Source**: 
@@ -3586,6 +3598,10 @@
 
 ## Kujirachan/Inkling-2-Mini-CHiPS-Abliterated-GGUF
 - **ID**: model_kujirachan_inkling_2_mini_chips_abliterated_gguf
+- **Source**: 
+
+## Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF
+- **ID**: model_kujirachan_muse_glimmer_1_5_30b_chips_abliterated_gguf
 - **Source**: 
 
 ## Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF
@@ -4594,6 +4610,14 @@
 
 ## mconcat/Qwopus3.6-27B-v2-AWQ-4bit
 - **ID**: model_mconcat_qwopus3_6_27b_v2_awq_4bit
+- **Source**: 
+
+## Me-Daniel/NemoChonk-Nano-95B-A7B-Preview-GGUF
+- **ID**: model_me_daniel_nemochonk_nano_95b_a7b_preview_gguf
+- **Source**: 
+
+## Me-Daniel/Qwen4-35B-A3B-abliterated-GGUF
+- **ID**: model_me_daniel_qwen4_35b_a3b_abliterated_gguf
 - **Source**: 
 
 ## meituan-longcat/LongCat-Flash-Chat
@@ -8344,6 +8368,10 @@
 - **ID**: model_unbabel_towerinstruct_13b_v0_1
 - **Source**: 
 
+## unsloth/DeepSeek-R1-0528-GGUF
+- **ID**: model_unsloth_deepseek_r1_0528_gguf
+- **Source**: 
+
 ## unsloth/DeepSeek-R1-0528-Qwen3-8B-GGUF
 - **ID**: model_unsloth_deepseek_r1_0528_qwen3_8b_gguf
 - **Source**: 
@@ -8652,6 +8680,10 @@
 - **ID**: model_unsloth_nvidia_nemotron_3_nano_omni_30b_a3b_reasoning_gguf
 - **Source**: 
 
+## unsloth/NVIDIA-Nemotron-3-Ultra-550B-A55B-GGUF
+- **ID**: model_unsloth_nvidia_nemotron_3_ultra_550b_a55b_gguf
+- **Source**: 
+
 ## unsloth/Ornith-1.0-35B-GGUF
 - **ID**: model_unsloth_ornith_1_0_35b_gguf
 - **Source**: 
@@ -8790,6 +8822,10 @@
 
 ## unsloth/Qwen3-1.7B-unsloth-bnb-4bit
 - **ID**: model_unsloth_qwen3_1_7b_unsloth_bnb_4bit
+- **Source**: 
+
+## unsloth/Qwen3-235B-A22B-128K-GGUF
+- **ID**: model_unsloth_qwen3_235b_a22b_128k_gguf
 - **Source**: 
 
 ## unsloth/Qwen3-235B-A22B-GGUF
@@ -9188,8 +9224,20 @@
 - **ID**: model_xylolabs_ernie_5_5_flash_preview_gguf
 - **Source**: 
 
+## Xylolabs/gemma-4-12B-GGUF
+- **ID**: model_xylolabs_gemma_4_12b_gguf
+- **Source**: 
+
 ## Xylolabs/gemma-4-12B-it-GGUF
 - **ID**: model_xylolabs_gemma_4_12b_it_gguf
+- **Source**: 
+
+## Xylolabs/gemma-4-E2B-it-GGUF
+- **ID**: model_xylolabs_gemma_4_e2b_it_gguf
+- **Source**: 
+
+## Xylolabs/gemma-4-E4B-it-GGUF
+- **ID**: model_xylolabs_gemma_4_e4b_it_gguf
 - **Source**: 
 
 ## Xylolabs/Qwen3.5-2B-GGUF
