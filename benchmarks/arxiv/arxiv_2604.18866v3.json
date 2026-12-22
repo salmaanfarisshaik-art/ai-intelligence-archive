@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2604.18866v3",
+  "schema_version": "1.0",
+  "name": "HMR-Net: Hierarchical Modular Routing for Cross-Domain Object Detection in Aerial Images",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2604.18866v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2604.18866v3",
+    "updated": "2026-12-20T19:50:00Z",
+    "published": "2026-04-20T21:41:23Z",
+    "title": "HMR-Net: Hierarchical Modular Routing for Cross-Domain Object Detection in Aerial Images",
+    "summary": "Despite advances in object detection, aerial imagery remains a challenging domain, as models often fail to generalize across variations in spatial resolution, scene composition, and semantic label coverage. Differences in geographic context, sensor characteristics, and object distributions across datasets limit the capacity of conventional models to learn consistent and transferable representations. Shared methods trained on such data tend to impose a unified representation across fundamentally different domains, resulting in poor performance on region-specific content and less flexibility when dealing with novel object categories. To address this, we propose a novel modular learning framework that enables structured specialization in aerial detection. Our method introduces a hierarchical routing mechanism with two levels of modularity, comprising a domain routing layer that uses latent geographic embeddings to assign inputs to domain-specialized expert modules and a scene routing mechanism that allocates image subregions to scene-specific expert modules. This allows our method to specialize across datasets and within complex scenes. Additionally, the framework contains a conditional expert module that uses external semantic information (e.g., category names or textual descriptions) to enable detection of novel object categories during inference, without the need for retraining or fine-tuning. By moving beyond monolithic representations, our method provides an adaptive framework for remote sensing object detection. Comprehensive evaluations on four datasets highlight improvements in multi-dataset generalization, region-level specialization, and open-category detection.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-22T05:36:43Z",
+  "last_updated": "2026-12-20T19:50:00Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2604.18866v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

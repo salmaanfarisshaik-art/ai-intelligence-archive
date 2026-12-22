@@ -8964,6 +8964,10 @@
 - **ID**: model_uzlm_alloma_3b_instruct
 - **Source**: 
 
+## V3sr/NemoChonk-Nano-95B-A7B-chonk-GGUF
+- **ID**: model_v3sr_nemochonk_nano_95b_a7b_chonk_gguf
+- **Source**: 
+
 ## VAGOsolutions/Llama-3.1-SauerkrautLM-8b-Instruct
 - **ID**: model_vagosolutions_llama_3_1_sauerkrautlm_8b_instruct
 - **Source**: 

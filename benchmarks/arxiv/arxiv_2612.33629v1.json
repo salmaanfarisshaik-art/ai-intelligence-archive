@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.33629v1",
+  "schema_version": "1.0",
+  "name": "PAVER: Turning Multi-LLM Agreement into Higher-Yield Biomedical Review Queues",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.33629v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.33629v1",
+    "updated": "2026-12-20T20:31:44Z",
+    "published": "2026-12-20T20:31:44Z",
+    "title": "PAVER: Turning Multi-LLM Agreement into Higher-Yield Biomedical Review Queues",
+    "summary": "Multi-LLM extraction often surfaces more biomedical entity candidates than experts can review, making review order consequential. Raw vote counts tie distinct candidates, while strict consensus drops valid minority mentions. We introduce PAVER (Panel-Aware Verification for Entity Review), a lightweight supervised scorer combining panel support with gold-free candidate metadata (mention form, surface availability, and entity type) to predict corpus-convention compatibility. On our five-corpus benchmark of 23,700 aligned candidate rows from eight LLMs across 2,500 documents, PAVER-base beats voting, probabilistic aggregators, and zero-shot LLM verification. At 1,275 reviews, it surfaces 1,207 corpus-compatible rows versus 1,015 for agreement-of-four (74% fewer false positives), with gains persisting beyond unanimity and under exact-span alignment. Equal-weight fusion with BiomedBERT lifts AUROC from 0.933 to 0.949 (0.953 with matched Full PAVER) and cuts top-1,340 false positives by 56-63% (from 54 to 24 and 20). Standalone Full PAVER matches BiomedBERT on identical training rows (0.929 vs. 0.933 AUROC, 0.934 refitted) while scoring 414-518x faster on CPU than the encoders from precomputed base features. Adding BERN2 lifts corpus recall to 0.709, and panel-derived ranking transfers across five held-out corpora without target labels, exceeding fine-tuned encoders by 0.17-0.24 macro AUROC.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-22T05:36:43Z",
+  "last_updated": "2026-12-20T20:31:44Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.33629v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

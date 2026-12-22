@@ -1090,6 +1090,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.16743v2](http://arxiv.org/abs/2604.16743v2)
 
+## HMR-Net: Hierarchical Modular Routing for Cross-Domain Object Detection in Aerial Images
+- **ID**: arxiv_2604.18866v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.18866v3](http://arxiv.org/abs/2604.18866v3)
+
 ## EmbodiedMidtrain: Bridging the Gap between Vision-Language Models and Vision-Language-Action Models via Mid-training
 - **ID**: arxiv_2604.20012v2
 - **Source**: ArXiv
@@ -1215,6 +1220,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.06512v2](http://arxiv.org/abs/2605.06512v2)
 
+## Towards Fairness under Label Bias in Image Segmentation: Impact, Measurement and Mitigation
+- **ID**: arxiv_2605.06891v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.06891v3](http://arxiv.org/abs/2605.06891v3)
+
 ## Exposing and Mitigating Temporal Attack in Deepfake Video Detection
 - **ID**: arxiv_2605.07398v2
 - **Source**: ArXiv
@@ -1309,6 +1319,11 @@
 - **ID**: arxiv_2605.22547v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.22547v3](http://arxiv.org/abs/2605.22547v3)
+
+## SceneAligner: 3D-Grounded Floorplan Localization in the Wild
+- **ID**: arxiv_2605.22581v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.22581v2](http://arxiv.org/abs/2605.22581v2)
 
 ## Recursive Block-Diagonal Coupling for Resource-Efficient Training of Vision Models
 - **ID**: arxiv_2605.23656v2
@@ -1454,6 +1469,11 @@
 - **ID**: arxiv_2606.09109v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.09109v3](http://arxiv.org/abs/2606.09109v3)
+
+## End-to-End Optimization of Incoherent Imaging for Classification Under Detector-Limited Readout
+- **ID**: arxiv_2606.09792v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.09792v2](http://arxiv.org/abs/2606.09792v2)
 
 ## Data Journalist Agent: Transforming Data into Verifiable Multimodal Stories
 - **ID**: arxiv_2606.11176v2
@@ -6775,6 +6795,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.15061v3](http://arxiv.org/abs/2610.15061v3)
 
+## When to Synchronize, How Much to Repair: Cache Control for Autoregressive Video Diffusion
+- **ID**: arxiv_2610.15922v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.15922v2](http://arxiv.org/abs/2610.15922v2)
+
 ## MIST: Multi-Scale Spatial Context for Gene Expression Prediction from Histology
 - **ID**: arxiv_2610.18769v1
 - **Source**: ArXiv
@@ -9075,6 +9100,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.27921v1](http://arxiv.org/abs/2611.27921v1)
 
+## ESSI: Computationally Efficient Semantic Search for Sparse Autoencoder Concepts
+- **ID**: arxiv_2611.27921v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.27921v2](http://arxiv.org/abs/2611.27921v2)
+
 ## DiTraR: Diverse Scorers and Transcript-Guided Re-ranking for Video Corpus Moment Retrieval
 - **ID**: arxiv_2611.27931v1
 - **Source**: ArXiv
@@ -11049,4 +11079,59 @@
 - **ID**: arxiv_2612.31363v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.31363v1](http://arxiv.org/abs/2612.31363v1)
+
+## ContAff: Measuring Interaction Responsiveness in Contact-Aligned 3D Affordance Grounding
+- **ID**: arxiv_2612.33503v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33503v1](http://arxiv.org/abs/2612.33503v1)
+
+## Hearing the Crowd Before It Speaks: Open-Ended Social Response Generation from Videos
+- **ID**: arxiv_2612.33521v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33521v1](http://arxiv.org/abs/2612.33521v1)
+
+## FrontierSpatial: Holistic Evaluation of Spatial Reasoning in Large Multimodal Models
+- **ID**: arxiv_2612.33522v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33522v1](http://arxiv.org/abs/2612.33522v1)
+
+## Beyond the Mask: Auditing Open-Vocabulary Segmentation Datasets with Confusable-Concept Margins
+- **ID**: arxiv_2612.33540v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33540v1](http://arxiv.org/abs/2612.33540v1)
+
+## CineDirector: Grounding Narrative Progression in Observation for Multi-Shot Video Generation
+- **ID**: arxiv_2612.33548v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33548v1](http://arxiv.org/abs/2612.33548v1)
+
+## Locating the Root Apex and Root-Filling End on Periapical Radiographs:Heatmap Regression Vs YOLO Baseline
+- **ID**: arxiv_2612.33550v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33550v1](http://arxiv.org/abs/2612.33550v1)
+
+## ZIPP: Fast and Pixel-Precise Refinement of 3D Reconstructions
+- **ID**: arxiv_2612.33552v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33552v1](http://arxiv.org/abs/2612.33552v1)
+
+## Videopus: Parallel Multimodal Evidence Seeking for Long-Horizon Video Understanding
+- **ID**: arxiv_2612.33620v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33620v1](http://arxiv.org/abs/2612.33620v1)
+
+## Joint Global Camera Calibration and Gravity Refinement from Learned Priors
+- **ID**: arxiv_2612.33626v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33626v1](http://arxiv.org/abs/2612.33626v1)
+
+## LCD$^3$: Layout-Conditioned Diffusion for Dataset Distillation in Object Detection
+- **ID**: arxiv_2612.33631v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33631v1](http://arxiv.org/abs/2612.33631v1)
+
+## MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera
+- **ID**: arxiv_2612.33696v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33696v1](http://arxiv.org/abs/2612.33696v1)
 

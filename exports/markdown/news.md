@@ -436,6 +436,11 @@
 - **URL**: [https://openai.com/business/customer-stories/hebbia](https://openai.com/business/customer-stories/hebbia)
 
 ## 
+- **ID**: rss_https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)
+
+## 
 - **ID**: rss_https://openai.com/business/customer-stories/holiday-extras-dots
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/business/customer-stories/holiday-extras-dots](https://openai.com/business/customer-stories/holiday-extras-dots)

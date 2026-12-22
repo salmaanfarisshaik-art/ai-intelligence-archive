@@ -475,6 +475,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.09552v2](http://arxiv.org/abs/2610.09552v2)
 
+## Constitution-Guided Watermarking
+- **ID**: arxiv_2610.09552v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.09552v3](http://arxiv.org/abs/2610.09552v3)
+
 ## From Reactive Containment to Proactive Assurance: Lessons from OpenAI, Anthropic, and Google Agent Security Incidents
 - **ID**: arxiv_2610.12463v1
 - **Source**: ArXiv
@@ -559,6 +564,11 @@
 - **ID**: arxiv_2611.07222v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.07222v2](http://arxiv.org/abs/2611.07222v2)
+
+## Beyond Instruction Override: Benchmarking Indirect Prompt Injection with Task-Tampering Attacks
+- **ID**: arxiv_2611.07640v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.07640v2](http://arxiv.org/abs/2611.07640v2)
 
 ## FedReason: Large Language Models as Weight-Space Meta-Aggregators for Heterogeneous Federated Learning
 - **ID**: arxiv_2611.08383v1
@@ -734,4 +744,9 @@
 - **ID**: arxiv_2612.31206v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.31206v1](http://arxiv.org/abs/2612.31206v1)
+
+## DP-Diffuse: Differentially Private Inference for Masked Diffusion Language Models
+- **ID**: arxiv_2612.33609v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33609v1](http://arxiv.org/abs/2612.33609v1)
 

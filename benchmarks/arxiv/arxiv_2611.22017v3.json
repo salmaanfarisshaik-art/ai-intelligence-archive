@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.22017v3",
+  "schema_version": "1.0",
+  "name": "How Do We Cross the Boundary of Human Knowledge? SkillBuffBench, a Benchmark for Skill-Augmented AI Agents",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.22017v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.22017v3",
+    "updated": "2026-12-20T18:11:22Z",
+    "published": "2026-11-17T00:12:40Z",
+    "title": "How Do We Cross the Boundary of Human Knowledge? SkillBuffBench, a Benchmark for Skill-Augmented AI Agents",
+    "summary": "Agent Skills, file-based packages of procedural knowledge that a coding agent can load on demand, are shipped by every major agent harness, yet evidence for how much they help comes almost entirely from settings where the right Skill is hand-picked and the agent starts from a blank slate. Neither holds in deployment, where an agent chooses from whatever library is installed and often carries memory from earlier work. We present SkillBuffBench, a benchmark and paired evaluation protocol built on a full factorial design: three levels of Skill access (none, curated, and automatic invocation from an installed library), two memory modes, four agent harnesses and a common pool of state-of-the-art proprietary and open-weight models, every model run under every harness. Tasks are research problems contributed by domain experts with the Skills they use, currently in materials science, biology and medicine. Runs are marked by deterministic verifiers, uncertainty comes from a paired, task-level bootstrap, and cost, agent rounds and wall-clock time are reported next to the score. This version describes the design, protocol, tasks and Skills, and reports the first completed runs, on refining unit cells from powder X-ray diffraction patterns. In Codex with GPT-6 Astra, the curated Skills more than halved a run's time and tokens; they raised the score on one of three patterns and lowered it on another, and on the third the runs without Skills over-fitted the background and were ruled invalid. A repeat in Claude Code with Claude Fable 5.2 did not reproduce these differences: five of its nine runs without Skills were ruled invalid, and on the two patterns left no difference in score was established. We also report two pilots, on a spheroid imaging task and on 389 pathology reports, and historical results on a regulatory-target task. Results, tasks and analysis will be added on a rolling basis.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-22T05:36:43Z",
+  "last_updated": "2026-12-20T18:11:22Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.22017v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

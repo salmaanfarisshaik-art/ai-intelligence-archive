@@ -1300,6 +1300,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.10894v1](http://arxiv.org/abs/2611.10894v1)
 
+## Curie's Jarvis: Autonomous Robotic Chemistry Experiments from Printed Protocols
+- **ID**: arxiv_2611.13251v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.13251v2](http://arxiv.org/abs/2611.13251v2)
+
 ## One Policy for 100 Household Tasks: Our Solution for the 2026 BEHAVIOR Challenge
 - **ID**: arxiv_2611.14432v1
 - **Source**: ArXiv
@@ -1709,4 +1714,14 @@
 - **ID**: arxiv_2612.31345v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.31345v1](http://arxiv.org/abs/2612.31345v1)
+
+## Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation
+- **ID**: arxiv_2612.33569v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33569v1](http://arxiv.org/abs/2612.33569v1)
+
+## Embodied Hygiene Inspection: Zero-Shot Mobile Swabbing in Poultry Processing Facilities with Vision-Language Foundation Models
+- **ID**: arxiv_2612.33665v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33665v1](http://arxiv.org/abs/2612.33665v1)
 

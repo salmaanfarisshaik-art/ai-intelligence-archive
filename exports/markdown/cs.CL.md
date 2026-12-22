@@ -2190,6 +2190,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.04872v2](http://arxiv.org/abs/2608.04872v2)
 
+## Protoreasoning in Tiny Transformers
+- **ID**: arxiv_2608.04980v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.04980v2](http://arxiv.org/abs/2608.04980v2)
+
 ## Provable Limits and Certified Deferral for Verbalized Uncertainty in Small Language Models
 - **ID**: arxiv_2608.05064v1
 - **Source**: ArXiv
@@ -6374,4 +6379,29 @@
 - **ID**: arxiv_2612.31244v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.31244v1](http://arxiv.org/abs/2612.31244v1)
+
+## How Reliable Are LLMs on Arabic Content? A Survey of Hallucination
+- **ID**: arxiv_2612.33513v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33513v1](http://arxiv.org/abs/2612.33513v1)
+
+## Beyond Correctness: Measuring Reasoning Diversity in Large Language Models
+- **ID**: arxiv_2612.33618v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33618v1](http://arxiv.org/abs/2612.33618v1)
+
+## Cut Where Tokens Conflict, Keep What Will Be Read:Learned First-Stage KV Compression for Sparse Attention
+- **ID**: arxiv_2612.33628v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33628v1](http://arxiv.org/abs/2612.33628v1)
+
+## PAVER: Turning Multi-LLM Agreement into Higher-Yield Biomedical Review Queues
+- **ID**: arxiv_2612.33629v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33629v1](http://arxiv.org/abs/2612.33629v1)
+
+## Affine Concept Fields: A Unified Framework for Activation Steering
+- **ID**: arxiv_2612.33654v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33654v1](http://arxiv.org/abs/2612.33654v1)
 

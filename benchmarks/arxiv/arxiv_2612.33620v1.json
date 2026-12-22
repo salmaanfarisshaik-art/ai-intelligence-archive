@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.33620v1",
+  "schema_version": "1.0",
+  "name": "Videopus: Parallel Multimodal Evidence Seeking for Long-Horizon Video Understanding",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.33620v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.33620v1",
+    "updated": "2026-12-20T20:21:52Z",
+    "published": "2026-12-20T20:21:52Z",
+    "title": "Videopus: Parallel Multimodal Evidence Seeking for Long-Horizon Video Understanding",
+    "summary": "Long-horizon video understanding requires models to locate sparse evidence across extended timelines while preserving the visual detail needed for accurate reasoning. Existing agentic systems often inspect candidate intervals sequentially, repeatedly processing an interaction history. Moreover, local observations are usually summarized in text, making it difficult for the global reasoner to verify fine-grained visual details or connect evidence across intervals. We introduce Videopus, a multi-agent framework in which an Orchestrator coordinates interval-specific Executors. It has two components. Parallel Task Spawn groups inspections derived from the same evidence state into a concurrently executable batch. Multimodal Evidence Aggregation returns structured local findings with a compact set of supporting visuals selected from each Executor's input. The Orchestrator uses this evidence to resolve ambiguous descriptions and compare objects or event stages across the video. Local perception remains interval-specific, while global reasoning operates over a compact, visually inspectable evidence state. Videopus alternates parallel inspection with evidence-guided refinement. Across six video benchmarks, Videopus consistently outperforms the state-of-the-art methods while reducing token use and sequential rounds and increasing persistent-context reuse across reasoning turns.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-22T05:36:43Z",
+  "last_updated": "2026-12-20T20:21:52Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.33620v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

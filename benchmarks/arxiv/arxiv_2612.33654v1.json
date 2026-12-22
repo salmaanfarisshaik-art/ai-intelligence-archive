@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.33654v1",
+  "schema_version": "1.0",
+  "name": "Affine Concept Fields: A Unified Framework for Activation Steering",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.33654v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.33654v1",
+    "updated": "2026-12-20T20:55:34Z",
+    "published": "2026-12-20T20:55:34Z",
+    "title": "Affine Concept Fields: A Unified Framework for Activation Steering",
+    "summary": "Activation steering has been considered a promising way to control language models at inference time, typically by adding a constant vector. However, constant translation can even have the opposite effect, pushing activations away from the target. Representation studies offer one explanation, showing that many concepts lie on nonlinear manifolds such as circles, helices, and cones. This spurs nonlinear steering methods, yet they typically assume a specific geometry or fit local curves, and lack a general model of concept change that would broaden their applicability. We propose a unified theoretical framework based on the composition and linear readability of concepts: concept change follows an affine vector field organized around a pole or polar axis. As a result, observed manifolds emerge as trajectories of its flow under different spectra and drifts. In this framework, the linear representation hypothesis is the limit where the pole recedes to infinity, and existing steering methods appear as restricted fields with quantifiable bias. Identifying the full field from paired activation states yields an affine steering method that guides each input along its own trajectory. Across 15 steering tasks on Llama 3.1 8B and Qwen2.5 7B, it leads baselines on nearly every task metric within the same MMLU budget and has the lowest paired counterfactual error.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-22T05:36:43Z",
+  "last_updated": "2026-12-20T20:55:34Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.33654v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

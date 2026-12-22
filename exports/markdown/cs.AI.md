@@ -350,6 +350,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2603.15220v2](http://arxiv.org/abs/2603.15220v2)
 
+## MAC: Multi-Agent Constitution Learning
+- **ID**: arxiv_2603.15968v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2603.15968v2](http://arxiv.org/abs/2603.15968v2)
+
 ## DEAF: A Benchmark for Diagnostic Evaluation of Acoustic Faithfulness in Audio Language Models
 - **ID**: arxiv_2603.18048v3
 - **Source**: ArXiv
@@ -434,6 +439,11 @@
 - **ID**: arxiv_2604.16723v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.16723v2](http://arxiv.org/abs/2604.16723v2)
+
+## Benchmarking System Dynamics AI Assistants: Cloud Versus Local LLMs on CLD Extraction and Discussion
+- **ID**: arxiv_2604.18566v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.18566v3](http://arxiv.org/abs/2604.18566v3)
 
 ## Inference Headroom Ratio: A Proposed Framework for Inference Stability Under Constraint - An Exploratory Simulation Study
 - **ID**: arxiv_2604.19760v2
@@ -5590,6 +5600,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.21545v1](http://arxiv.org/abs/2611.21545v1)
 
+## How Do We Cross the Boundary of Human Knowledge? SkillBuffBench, a Benchmark for Skill-Augmented AI Agents
+- **ID**: arxiv_2611.22017v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.22017v3](http://arxiv.org/abs/2611.22017v3)
+
 ## LoCaR: Localized Canvas Retrieval With Frozen Vision-Language Model
 - **ID**: arxiv_2611.22131v1
 - **Source**: ArXiv
@@ -6044,6 +6059,11 @@
 - **ID**: arxiv_2612.02335v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02335v2](http://arxiv.org/abs/2612.02335v2)
+
+## Benchmarks' First Exam: 13 Levels of AI Benchmarks
+- **ID**: arxiv_2612.02337v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.02337v3](http://arxiv.org/abs/2612.02337v3)
 
 ## AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training
 - **ID**: arxiv_2612.02354v1
@@ -6634,4 +6654,44 @@
 - **ID**: arxiv_2612.31313v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.31313v1](http://arxiv.org/abs/2612.31313v1)
+
+## Assurance-Driven Decomposition of ML-Enabled Systems: A Collaborative Framework for Verifiable Intermediate Outputs in High-Stakes Human-in-the-Loop Domains
+- **ID**: arxiv_2612.33526v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33526v1](http://arxiv.org/abs/2612.33526v1)
+
+## Can language models forecast inductively?
+- **ID**: arxiv_2612.33534v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33534v1](http://arxiv.org/abs/2612.33534v1)
+
+## Learning to Decompose and Act: Landmark-Based Manager--Worker Policies for Generalized Planning at Scale
+- **ID**: arxiv_2612.33585v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33585v1](http://arxiv.org/abs/2612.33585v1)
+
+## Plan Length Is Not Difficulty: Matched Planning Tasks and Weisfeiler-Leman Limits for Learned Heuristics
+- **ID**: arxiv_2612.33608v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33608v1](http://arxiv.org/abs/2612.33608v1)
+
+## UConStance: From Utterance-Level to Evidence-Grounded User-Level Conversational Stance Detection
+- **ID**: arxiv_2612.33653v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33653v1](http://arxiv.org/abs/2612.33653v1)
+
+## Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality
+- **ID**: arxiv_2612.33656v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33656v1](http://arxiv.org/abs/2612.33656v1)
+
+## IZ-TSP100: An Offline Dataset for Traffic Signal Control with Bus Priority at 100 IntersectionZoo Intersections
+- **ID**: arxiv_2612.33673v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33673v1](http://arxiv.org/abs/2612.33673v1)
+
+## Insuring Agentic AI: Delegated Authority, Commercial Liability and Residual Financial Risk
+- **ID**: arxiv_2612.33699v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33699v1](http://arxiv.org/abs/2612.33699v1)
 

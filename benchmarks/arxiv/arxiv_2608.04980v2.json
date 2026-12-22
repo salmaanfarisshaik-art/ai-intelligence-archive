@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2608.04980v2",
+  "schema_version": "1.0",
+  "name": "Protoreasoning in Tiny Transformers",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2608.04980v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2608.04980v2",
+    "updated": "2026-12-20T22:20:05Z",
+    "published": "2026-08-05T15:51:36Z",
+    "title": "Protoreasoning in Tiny Transformers",
+    "summary": "We show that tiny transformers can profitably employ a simple form of chain of thought, which we call protoreasoning, allowing us to study step-by-step reasoning on ~1M-parameter models and opening up opportunities for much more detailed experimentation and analysis than is feasible for larger models. Current large language models exhibit impressive step-by-step reasoning, but we have yet to understand its generality, i.e., when and how LLMs learn genuinely general algorithms rather than \"bags of heuristics\". Such questions are hard to settle on compute-intensive frontier models trained on opaque data. To work at model scales far below the threshold for natural-language competence, we define reasoning-friendly tasks on Dyck languages (sentences of correctly nested brackets). We find that protoreasoning traces substantially close the out-of-distribution generalization gap, and ablations confirm that the trace's content, not merely its extra tokens, drives the gain. With post-training and a small harness, we can also coax the tiny models into proto-agentic behavior that improves out-of-distribution extrapolation. Our code is available to reproduce our results and for further exploration by the community at https://github.com/dreavjr/protoreasoning.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-22T05:36:43Z",
+  "last_updated": "2026-12-20T22:20:05Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2608.04980v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

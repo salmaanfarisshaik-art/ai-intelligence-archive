@@ -615,6 +615,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.04215v3](http://arxiv.org/abs/2605.04215v3)
 
+## Covariance-Aware Goodness for Scalable Forward-Forward Learning
+- **ID**: arxiv_2605.04346v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.04346v2](http://arxiv.org/abs/2605.04346v2)
+
 ## Self-Attention as Transport: Limits of Symmetric Spectral Diagnostics
 - **ID**: arxiv_2605.04893v3
 - **Source**: ArXiv
@@ -934,6 +939,11 @@
 - **ID**: arxiv_2606.18208v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.18208v1](http://arxiv.org/abs/2606.18208v1)
+
+## The Reward Was in Your Data All Along: Correcting Flow Matching with Discriminator-Guided RL
+- **ID**: arxiv_2606.19162v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.19162v2](http://arxiv.org/abs/2606.19162v2)
 
 ## Forecasting what Matters: Decision-Focused RL for Controlled EV Charging with Unknown Departure Times
 - **ID**: arxiv_2606.19199v1
@@ -2199,6 +2209,11 @@
 - **ID**: arxiv_2609.27657v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.27657v1](http://arxiv.org/abs/2609.27657v1)
+
+## Backdoors Leave Structural Traces: FedMAST for Backdoor Detection and Containment in Federated Learning
+- **ID**: arxiv_2609.27760v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.27760v3](http://arxiv.org/abs/2609.27760v3)
 
 ## Riemannian Structure and Optimization for a Class of Low-Parametric Orthogonal Matrices
 - **ID**: arxiv_2609.27982v1
@@ -3475,6 +3490,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.24877v1](http://arxiv.org/abs/2611.24877v1)
 
+## RouteVerify: Routing Interventions for Step-Level Verification in Mixture-of-Experts Models
+- **ID**: arxiv_2611.25780v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.25780v4](http://arxiv.org/abs/2611.25780v4)
+
 ## Hybrid Retrieval for Government Scheme Search in English and Marathi
 - **ID**: arxiv_2611.26514v1
 - **Source**: ArXiv
@@ -3805,6 +3825,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.13673v1](http://arxiv.org/abs/2612.13673v1)
 
+## A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems
+- **ID**: arxiv_2612.14007v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.14007v3](http://arxiv.org/abs/2612.14007v3)
+
 ## LORE: Learning to Omit Redundant Experts
 - **ID**: arxiv_2612.15200v2
 - **Source**: ArXiv
@@ -3890,6 +3915,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.22806v1](http://arxiv.org/abs/2612.22806v1)
 
+## A Gated MLP Is a Mixture of Rank-1 Experts
+- **ID**: arxiv_2612.23584v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.23584v2](http://arxiv.org/abs/2612.23584v2)
+
 ## The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models
 - **ID**: arxiv_2612.24159v1
 - **Source**: ArXiv
@@ -3950,6 +3980,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.27214v1](http://arxiv.org/abs/2612.27214v1)
 
+## How Many Labels Does Concept Erasure Need? A Lower Bound for Prior-Free Erasers and the Price of a Dictionary Prior
+- **ID**: arxiv_2612.27328v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27328v2](http://arxiv.org/abs/2612.27328v2)
+
 ## To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges
 - **ID**: arxiv_2612.29341v1
 - **Source**: ArXiv
@@ -3994,4 +4029,14 @@
 - **ID**: arxiv_2612.31328v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.31328v1](http://arxiv.org/abs/2612.31328v1)
+
+## Localized Deep Neural Actor-Critic for Decentralized Multi-Agent Reinforcement Learning: Finite-Time Global Convergence Guarantees
+- **ID**: arxiv_2612.33575v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33575v1](http://arxiv.org/abs/2612.33575v1)
+
+## LLM-Guided Factor Evolution via Fertility-Aware Selection and Structured Program Variation
+- **ID**: arxiv_2612.33636v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33636v1](http://arxiv.org/abs/2612.33636v1)
 
