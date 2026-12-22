@@ -1,0 +1,50 @@
+{
+  "unique_id": "hf_ds_68e763aa0328c8ce94f52aad",
+  "schema_version": "1.0",
+  "name": "MRSAudio/MRSAudio",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tMRSAudio:  A Large-Scale Multimodal Recorded Spatial Audio Dataset with Refined Annotations\n\t\n\nHumans rely on multisensory integration to perceive spatial environments, where auditory cues enable sound source localization in three-dimensional space. \nDespite the critical role of spatial audio in immersive technologies such as VR/AR, most existing multimodal datasets provide only monaural audio, which limits the development of spatial audio generation and understanding. \nTo address… See the full description on the dataset page: https://huggingface.co/datasets/MRSAudio/MRSAudio.",
+  "size": "554766",
+  "source_url": "https://huggingface.co/datasets/MRSAudio/MRSAudio",
+  "source_name": "HuggingFace Datasets",
+  "source_type": "api",
+  "category": "dataset",
+  "raw_payload": {
+    "_id": "68e763aa0328c8ce94f52aad",
+    "id": "MRSAudio/MRSAudio",
+    "author": "MRSAudio",
+    "disabled": false,
+    "gated": false,
+    "lastModified": "2026-08-29T08:04:42.000Z",
+    "likes": 10,
+    "private": false,
+    "sha": "31b322b6e0850a34a2b1ee1eaba0bdaef8a24d7a",
+    "description": "\n\t\n\t\t\n\t\n\t\n\t\tMRSAudio:  A Large-Scale Multimodal Recorded Spatial Audio Dataset with Refined Annotations\n\t\n\nHumans rely on multisensory integration to perceive spatial environments, where auditory cues enable sound source localization in three-dimensional space. \nDespite the critical role of spatial audio in immersive technologies such as VR/AR, most existing multimodal datasets provide only monaural audio, which limits the development of spatial audio generation and understanding. \nTo address… See the full description on the dataset page: https://huggingface.co/datasets/MRSAudio/MRSAudio.",
+    "downloads": 554766,
+    "tags": [
+      "language:en",
+      "language:zh",
+      "license:cc-by-sa-4.0",
+      "size_categories:100K<n<1M",
+      "format:csv",
+      "modality:audio",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "region:us"
+    ],
+    "createdAt": "2025-10-09T07:26:34.000Z",
+    "key": ""
+  },
+  "retrieval_timestamp": "2026-12-22T13:30:21.206946+00:00",
+  "last_updated": "2026-08-29T08:04:42.000Z",
+  "links": {
+    "related_models": [
+      "datasets/MRSAudio"
+    ],
+    "related_papers": [],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

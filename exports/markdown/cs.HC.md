@@ -20,6 +20,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2508.07617v2](http://arxiv.org/abs/2508.07617v2)
 
+## What Do We Mean by Trust in GenAI? Revisiting the Conceptual Boundaries of Human-GenAI Trust
+- **ID**: arxiv_2510.10199v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2510.10199v2](http://arxiv.org/abs/2510.10199v2)
+
 ## User Misconceptions of LLM-Based Conversational Programming Assistants
 - **ID**: arxiv_2510.25662v3
 - **Source**: ArXiv

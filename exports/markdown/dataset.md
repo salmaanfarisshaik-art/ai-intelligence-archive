@@ -850,6 +850,12 @@
 - **URL**: [https://huggingface.co/datasets/HuggingFaceM4/FineVisionMax](https://huggingface.co/datasets/HuggingFaceM4/FineVisionMax)
 - **Tags**: agent, arxiv:2510.17269, format:optimized-parquet, format:parquet, language:en, language:zh, library:dask, library:datasets, library:mlcroissant, library:polars, modality:image, modality:text, region:us, size_categories:10M<n<100M, task_categories:image-text-to-text, vision
 
+## MRSAudio/MRSAudio
+- **ID**: hf_ds_68e763aa0328c8ce94f52aad
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/MRSAudio/MRSAudio](https://huggingface.co/datasets/MRSAudio/MRSAudio)
+- **Tags**: format:csv, language:en, language:zh, library:datasets, library:mlcroissant, library:pandas, library:polars, license:cc-by-sa-4.0, modality:audio, modality:text, region:us, size_categories:100K<n<1M
+
 ## Ideallll/OpenFly
 - **ID**: hf_ds_68e8e70bd849e754caef8510
 - **Source**: HuggingFace Datasets
@@ -1166,7 +1172,7 @@
 - **ID**: hf_ds_69cec888d6ad2ec885b60a97
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset)
-- **Tags**: license:cc-by-4.0, region:us
+- **Tags**: format:parquet, library:datasets, library:mlcroissant, library:pandas, library:polars, license:cc-by-4.0, modality:tabular, modality:text, region:us, size_categories:1M<n<10M
 
 ## Williamsanderson/MedQA-Darija-MultiLingual
 - **ID**: hf_ds_69cf1925c61c6c0fbb866b5d
@@ -1827,6 +1833,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/HubLabs/HubEgo-100K](https://huggingface.co/datasets/HubLabs/HubEgo-100K)
 - **Tags**: LeRobot, arxiv:2611.21938, datasets, dexterous-manipulation, egocentric, egocentric-video, embodied-ai, first-person, format:parquet, hand-object-interaction, human-demonstrations, imitation-learning, imu, language:en, lerobot, library:dask, library:datasets, library:lerobot, library:mlcroissant, library:polars, license:cc-by-4.0, manipulation, manual-work, modality:tabular, modality:text, modality:timeseries, modality:video, physical-ai, region:eu, robot-learning, robotics, size_categories:1B<n<10B, skilled-work, source_datasets:original, task_categories:robotics, task_categories:video-classification, task_categories:video-text-to-text, video, vla, world-model
+
+## arvedo/librememo-v2-synth-factory
+- **ID**: hf_ds_6b12cb77c35445edffde9b69
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/arvedo/librememo-v2-synth-factory](https://huggingface.co/datasets/arvedo/librememo-v2-synth-factory)
+- **Tags**: distributed-generation, language:ar, language:bg, language:cs, language:da, language:de, language:el, language:en, language:es, language:fi, language:fr, language:hi, language:hu, language:id, language:it, language:ja, language:ko, language:nl, language:no, language:pl, language:pt, language:ro, language:ru, language:sk, language:sv, language:tr, language:uk, language:vi, language:zh, librechat, librememo, license:odc-by, memory-operations, multilingual, multilinguality:multilingual, region:us, size_categories:1M<n<10M, source_datasets:allenai/WildChat-4.8M, synthetic-data, task_categories:text-generation
 
 ## andrelacerda23/cnpj-dados-receita-brasil-2026-12
 - **ID**: hf_ds_6b2091e67e6b6edf8047b7ac

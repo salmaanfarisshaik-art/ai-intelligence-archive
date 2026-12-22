@@ -120,6 +120,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2509.22407v3](http://arxiv.org/abs/2509.22407v3)
 
+## Can Large Language Models Develop Gambling Addiction?
+- **ID**: arxiv_2509.22818v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2509.22818v4](http://arxiv.org/abs/2509.22818v4)
+
 ## On The Statistical Limits of Self-Improving Agents
 - **ID**: arxiv_2510.04399v3
 - **Source**: ArXiv
@@ -405,6 +410,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.01841v4](http://arxiv.org/abs/2604.01841v4)
 
+## Memory Intelligence Agent
+- **ID**: arxiv_2604.04503v5
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.04503v5](http://arxiv.org/abs/2604.04503v5)
+
 ## AI Assistance Reduces Persistence and Hurts Independent Performance
 - **ID**: arxiv_2604.04721v3
 - **Source**: ArXiv
@@ -434,6 +444,11 @@
 - **ID**: arxiv_2604.09502v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.09502v3](http://arxiv.org/abs/2604.09502v3)
+
+## Scaffolding a Single Frozen Small Language Model in Three Roles at Inference Time
+- **ID**: arxiv_2604.11465v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.11465v3](http://arxiv.org/abs/2604.11465v3)
 
 ## Debate as Reward: A Multi-Agent Reward System for Scientific Ideation via RL Post-Training
 - **ID**: arxiv_2604.16723v2
@@ -564,6 +579,11 @@
 - **ID**: arxiv_2605.14667v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.14667v2](http://arxiv.org/abs/2605.14667v2)
+
+## An Algebraic Exposition of the Theory of Dyadic Morality
+- **ID**: arxiv_2605.16153v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.16153v2](http://arxiv.org/abs/2605.16153v2)
 
 ## AI for Auto-Research: Roadmap & User Guide
 - **ID**: arxiv_2605.18661v2
@@ -6694,4 +6714,29 @@
 - **ID**: arxiv_2612.33699v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.33699v1](http://arxiv.org/abs/2612.33699v1)
+
+## BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout
+- **ID**: arxiv_2612.35410v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35410v1](http://arxiv.org/abs/2612.35410v1)
+
+## Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs
+- **ID**: arxiv_2612.35440v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35440v1](http://arxiv.org/abs/2612.35440v1)
+
+## You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning
+- **ID**: arxiv_2612.35444v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35444v1](http://arxiv.org/abs/2612.35444v1)
+
+## Core Literacies in the AI Age: A Curriculum Framework for Ages 6-13
+- **ID**: arxiv_2612.35455v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35455v1](http://arxiv.org/abs/2612.35455v1)
+
+## $R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver
+- **ID**: arxiv_2612.35479v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35479v1](http://arxiv.org/abs/2612.35479v1)
 

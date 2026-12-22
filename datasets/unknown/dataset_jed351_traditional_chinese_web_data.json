@@ -9,7 +9,7 @@
   "private": false,
   "sha": "10c66fdd578b1f8f23a43943a06db2b3cb4cbb14",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tTraditional Chinese Web Data\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nTraditional Chinese web text from 126 Common Crawl dumps (2013_20 to 2026_43), deduplicated across all dumps: 240,806,158 documents.\nThis is the Traditional Chinese C4 dataset with one more step. After each dump was cleaned on its own (Gopher repetition removal, C4 line deduplication, MinHash near-duplicate removal), every document whose exact text also appears in a later dump was removed. Each text is therefore kept… See the full description on the dataset page: https://huggingface.co/datasets/jed351/Traditional-Chinese-Web-Data.",
-  "downloads": 108905,
+  "downloads": 116640,
   "tags": [
     "language:zh",
     "size_categories:100M<n<1B",

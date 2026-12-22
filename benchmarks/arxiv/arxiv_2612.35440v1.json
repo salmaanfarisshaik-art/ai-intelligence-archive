@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.35440v1",
+  "schema_version": "1.0",
+  "name": "Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.35440v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.35440v1",
+    "updated": "2026-12-21T18:39:18Z",
+    "published": "2026-12-21T18:39:18Z",
+    "title": "Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs",
+    "summary": "Nothing in the word viscount says that it outranks baron, yet language models answer most questions about such ordered categories correctly, even though their order is a convention that cannot be read off the words. Current accounts of concept geometry describe continuous, cyclic and unordered categorical concepts, but not how such orders are represented. We find that ordered categories are organised along an ordinal axis in the residual stream. The axis can be recovered from the activations of the two endpoint categories alone, and it places the held-out intermediate categories in their correct order across several language models and many domains, from ranks and titles to physical scales. We then show that a model uses this axis when it compares two categories. Exchanging their coordinates along this single direction, and nothing else, flips about a third of the decisions it gets right, whereas random directions of the same size flip far fewer. Finally, we show why a trained causal direction outperforms the ordinal axis. A one-dimensional direction trained to flip the comparison has an in-span component aligned with the ordinal axis and an out-of-span component aligned with the answer-logit gradient. Adding this gradient to the ordinal axis recovers much of the trained direction's effect. These results identify a geometric representation of ordered categorical knowledge, read and used by the model, and add ordered categories to the account of concept geometry.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-22T13:30:14Z",
+  "last_updated": "2026-12-21T18:39:18Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.35440v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

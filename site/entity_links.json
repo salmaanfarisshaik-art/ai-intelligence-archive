@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:38:35Z",
+  "generated_at": "2026-12-22T13:31:28Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -264,6 +264,11 @@
     {
       "source_id": "hf_google_gemma-3-1b-it",
       "target_id": "hf_google_gemma-3-1b-pt",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "hf_joshuaswarren_SelfForge-35B",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
       "type": "derived_from"
     },
     {
@@ -2897,6 +2902,21 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_crowdgpt_crowd_v1_5",
+      "target_id": "hf_HuggingFaceFW_fineweb",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_crowdgpt_crowd_v1_5",
+      "target_id": "hf_Vxtzq_CrowdGPT",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_crowdgpt_crowd_v1_5",
+      "target_id": "hf_openbmb_Ultra-FineWeb-L3",
+      "type": "trained_on"
+    },
+    {
       "source_id": "model_crusoeai_deepseek_v4_flash_bf16",
       "target_id": "hf_deepseek-ai_DeepSeek-V4-Flash",
       "type": "derived_from"
@@ -3853,6 +3873,16 @@
     },
     {
       "source_id": "model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v2_gguf",
+      "target_id": "hf_huihui-ai_Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v3_gguf",
+      "target_id": "hf_Qwen_Qwen3.8-Flash-Next",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v3_gguf",
       "target_id": "hf_huihui-ai_Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
       "type": "derived_from"
     },
@@ -5074,6 +5104,11 @@
     {
       "source_id": "model_joshuaswarren_selfforge_35b",
       "target_id": "hf_Qwen_Qwen4-35B-A3B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_jpluethe_nemotron_labs_cascade_3_30b_a3b_gguf",
+      "target_id": "hf_nvidia_Nemotron-Labs-Cascade-3-30B-A3B",
       "type": "derived_from"
     },
     {
@@ -7377,6 +7412,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_netprojects_nemotron_labs_cascade_3_30b_a3b_gguf",
+      "target_id": "hf_nvidia_Nemotron-Labs-Cascade-3-30B-A3B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_neuralcrew_neutrino_instruct",
       "target_id": "hf_HuggingFaceFW_finepdfs",
       "type": "trained_on"
@@ -9107,6 +9147,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_ox_ox_nemochonk_nano_95b_a7b_preview_gguf",
+      "target_id": "hf_mistralai_NemoChonk-Nano-95B-A7B-Preview",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_parasail_ai_gritlm_7b_vllm",
       "target_id": "hf_GritLM_tulu2",
       "type": "trained_on"
@@ -10557,6 +10602,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_sabicap_sabi_noema_1_5_gguf",
+      "target_id": "hf_sabicap_sabi-noema-1.5",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_sahilchachra_gemma_4_12b_coder_fable5_composer2_5_awq",
       "target_id": "hf_interpolators_gemma-4-12B-coder-fable5-composer2.5-v1-bf16",
       "type": "derived_from"
@@ -11109,6 +11159,11 @@
     {
       "source_id": "model_swiss_ai_apertus_8b_instruct_2509",
       "target_id": "hf_swiss-ai_Apertus-8B-2509",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_t8star_openuncensored_deepseek_v4_1_flash_1214_native_gguf",
+      "target_id": "hf_OpenUncensored_DeepSeek-V4.1-Flash-1214-Uncensored",
       "type": "derived_from"
     },
     {
@@ -12367,6 +12422,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_unsloth_qwen3_30b_a3b_128k_gguf",
+      "target_id": "hf_Qwen_Qwen3-30B-A3B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_unsloth_qwen3_30b_a3b_gguf",
       "target_id": "hf_Qwen_Qwen3-30B-A3B",
       "type": "derived_from"
@@ -12829,6 +12889,11 @@
     {
       "source_id": "model_xylolabs_gemma_4_12b_it_gguf",
       "target_id": "hf_google_gemma-4-12B-it",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_xylolabs_gemma_4_e2b_gguf",
+      "target_id": "hf_google_gemma-4-E2B",
       "type": "derived_from"
     },
     {

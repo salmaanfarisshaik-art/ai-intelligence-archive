@@ -10705,6 +10705,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.24253v1](http://arxiv.org/abs/2612.24253v1)
 
+## ENGRAM: Associative Recall for Prolonged Test-Time Adaptation
+- **ID**: arxiv_2612.24945v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.24945v2](http://arxiv.org/abs/2612.24945v2)
+
 ## MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation
 - **ID**: arxiv_2612.24963v1
 - **Source**: ArXiv
@@ -11134,4 +11139,94 @@
 - **ID**: arxiv_2612.33696v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.33696v1](http://arxiv.org/abs/2612.33696v1)
+
+## PA-Net: Aligning Periocular Probes to Full-Face Galleries under Severe Occlusion
+- **ID**: arxiv_2612.35353v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35353v1](http://arxiv.org/abs/2612.35353v1)
+
+## OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild
+- **ID**: arxiv_2612.35372v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35372v1](http://arxiv.org/abs/2612.35372v1)
+
+## AI readers of medical images share more misses with each other than with human readers
+- **ID**: arxiv_2612.35396v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35396v1](http://arxiv.org/abs/2612.35396v1)
+
+## SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization
+- **ID**: arxiv_2612.35415v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35415v1](http://arxiv.org/abs/2612.35415v1)
+
+## Martel: A Persistent 3D World Generator
+- **ID**: arxiv_2612.35454v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35454v1](http://arxiv.org/abs/2612.35454v1)
+
+## Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models
+- **ID**: arxiv_2612.35462v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35462v1](http://arxiv.org/abs/2612.35462v1)
+
+## NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates
+- **ID**: arxiv_2612.35468v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35468v1](http://arxiv.org/abs/2612.35468v1)
+
+## LoupeAD: Training-Free Matched-Window Retrieval for Few-Shot Industrial Anomaly Detection
+- **ID**: arxiv_2612.35470v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35470v1](http://arxiv.org/abs/2612.35470v1)
+
+## SyncStream: Implicit Two-View Video Streaming
+- **ID**: arxiv_2612.35477v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35477v1](http://arxiv.org/abs/2612.35477v1)
+
+## DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction
+- **ID**: arxiv_2612.35478v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35478v1](http://arxiv.org/abs/2612.35478v1)
+
+## One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training
+- **ID**: arxiv_2612.35491v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35491v1](http://arxiv.org/abs/2612.35491v1)
+
+## GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors
+- **ID**: arxiv_2612.35497v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35497v1](http://arxiv.org/abs/2612.35497v1)
+
+## What Matters in Query-Agnostic Visual Token Compression
+- **ID**: arxiv_2612.35508v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35508v1](http://arxiv.org/abs/2612.35508v1)
+
+## Driving-LRM: 4D Large Reconstruction Model for Driving Scenes
+- **ID**: arxiv_2612.35513v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35513v1](http://arxiv.org/abs/2612.35513v1)
+
+## States Before Pixels: Large-scale Text-to-Video Generation in Representation Space
+- **ID**: arxiv_2612.35523v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35523v1](http://arxiv.org/abs/2612.35523v1)
+
+## Omni-Agent: Harnessing Agents for Any Modality
+- **ID**: arxiv_2612.35524v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35524v1](http://arxiv.org/abs/2612.35524v1)
+
+## TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models
+- **ID**: arxiv_2612.35525v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35525v1](http://arxiv.org/abs/2612.35525v1)
+
+## Atlas: Persistent Spatial Memory for Map-Grounded World Generation
+- **ID**: arxiv_2612.35528v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35528v1](http://arxiv.org/abs/2612.35528v1)
 

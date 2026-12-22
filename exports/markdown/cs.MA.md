@@ -170,3 +170,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.19031v1](http://arxiv.org/abs/2612.19031v1)
 
+## Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs
+- **ID**: arxiv_2612.35473v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35473v1](http://arxiv.org/abs/2612.35473v1)
+

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.35497v1",
+  "schema_version": "1.0",
+  "name": "GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.35497v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.35497v1",
+    "updated": "2026-12-21T18:55:35Z",
+    "published": "2026-12-21T18:55:35Z",
+    "title": "GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors",
+    "summary": "Creating photorealistic animatable avatars with natural clothing dynamics typically requires calibrated multi-view studio capture of the subject performing diverse motions, which severely limits their large-scale deployment.Recent generalizable avatar creation and monocular avatar capture methods reduce this cost, yet recovering detailed motion-dependent clothing deformations remains challenging, especially for loose garments and large movements. We present GenDynA, which learns a dynamic and animatable avatar from a static textured template reconstructed from rest-pose images, without additional subject-specific performance capture. Our key idea is to gather spatially and temporally consistent 4D performances of the target character across diverse motions, entirely from video-generation models. Given a template character in a rest pose, we combine a motion-driven video diffusion model with a view-interpolation video diffusion model to synthesize identity-preserving videos of diverse motions across many viewpoints with synchronized poses. Since the generated videos are not perfectly 3D-consistent, we register the template mesh to the generated performances using correspondence-guided coarse alignment and normal-based surface refinement to recover a spatially and temporally consistent surface. The tracked 4D human sequences then serve as supervision for our neural animatable avatar, which learns highly detailed motion-dependent geometry. Finally, we use a neural deferred renderer to synthesize photorealistic images of the tracked avatar. Experiments show that our method captures highly dynamic clothing, including challenging outfits such as dresses, and outperforms existing single-shot avatar creation baselines.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-22T13:30:14Z",
+  "last_updated": "2026-12-21T18:55:35Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.35497v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

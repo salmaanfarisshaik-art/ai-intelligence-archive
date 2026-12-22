@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.35491v1",
+  "schema_version": "1.0",
+  "name": "One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.35491v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.35491v1",
+    "updated": "2026-12-21T18:54:12Z",
+    "published": "2026-12-21T18:54:12Z",
+    "title": "One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training",
+    "summary": "Vision foundation models trained via self-supervised learning learn powerful semantic representations, yet their robustness to spatial and contextual changes in objects remains poorly understood. In this work, we study foundation model equivariance under object identity-preserving transformations (IP transformations) - operations that alter an object's 3D position, orientation, background, or scene composition. To systematically evaluate this, we introduce ObjectIP-Bench, a diverse benchmark of paired images capturing controlled IP transformations. Evaluating state-of-the-art DINO and V-JEPA models reveals that existing features drift significantly under moderate-to-large transformations, such as pose changes and scene clutter. To bridge this gap, we propose a fine-tuning approach with dual, complementary objectives: a local feature-matching loss to enforce dense correspondence consistency and a global consistency loss to ensure that pooled object representations remain invariant under transformations. Despite being trained on synthetic data, our fine-tuned models exhibit strong object equivariance and yield substantial gains across downstream tasks benchmarked on real datasets, including video object tracking, correspondence estimation, and personalized representation learning.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-22T13:30:14Z",
+  "last_updated": "2026-12-21T18:54:12Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.35491v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

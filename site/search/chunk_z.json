@@ -2502,6 +2502,11 @@
       "score": 3.5
     },
     {
+      "entity_id": "model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v3_gguf",
+      "match_type": "exact",
+      "score": 3.5
+    },
+    {
       "entity_id": "dataset_i_deepsearch_observation_masking_eval_logs",
       "match_type": "exact",
       "score": 3.0
@@ -2758,6 +2763,11 @@
     },
     {
       "entity_id": "dataset_hltcoe_megawika",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_honeydatav2_honey_data_v2",
       "match_type": "exact",
       "score": 1.5
     },
@@ -3103,6 +3113,11 @@
     },
     {
       "entity_id": "dataset_realmanrobot_realsource_world",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_recursal_superwikiimage_7m",
       "match_type": "exact",
       "score": 1.5
     },
@@ -4582,6 +4597,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_t8star_openuncensored_deepseek_v4_1_flash_1214_native_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_taobao_mnn_qwen3_4b_mnn",
       "match_type": "exact",
       "score": 1.5
@@ -4643,6 +4663,11 @@
     },
     {
       "entity_id": "model_unbabel_towerinstruct_13b_v0_1",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_unsloth_glm_4_32b_0414_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -5807,6 +5832,11 @@
       "entity_id": "rss_https://openai.com/index/zico-kolter-joins-openais-board-of-directors",
       "match_type": "exact",
       "score": 4.0
+    },
+    {
+      "entity_id": "dataset_ai_safety_institute_agentharm",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "zidane": [
@@ -6742,6 +6772,13 @@
     },
     {
       "entity_id": "hf_ds_621ffdd236468d709f181e5e",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
+  "zou1": [
+    {
+      "entity_id": "dataset_ai_safety_institute_agentharm",
       "match_type": "exact",
       "score": 1.0
     }

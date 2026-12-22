@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.35428v1",
+  "schema_version": "1.0",
+  "name": "Intellect-4",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.35428v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.35428v1",
+    "updated": "2026-12-21T18:33:03Z",
+    "published": "2026-12-21T18:33:03Z",
+    "title": "Intellect-4",
+    "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents. Across 14 agentic benchmarks covering coding, knowledge work, and frontier environments, INTELLECT-4 outperforms DeepSeek-V4-Flash-0731 (post-trained from the same base model) on 13 of 14 suites, ranks first overall and on seven individual suites among six evaluated open-weight models, and defines the overall score-versus-inference-cost Pareto frontier. In cross-harness evaluations holding INTELLECT-4 weights fixed, model-harness co-training pays off directly: running natively as an RLM inside prime-agent places INTELLECT-4 at the top of the pass-rate versus cost frontier over external harnesses.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-22T13:30:14Z",
+  "last_updated": "2026-12-21T18:33:03Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.35428v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

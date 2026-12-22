@@ -9,7 +9,7 @@
   "private": false,
   "sha": "51ea1d67ab87386f08caaab29959a3cb55c035df",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tEU Air Traffic Lake\n\t\n\nLive and scheduled European air traffic as versioned Parquet: raw Bronze intake windows from the collector, plus curated Silver snapshots refreshed by a scheduled pipeline.\n\n\t\n\t\t\n\t\n\t\n\t\tUpdates\n\t\n\n\nBronze windows land continuously (positions every ~5 min, weather every 5 min, departures twice an hour, arrivals backfilled nightly).\nEach of the Silver snapshots below is replaced every 15 minutes by the lake pipeline.\nThe Eurostat airport-traffic benchmark and… See the full description on the dataset page: https://huggingface.co/datasets/swadhinbiswas/air-traffic.",
-  "downloads": 108625,
+  "downloads": 114886,
   "tags": [
     "task_categories:tabular-classification",
     "task_categories:tabular-regression",

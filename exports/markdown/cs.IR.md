@@ -335,3 +335,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25779v1](http://arxiv.org/abs/2612.25779v1)
 
+## RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling
+- **ID**: arxiv_2612.35420v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35420v1](http://arxiv.org/abs/2612.35420v1)
+

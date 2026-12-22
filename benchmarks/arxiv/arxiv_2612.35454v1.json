@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.35454v1",
+  "schema_version": "1.0",
+  "name": "Martel: A Persistent 3D World Generator",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.35454v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.35454v1",
+    "updated": "2026-12-21T18:45:22Z",
+    "published": "2026-12-21T18:45:22Z",
+    "title": "Martel: A Persistent 3D World Generator",
+    "summary": "In 3D world generation, a conditioning image can be consistent with many possible 3D worlds. Generating a persistent world requires committing to just one of them, so that unseen views are correctly resolved. We introduce Martel, a generative model that turns a single image into an explicit, persistent 3D world. Starting from Atlas, an autoregressive diffusion model trained to generate posed images, we extend the same generative framework to directly model 3D geometry and appearance. A central challenge in scaling native 3D generation is the scarcity of 3D training data. We address this limitation by bringing both 3D assets and RGB-D captures into a common volumetric representation, granting us access to a larger training set than with explicit 3D assets alone. Martel generates worlds hierarchically by first laying out their large-scale structure and then filling in fine-scale detail. From a single image, we demonstrate the generation of scenes spanning 80 m blocks, represented as 3D Gaussians or meshes with physically based rendering (PBR) materials. We also demonstrate layout block tiling allowing us to extend our generations indefinitely. We further demonstrate how these worlds can be controlled, edited, and extended through top-down maps and 3D outpainting.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-22T13:30:14Z",
+  "last_updated": "2026-12-21T18:45:22Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.35454v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

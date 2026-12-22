@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.00423v3",
+  "schema_version": "1.0",
+  "name": "The Life Cycle of a Massive Activation: Stochastic Birth, Weight-Decay-Driven Growth, and Competitive Consolidation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.00423v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.00423v3",
+    "updated": "2026-12-21T18:25:32Z",
+    "published": "2026-09-30T15:28:07Z",
+    "title": "The Life Cycle of a Massive Activation: Stochastic Birth, Weight-Decay-Driven Growth, and Competitive Consolidation",
+    "summary": "Massive activations, residual-stream coordinates far larger than typical activations, are tied to attention sinks in transformers, but how training regulates their scale is unclear. Using training trajectories and controlled interventions, we trace their emergence, growth, and consolidation. Which channels carry the sink varies with the random seed but locks in early; later, surrounding channels erode and the sink concentrates onto a few redundant carriers. Our central result is that weight decay causally controls the turnover of activation scale: removing it near the peak lets scale keep rising, whereas retaining it produces decline even at constant learning rate. Read from AdamW's saved optimizer state, the preconditioned growth force on a channel's writer weights predicts their measured growth and falls through the decay coefficient $λ$ where the writer norm, and with it the massive activation, peaks, in both of our training seeds. Sweeping $λ$ shifts the peak log-linearly, with peak writer norm scaling approximately as $λ^{-1/2}$. The normalisation attenuates the sink token's gradient by its collective root-mean-square magnitude, although removing the largest channel can also change the gradient arriving from downstream. These findings establish weight decay as a training-time lever on activation magnitude.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-22T13:30:14Z",
+  "last_updated": "2026-12-21T18:25:32Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.00423v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

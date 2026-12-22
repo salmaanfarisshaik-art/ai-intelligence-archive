@@ -3,7 +3,7 @@
   "id": "Vamsi/T5_Paraphrase_Paws",
   "likes": 44,
   "private": false,
-  "downloads": 58174,
+  "downloads": 57571,
   "tags": [
     "transformers",
     "pytorch",
@@ -20,7 +20,6 @@
     "base_model:finetune:google-t5/t5-base",
     "license:mit",
     "text-generation-inference",
-    "deploy:azure",
     "region:us"
   ],
   "pipeline_tag": "text-generation",

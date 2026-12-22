@@ -80,6 +80,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.18168v1](http://arxiv.org/abs/2606.18168v1)
 
+## Do Mobile Agents Need the Phone Screen?
+- **ID**: arxiv_2606.19388v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.19388v2](http://arxiv.org/abs/2606.19388v2)
+
 ## CodeTeam: An LLM-Powered Multi-Agent Framework for Repository-Level Code Generation
 - **ID**: arxiv_2606.22082v2
 - **Source**: ArXiv
@@ -564,4 +569,9 @@
 - **ID**: arxiv_2612.29384v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.29384v1](http://arxiv.org/abs/2612.29384v1)
+
+## Prompt, Guide, Verify: Preventing Security Defects Through Security-Aware Developer-AI Interaction
+- **ID**: arxiv_2612.35367v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35367v1](http://arxiv.org/abs/2612.35367v1)
 

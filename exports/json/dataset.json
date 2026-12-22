@@ -4639,6 +4639,36 @@
     "local_path": "datasets/huggingfacem4/hf_ds_68d557964414197cfe5a942a.json"
   },
   {
+    "id": "hf_ds_68e763aa0328c8ce94f52aad",
+    "title": "MRSAudio/MRSAudio",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "format:csv",
+      "language:en",
+      "language:zh",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:pandas",
+      "library:polars",
+      "license:cc-by-sa-4.0",
+      "modality:audio",
+      "modality:text",
+      "region:us",
+      "size_categories:100K<n<1M"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/MRSAudio"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/MRSAudio/MRSAudio",
+    "local_path": "datasets/mrsaudio/hf_ds_68e763aa0328c8ce94f52aad.json"
+  },
+  {
     "id": "hf_ds_68e8e70bd849e754caef8510",
     "title": "Ideallll/OpenFly",
     "category": "dataset",
@@ -5941,8 +5971,16 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
+      "format:parquet",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:pandas",
+      "library:polars",
       "license:cc-by-4.0",
-      "region:us"
+      "modality:tabular",
+      "modality:text",
+      "region:us",
+      "size_categories:1M<n<10M"
     ],
     "links": {
       "related_models": [
@@ -8780,6 +8818,64 @@
     },
     "source_url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K",
     "local_path": "datasets/hublabs/hf_ds_6af5ee05f9e1e18cb55478eb.json"
+  },
+  {
+    "id": "hf_ds_6b12cb77c35445edffde9b69",
+    "title": "arvedo/librememo-v2-synth-factory",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "distributed-generation",
+      "language:ar",
+      "language:bg",
+      "language:cs",
+      "language:da",
+      "language:de",
+      "language:el",
+      "language:en",
+      "language:es",
+      "language:fi",
+      "language:fr",
+      "language:hi",
+      "language:hu",
+      "language:id",
+      "language:it",
+      "language:ja",
+      "language:ko",
+      "language:nl",
+      "language:no",
+      "language:pl",
+      "language:pt",
+      "language:ro",
+      "language:ru",
+      "language:sk",
+      "language:sv",
+      "language:tr",
+      "language:uk",
+      "language:vi",
+      "language:zh",
+      "librechat",
+      "librememo",
+      "license:odc-by",
+      "memory-operations",
+      "multilingual",
+      "multilinguality:multilingual",
+      "region:us",
+      "size_categories:1M<n<10M",
+      "source_datasets:allenai/WildChat-4.8M",
+      "synthetic-data",
+      "task_categories:text-generation"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/arvedo"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/arvedo/librememo-v2-synth-factory",
+    "local_path": "datasets/arvedo/hf_ds_6b12cb77c35445edffde9b69.json"
   },
   {
     "id": "hf_ds_6b2091e67e6b6edf8047b7ac",

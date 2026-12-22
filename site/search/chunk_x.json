@@ -315,6 +315,13 @@
       "score": 1.5
     }
   ],
+  "xander": [
+    {
+      "entity_id": "dataset_ai_safety_institute_agentharm",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "xannie1": [
     {
       "entity_id": "model_xannie1_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
@@ -2706,6 +2713,11 @@
     },
     {
       "entity_id": "model_xylolabs_gemma_4_12b_it_gguf",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "model_xylolabs_gemma_4_e2b_gguf",
       "match_type": "exact",
       "score": 2.0
     },

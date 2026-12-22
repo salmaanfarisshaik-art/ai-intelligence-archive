@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.24945v2",
+  "schema_version": "1.0",
+  "name": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.24945v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.24945v2",
+    "updated": "2026-12-21T18:25:07Z",
+    "published": "2026-12-15T17:31:46Z",
+    "title": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
+    "summary": "Test-time adaptation (TTA) must cope with conditions that disappear and return. Updating a single model can overwrite useful adaptations, whereas test-time mixtures of experts store separate parameter states and require input-dependent routing. We propose ENGRAM, a plug-in associative memory that recalls earlier adaptations without changing the host objective. For each test batch, a visual style descriptor retrieves a linear combination of shared parameter-adjustment directions learned online. After adaptation, an error-correcting write updates memory while a compensating residual retains adjustments not yet reproduced by the read, preserving the adapted parameters exactly. We bound parameter error when conditions return and show how descriptor similarity and memory capacity affect recall. Experiments span image corruptions (ImageNet-C, CIFAR-10/100-C), style shifts (DomainNet-126, PACS), and semantic segmentation (Cityscapes to ACDC) under recurring and evolving shifts. In recurring corruption tests, ENGRAM improves over matched expert-based baselines in 26 of 30 comparisons and attains the lowest final error in all six settings, including 27.2% on CIFAR-100-C. With LoRA adaptation, it improves ACDC segmentation by 2.7 mIoU points over the matched expert baseline at comparable computation and peak GPU memory, while sustaining recall over 100 recurrences and transferring to unseen corruptions without further adaptation.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-22T13:30:14Z",
+  "last_updated": "2026-12-21T18:25:07Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.24945v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

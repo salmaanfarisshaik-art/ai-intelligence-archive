@@ -1109,7 +1109,11 @@
   ],
   "base_model:Qwen/Qwen4-35B-A3B": [
     "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+    "hf_joshuaswarren_SelfForge-35B",
     "hf_strata-engine_Qwen4-35B-A3B-Strata"
+  ],
+  "base_model:adapter:Qwen/Qwen4-35B-A3B": [
+    "hf_joshuaswarren_SelfForge-35B"
   ],
   "base_model:deepseek-ai/DeepSeek-V3.2-Exp-Base": [
     "hf_deepseek-ai_DeepSeek-V3.2"
@@ -1443,12 +1447,16 @@
   "code": [
     "hf_ds_6a615c95fb10b1093e0ea9ed",
     "hf_ds_6a80b0577ce7785d1c42af57",
+    "hf_joshuaswarren_SelfForge-35B",
     "hf_microsoft_Phi-3.5-vision-instruct"
   ],
   "code-generation": [
     "hf_ds_621ffdd236468d709f181eb4",
     "hf_ds_6a12a89c37f564db4d5c51d1",
     "hf_ds_6a409561222ffbb14f69924c"
+  ],
+  "coding": [
+    "hf_joshuaswarren_SelfForge-35B"
   ],
   "coding-agents": [
     "hf_ds_6a4f0a92e633070a2d287ef9"
@@ -1541,6 +1549,7 @@
     "hf_google_gemma-3-1b-it",
     "hf_hmellor_tiny-random-LlamaForCausalLM",
     "hf_ibm-granite_granite-4.1-8b",
+    "hf_joshuaswarren_SelfForge-35B",
     "hf_kindlingai_glm-5.3-exlr8-k2-k3-k4",
     "hf_llamafactory_tiny-random-Llama-3",
     "hf_meta-llama_Llama-3.1-8B-Instruct",
@@ -1607,6 +1616,7 @@
   ],
   "cuda": [
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
+    "hf_joshuaswarren_SelfForge-35B",
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Bonsai-27B-mlx-1bit",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
@@ -1855,16 +1865,11 @@
     "hf_Qwen_Qwen2.5-0.5B-Instruct",
     "hf_Qwen_Qwen2.5-1.5B-Instruct",
     "hf_Qwen_Qwen2.5-3B-Instruct",
-    "hf_Qwen_Qwen2.5-7B-Instruct",
     "hf_Qwen_Qwen3-0.6B",
-    "hf_Qwen_Qwen3-1.7B",
     "hf_Qwen_Qwen3-14B",
     "hf_Qwen_Qwen3-30B-A3B-Instruct-2507-FP8",
     "hf_Qwen_Qwen3-32B",
-    "hf_Qwen_Qwen3-4B",
     "hf_Qwen_Qwen3-4B-Instruct-2507",
-    "hf_Qwen_Qwen3-4B-Instruct-2507-FP8",
-    "hf_Qwen_Qwen3-8B",
     "hf_Qwen_Qwen3-Coder-30B-A3B-Instruct",
     "hf_Qwen_Qwen3-Coder-Next-FP8",
     "hf_Qwen_Qwen3-Embedding-0.6B",
@@ -1874,14 +1879,11 @@
     "hf_deepseek-ai_DeepSeek-V4-Flash-0731",
     "hf_deepseek-ai_DeepSeek-V4.1-Flash",
     "hf_distilbert_distilgpt2",
-    "hf_facebook_opt-125m",
     "hf_farbodtavakkoli_OTel-2.0-LLM-31B-IT",
     "hf_ibm-granite_granite-4.1-8b",
     "hf_mistralai_Mistral-7B-Instruct-v0.2",
     "hf_nvidia_Gemma-4-31B-IT-NVFP4",
     "hf_nvidia_NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
-    "hf_nvidia_Qwen3.6-35B-A3B-NVFP4",
-    "hf_openai-community_gpt2",
     "hf_openai-community_gpt2-large",
     "hf_openai_gpt-oss-120b",
     "hf_openai_gpt-oss-20b",
@@ -1946,6 +1948,9 @@
   ],
   "distillation": [
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF"
+  ],
+  "distributed-generation": [
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "django": [
     "automated-django-model-to-view-scaffolding",
@@ -2106,6 +2111,7 @@
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
     "hf_farbodtavakkoli_OTel-2.0-LLM-31B-IT",
     "hf_farbodtavakkoli_OTel-LLM-E4B-IT",
+    "hf_joshuaswarren_SelfForge-35B",
     "hf_meta-llama_Llama-3.1-8B-Instruct",
     "hf_meta-llama_Llama-3.2-1B-Instruct",
     "hf_nvidia_NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
@@ -2184,6 +2190,7 @@
     "hf_google_gemma-3-270m",
     "hf_hmellor_tiny-random-LlamaForCausalLM",
     "hf_ibm-granite_granite-4.1-8b",
+    "hf_joshuaswarren_SelfForge-35B",
     "hf_meta-llama_Llama-3.1-8B-Instruct",
     "hf_meta-llama_Llama-3.2-1B-Instruct",
     "hf_moonshotai_Kimi-K2-Instruct-0905",
@@ -2371,7 +2378,8 @@
     "hf_ds_65ce59255f233e28db20fe4f",
     "hf_ds_66674f5483de542b724d771e",
     "hf_ds_6807e358846babc6229d171c",
-    "hf_ds_68179ef58e267618d9e7bc61"
+    "hf_ds_68179ef58e267618d9e7bc61",
+    "hf_ds_68e763aa0328c8ce94f52aad"
   ],
   "format:imagefolder": [
     "hf_ds_621ffdd236468d709f1835cf",
@@ -2458,6 +2466,7 @@
     "hf_ds_698c9e10c98ef9ef0a6f27b3",
     "hf_ds_6993525c8be5bf8321bcc775",
     "hf_ds_69c94788f69be9b927cace92",
+    "hf_ds_69cec888d6ad2ec885b60a97",
     "hf_ds_69cf1925c61c6c0fbb866b5d",
     "hf_ds_69e2200384095e8257fe5be2",
     "hf_ds_69e7409e244b695efe87097a",
@@ -2616,6 +2625,7 @@
     "hf_deepreinforce-ai_Ornith-1.0-9B-GGUF",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
+    "hf_joshuaswarren_SelfForge-35B",
     "hf_ornith-ai_Ornith-1.0-9B-GGUF",
     "hf_ornith-ai_Ornith-1.5-9B-GGUF",
     "hf_peasantsmith_GLM-5.3-Flash-Maya-GGUF",
@@ -2812,6 +2822,7 @@
     "hf_DavidAU_LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF",
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
     "hf_OsaurusAI_Diplodocus-preview-GGUF",
+    "hf_joshuaswarren_SelfForge-35B",
     "hf_peasantsmith_GLM-5.3-Flash-Maya-GGUF",
     "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
@@ -3012,7 +3023,8 @@
     "hf_ds_68179ef58e267618d9e7bc61",
     "hf_ds_6835c1a1f7b44d5d5071e8b2",
     "hf_ds_698aee8a9b778894943e6c5d",
-    "hf_ds_69cf1925c61c6c0fbb866b5d"
+    "hf_ds_69cf1925c61c6c0fbb866b5d",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:arb": [
     "hf_ds_69be6056f46b7dff732d8c53"
@@ -3113,7 +3125,8 @@
     "hf_ds_621ffdd236468d709f184284",
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:bh": [
     "hf_ds_621ffdd236468d709f184284"
@@ -3250,7 +3263,8 @@
     "hf_ds_621ffdd236468d709f184284",
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:csb": [
     "hf_ds_621ffdd236468d709f184284"
@@ -3273,7 +3287,8 @@
     "hf_ds_621ffdd236468d709f184284",
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:dag": [
     "hf_ds_621ffdd236468d709f184284"
@@ -3289,7 +3304,8 @@
     "hf_ds_67d6c9b5ba56e14eeb14fab6",
     "hf_ds_6835c1a1f7b44d5d5071e8b2",
     "hf_ds_69be6056f46b7dff732d8c53",
-    "hf_ds_6a589a522b06fed92d136d43"
+    "hf_ds_6a589a522b06fed92d136d43",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:deu": [
     "hf_ds_688209a61f4d0375592760e0"
@@ -3338,7 +3354,8 @@
     "hf_ds_621ffdd236468d709f184284",
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:ell": [
     "hf_ds_688209a61f4d0375592760e0"
@@ -3403,6 +3420,7 @@
     "hf_ds_68b209361fda17d2b03263e4",
     "hf_ds_68beb76057ea4f948c293200",
     "hf_ds_68d557964414197cfe5a942a",
+    "hf_ds_68e763aa0328c8ce94f52aad",
     "hf_ds_6947232e01886522f0154ff9",
     "hf_ds_6954cdff0a36f347a9b323fd",
     "hf_ds_695abb3c1fe276bf8ff463d4",
@@ -3444,7 +3462,8 @@
     "hf_ds_6ad4893ea6e143550bed4f47",
     "hf_ds_6adcd18137bf4e9e975fd5cd",
     "hf_ds_6aed4ceaf1e7b1fa855ce572",
-    "hf_ds_6af5ee05f9e1e18cb55478eb"
+    "hf_ds_6af5ee05f9e1e18cb55478eb",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:eng": [
     "hf_ds_688209a61f4d0375592760e0"
@@ -3462,7 +3481,8 @@
     "hf_ds_67cac990bdf9000d16109b38",
     "hf_ds_67d6c9b5ba56e14eeb14fab6",
     "hf_ds_6835c1a1f7b44d5d5071e8b2",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:est": [
     "hf_ds_688209a61f4d0375592760e0"
@@ -3503,7 +3523,8 @@
     "hf_ds_621ffdd236468d709f184284",
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:fil": [
     "hf_ds_621ffdd236468d709f182a80",
@@ -3535,7 +3556,8 @@
     "hf_ds_67d6c9b5ba56e14eeb14fab6",
     "hf_ds_6835c1a1f7b44d5d5071e8b2",
     "hf_ds_69be6056f46b7dff732d8c53",
-    "hf_ds_69cf1925c61c6c0fbb866b5d"
+    "hf_ds_69cf1925c61c6c0fbb866b5d",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:fra": [
     "hf_ds_688209a61f4d0375592760e0"
@@ -3667,7 +3689,8 @@
     "hf_ds_621ffdd236468d709f184284",
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:hif": [
     "hf_ds_621ffdd236468d709f184284"
@@ -3702,7 +3725,8 @@
     "hf_ds_621ffdd236468d709f184284",
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:hun": [
     "hf_ds_688209a61f4d0375592760e0"
@@ -3725,7 +3749,8 @@
     "hf_ds_621ffdd236468d709f184284",
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:ie": [
     "hf_ds_621ffdd236468d709f184284",
@@ -3769,7 +3794,8 @@
     "hf_ds_67cac990bdf9000d16109b38",
     "hf_ds_67d6c9b5ba56e14eeb14fab6",
     "hf_ds_6835c1a1f7b44d5d5071e8b2",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:ita": [
     "hf_ds_688209a61f4d0375592760e0"
@@ -3786,7 +3812,8 @@
     "hf_ds_645e3fcc43abb116540da202",
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:jam": [
     "hf_ds_621ffdd236468d709f184284"
@@ -3895,7 +3922,8 @@
     "hf_ds_621ffdd236468d709f184284",
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
-    "hf_ds_69c2419dda894d8e5757461f"
+    "hf_ds_69c2419dda894d8e5757461f",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:koi": [
     "hf_ds_621ffdd236468d709f184284"
@@ -4177,7 +4205,8 @@
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
     "hf_ds_6835c1a1f7b44d5d5071e8b2",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:nld": [
     "hf_ds_688209a61f4d0375592760e0"
@@ -4194,7 +4223,8 @@
   "language:no": [
     "hf_ds_621ffdd236468d709f182a80",
     "hf_ds_621ffdd236468d709f184284",
-    "hf_ds_6469bc7cf51b56a285b7797b"
+    "hf_ds_6469bc7cf51b56a285b7797b",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:nob": [
     "hf_ds_688209a61f4d0375592760e0"
@@ -4305,7 +4335,8 @@
     "hf_ds_67cac990bdf9000d16109b38",
     "hf_ds_67d6c9b5ba56e14eeb14fab6",
     "hf_ds_6835c1a1f7b44d5d5071e8b2",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:plt": [
     "hf_ds_6469bc7cf51b56a285b7797b",
@@ -4341,6 +4372,7 @@
     "hf_ds_67cac990bdf9000d16109b38",
     "hf_ds_69be6056f46b7dff732d8c53",
     "hf_ds_6a2afbce4ee2fe1cd5f3a6bd",
+    "hf_ds_6b12cb77c35445edffde9b69",
     "hf_ds_6b2091e67e6b6edf8047b7ac"
   ],
   "language:pwn": [
@@ -4370,7 +4402,8 @@
     "hf_ds_621ffdd236468d709f184284",
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:ron": [
     "hf_ds_688209a61f4d0375592760e0"
@@ -4382,7 +4415,8 @@
     "hf_ds_67cac990bdf9000d16109b38",
     "hf_ds_67d6c9b5ba56e14eeb14fab6",
     "hf_ds_6835c1a1f7b44d5d5071e8b2",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:rue": [
     "hf_ds_621ffdd236468d709f184284"
@@ -4461,7 +4495,8 @@
     "hf_ds_621ffdd236468d709f184284",
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:skr": [
     "hf_ds_621ffdd236468d709f184284"
@@ -4549,7 +4584,8 @@
     "hf_ds_621ffdd236468d709f184284",
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:sw": [
     "hf_ds_621ffdd236468d709f182a80",
@@ -4649,7 +4685,8 @@
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
     "hf_ds_6835c1a1f7b44d5d5071e8b2",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:trv": [
     "hf_ds_621ffdd236468d709f184284"
@@ -4702,7 +4739,8 @@
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
     "hf_ds_67d6c9b5ba56e14eeb14fab6",
-    "hf_ds_69be6056f46b7dff732d8c53"
+    "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:ukr": [
     "hf_ds_688209a61f4d0375592760e0"
@@ -4747,7 +4785,8 @@
     "hf_ds_621ffdd236468d709f184284",
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_64a63fbb85638d0e698f055f",
-    "hf_ds_67cac990bdf9000d16109b38"
+    "hf_ds_67cac990bdf9000d16109b38",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:vls": [
     "hf_ds_621ffdd236468d709f184284"
@@ -4823,6 +4862,7 @@
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
     "hf_ds_68d557964414197cfe5a942a",
+    "hf_ds_68e763aa0328c8ce94f52aad",
     "hf_ds_6954cdff0a36f347a9b323fd",
     "hf_ds_695abb3c1fe276bf8ff463d4",
     "hf_ds_69bd10117ce15b06bbea0357",
@@ -4831,7 +4871,8 @@
     "hf_ds_6a5057faeddbe6c98682ed1a",
     "hf_ds_6a622c79b2821966cdd3c17a",
     "hf_ds_6a7460ebf3031d8573c2fe30",
-    "hf_ds_6aed4ceaf1e7b1fa855ce572"
+    "hf_ds_6aed4ceaf1e7b1fa855ce572",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "language:zsm": [
     "hf_ds_6469bc7cf51b56a285b7797b",
@@ -5027,6 +5068,7 @@
     "hf_ds_68beb76057ea4f948c293200",
     "hf_ds_68c6d459d95ef41da81c9b41",
     "hf_ds_68d557964414197cfe5a942a",
+    "hf_ds_68e763aa0328c8ce94f52aad",
     "hf_ds_6901510f85821f56ae6f5438",
     "hf_ds_692dc013741d7eb4efaf4b65",
     "hf_ds_6931046ceb0ce6e2002af81b",
@@ -5043,6 +5085,7 @@
     "hf_ds_69b0d60653fc22f5d5d3c07f",
     "hf_ds_69bd10117ce15b06bbea0357",
     "hf_ds_69c94788f69be9b927cace92",
+    "hf_ds_69cec888d6ad2ec885b60a97",
     "hf_ds_69cf1925c61c6c0fbb866b5d",
     "hf_ds_69dae1cf769d72f81f71c82c",
     "hf_ds_69dea0a636a3f56ff6f91b7f",
@@ -5176,6 +5219,7 @@
     "hf_ds_68beb76057ea4f948c293200",
     "hf_ds_68c6d459d95ef41da81c9b41",
     "hf_ds_68d557964414197cfe5a942a",
+    "hf_ds_68e763aa0328c8ce94f52aad",
     "hf_ds_6901510f85821f56ae6f5438",
     "hf_ds_692dc013741d7eb4efaf4b65",
     "hf_ds_6931046ceb0ce6e2002af81b",
@@ -5192,6 +5236,7 @@
     "hf_ds_69b0d60653fc22f5d5d3c07f",
     "hf_ds_69bd10117ce15b06bbea0357",
     "hf_ds_69c94788f69be9b927cace92",
+    "hf_ds_69cec888d6ad2ec885b60a97",
     "hf_ds_69cf1925c61c6c0fbb866b5d",
     "hf_ds_69dae1cf769d72f81f71c82c",
     "hf_ds_69dea0a636a3f56ff6f91b7f",
@@ -5267,8 +5312,10 @@
     "hf_ds_68179ef58e267618d9e7bc61",
     "hf_ds_68251f06823e816aeea2d9dc",
     "hf_ds_68b39036631546df1cfe0cba",
+    "hf_ds_68e763aa0328c8ce94f52aad",
     "hf_ds_698c9e10c98ef9ef0a6f27b3",
     "hf_ds_69bd10117ce15b06bbea0357",
+    "hf_ds_69cec888d6ad2ec885b60a97",
     "hf_ds_69cf1925c61c6c0fbb866b5d",
     "hf_ds_69e7409e244b695efe87097a",
     "hf_ds_69f7105853a9164999100b0b",
@@ -5336,6 +5383,7 @@
     "hf_ds_68b39036631546df1cfe0cba",
     "hf_ds_68c6d459d95ef41da81c9b41",
     "hf_ds_68d557964414197cfe5a942a",
+    "hf_ds_68e763aa0328c8ce94f52aad",
     "hf_ds_692dc013741d7eb4efaf4b65",
     "hf_ds_69822b12f4c99fc122169639",
     "hf_ds_698c9e10c98ef9ef0a6f27b3",
@@ -5343,6 +5391,7 @@
     "hf_ds_69a64e75c02ff4af5432f62a",
     "hf_ds_69bd10117ce15b06bbea0357",
     "hf_ds_69c94788f69be9b927cace92",
+    "hf_ds_69cec888d6ad2ec885b60a97",
     "hf_ds_69cf1925c61c6c0fbb866b5d",
     "hf_ds_69e2200384095e8257fe5be2",
     "hf_ds_69e7409e244b695efe87097a",
@@ -5373,6 +5422,12 @@
     "hf_ds_68beb76057ea4f948c293200",
     "hf_ds_6931046ceb0ce6e2002af81b",
     "hf_ds_6a7609d6663f80dd30d388fc"
+  ],
+  "librechat": [
+    "hf_ds_6b12cb77c35445edffde9b69"
+  ],
+  "librememo": [
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "license:apache-2.0": [
     "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -5454,6 +5509,7 @@
     "hf_farbodtavakkoli_OTel-2.0-LLM-31B-IT",
     "hf_farbodtavakkoli_OTel-LLM-E4B-IT",
     "hf_ibm-granite_granite-4.1-8b",
+    "hf_joshuaswarren_SelfForge-35B",
     "hf_llamafactory_tiny-random-Llama-3",
     "hf_mistralai_Mistral-7B-Instruct-v0.2",
     "hf_nvidia_Gemma-4-26B-A4B-NVFP4",
@@ -5539,6 +5595,7 @@
     "hf_ds_621ffdd236468d709f181f95",
     "hf_ds_6582e9185b0dec368695b712",
     "hf_ds_67a9e0d357ebdf85feb590c1",
+    "hf_ds_68e763aa0328c8ce94f52aad",
     "hf_ds_6954cdff0a36f347a9b323fd",
     "hf_ds_695abb3c1fe276bf8ff463d4",
     "hf_ds_6a5466cdd7c4631ab9b28b80",
@@ -5659,7 +5716,8 @@
     "hf_ds_699250f08be5bf8321aeb29e",
     "hf_ds_69b53151d3cc52f95d53bcbb",
     "hf_ds_6a153f136ea5882878c26693",
-    "hf_ds_6a615c95fb10b1093e0ea9ed"
+    "hf_ds_6a615c95fb10b1093e0ea9ed",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "license:other": [
     "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF",
@@ -5754,6 +5812,9 @@
     "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF"
   ],
+  "local-ai": [
+    "hf_joshuaswarren_SelfForge-35B"
+  ],
   "long-context": [
     "hf_RadixArk_Kimi-K3-DSpark"
   ],
@@ -5762,7 +5823,8 @@
     "hf_ds_6adcd18137bf4e9e975fd5cd"
   ],
   "lora": [
-    "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF"
+    "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF",
+    "hf_joshuaswarren_SelfForge-35B"
   ],
   "low-memory": [
     "hf_CMSManhattan_JiRackUltra_1b"
@@ -5827,6 +5889,9 @@
   ],
   "medqa": [
     "hf_ds_69cf1925c61c6c0fbb866b5d"
+  ],
+  "memory-operations": [
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "met-office": [
     "hf_ds_677ff7222275f6f6a02bd0e9"
@@ -5906,6 +5971,7 @@
     "hf_ds_67d6c9b5ba56e14eeb14fab6",
     "hf_ds_6804d9b810dede0a63020b0a",
     "hf_ds_6835c1a1f7b44d5d5071e8b2",
+    "hf_ds_68e763aa0328c8ce94f52aad",
     "hf_ds_6993525c8be5bf8321bcc775",
     "hf_ds_69cf1925c61c6c0fbb866b5d",
     "hf_ds_6a34c6065edc6bacb0b36213",
@@ -5998,6 +6064,7 @@
     "hf_ds_69bd10117ce15b06bbea0357",
     "hf_ds_69be6056f46b7dff732d8c53",
     "hf_ds_69c94788f69be9b927cace92",
+    "hf_ds_69cec888d6ad2ec885b60a97",
     "hf_ds_69e7409e244b695efe87097a",
     "hf_ds_6a000179f854441c31227673",
     "hf_ds_6a153f136ea5882878c26693",
@@ -6079,6 +6146,7 @@
     "hf_ds_68beb76057ea4f948c293200",
     "hf_ds_68c6d459d95ef41da81c9b41",
     "hf_ds_68d557964414197cfe5a942a",
+    "hf_ds_68e763aa0328c8ce94f52aad",
     "hf_ds_68e8e70bd849e754caef8510",
     "hf_ds_692dc013741d7eb4efaf4b65",
     "hf_ds_6931046ceb0ce6e2002af81b",
@@ -6093,6 +6161,7 @@
     "hf_ds_69b53151d3cc52f95d53bcbb",
     "hf_ds_69bd10117ce15b06bbea0357",
     "hf_ds_69be6056f46b7dff732d8c53",
+    "hf_ds_69cec888d6ad2ec885b60a97",
     "hf_ds_69cf1925c61c6c0fbb866b5d",
     "hf_ds_69dae1cf769d72f81f71c82c",
     "hf_ds_69dea0a636a3f56ff6f91b7f",
@@ -6190,6 +6259,7 @@
     "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_antirez_deepseek-v4-gguf",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
+    "hf_joshuaswarren_SelfForge-35B",
     "hf_kindlingai_glm-5.3-exlr8-k2-k3-k4",
     "hf_strata-engine_Qwen4-35B-A3B-Strata"
   ],
@@ -6228,6 +6298,7 @@
     "hf_ds_698c9e10c98ef9ef0a6f27b3",
     "hf_ds_69be6056f46b7dff732d8c53",
     "hf_ds_69cf1925c61c6c0fbb866b5d",
+    "hf_ds_6b12cb77c35445edffde9b69",
     "hf_microsoft_Phi-3.5-vision-instruct"
   ],
   "multilinguality:monolingual": [
@@ -6253,7 +6324,8 @@
     "hf_ds_6469bc7cf51b56a285b7797b",
     "hf_ds_67cac990bdf9000d16109b38",
     "hf_ds_69be6056f46b7dff732d8c53",
-    "hf_ds_6a615c95fb10b1093e0ea9ed"
+    "hf_ds_6a615c95fb10b1093e0ea9ed",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "multimodal": [
     "hf_ds_669caf535bd3f749a3c87c11",
@@ -6693,6 +6765,7 @@
   ],
   "qwen4": [
     "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+    "hf_joshuaswarren_SelfForge-35B",
     "hf_strata-engine_Qwen4-35B-A3B-Strata"
   ],
   "rag": [
@@ -6944,6 +7017,7 @@
     "hf_ds_68c6d459d95ef41da81c9b41",
     "hf_ds_68d19889ef48faaef08b8710",
     "hf_ds_68d557964414197cfe5a942a",
+    "hf_ds_68e763aa0328c8ce94f52aad",
     "hf_ds_68e8e70bd849e754caef8510",
     "hf_ds_68e91443c366e5879388a4d4",
     "hf_ds_68f06f7cd53a33b04ceebb08",
@@ -7105,6 +7179,7 @@
     "hf_ds_6aed4ceaf1e7b1fa855ce572",
     "hf_ds_6af1e6a49048846d4ddb0578",
     "hf_ds_6af4258a4d4515274af21b61",
+    "hf_ds_6b12cb77c35445edffde9b69",
     "hf_ds_6b2091e67e6b6edf8047b7ac",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
     "hf_facebook_opt-125m",
@@ -7115,6 +7190,7 @@
     "hf_google_gemma-3-270m",
     "hf_hmellor_tiny-random-LlamaForCausalLM",
     "hf_ibm-granite_granite-4.1-8b",
+    "hf_joshuaswarren_SelfForge-35B",
     "hf_kindlingai_glm-5.3-exlr8-k2-k3-k4",
     "hf_llamafactory_tiny-random-Llama-3",
     "hf_meta-llama_Llama-3.1-8B-Instruct",
@@ -7285,6 +7361,7 @@
     "hf_google_gemma-3-270m",
     "hf_hmellor_tiny-random-LlamaForCausalLM",
     "hf_ibm-granite_granite-4.1-8b",
+    "hf_joshuaswarren_SelfForge-35B",
     "hf_llamafactory_tiny-random-Llama-3",
     "hf_meta-llama_Llama-3.1-8B-Instruct",
     "hf_meta-llama_Llama-3.2-1B-Instruct",
@@ -7346,6 +7423,9 @@
   "segmentation": [
     "hf_ds_6a622c79b2821966cdd3c17a"
   ],
+  "self-improving": [
+    "hf_joshuaswarren_SelfForge-35B"
+  ],
   "sentence-similarity": [
     "hf_Qwen_Qwen3-Embedding-0.6B",
     "hf_Qwen_Qwen3-Embedding-4B",
@@ -7396,6 +7476,7 @@
     "hf_ds_6826807a875b575a7ab09a99",
     "hf_ds_6859a511dbd17c5bad610ad2",
     "hf_ds_686743434bec712618e60217",
+    "hf_ds_68e763aa0328c8ce94f52aad",
     "hf_ds_68e8e70bd849e754caef8510",
     "hf_ds_6901510f85821f56ae6f5438",
     "hf_ds_69b0d60653fc22f5d5d3c07f",
@@ -7524,11 +7605,13 @@
     "hf_ds_6931046ceb0ce6e2002af81b",
     "hf_ds_6947232e01886522f0154ff9",
     "hf_ds_69c2419dda894d8e5757461f",
+    "hf_ds_69cec888d6ad2ec885b60a97",
     "hf_ds_6a1f3e49aa35c86b3f108f05",
     "hf_ds_6a34c6065edc6bacb0b36213",
     "hf_ds_6a409561222ffbb14f69924c",
     "hf_ds_6a589a522b06fed92d136d43",
-    "hf_ds_6a9b618da26f068ce99f0512"
+    "hf_ds_6a9b618da26f068ce99f0512",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "size_categories:n<1K": [
     "hf_ds_621ffdd236468d709f1825d5",
@@ -7628,6 +7711,9 @@
   ],
   "source_datasets:Western Australian Legislation": [
     "hf_ds_64980085fa9591cb3dc4d378"
+  ],
+  "source_datasets:allenai/WildChat-4.8M": [
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "source_datasets:conceptual-captions": [
     "hf_ds_64edb45c5c9245397fc83a26"
@@ -7746,7 +7832,8 @@
   "synthetic-data": [
     "hf_ds_6785649a41a64e1582b8bb05",
     "hf_ds_68affd4c9e92d6d7ab470166",
-    "hf_ds_69f0c6101cc98d8ac04c03cd"
+    "hf_ds_69f0c6101cc98d8ac04c03cd",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "system-one": [
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit"
@@ -7952,7 +8039,8 @@
     "hf_ds_6a6941268f214bd8f2a1221a",
     "hf_ds_6a80b0577ce7785d1c42af57",
     "hf_ds_6a8c52a903fa052d1016eb4a",
-    "hf_ds_6ad4893ea6e143550bed4f47"
+    "hf_ds_6ad4893ea6e143550bed4f47",
+    "hf_ds_6b12cb77c35445edffde9b69"
   ],
   "task_categories:text-retrieval": [
     "hf_ds_64980085fa9591cb3dc4d378",
@@ -8182,6 +8270,7 @@
     "hf_google_gemma-3-270m",
     "hf_hmellor_tiny-random-LlamaForCausalLM",
     "hf_ibm-granite_granite-4.1-8b",
+    "hf_joshuaswarren_SelfForge-35B",
     "hf_kindlingai_glm-5.3-exlr8-k2-k3-k4",
     "hf_llamafactory_tiny-random-Llama-3",
     "hf_meta-llama_Llama-3.1-8B-Instruct",

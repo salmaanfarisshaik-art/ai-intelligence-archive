@@ -715,6 +715,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.16433v4](http://arxiv.org/abs/2605.16433v4)
 
+## When Dynamics Shift, Robust Task Inference Wins: Offline Imitation Learning with Behavior Foundation Models Revisited
+- **ID**: arxiv_2605.17017v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.17017v2](http://arxiv.org/abs/2605.17017v2)
+
 ## Mechanisms of Misgeneralization in Physical Sequence Modeling
 - **ID**: arxiv_2605.20299v2
 - **Source**: ArXiv
@@ -1449,6 +1454,11 @@
 - **ID**: arxiv_2608.06352v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.06352v1](http://arxiv.org/abs/2608.06352v1)
+
+## CalibForge: Adversarial Solver Calibration for Scaling Learnable Terminal Tasks
+- **ID**: arxiv_2608.06352v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.06352v3](http://arxiv.org/abs/2608.06352v3)
 
 ## An Optimal Agnostic PAC Algorithm
 - **ID**: arxiv_2608.06363v1
@@ -2409,6 +2419,11 @@
 - **ID**: arxiv_2609.40361v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.40361v1](http://arxiv.org/abs/2609.40361v1)
+
+## The Life Cycle of a Massive Activation: Stochastic Birth, Weight-Decay-Driven Growth, and Competitive Consolidation
+- **ID**: arxiv_2610.00423v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.00423v3](http://arxiv.org/abs/2610.00423v3)
 
 ## Local Support Learning
 - **ID**: arxiv_2610.02126v1
@@ -4039,4 +4054,29 @@
 - **ID**: arxiv_2612.33636v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.33636v1](http://arxiv.org/abs/2612.33636v1)
+
+## Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks
+- **ID**: arxiv_2612.35406v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35406v1](http://arxiv.org/abs/2612.35406v1)
+
+## Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable
+- **ID**: arxiv_2612.35423v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35423v1](http://arxiv.org/abs/2612.35423v1)
+
+## Intellect-4
+- **ID**: arxiv_2612.35428v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35428v1](http://arxiv.org/abs/2612.35428v1)
+
+## LLM Agents Can Beat Commercial EDA Tool from Scratch
+- **ID**: arxiv_2612.35488v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35488v1](http://arxiv.org/abs/2612.35488v1)
+
+## OmegaLoop: Towards Scalable Deep Looping in Language Models
+- **ID**: arxiv_2612.35519v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35519v1](http://arxiv.org/abs/2612.35519v1)
 

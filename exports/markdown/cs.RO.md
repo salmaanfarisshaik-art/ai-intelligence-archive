@@ -1615,6 +1615,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.22782v1](http://arxiv.org/abs/2612.22782v1)
 
+## AtomHarness: Atomic-Level Harnessing for Efficient Robot-Use Agents
+- **ID**: arxiv_2612.22959v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22959v2](http://arxiv.org/abs/2612.22959v2)
+
 ## Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality
 - **ID**: arxiv_2612.24210v1
 - **Source**: ArXiv
@@ -1724,4 +1729,14 @@
 - **ID**: arxiv_2612.33665v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.33665v1](http://arxiv.org/abs/2612.33665v1)
+
+## RoboVIF: Do Robots Follow What They Are Shown?
+- **ID**: arxiv_2612.35352v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35352v1](http://arxiv.org/abs/2612.35352v1)
+
+## DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation
+- **ID**: arxiv_2612.35449v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35449v1](http://arxiv.org/abs/2612.35449v1)
 

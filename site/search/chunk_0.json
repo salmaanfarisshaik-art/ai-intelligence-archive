@@ -2498,6 +2498,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_unsloth_qwen3_30b_a3b_128k_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_unsloth_qwen3_30b_a3b_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -4942,6 +4947,13 @@
       "score": 1.5
     }
   ],
+  "02151": [
+    {
+      "entity_id": "dataset_ai_safety_institute_agentharm",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
   "02155": [
     {
       "entity_id": "dataset_databricks_databricks_dolly_15k",
@@ -5491,6 +5503,11 @@
       "score": 2.5
     },
     {
+      "entity_id": "dataset_huggingfacetb_dclm_edu",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_huggingfacetb_finemath",
       "match_type": "exact",
       "score": 1.5
@@ -5587,6 +5604,11 @@
       "entity_id": "model_xylolabs_gemma_4_12b_it_gguf",
       "match_type": "exact",
       "score": 1.5
+    },
+    {
+      "entity_id": "model_xylolabs_gemma_4_e2b_gguf",
+      "match_type": "exact",
+      "score": 1.5
     }
   ],
   "02782": [
@@ -5679,17 +5701,7 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_rezzzq_rscd_1million",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
       "match_type": "exact",
       "score": 1.0
     }
@@ -7530,11 +7542,6 @@
   ],
   "041": [
     {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_beifengdo_electronic_books",
       "match_type": "exact",
       "score": 1.0
@@ -7546,11 +7553,6 @@
     },
     {
       "entity_id": "dataset_thanhnew2001_vietsuperspeech",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
       "match_type": "exact",
       "score": 1.0
     }
@@ -7594,6 +7596,11 @@
     },
     {
       "entity_id": "model_bartowski_thudm_glm_4_32b_0414_gguf",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "model_unsloth_glm_4_32b_0414_gguf",
       "match_type": "exact",
       "score": 2.0
     },
@@ -7961,6 +7968,13 @@
       "score": 1.5
     }
   ],
+  "044642z": [
+    {
+      "entity_id": "dataset_twangodev_librivox_mirror",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "04473": [
     {
       "entity_id": "model_zenosai_monkeyocrv2_b_parsing",
@@ -8162,6 +8176,16 @@
     },
     {
       "entity_id": "alpaca_-7457987344318941334",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6ac0c8249057bb51ee0f006b",
       "match_type": "exact",
       "score": 1.0
     }
@@ -11123,6 +11147,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_mteb_sts22_crosslingual_sts",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_mteb_stsbenchmark_sts",
       "match_type": "exact",
       "score": 1.5
@@ -12548,11 +12577,6 @@
       "entity_id": "dataset_airoa_org_airoa_moma_5k",
       "match_type": "exact",
       "score": 1.0
-    },
-    {
-      "entity_id": "dataset_anamnesis_data_clinical_trials_history",
-      "match_type": "exact",
-      "score": 1.0
     }
   ],
   "08417": [
@@ -13172,6 +13196,13 @@
   "09012": [
     {
       "entity_id": "model_chbae624_vllm_translategemma_12b_it",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
+  "09024": [
+    {
+      "entity_id": "dataset_ai_safety_institute_agentharm",
       "match_type": "exact",
       "score": 1.5
     }

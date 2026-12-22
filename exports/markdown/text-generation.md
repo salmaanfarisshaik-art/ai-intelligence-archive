@@ -1228,7 +1228,7 @@
 - **ID**: hf_Qwen_Qwen2.5-7B-Instruct
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct)
-- **Tags**: arxiv:2309.00071, arxiv:2407.10671, base_model:Qwen/Qwen2.5-7B, base_model:finetune:Qwen/Qwen2.5-7B, chat, conversational, deploy:azure, deploy:sagemaker, en, endpoints_compatible, eval-results, license:apache-2.0, qwen2, region:us, safetensors, text-generation, text-generation-inference, transformers
+- **Tags**: arxiv:2309.00071, arxiv:2407.10671, base_model:Qwen/Qwen2.5-7B, base_model:finetune:Qwen/Qwen2.5-7B, chat, conversational, deploy:sagemaker, en, endpoints_compatible, eval-results, license:apache-2.0, qwen2, region:us, safetensors, text-generation, text-generation-inference, transformers
 
 ## Qwen/Qwen2.5-7B-Instruct-1M
 - **ID**: hf_Qwen_Qwen2.5-7B-Instruct-1M
@@ -1400,7 +1400,7 @@
 - **ID**: hf_Qwen_Qwen3-1.7B
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/Qwen/Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B)
-- **Tags**: arxiv:2505.09388, base_model:Qwen/Qwen3-1.7B-Base, base_model:finetune:Qwen/Qwen3-1.7B-Base, conversational, deploy:azure, deploy:sagemaker, endpoints_compatible, license:apache-2.0, qwen3, region:us, safetensors, text-generation, text-generation-inference, transformers
+- **Tags**: arxiv:2505.09388, base_model:Qwen/Qwen3-1.7B-Base, base_model:finetune:Qwen/Qwen3-1.7B-Base, conversational, deploy:sagemaker, endpoints_compatible, license:apache-2.0, qwen3, region:us, safetensors, text-generation, text-generation-inference, transformers
 
 ## Qwen/Qwen3-1.7B-Base
 - **ID**: hf_Qwen_Qwen3-1.7B-Base
@@ -1537,7 +1537,7 @@
 - **ID**: hf_Qwen_Qwen3-4B
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/Qwen/Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B)
-- **Tags**: arxiv:2309.00071, arxiv:2505.09388, base_model:Qwen/Qwen3-4B-Base, base_model:finetune:Qwen/Qwen3-4B-Base, conversational, deploy:azure, deploy:sagemaker, endpoints_compatible, license:apache-2.0, qwen3, region:us, safetensors, text-generation, text-generation-inference, transformers
+- **Tags**: arxiv:2309.00071, arxiv:2505.09388, base_model:Qwen/Qwen3-4B-Base, base_model:finetune:Qwen/Qwen3-4B-Base, conversational, deploy:sagemaker, endpoints_compatible, license:apache-2.0, qwen3, region:us, safetensors, text-generation, text-generation-inference, transformers
 
 ## Qwen/Qwen3-4B-AWQ
 - **ID**: hf_Qwen_Qwen3-4B-AWQ
@@ -1571,7 +1571,7 @@
 - **ID**: hf_Qwen_Qwen3-4B-Instruct-2507-FP8
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507-FP8](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507-FP8)
-- **Tags**: arxiv:2505.09388, base_model:Qwen/Qwen3-4B-Instruct-2507, base_model:quantized:Qwen/Qwen3-4B-Instruct-2507, conversational, deploy:azure, endpoints_compatible, fp8, license:apache-2.0, qwen3, region:us, safetensors, text-generation, text-generation-inference, transformers
+- **Tags**: arxiv:2505.09388, base_model:Qwen/Qwen3-4B-Instruct-2507, base_model:quantized:Qwen/Qwen3-4B-Instruct-2507, conversational, endpoints_compatible, fp8, license:apache-2.0, qwen3, region:us, safetensors, text-generation, text-generation-inference, transformers
 
 ## Qwen/Qwen3-4B-MLX-4bit
 - **ID**: hf_Qwen_Qwen3-4B-MLX-4bit
@@ -1592,7 +1592,7 @@
 - **ID**: hf_Qwen_Qwen3-8B
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B)
-- **Tags**: arxiv:2309.00071, arxiv:2505.09388, base_model:Qwen/Qwen3-8B-Base, base_model:finetune:Qwen/Qwen3-8B-Base, conversational, deploy:azure, deploy:sagemaker, endpoints_compatible, eval-results, license:apache-2.0, qwen3, region:us, safetensors, text-generation, text-generation-inference, transformers
+- **Tags**: arxiv:2309.00071, arxiv:2505.09388, base_model:Qwen/Qwen3-8B-Base, base_model:finetune:Qwen/Qwen3-8B-Base, conversational, deploy:sagemaker, endpoints_compatible, eval-results, license:apache-2.0, qwen3, region:us, safetensors, text-generation, text-generation-inference, transformers
 
 ## Qwen/Qwen3-8B-AWQ
 - **ID**: hf_Qwen_Qwen3-8B-AWQ
@@ -2660,7 +2660,7 @@
 - **ID**: hf_facebook_opt-125m
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/facebook/opt-125m](https://huggingface.co/facebook/opt-125m)
-- **Tags**: arxiv:2005.14165, arxiv:2205.01068, deploy:azure, en, jax, license:other, opt, pytorch, region:us, text-generation, text-generation-inference, tf, transformers
+- **Tags**: arxiv:2005.14165, arxiv:2205.01068, en, jax, license:other, opt, pytorch, region:us, text-generation, text-generation-inference, tf, transformers
 
 ## facebook/opt-2.7b
 - **ID**: hf_facebook_opt-2.7b
@@ -3113,6 +3113,12 @@
 - **ID**: hf_jinaai_ReaderLM-v2
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/jinaai/ReaderLM-v2](https://huggingface.co/jinaai/ReaderLM-v2)
+
+## joshuaswarren/SelfForge-35B
+- **ID**: hf_joshuaswarren_SelfForge-35B
+- **Source**: Hugging Face
+- **URL**: [https://huggingface.co/joshuaswarren/SelfForge-35B](https://huggingface.co/joshuaswarren/SelfForge-35B)
+- **Tags**: base_model:Qwen/Qwen4-35B-A3B, base_model:adapter:Qwen/Qwen4-35B-A3B, code, coding, conversational, cuda, en, endpoints_compatible, gguf, imatrix, license:apache-2.0, local-ai, lora, moe, qwen4, region:us, safetensors, self-improving, text-generation
 
 ## kaitchup/Phi-3-mini-4k-instruct-gptq-4bit
 - **ID**: hf_kaitchup_Phi-3-mini-4k-instruct-gptq-4bit
@@ -4096,7 +4102,7 @@
 - **ID**: hf_nvidia_Qwen3.6-35B-A3B-NVFP4
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/nvidia/Qwen3.6-35B-A3B-NVFP4](https://huggingface.co/nvidia/Qwen3.6-35B-A3B-NVFP4)
-- **Tags**: 8-bit, FP4, Model Optimizer, ModelOpt, Qwen3.6, base_model:Qwen/Qwen3.6-35B-A3B, base_model:quantized:Qwen/Qwen3.6-35B-A3B, conversational, deploy:azure, deploy:sagemaker, fp4, license:apache-2.0, modelopt, nvidia, quantized, qwen3_5_moe, region:us, safetensors, text-generation
+- **Tags**: 8-bit, FP4, Model Optimizer, ModelOpt, Qwen3.6, base_model:Qwen/Qwen3.6-35B-A3B, base_model:quantized:Qwen/Qwen3.6-35B-A3B, conversational, deploy:sagemaker, fp4, license:apache-2.0, modelopt, nvidia, quantized, qwen3_5_moe, region:us, safetensors, text-generation
 
 ## nvidia/diffusiongemma-26B-A4B-it-NVFP4
 - **ID**: hf_nvidia_diffusiongemma-26B-A4B-it-NVFP4
@@ -4117,7 +4123,7 @@
 - **ID**: hf_openai-community_gpt2
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/openai-community/gpt2](https://huggingface.co/openai-community/gpt2)
-- **Tags**: deploy:azure, doi:10.57967/hf/0039, en, endpoints_compatible, exbert, gpt2, jax, license:mit, onnx, pytorch, region:us, rust, safetensors, text-generation, text-generation-inference, tf, tflite, transformers
+- **Tags**: doi:10.57967/hf/0039, en, endpoints_compatible, exbert, gpt2, jax, license:mit, onnx, pytorch, region:us, rust, safetensors, text-generation, text-generation-inference, tf, tflite, transformers
 
 ## openai-community/gpt2-large
 - **ID**: hf_openai-community_gpt2-large

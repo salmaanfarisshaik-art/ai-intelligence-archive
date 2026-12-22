@@ -6205,10 +6205,20 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.17262v1](http://arxiv.org/abs/2612.17262v1)
 
+## Combinatorial grammar without lexical conservation in the Voynich codex
+- **ID**: arxiv_2612.17262v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17262v2](http://arxiv.org/abs/2612.17262v2)
+
 ## ATLAS: Agentic ASR Tuning for Research Labor Scaling
 - **ID**: arxiv_2612.17287v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.17287v1](http://arxiv.org/abs/2612.17287v1)
+
+## EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents
+- **ID**: arxiv_2612.17597v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.17597v3](http://arxiv.org/abs/2612.17597v3)
 
 ## Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges
 - **ID**: arxiv_2612.18915v1
@@ -6404,4 +6414,19 @@
 - **ID**: arxiv_2612.33654v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.33654v1](http://arxiv.org/abs/2612.33654v1)
+
+## The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation
+- **ID**: arxiv_2612.35459v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35459v1](http://arxiv.org/abs/2612.35459v1)
+
+## Signals and Limits of Black-Box Text Watermark Detection
+- **ID**: arxiv_2612.35509v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35509v1](http://arxiv.org/abs/2612.35509v1)
+
+## StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache
+- **ID**: arxiv_2612.35527v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35527v1](http://arxiv.org/abs/2612.35527v1)
 
