@@ -1716,6 +1716,11 @@
 - **URL**: [https://openai.com/index/chatgpt-expanding-world-of-work](https://openai.com/index/chatgpt-expanding-world-of-work)
 
 ## 
+- **ID**: rss_https://openai.com/index/chatgpt-financial-services-updates
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/chatgpt-financial-services-updates](https://openai.com/index/chatgpt-financial-services-updates)
+
+## 
 - **ID**: rss_https://openai.com/index/chatgpt-for-academic-researchers
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/chatgpt-for-academic-researchers](https://openai.com/index/chatgpt-for-academic-researchers)
@@ -5756,6 +5761,11 @@
 - **URL**: [https://openai.com/index/openai-residency](https://openai.com/index/openai-residency)
 
 ## 
+- **ID**: rss_https://openai.com/index/openai-safety-cases-update
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/openai-safety-cases-update](https://openai.com/index/openai-safety-cases-update)
+
+## 
 - **ID**: rss_https://openai.com/index/openai-safety-update
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/openai-safety-update](https://openai.com/index/openai-safety-update)
@@ -5869,6 +5879,11 @@
 - **ID**: rss_https://openai.com/index/openai-welcomes-cfo-cpo
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/openai-welcomes-cfo-cpo](https://openai.com/index/openai-welcomes-cfo-cpo)
+
+## 
+- **ID**: rss_https://openai.com/index/opening-an-openai-office-in-canada
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/opening-an-openai-office-in-canada](https://openai.com/index/opening-an-openai-office-in-canada)
 
 ## 
 - **ID**: rss_https://openai.com/index/operator-system-card

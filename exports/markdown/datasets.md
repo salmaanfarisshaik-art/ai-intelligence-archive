@@ -293,6 +293,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_ai_safety_institute_agentharm
+- **Source**: 
+
+## 
 - **ID**: dataset_aieda_idata
 - **Source**: 
 
@@ -674,6 +678,10 @@
 
 ## 
 - **ID**: dataset_andlyu_public_yam_runs
+- **Source**: 
+
+## 
+- **ID**: dataset_andrecatarino_sage_decode_artifacts
 - **Source**: 
 
 ## 
@@ -1965,6 +1973,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_chuchuchu1_quant_rag_data
+- **Source**: 
+
+## 
 - **ID**: dataset_chuhaojie_meld
 - **Source**: 
 
@@ -2146,6 +2158,10 @@
 
 ## 
 - **ID**: dataset_comfoa_knowledge_map_shards
+- **Source**: 
+
+## 
+- **ID**: dataset_commaai_commacarsegments
 - **Source**: 
 
 ## 
@@ -4017,6 +4033,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_heitorrosa_cvm_corpus
+- **Source**: 
+
+## 
 - **ID**: dataset_helenqu_genpairs
 - **Source**: 
 
@@ -4534,6 +4554,10 @@
 
 ## 
 - **ID**: dataset_huggingfaceswarms_swarmchat_v8
+- **Source**: 
+
+## 
+- **ID**: dataset_huggingfacetb_dclm_edu
 - **Source**: 
 
 ## 
@@ -7005,6 +7029,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_lab260_balalaika_sft
+- **Source**: 
+
+## 
 - **ID**: dataset_lab260_balalaika_sft_rover7_punct
 - **Source**: 
 
@@ -7354,6 +7382,10 @@
 
 ## 
 - **ID**: dataset_lite_coder_litecoder_terminal_sft
+- **Source**: 
+
+## 
+- **ID**: dataset_lite_coder_litecoder_terminal_world_model_sft
 - **Source**: 
 
 ## 
@@ -8398,6 +8430,10 @@
 
 ## 
 - **ID**: dataset_mteb_sts12_sts
+- **Source**: 
+
+## 
+- **ID**: dataset_mteb_sts22_crosslingual_sts
 - **Source**: 
 
 ## 
@@ -10325,6 +10361,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_recursal_superwikiimage_7m
+- **Source**: 
+
+## 
 - **ID**: dataset_refvideo6m_refvideo6m
 - **Source**: 
 
@@ -11977,6 +12017,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_topgunm_video_log
+- **Source**: 
+
+## 
 - **ID**: dataset_torc_robotics_truckdrive
 - **Source**: 
 
@@ -12106,6 +12150,10 @@
 
 ## 
 - **ID**: dataset_tuxifan_ubuntuirc
+- **Source**: 
+
+## 
+- **ID**: dataset_twangodev_librivox_mirror
 - **Source**: 
 
 ## 
@@ -12374,6 +12422,10 @@
 
 ## 
 - **ID**: dataset_vlm2vec_mvbench
+- **Source**: 
+
+## 
+- **ID**: dataset_voiceofml_jiefangjunbao
 - **Source**: 
 
 ## 
@@ -13018,6 +13070,10 @@
 
 ## 
 - **ID**: dataset_yshh525_rho_internalize_v1_20261021
+- **Source**: 
+
+## 
+- **ID**: dataset_yshh525_rho_pf1_20261113
 - **Source**: 
 
 ## 

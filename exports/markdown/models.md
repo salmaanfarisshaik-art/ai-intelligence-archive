@@ -1536,6 +1536,10 @@
 - **ID**: model_crashoverridex_quillan_ronin
 - **Source**: 
 
+## CrowdGPT/Crowd-v1.5
+- **ID**: model_crowdgpt_crowd_v1_5
+- **Source**: 
+
 ## crusoeai/DeepSeek-V4-Flash-BF16
 - **ID**: model_crusoeai_deepseek_v4_flash_bf16
 - **Source**: 
@@ -2370,6 +2374,10 @@
 
 ## FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF
 - **ID**: model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v2_gguf
+- **Source**: 
+
+## FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V3-GGUF
+- **ID**: model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v3_gguf
 - **Source**: 
 
 ## farbodtavakkoli/OTel-2.0-Decision-26B-A4B-4bit
@@ -3434,6 +3442,10 @@
 
 ## joshuaswarren/SelfForge-35B
 - **ID**: model_joshuaswarren_selfforge_35b
+- **Source**: 
+
+## Jpluethe/Nemotron-Labs-Cascade-3-30B-A3B-GGUF
+- **ID**: model_jpluethe_nemotron_labs_cascade_3_30b_a3b_gguf
 - **Source**: 
 
 ## JSon-AI/Qwen3.8-Flash-Next-Basalt-Uncensored
@@ -5188,6 +5200,10 @@
 - **ID**: model_nerkyor_qwen3_8_27b_efficientthink_uncensored_k3_opus5_grok4_6_gpt5_6sol_sft_simpo_dflash2
 - **Source**: 
 
+## netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF
+- **ID**: model_netprojects_nemotron_labs_cascade_3_30b_a3b_gguf
+- **Source**: 
+
 ## neuralcrew/neutrino-instruct
 - **ID**: model_neuralcrew_neutrino_instruct
 - **Source**: 
@@ -6110,6 +6126,10 @@
 
 ## owao/Nanbeige4.2-3B-GGUF
 - **ID**: model_owao_nanbeige4_2_3b_gguf
+- **Source**: 
+
+## ox-ox/NemoChonk-Nano-95B-A7B-Preview-GGUF
+- **ID**: model_ox_ox_nemochonk_nano_95b_a7b_preview_gguf
 - **Source**: 
 
 ## parasail-ai/GritLM-7B-vllm
@@ -7464,6 +7484,10 @@
 - **ID**: model_s_batman_ornith_1_0_35b_nvfp4_mtp_gguf
 - **Source**: 
 
+## sabicap/sabi-noema-1.5-GGUF
+- **ID**: model_sabicap_sabi_noema_1_5_gguf
+- **Source**: 
+
 ## sahilchachra/gemma-4-12B-coder-fable5-composer2.5-AWQ
 - **ID**: model_sahilchachra_gemma_4_12b_coder_fable5_composer2_5_awq
 - **Source**: 
@@ -7854,6 +7878,10 @@
 
 ## syvai/plapre-nano
 - **ID**: model_syvai_plapre_nano
+- **Source**: 
+
+## t8star/OpenUncensored-DeepSeek-V4.1-Flash-1214-native-GGUF
+- **ID**: model_t8star_openuncensored_deepseek_v4_1_flash_1214_native_gguf
 - **Source**: 
 
 ## t-tech/T-lite-it-2.1
@@ -8460,6 +8488,10 @@
 - **ID**: model_unsloth_gemma_3_270m_it_gguf
 - **Source**: 
 
+## unsloth/GLM-4-32B-0414-GGUF
+- **ID**: model_unsloth_glm_4_32b_0414_gguf
+- **Source**: 
+
 ## unsloth/GLM-4.5-Air
 - **ID**: model_unsloth_glm_4_5_air
 - **Source**: 
@@ -8834,6 +8866,10 @@
 
 ## unsloth/Qwen3-235B-A22B-Instruct-2507-GGUF
 - **ID**: model_unsloth_qwen3_235b_a22b_instruct_2507_gguf
+- **Source**: 
+
+## unsloth/Qwen3-30B-A3B-128K-GGUF
+- **ID**: model_unsloth_qwen3_30b_a3b_128k_gguf
 - **Source**: 
 
 ## unsloth/Qwen3-30B-A3B-GGUF
@@ -9234,6 +9270,10 @@
 
 ## Xylolabs/gemma-4-12B-it-GGUF
 - **ID**: model_xylolabs_gemma_4_12b_it_gguf
+- **Source**: 
+
+## Xylolabs/gemma-4-E2B-GGUF
+- **ID**: model_xylolabs_gemma_4_e2b_gguf
 - **Source**: 
 
 ## Xylolabs/gemma-4-E2B-it-GGUF
