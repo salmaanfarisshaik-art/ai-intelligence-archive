@@ -145,6 +145,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2510.19299v2](http://arxiv.org/abs/2510.19299v2)
 
+## Cost-Effective Communication: An Auction-based Method for Language Agent Interaction
+- **ID**: arxiv_2511.13193v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2511.13193v4](http://arxiv.org/abs/2511.13193v4)
+
 ## ChemVTS-Bench: Evaluating Visual-Textual-Symbolic Reasoning of Multimodal Large Language Models in Chemistry
 - **ID**: arxiv_2511.17909v2
 - **Source**: ArXiv
@@ -6715,6 +6720,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.33699v1](http://arxiv.org/abs/2612.33699v1)
 
+## CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents
+- **ID**: arxiv_2612.35114v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35114v2](http://arxiv.org/abs/2612.35114v2)
+
 ## BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout
 - **ID**: arxiv_2612.35410v1
 - **Source**: ArXiv
@@ -6739,4 +6749,19 @@
 - **ID**: arxiv_2612.35479v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.35479v1](http://arxiv.org/abs/2612.35479v1)
+
+## AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference
+- **ID**: arxiv_2612.37607v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37607v1](http://arxiv.org/abs/2612.37607v1)
+
+## Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information
+- **ID**: arxiv_2612.37674v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37674v1](http://arxiv.org/abs/2612.37674v1)
+
+## Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions
+- **ID**: arxiv_2612.37726v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37726v1](http://arxiv.org/abs/2612.37726v1)
 

@@ -55,3 +55,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.09848v1](http://arxiv.org/abs/2611.09848v1)
 
+## ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding
+- **ID**: arxiv_2612.37644v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37644v1](http://arxiv.org/abs/2612.37644v1)
+

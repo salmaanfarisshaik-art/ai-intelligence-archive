@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2512.00812v3",
+  "schema_version": "1.0",
+  "name": "Causal Invariance and Counterfactual Learning Driven Cooperative Game for Multi-Label Classification",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2512.00812v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2512.00812v3",
+    "updated": "2026-12-22T18:29:06Z",
+    "published": "2025-11-30T09:39:43Z",
+    "title": "Causal Invariance and Counterfactual Learning Driven Cooperative Game for Multi-Label Classification",
+    "summary": "Multi-label classification (MLC) remains vulnerable to label imbalance, spurious correlations, and distribution shifts, challenges that are particularly detrimental to rare label prediction. To address these limitations, we introduce the Causal Cooperative Game (CCG) framework, which conceptualizes MLC as a cooperative multi-player interaction. CCG unifies explicit causal discovery via Neural Structural Equation Models with a counterfactual curiosity reward to drive robust feature learning. Furthermore, it incorporates a causal invariance loss to ensure generalization across diverse environments, complemented by a specialized enhancement strategy for rare labels. Extensive benchmarking demonstrates that CCG substantially outperforms strong baselines in both rare label prediction and overall robustness. Through rigorous ablation studies and qualitative analysis, we validate the efficacy and interpretability of our components, underscoring the potential of synergizing causal inference with cooperative game theory for advancing multi-label learning.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-23T08:20:41Z",
+  "last_updated": "2026-12-22T18:29:06Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2512.00812v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -160,6 +160,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2505.13225v3](http://arxiv.org/abs/2505.13225v3)
 
+## Single-Photon LiDAR Depth and Reflectivity Estimation for Low-Flux Dynamic Scenes
+- **ID**: arxiv_2505.13250v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2505.13250v2](http://arxiv.org/abs/2505.13250v2)
+
 ## Tracking the Flight: Exploring a Computational Framework for Analyzing Escape Responses in Plains Zebra (Equus quagga)
 - **ID**: arxiv_2505.16882v3
 - **Source**: ArXiv
@@ -459,6 +464,11 @@
 - **ID**: arxiv_2511.05575v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2511.05575v2](http://arxiv.org/abs/2511.05575v2)
+
+## 3DAlign-DAER: Dynamic Attention Policy and Efficient Retrieval Strategy for Fine-grained 3D-Text Alignment at Scale
+- **ID**: arxiv_2511.13211v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2511.13211v4](http://arxiv.org/abs/2511.13211v4)
 
 ## RISE: Single Static Radar-based Indoor Scene Understanding
 - **ID**: arxiv_2511.14019v4
@@ -8275,6 +8285,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.08342v1](http://arxiv.org/abs/2611.08342v1)
 
+## 4D Point Splatting for mmWave Radar Micro-Doppler Differentiable Rendering and Novel Motion Synthesis
+- **ID**: arxiv_2611.08342v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.08342v2](http://arxiv.org/abs/2611.08342v2)
+
 ## USB Gym: A Gymnasium Testbed for Closed-Loop Ultrasound View Matching
 - **ID**: arxiv_2611.08352v1
 - **Source**: ArXiv
@@ -8539,6 +8554,11 @@
 - **ID**: arxiv_2611.15968v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.15968v2](http://arxiv.org/abs/2611.15968v2)
+
+## DEDCA: Test-Time Adaptation for Generalized AI-Generated Image Detection
+- **ID**: arxiv_2611.16307v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.16307v2](http://arxiv.org/abs/2611.16307v2)
 
 ## SpotDiff: A Plug-and-Play Framework for Zero-Shot Change Detection in Remote Sensing Imagery
 - **ID**: arxiv_2611.17172v1
@@ -11229,4 +11249,84 @@
 - **ID**: arxiv_2612.35528v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.35528v1](http://arxiv.org/abs/2612.35528v1)
+
+## MORSE: Moving-Object Segmentation and Metric Localization via Radar-Visual Bundle Adjustment
+- **ID**: arxiv_2612.37628v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37628v1](http://arxiv.org/abs/2612.37628v1)
+
+## Trust, but Countersign: Building the Laboratory Around Pathology Agents
+- **ID**: arxiv_2612.37636v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37636v1](http://arxiv.org/abs/2612.37636v1)
+
+## Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media
+- **ID**: arxiv_2612.37678v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37678v1](http://arxiv.org/abs/2612.37678v1)
+
+## VoxWM: A Self-Evolving Voxel World Model
+- **ID**: arxiv_2612.37697v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37697v1](http://arxiv.org/abs/2612.37697v1)
+
+## Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures
+- **ID**: arxiv_2612.37699v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37699v1](http://arxiv.org/abs/2612.37699v1)
+
+## Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models
+- **ID**: arxiv_2612.37707v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37707v1](http://arxiv.org/abs/2612.37707v1)
+
+## Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing
+- **ID**: arxiv_2612.37715v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37715v1](http://arxiv.org/abs/2612.37715v1)
+
+## Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking
+- **ID**: arxiv_2612.37717v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37717v1](http://arxiv.org/abs/2612.37717v1)
+
+## CompSteer: Controllable Video Compositing via Spatiotemporal Interaction Maps
+- **ID**: arxiv_2612.37723v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37723v1](http://arxiv.org/abs/2612.37723v1)
+
+## Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies
+- **ID**: arxiv_2612.37735v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37735v1](http://arxiv.org/abs/2612.37735v1)
+
+## Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction
+- **ID**: arxiv_2612.37736v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37736v1](http://arxiv.org/abs/2612.37736v1)
+
+## VOVR: Effective Vision-Only Video Restoration
+- **ID**: arxiv_2612.37737v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37737v1](http://arxiv.org/abs/2612.37737v1)
+
+## CoWTracker2: Motion-Aware Sparse Point Tracking by Warping
+- **ID**: arxiv_2612.37752v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37752v1](http://arxiv.org/abs/2612.37752v1)
+
+## UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation
+- **ID**: arxiv_2612.37753v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37753v1](http://arxiv.org/abs/2612.37753v1)
+
+## EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations
+- **ID**: arxiv_2612.37754v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37754v1](http://arxiv.org/abs/2612.37754v1)
+
+## ConvNets Beat Transformers in Parameter-Matched Looped Vision Models
+- **ID**: arxiv_2612.37755v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37755v1](http://arxiv.org/abs/2612.37755v1)
 

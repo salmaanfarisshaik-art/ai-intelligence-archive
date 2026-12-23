@@ -25,3 +25,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.03234v1](http://arxiv.org/abs/2610.03234v1)
 
+## FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation
+- **ID**: arxiv_2612.37731v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37731v1](http://arxiv.org/abs/2612.37731v1)
+

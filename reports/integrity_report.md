@@ -2,8 +2,8 @@
 # Repository Integrity Report
 
 **Status:** unhealthy
-**Generated:** 2026-12-23T01:03:22.319390+00:00
-**Warnings:** 7352
+**Generated:** 2026-12-23T08:21:00.200018+00:00
+**Warnings:** 7403
 **Errors:** 331
 
 ## Issues
@@ -451,6 +451,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2505.01353v3
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2505.01583v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2505.02024v4
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2505.02763v3
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2505.02779v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2505.02779v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2505.04997v3
@@ -464,6 +465,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2505.12532v3
 - **[WARNING]** `cross_links`: Orphaned graph edge target: docs/peft
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2505.13225v3
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2505.13250v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2505.16882v3
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2505.17214v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2505.17674v3
@@ -652,6 +654,8 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2511.11934v4
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2511.12265v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2511.12290v2
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2511.13193v4
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2511.13211v4
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2511.13640v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2511.14019v4
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2511.14159v4
@@ -670,6 +674,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2511.22226v3
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2511.22842v3
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2512.00807v2
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2512.00812v3
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2512.00911v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2512.00939v3
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2512.01067v3
@@ -682,6 +687,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2512.05025v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2512.05117v3
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2512.05126v2
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2512.05288v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2512.05414v4
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2512.05610v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2512.05965v2
@@ -3473,6 +3479,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.01584v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.01587v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.01588v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.01588v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.01591v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.01595v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.01597v1
@@ -4328,6 +4335,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.32868v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.33043v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.33563v2
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.33720v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.33875v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.33964v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.34241v2
@@ -4382,6 +4390,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.35751v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.35759v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.35760v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.35760v3
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.35764v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.35765v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.35767v1
@@ -4517,6 +4526,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.40361v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2609.40362v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.00423v3
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.00904v4
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.01054v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.01352v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.01921v2
@@ -4727,6 +4737,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.09552v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.09552v3
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.09838v2
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.09920v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.10181v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.10232v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.10235v3
@@ -5548,6 +5559,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.37662v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.37666v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.37668v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.37741v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.37826v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.37973v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2610.38214v2
@@ -5810,6 +5822,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2611.07920v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2611.08341v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2611.08342v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2611.08342v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2611.08352v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2611.08359v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2611.08360v1
@@ -6007,6 +6020,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2611.15844v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2611.15920v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2611.15968v2
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2611.16307v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2611.16318v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2611.16728v3
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2611.16843v2
@@ -7259,6 +7273,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.29448v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.29449v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.29450v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.30247v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.31142v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.31144v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.31152v1
@@ -7319,6 +7334,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.33673v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.33696v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.33699v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.35114v2
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.35352v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.35353v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.35367v1
@@ -7356,6 +7372,41 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.35525v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.35527v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.35528v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37607v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37610v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37611v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37616v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37618v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37619v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37620v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37628v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37633v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37636v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37644v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37647v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37651v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37656v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37660v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37674v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37678v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37685v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37697v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37699v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37707v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37715v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37717v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37723v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37726v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37731v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37735v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37736v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37737v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37744v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: collections/Transl
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37752v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37753v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37754v1
+- **[WARNING]** `cross_links`: Orphaned graph edge target: 2612.37755v1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/uoft-cs
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/abisee
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/tau

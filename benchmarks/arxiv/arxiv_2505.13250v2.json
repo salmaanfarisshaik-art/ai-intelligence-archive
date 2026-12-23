@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2505.13250v2",
+  "schema_version": "1.0",
+  "name": "Single-Photon LiDAR Depth and Reflectivity Estimation for Low-Flux Dynamic Scenes",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2505.13250v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2505.13250v2",
+    "updated": "2026-12-22T18:16:13Z",
+    "published": "2025-05-19T15:33:28Z",
+    "title": "Single-Photon LiDAR Depth and Reflectivity Estimation for Low-Flux Dynamic Scenes",
+    "summary": "Single-Photon LiDAR (SP-LiDAR) enables high-precision 3D vision, but reconstruction in dynamic, low-light scenes faces a trade-off between photon efficiency and motion fidelity. At short exposure times, fewer than one timestamped detection per pixel per frame is recorded, leaving most bins of a conventional temporal histogram empty and causing peak-based estimation to suffer from high variance and frequent outliers. Longer exposures raise the photon budget at the cost of severe motion blur. We instead process raw timestamp streams as discrete-time point processes, jointly recovering depth and effective reflectivity without temporal binning. On this representation, we build SPLiDER (Single-Photon LiDAR Joint Depth and Reflectivity Estimation), a joint cross-modal network whose dual-channel attention exploits structural correlation between depth and reflectivity. SPLiDER draws information from a motion-aligned burst rather than a single sparse frame. Across transverse scene motions of 1-7 pixels between consecutive frames and nominal high, moderate, and low signal-to-background ratio (SBR) regimes (approximately 4-10, 1-1.25, and 0.1-0.15), SPLiDER reduces depth error by approximately 30% or more relative to the SP-LiDAR baselines. SPLiDER also improves reflectivity PSNR by 0.4-0.8 dB while consistently achieving higher SSIM than the strongest reflectivity baseline.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-23T08:20:41Z",
+  "last_updated": "2026-12-22T18:16:13Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2505.13250v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

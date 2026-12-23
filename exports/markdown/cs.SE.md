@@ -575,3 +575,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.35367v1](http://arxiv.org/abs/2612.35367v1)
 
+## DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?
+- **ID**: arxiv_2612.37611v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37611v1](http://arxiv.org/abs/2612.37611v1)
+

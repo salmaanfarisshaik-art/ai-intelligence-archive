@@ -45,6 +45,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2511.19218v3](http://arxiv.org/abs/2511.19218v3)
 
+## Beyond Detection: A Comprehensive Benchmark and Study on Representation Learning for Fine-Grained Webshell Family Classification
+- **ID**: arxiv_2512.05288v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2512.05288v2](http://arxiv.org/abs/2512.05288v2)
+
 ## A Hybrid Insider Threat Detection Framework Combining Multi-Agent Simulation, Layered SIEM Correlation, and Theory-of-Mind Reasoning
 - **ID**: arxiv_2601.04243v2
 - **Source**: ArXiv
@@ -550,6 +555,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.35835v4](http://arxiv.org/abs/2610.35835v4)
 
+## Agentic Backdoors via Pretraining Poisoning
+- **ID**: arxiv_2610.37741v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.37741v2](http://arxiv.org/abs/2610.37741v2)
+
 ## TextSeal2: Distortion-Free LLM Watermarking with Copula Mixing and Memoryless Races
 - **ID**: arxiv_2610.40613v1
 - **Source**: ArXiv
@@ -749,4 +759,9 @@
 - **ID**: arxiv_2612.33609v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.33609v1](http://arxiv.org/abs/2612.33609v1)
+
+## PurpAgent: Integrating Security Reasoning into Coding Agents
+- **ID**: arxiv_2612.37651v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37651v1](http://arxiv.org/abs/2612.37651v1)
 

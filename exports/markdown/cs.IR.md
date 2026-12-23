@@ -230,6 +230,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.08732v1](http://arxiv.org/abs/2610.08732v1)
 
+## Your Index Is the Document: Inverting Multi-Vector Visual Document Retrieval Indices
+- **ID**: arxiv_2610.09920v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.09920v2](http://arxiv.org/abs/2610.09920v2)
+
 ## Tracing and Taming Hallucinated Terms via Subsequence-Association Filtering and Breadth-Aware Selection for LLM Query Expansion
 - **ID**: arxiv_2610.13810v1
 - **Source**: ArXiv

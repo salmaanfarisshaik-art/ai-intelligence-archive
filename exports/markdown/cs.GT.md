@@ -85,3 +85,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.24793v1](http://arxiv.org/abs/2610.24793v1)
 
+## Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games
+- **ID**: arxiv_2612.37656v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37656v1](http://arxiv.org/abs/2612.37656v1)
+

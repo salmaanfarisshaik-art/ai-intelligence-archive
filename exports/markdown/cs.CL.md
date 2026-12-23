@@ -120,6 +120,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2504.13545v2](http://arxiv.org/abs/2504.13545v2)
 
+## Bye-bye, Bluebook? Automating Legal Drudgery With AI-Augmented Rule Following
+- **ID**: arxiv_2505.02763v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2505.02763v3](http://arxiv.org/abs/2505.02763v3)
+
 ## ASyMOB: Algebraic Symbolic Mathematical Operations Benchmark
 - **ID**: arxiv_2505.23851v3
 - **Source**: ArXiv
@@ -4015,6 +4020,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.32810v2](http://arxiv.org/abs/2609.32810v2)
 
+## From Granular Revision Operations to Meaningful Revision Units: Evaluating LLMs for Revision Boundary Detection
+- **ID**: arxiv_2609.33720v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.33720v2](http://arxiv.org/abs/2609.33720v2)
+
 ## Late Attention Layers Alone Can Copy Entity Tokens, but Not Without Attending to Their Context
 - **ID**: arxiv_2609.35663v1
 - **Source**: ArXiv
@@ -6370,6 +6380,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.29450v1](http://arxiv.org/abs/2612.29450v1)
 
+## Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation
+- **ID**: arxiv_2612.30247v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.30247v2](http://arxiv.org/abs/2612.30247v2)
+
 ## Villanova-2B: European Open Multilingual and Multimodal Language Models
 - **ID**: arxiv_2612.31152v1
 - **Source**: ArXiv
@@ -6429,4 +6444,19 @@
 - **ID**: arxiv_2612.35527v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.35527v1](http://arxiv.org/abs/2612.35527v1)
+
+## Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs
+- **ID**: arxiv_2612.37618v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37618v1](http://arxiv.org/abs/2612.37618v1)
+
+## Quality- and Difficulty-Aware Data Selection for Multilingual Extraction
+- **ID**: arxiv_2612.37620v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37620v1](http://arxiv.org/abs/2612.37620v1)
+
+## Do LLM Debaters Mention the Votes That Change Their Answers?
+- **ID**: arxiv_2612.37633v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37633v1](http://arxiv.org/abs/2612.37633v1)
 

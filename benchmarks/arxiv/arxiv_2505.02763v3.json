@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2505.02763v3",
+  "schema_version": "1.0",
+  "name": "Bye-bye, Bluebook? Automating Legal Drudgery With AI-Augmented Rule Following",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2505.02763v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2505.02763v3",
+    "updated": "2026-12-22T18:52:38Z",
+    "published": "2025-05-05T16:18:07Z",
+    "title": "Bye-bye, Bluebook? Automating Legal Drudgery With AI-Augmented Rule Following",
+    "summary": "One of the central promises of legal AI is to automate drudgery -- the formal, repetitive tasks that consume lawyers' time but require little discretion. Yet it remains an open question how well AI models actually perform on such tasks. This article presents the first empirical examination of AI performance on perhaps the most ubiquitous and lamented form of legal drudgery: citation formatting under the Bluebook. We make four contributions. First, we assemble the first Bluebook benchmark (n = 1,997) and show that, as of late 2026, frontier language models from OpenAI, Anthropic, and Google are reasonably adept at legal citation, averaging 82.6% on our tasks. Second, we characterize how quickly this ability has emerged: in an experiment with five top law reviews, OpenAI's flagship model in 2025 far underperformed humans, but we estimate that many models' Bluebooking abilities have since roughly doubled. Third, we show that providing the Bluebook rules improves performance, but retrieval-augmented generation (RAG) alone does not ensure full compliance. Fourth, we demonstrate a significantly cheaper approach that does better: a neuro-symbolic system that first uses a model to parse a citation query into structured elements, and then delegates the formatting to a deterministic rule-execution engine. This technique achieves a total accuracy of up to 97.2% on our benchmark and, with a cheaper model, matches the performance of a frontier model furnished with the rules at less than 1% of the inference cost. These results suggest a broader reorientation for legal AI: for tasks demanding absolute fidelity to rules, pairing language models with symbolic rule engines may offer the most reliable path forward.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-23T08:20:41Z",
+  "last_updated": "2026-12-22T18:52:38Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2505.02763v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

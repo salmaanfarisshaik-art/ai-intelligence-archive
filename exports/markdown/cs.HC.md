@@ -165,6 +165,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.01588v1](http://arxiv.org/abs/2609.01588v1)
 
+## Designing Proactive Thought Partners for Writing
+- **ID**: arxiv_2609.01588v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.01588v2](http://arxiv.org/abs/2609.01588v2)
+
 ## Diffusion TV: Experiencing Diffusion Models through Tangible, Embodied Interaction
 - **ID**: arxiv_2609.05404v1
 - **Source**: ArXiv

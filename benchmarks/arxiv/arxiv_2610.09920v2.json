@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.09920v2",
+  "schema_version": "1.0",
+  "name": "Your Index Is the Document: Inverting Multi-Vector Visual Document Retrieval Indices",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.09920v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.IR",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.09920v2",
+    "updated": "2026-12-22T18:51:03Z",
+    "published": "2026-10-07T12:10:11Z",
+    "title": "Your Index Is the Document: Inverting Multi-Vector Visual Document Retrieval Indices",
+    "summary": "Visual document retrieval stores each page as about a thousand vectors, one per image patch, often in a vector database run by a third party. These vectors, the page's index, cannot be read by a person, so they are easily treated as less sensitive than the page. We show that an attacker who obtains only the index can invert it back into an image of the page, with its layout, its figures and part of its text. Our key observation is that the index still mirrors the page: every patch has a vector, and that vector describes what the patch shows. We therefore treat inversion as image generation, and train an inverter on public pages to generate a page from its index. We attack three state-of-the-art public encoders with Qwen backbones in a controlled configuration, training a separate inverter for each. The inverted pages recover 41% to 44% of the words, about twice as many as the most similar public page shares with the source page. They can also be re-identified: used to search all 19,252 pages of the target corpus, an inverted page ranks its source page first about 99% of the time. We then test two cheap protections. Shuffling the vectors fails, because the vectors themselves reveal where they belong: once their order is restored, 86% to 93% of the inverted pages again rank their source page first, although fewer words are recovered. Token pooling, which merges similar vectors until a third remain, resists our attack and keeps over 99% of the retrieval quality. An index stored without such protection should be guarded like the documents it encodes. Code, data and project page: https://ryenhails.github.io/mv-inversion.",
+    "primary_category": "cs.IR"
+  },
+  "retrieval_timestamp": "2026-12-23T08:20:41Z",
+  "last_updated": "2026-12-22T18:51:03Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.09920v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

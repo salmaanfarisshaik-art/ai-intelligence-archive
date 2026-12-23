@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.35114v2",
+  "schema_version": "1.0",
+  "name": "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.35114v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.35114v2",
+    "updated": "2026-12-22T18:18:11Z",
+    "published": "2026-12-21T16:18:36Z",
+    "title": "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents",
+    "summary": "Recursive self-improving (RSI) agents learn from their own experience by updating either their model weights or, with the model frozen, the prompts, skills and code of their harness. Most harness-level methods keep an edit whenever it raises the benchmark mean, yet an edit learned from a few failures acts on every later input, so it can break answers the agent already got right and fail to transfer to unseen tasks. We introduce CLS-RSI, which follows complementary learning systems (CLS) theory and separates two update speeds: a fast wake stage admits scoped skills and code only if they fix more than they break on paired probes of recent failures and solved tasks, and a slow sleep stage moves a skill into the always-on core only if held-out tasks lose no more than re-evaluation noise. Judged by the criteria of model editing, the fast stage checks efficacy and locality, measured by negative flips from correct to incorrect, while only the slow stage can test generality. Across nine QA, coding and deep-search benchmarks, CLS-RSI outperforms twelve self-improvement methods, including GEPA, ACE, ADAS and MetaHarness, with the best score on six and an average of 77.11 against 68.35 for the strongest. It passes 83.33% of Terminal-Bench 2.0 tasks against 76.67%, leads on DeepSearchQA by 16 points, and is the only method above its initial harness on every transfer benchmark.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-23T08:20:41Z",
+  "last_updated": "2026-12-22T18:18:11Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.35114v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

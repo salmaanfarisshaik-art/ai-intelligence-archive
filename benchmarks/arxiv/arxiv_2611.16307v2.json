@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.16307v2",
+  "schema_version": "1.0",
+  "name": "DEDCA: Test-Time Adaptation for Generalized AI-Generated Image Detection",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.16307v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.16307v2",
+    "updated": "2026-12-22T18:27:49Z",
+    "published": "2026-11-12T05:07:23Z",
+    "title": "DEDCA: Test-Time Adaptation for Generalized AI-Generated Image Detection",
+    "summary": "AI-generated image detectors face significant challenges when deployed in real-world environments, particularly when test samples are produced by unseen generators that deviate from the source training distribution. Existing detectors often rely on a single type of evidence, such as semantic representations or low-level generation traces, making them vulnerable when the corresponding cue becomes unreliable. Moreover, adapting detectors to newly emerging generators usually requires target labels or retraining, which is costly and impractical. To address these challenges, we propose Dual-Evidence Disagreement-Constrained Adaptation (DEDCA), a test-time adaptation framework for generalized AI-generated image detection. DEDCA constructs a dual-evidence detector by combining CLIP-based semantic evidence with trace evidence extracted from shuffled entropy and residual statistics, and introduces a reliability-aware gate to perform sample-specific adaptive fusion. Our key idea is to exploit the disagreement between the two evidence streams as an unlabeled adaptation signal, enabling the detector to adjust to target-domain shifts without relying on target labels or blindly trusting a single prediction stream. Experiments show that DEDCA achieves superior performance on the GenImage benchmark by outperforming state-of-the-art AI-generated image detectors and test-time adaptation methods with 92.0\\% average accuracy.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-23T08:20:41Z",
+  "last_updated": "2026-12-22T18:27:49Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.16307v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

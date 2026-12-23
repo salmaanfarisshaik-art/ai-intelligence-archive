@@ -230,3 +230,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25052v1](http://arxiv.org/abs/2612.25052v1)
 
+## About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents
+- **ID**: arxiv_2612.37647v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37647v1](http://arxiv.org/abs/2612.37647v1)
+

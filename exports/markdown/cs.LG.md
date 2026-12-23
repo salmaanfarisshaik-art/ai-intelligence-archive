@@ -250,6 +250,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2511.22842v3](http://arxiv.org/abs/2511.22842v3)
 
+## Causal Invariance and Counterfactual Learning Driven Cooperative Game for Multi-Label Classification
+- **ID**: arxiv_2512.00812v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2512.00812v3](http://arxiv.org/abs/2512.00812v3)
+
 ## Language as a Wave Phenomenon: Semantic Phase Locking and Interference in Neural Networks
 - **ID**: arxiv_2512.01208v5
 - **Source**: ArXiv
@@ -2345,6 +2350,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.35760v1](http://arxiv.org/abs/2609.35760v1)
 
+## TokenCast: Forecasting Token Consumption During LLM Agent Execution
+- **ID**: arxiv_2609.35760v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.35760v3](http://arxiv.org/abs/2609.35760v3)
+
 ## FLOORA: A Human-Aligned Domain-Specific Language Model for Architectural Design
 - **ID**: arxiv_2609.36064v2
 - **Source**: ArXiv
@@ -4079,4 +4089,19 @@
 - **ID**: arxiv_2612.35519v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.35519v1](http://arxiv.org/abs/2612.35519v1)
+
+## Evidence Grounding Without the Global Caution Shortcut
+- **ID**: arxiv_2612.37616v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37616v1](http://arxiv.org/abs/2612.37616v1)
+
+## Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection
+- **ID**: arxiv_2612.37660v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37660v1](http://arxiv.org/abs/2612.37660v1)
+
+## Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE
+- **ID**: arxiv_2612.37744v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37744v1](http://arxiv.org/abs/2612.37744v1)
 

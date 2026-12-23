@@ -835,6 +835,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.40341v1](http://arxiv.org/abs/2609.40341v1)
 
+## Screw Attention: Rigid-Body Algebra Inside a Transformer
+- **ID**: arxiv_2610.00904v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.00904v4](http://arxiv.org/abs/2610.00904v4)
+
 ## DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication
 - **ID**: arxiv_2610.02161v1
 - **Source**: ArXiv
@@ -1739,4 +1744,19 @@
 - **ID**: arxiv_2612.35449v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.35449v1](http://arxiv.org/abs/2612.35449v1)
+
+## Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent
+- **ID**: arxiv_2612.37610v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37610v1](http://arxiv.org/abs/2612.37610v1)
+
+## RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping
+- **ID**: arxiv_2612.37619v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37619v1](http://arxiv.org/abs/2612.37619v1)
+
+## Frontier Models are Strong Closed-Loop Drivers
+- **ID**: arxiv_2612.37685v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.37685v1](http://arxiv.org/abs/2612.37685v1)
 

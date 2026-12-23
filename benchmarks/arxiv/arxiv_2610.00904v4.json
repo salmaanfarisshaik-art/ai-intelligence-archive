@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.00904v4",
+  "schema_version": "1.0",
+  "name": "Screw Attention: Rigid-Body Algebra Inside a Transformer",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.00904v4",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.RO",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.00904v4",
+    "updated": "2026-12-22T18:26:22Z",
+    "published": "2026-10-01T01:33:45Z",
+    "title": "Screw Attention: Rigid-Body Algebra Inside a Transformer",
+    "summary": "Embodiment-aware policies increasingly incorporate robot geometry through link poses, kinematic transforms, and morphology graphs. However, providing these quantities as inputs leaves the network to learn how they interact, even when the underlying operations are already defined by rigid-body mechanics. We introduce Screw Attention, a transformer that embeds rigid-body mechanics directly into attention. Body tokens exchange screws, six-dimensional quantities describing rigid-body motion, transported through known spatial transforms. The network learns how to use this geometric information for the task, while the robot model determines how it is transformed between bodies. This construction can reproduce the velocity recursion of a kinematic chain, which describes how joint motions combine to determine the velocity of each link. Furthermore, Screw Attention is equivariant to independent changes of body frames, making the computation independent of the robot frame descriptions. With only 20K parameters, Screw Attention achieves 78% success across five ManiSkill tasks, compared to 61% for a 17M-parameter baseline. When the same geometric information is provided only as ordinary inputs, success drops to 32%. The resulting policies generalise to unseen object configurations and robot initial poses, transfer without retraining to three other robot arms with at least 98\\% success, and achieve 40/40 successful trials in zero-shot real-world deployment. These results suggest that geometric structure is most effective when it determines how a network computes, rather than merely what information it receives.",
+    "primary_category": "cs.RO"
+  },
+  "retrieval_timestamp": "2026-12-23T08:20:41Z",
+  "last_updated": "2026-12-22T18:26:22Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.00904v4"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

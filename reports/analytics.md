@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 95935
+**Total Entities Tracked**: 95985
 
 ## Category Distribution
 
@@ -9,36 +9,36 @@
 - **instruction_tuning**: 21000
 - **datasets**: 3370
 - **models**: 2386
-- **cs.CV**: 2246
+- **cs.CV**: 2266
 - **news**: 1540
-- **cs.AI**: 1348
+- **cs.AI**: 1353
 - **dataset**: 1306
-- **cs.CL**: 1286
+- **cs.CL**: 1292
 - **text-generation**: 1029
-- **cs.LG**: 816
-- **cs.RO**: 348
-- **cs.CR**: 150
-- **cs.SE**: 115
-- **cs.IR**: 68
-- **cs.HC**: 62
+- **cs.LG**: 821
+- **cs.RO**: 352
+- **cs.CR**: 153
+- **cs.SE**: 116
+- **cs.IR**: 69
+- **cs.HC**: 63
 - **tool**: 60
 - **cs.SD**: 55
-- **cs.CY**: 46
+- **cs.CY**: 47
 - **cs.MA**: 35
 - **eess.IV**: 32
 - **quant-ph**: 25
 - **stat.ML**: 22
 - **eess.AS**: 21
 - **cs.DB**: 18
-- **cs.GT**: 17
+- **cs.GT**: 18
 - **API**: 15
 - **cs.GR**: 15
 - **cs.DC**: 14
 - **cs.AR**: 13
 - **cs.NI**: 13
 - **math.OC**: 13
+- **cs.IT**: 12
 - **cs.NE**: 12
-- **cs.IT**: 11
 - **stat.ME**: 11
 - **Backend**: 10
 - **Database**: 10
@@ -55,10 +55,10 @@
 - **eess.SP**: 7
 - **q-bio.NC**: 7
 - **IDE Rule**: 6
+- **cs.PL**: 6
 - **econ.GN**: 6
 - **physics.ao-ph**: 6
 - **Benchmark**: 5
-- **cs.PL**: 5
 - **physics.soc-ph**: 5
 - **AI News**: 4
 - **cs.DL**: 4
@@ -109,7 +109,7 @@
 
 - **Stanford Alpaca**: 52000
 - ****: 32934
-- **ArXiv**: 6958
+- **ArXiv**: 7008
 - **Hugging Face**: 2037
 - **OpenAI Blog**: 1509
 - **HuggingFace Datasets**: 306
