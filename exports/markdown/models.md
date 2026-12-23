@@ -980,6 +980,10 @@
 - **ID**: model_bartowski_nemomix_unleashed_12b_gguf
 - **Source**: 
 
+## bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF
+- **ID**: model_bartowski_nemotron_labs_cascade_3_30b_a3b_gguf
+- **Source**: 
+
 ## bartowski/Nex-N2.5-Pro-GGUF
 - **ID**: model_bartowski_nex_n2_5_pro_gguf
 - **Source**: 
@@ -1346,6 +1350,10 @@
 
 ## Brian6145/Qwen3.6-27B-Claude-Opus-Sonnet-Distilled-NVFP4-MTP
 - **ID**: model_brian6145_qwen3_6_27b_claude_opus_sonnet_distilled_nvfp4_mtp
+- **Source**: 
+
+## brutalai/ergo-1.1t-uncensored-r1-GGUF
+- **ID**: model_brutalai_ergo_1_1t_uncensored_r1_gguf
 - **Source**: 
 
 ## BSC-LT/salamandra-7b-instruct
@@ -2380,6 +2388,10 @@
 - **ID**: model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v3_gguf
 - **Source**: 
 
+## FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF
+- **ID**: model_fangzhangtns_qwen4_35b_a3b_pruned_abliterated_zh_writing_rp_gguf
+- **Source**: 
+
 ## farbodtavakkoli/OTel-2.0-Decision-26B-A4B-4bit
 - **ID**: model_farbodtavakkoli_otel_2_0_decision_26b_a4b_4bit
 - **Source**: 
@@ -2542,6 +2554,10 @@
 
 ## ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF
 - **ID**: model_ggml_org_nvidia_nemotron_3_5_lightning_30b_a3b_gguf
+- **Source**: 
+
+## ggml-org/NVIDIA-Nemotron-3-Nano-30B-A3B-GGUF
+- **ID**: model_ggml_org_nvidia_nemotron_3_nano_30b_a3b_gguf
 - **Source**: 
 
 ## ggml-org/Qwen3-0.6B-GGUF
@@ -3254,6 +3270,10 @@
 
 ## InternScience/Agents-A1-Q4_K_M-GGUF
 - **ID**: model_internscience_agents_a1_q4_k_m_gguf
+- **Source**: 
+
+## InternScience/Sage-A1.5-27B-F16-GGUF
+- **ID**: model_internscience_sage_a1_5_27b_f16_gguf
 - **Source**: 
 
 ## InternScience/Sage-A1.5-Q4_K_M-GGUF
@@ -6146,6 +6166,10 @@
 
 ## pbatra/DeepSeek-R1-Distill-Qwen-14B-GGUF
 - **ID**: model_pbatra_deepseek_r1_distill_qwen_14b_gguf
+- **Source**: 
+
+## pbomaster/Qwen4-35B-A3B-Heretic-v3-KO-Gate-GGUF
+- **ID**: model_pbomaster_qwen4_35b_a3b_heretic_v3_ko_gate_gguf
 - **Source**: 
 
 ## pearl-ai/Llama-3.1-8B-Instruct-pearl
@@ -9282,6 +9306,14 @@
 
 ## Xylolabs/gemma-4-E4B-it-GGUF
 - **ID**: model_xylolabs_gemma_4_e4b_it_gguf
+- **Source**: 
+
+## Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF
+- **ID**: model_xylolabs_nemochonk_nano_95b_a7b_preview_gsq_rco_gguf
+- **Source**: 
+
+## Xylolabs/NemoChonk-Nano-95B-A7B-Preview-Uncensored-GGUF
+- **ID**: model_xylolabs_nemochonk_nano_95b_a7b_preview_uncensored_gguf
 - **Source**: 
 
 ## Xylolabs/Qwen3.5-2B-GGUF

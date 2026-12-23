@@ -1256,6 +1256,11 @@
 - **URL**: [https://openai.com/index/anima](https://openai.com/index/anima)
 
 ## 
+- **ID**: rss_https://openai.com/index/animating-worlds
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/animating-worlds](https://openai.com/index/animating-worlds)
+
+## 
 - **ID**: rss_https://openai.com/index/announcing-devday-2025
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/announcing-devday-2025](https://openai.com/index/announcing-devday-2025)
