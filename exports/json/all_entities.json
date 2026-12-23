@@ -376518,6 +376518,35 @@
     "local_path": "datasets/ccoffee20/hf_ds_69b6276dd5de8ef6a41f39e6.json"
   },
   {
+    "id": "hf_ds_69b88a6588bd4bd1a08adb79",
+    "title": "aisa-group/PostTrainBench-Trajectories",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "agent-traces",
+      "ai-research",
+      "arxiv:2603.08640",
+      "cli-agents",
+      "language:en",
+      "license:apache-2.0",
+      "llm-training",
+      "post-training",
+      "region:us",
+      "size_categories:n<1K",
+      "task_categories:text-generation"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/aisa-group"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/aisa-group/PostTrainBench-Trajectories",
+    "local_path": "datasets/aisa-group/hf_ds_69b88a6588bd4bd1a08adb79.json"
+  },
+  {
     "id": "hf_ds_69bd10117ce15b06bbea0357",
     "title": "PresentBench/PresentBench",
     "category": "dataset",
@@ -379130,7 +379159,7 @@
       "pre-training",
       "provenance",
       "region:us",
-      "size_categories:10K<n<100K",
+      "size_categories:100K<n<1M",
       "training-data",
       "urls"
     ],

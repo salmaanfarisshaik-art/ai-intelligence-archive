@@ -9,7 +9,7 @@
   "private": false,
   "sha": "ada1d5afeef163c447377176aae73cece812454d",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tZenyx Agentic Loops\n\t\n\n\n  Multi-Turn Tool-Use Rollouts With Executed Simulated Tools\n  Verified Rollouts • Rejects Kept as Negatives • Zenyx-Mini • Apache-2.0\n\n\n\n\n\t\n\t\t\n\t\n\t\n\t\tIntended use\n\t\n\nUse it for teaching multi-turn tool use from executed rollouts; the rejected rollouts serve as negative examples.\nDo not use it for training on rejected rows as if they were correct.\n\n\t\n\t\t\n\t\n\t\n\t\tLoad it\n\t\n\nfrom datasets import load_dataset\nds = load_dataset(\"Arko007/zenyx-agentic-loops\"… See the full description on the dataset page: https://huggingface.co/datasets/Arko007/zenyx-agentic-loops.",
-  "downloads": 74656,
+  "downloads": 82509,
   "tags": [
     "task_categories:text-generation",
     "language:en",

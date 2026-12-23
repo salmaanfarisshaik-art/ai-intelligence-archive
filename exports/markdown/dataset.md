@@ -1126,6 +1126,12 @@
 - **URL**: [https://huggingface.co/datasets/ccoffee20/flatpak](https://huggingface.co/datasets/ccoffee20/flatpak)
 - **Tags**: region:us
 
+## aisa-group/PostTrainBench-Trajectories
+- **ID**: hf_ds_69b88a6588bd4bd1a08adb79
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/aisa-group/PostTrainBench-Trajectories](https://huggingface.co/datasets/aisa-group/PostTrainBench-Trajectories)
+- **Tags**: agent-traces, ai-research, arxiv:2603.08640, cli-agents, language:en, license:apache-2.0, llm-training, post-training, region:us, size_categories:n<1K, task_categories:text-generation
+
 ## PresentBench/PresentBench
 - **ID**: hf_ds_69bd10117ce15b06bbea0357
 - **Source**: HuggingFace Datasets
@@ -1718,7 +1724,7 @@
 - **ID**: hf_ds_6ac0c8249057bb51ee0f006b
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/Battam/training-data-foundation](https://huggingface.co/datasets/Battam/training-data-foundation)
-- **Tags**: data-catalog, format:parquet, library:datasets, library:mlcroissant, library:pandas, library:polars, license:cc0-1.0, manifest, modality:tabular, modality:text, post-training, pre-training, provenance, region:us, size_categories:10K<n<100K, training-data, urls
+- **Tags**: data-catalog, format:parquet, library:datasets, library:mlcroissant, library:pandas, library:polars, license:cc0-1.0, manifest, modality:tabular, modality:text, post-training, pre-training, provenance, region:us, size_categories:100K<n<1M, training-data, urls
 
 ## roisincrtai/ptb-xl-1.0.3
 - **ID**: hf_ds_6ac0e3e0aadad5e0492a39f0

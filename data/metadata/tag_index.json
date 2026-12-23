@@ -243,6 +243,9 @@
     "hf_ds_6954cdff0a36f347a9b323fd",
     "hf_ds_695abb3c1fe276bf8ff463d4"
   ],
+  "agent-traces": [
+    "hf_ds_69b88a6588bd4bd1a08adb79"
+  ],
   "agentic": [
     "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF"
   ],
@@ -255,6 +258,9 @@
   "ai": [
     "pytorch",
     "tensorflow"
+  ],
+  "ai-research": [
+    "hf_ds_69b88a6588bd4bd1a08adb79"
   ],
   "aimo": [
     "hf_ds_6695831f2d25bd04e969b0a2"
@@ -876,6 +882,9 @@
   "arxiv:2603.07244": [
     "hf_ds_69bd10117ce15b06bbea0357"
   ],
+  "arxiv:2603.08640": [
+    "hf_ds_69b88a6588bd4bd1a08adb79"
+  ],
   "arxiv:2603.12201": [
     "hf_zai-org_GLM-5.2",
     "hf_zai-org_GLM-5.2-FP8"
@@ -1433,6 +1442,9 @@
   ],
   "classification": [
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit"
+  ],
+  "cli-agents": [
+    "hf_ds_69b88a6588bd4bd1a08adb79"
   ],
   "climate": [
     "hf_ds_677ff7222275f6f6a02bd0e9",
@@ -3428,6 +3440,7 @@
     "hf_ds_6993525c8be5bf8321bcc775",
     "hf_ds_69b0d60653fc22f5d5d3c07f",
     "hf_ds_69b53151d3cc52f95d53bcbb",
+    "hf_ds_69b88a6588bd4bd1a08adb79",
     "hf_ds_69bd10117ce15b06bbea0357",
     "hf_ds_69be6056f46b7dff732d8c53",
     "hf_ds_69c2419dda894d8e5757461f",
@@ -5495,6 +5508,7 @@
     "hf_ds_6937cb3e145e00d96aa5338c",
     "hf_ds_69920596d401600ba4b9a839",
     "hf_ds_699e5201a11c4e3856c618a7",
+    "hf_ds_69b88a6588bd4bd1a08adb79",
     "hf_ds_69f0c6101cc98d8ac04c03cd",
     "hf_ds_69f4c655e0ddba5ac1808715",
     "hf_ds_6a252aa1e7f978cbccbe94ed",
@@ -5811,6 +5825,9 @@
     "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF"
+  ],
+  "llm-training": [
+    "hf_ds_69b88a6588bd4bd1a08adb79"
   ],
   "local-ai": [
     "hf_joshuaswarren_SelfForge-35B"
@@ -6550,6 +6567,7 @@
     "hf_farbodtavakkoli_OTel-2.0-LLM-31B-IT"
   ],
   "post-training": [
+    "hf_ds_69b88a6588bd4bd1a08adb79",
     "hf_ds_6ac0c8249057bb51ee0f006b",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF"
   ],
@@ -7063,6 +7081,7 @@
     "hf_ds_69b3d79d63e7af41d98f1fd5",
     "hf_ds_69b53151d3cc52f95d53bcbb",
     "hf_ds_69b6276dd5de8ef6a41f39e6",
+    "hf_ds_69b88a6588bd4bd1a08adb79",
     "hf_ds_69bd10117ce15b06bbea0357",
     "hf_ds_69be6056f46b7dff732d8c53",
     "hf_ds_69c2419dda894d8e5757461f",
@@ -7491,7 +7510,8 @@
     "hf_ds_6a3d953ee3489523c584cddf",
     "hf_ds_6a7460ebf3031d8573c2fe30",
     "hf_ds_6a7609d6663f80dd30d388fc",
-    "hf_ds_6aba2c7aa8842e5c1f6e6ca4"
+    "hf_ds_6aba2c7aa8842e5c1f6e6ca4",
+    "hf_ds_6ac0c8249057bb51ee0f006b"
   ],
   "size_categories:100M<n<1B": [
     "hf_ds_62e81d0e55744b69f18e254c",
@@ -7545,7 +7565,6 @@
     "hf_ds_6a64e0619e225460ba73064c",
     "hf_ds_6a68e4ea0c35d2a3ed8c033e",
     "hf_ds_6a8c52a903fa052d1016eb4a",
-    "hf_ds_6ac0c8249057bb51ee0f006b",
     "hf_ds_6ac0e3e0aadad5e0492a39f0",
     "hf_ds_6adcd18137bf4e9e975fd5cd"
   ],
@@ -7630,6 +7649,7 @@
     "hf_ds_698c9e10c98ef9ef0a6f27b3",
     "hf_ds_6993525c8be5bf8321bcc775",
     "hf_ds_69af8aeeec432ae4abac9fd4",
+    "hf_ds_69b88a6588bd4bd1a08adb79",
     "hf_ds_69bd10117ce15b06bbea0357",
     "hf_ds_69dea0a636a3f56ff6f91b7f",
     "hf_ds_6a000179f854441c31227673",
@@ -8030,6 +8050,7 @@
     "hf_ds_6947232e01886522f0154ff9",
     "hf_ds_699250f08be5bf8321aeb29e",
     "hf_ds_69b53151d3cc52f95d53bcbb",
+    "hf_ds_69b88a6588bd4bd1a08adb79",
     "hf_ds_69bd10117ce15b06bbea0357",
     "hf_ds_69be6056f46b7dff732d8c53",
     "hf_ds_6a153f136ea5882878c26693",

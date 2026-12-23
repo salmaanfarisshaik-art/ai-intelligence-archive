@@ -9,7 +9,7 @@
   "private": false,
   "sha": "f7000b947d0bd197a1276b81dc422ff0206f66b1",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tMI-Reconstruction-Collection\n\t\n\nMI-Reconstruction-Collection is a reconstruction dataset for model inversion evaluation. It contains AttackSamples/ organized by private dataset, attack method, public dataset, and target model.\n\n\t\n\t\t\n\t\n\t\n\t\tDownload\n\t\n\nThe evaluation code expects this dataset to live under an AttackSamples/ directory.\ngit clone https://huggingface.co/datasets/hosytuyen/MI-Reconstruction-Collection AttackSamples\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset structure\n\t\n\nExample layout:… See the full description on the dataset page: https://huggingface.co/datasets/hosytuyen/MI-Reconstruction-Collection.",
-  "downloads": 69007,
+  "downloads": 104042,
   "tags": [
     "license:apache-2.0",
     "size_categories:10K<n<100K",

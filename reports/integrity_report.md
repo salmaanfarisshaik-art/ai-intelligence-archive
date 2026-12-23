@@ -2,8 +2,8 @@
 # Repository Integrity Report
 
 **Status:** unhealthy
-**Generated:** 2026-12-23T08:21:00.200018+00:00
-**Warnings:** 7403
+**Generated:** 2026-12-23T16:18:26.356493+00:00
+**Warnings:** 7404
 **Errors:** 331
 
 ## Issues
@@ -7530,6 +7530,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/agibot-world
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/Jiaxuannn
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/open-index
+- **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/aisa-group
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/PresentBench
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/ksolovev
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/eddmpython

@@ -1411,6 +1411,13 @@
       "score": 1.0
     }
   ],
+  "xinyuehuo": [
+    {
+      "entity_id": "dataset_198808xc_drama_bench_data",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "xiong": [
     {
       "entity_id": "dataset_chuqiaolyu_xspark_humantouch",
@@ -2702,6 +2709,11 @@
   ],
   "xylolabs": [
     {
+      "entity_id": "model_xylolabs_nemochonk_nano_95b_a7b_preview_uncensored_gguf",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
       "entity_id": "model_xylolabs_ernie_5_5_flash_preview_gguf",
       "match_type": "exact",
       "score": 2.0
@@ -2728,6 +2740,11 @@
     },
     {
       "entity_id": "model_xylolabs_gemma_4_e4b_it_gguf",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "model_xylolabs_nemochonk_nano_95b_a7b_preview_gsq_rco_gguf",
       "match_type": "exact",
       "score": 2.0
     },

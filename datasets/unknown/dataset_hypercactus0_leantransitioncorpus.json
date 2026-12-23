@@ -9,7 +9,7 @@
   "private": false,
   "sha": "079b77db760c6a87a442cea21ba26724dee0a626",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tLeanTransitionCorpus\n\t\n\nLeanTransitionCorpus is a dataset for training and studying automated theorem\nproving systems in Lean. Its unit of data is one tactic transition: the proof state\nbefore a tactic, the tactic that was executed, and the resulting state. This makes\nit suitable for tactic prediction, proof-state representation learning, premise\nselection, retrieval, verification, and trajectory-level training.\nMany Lean datasets expose a theorem, tactic, and pretty-printed goal… See the full description on the dataset page: https://huggingface.co/datasets/HyperCactus0/LeanTransitionCorpus.",
-  "downloads": 153304,
+  "downloads": 159862,
   "tags": [
     "task_categories:text-generation",
     "license:apache-2.0",
