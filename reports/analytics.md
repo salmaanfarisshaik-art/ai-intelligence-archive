@@ -1,13 +1,13 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 95933
+**Total Entities Tracked**: 95935
 
 ## Category Distribution
 
 - **skills**: 31000
 - **prompts**: 27178
 - **instruction_tuning**: 21000
-- **datasets**: 3368
+- **datasets**: 3370
 - **models**: 2386
 - **cs.CV**: 2246
 - **news**: 1540
@@ -108,7 +108,7 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 32932
+- ****: 32934
 - **ArXiv**: 6958
 - **Hugging Face**: 2037
 - **OpenAI Blog**: 1509

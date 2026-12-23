@@ -13241,6 +13241,14 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_zaibihsn_quranic_recitation_data
+- **Source**: 
+
+## 
+- **ID**: dataset_zaibihsn_quranic_translation_audio_data
+- **Source**: 
+
+## 
 - **ID**: dataset_zalando_datasets_fashion_mnist
 - **Source**: 
 
