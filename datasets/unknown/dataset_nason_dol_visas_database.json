@@ -9,7 +9,7 @@
   "private": false,
   "sha": "c2c05813b8f7dfcc1df6ab5a6c461a6d2c1a60ad",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tDOL Visas Database (H-1B LCA + PERM)\n\t\n\nEvery H-1B/H-1B1/E-3 Labor Condition Application and PERM permanent labor\ncertification application disclosed by the DOL Office of Foreign Labor\nCertification, FY2015 to present, as a single queryable DuckDB database.\n8,987,531 rows across 2 tables.\n\n\t\n\t\t\nTable\nDescription\nRow Count\nColumn Count\nDate Range\n\n\n\t\t\nlca\nH-1B/H-1B1/E-3 Labor Condition Applications, one row per application per disclosure file, FY2015-present\n7,596,060\n110\nFY2015 to… See the full description on the dataset page: https://huggingface.co/datasets/Nason/dol-visas-database.",
-  "downloads": 98837,
+  "downloads": 100154,
   "tags": [
     "task_categories:tabular-classification",
     "task_categories:tabular-regression",

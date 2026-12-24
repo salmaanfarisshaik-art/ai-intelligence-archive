@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:52:48Z",
+  "generated_at": "2026-12-24T17:03:36Z",
   "related": {
     "hf_01-ai_Yi-1.5-34B": [
       "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
@@ -485,6 +485,12 @@
     "hf_HuggingFaceM4_DoclingMatix": [
       "model_ibm_granite_granite_docling_258m"
     ],
+    "hf_HuggingFaceSwarms_FineSwarms-Math": [
+      "model_huggingfaceswarms_smolswarm_9b_gguf"
+    ],
+    "hf_HuggingFaceSwarms_SmolSwarm-9B": [
+      "model_huggingfaceswarms_smolswarm_9b_gguf"
+    ],
     "hf_HuggingFaceTB_SmolLM-135M": [
       "model_huggingfacetb_smollm_135m_instruct"
     ],
@@ -917,6 +923,9 @@
     ],
     "hf_MiniMaxAI_MiniMax-M3": [
       "model_nvidia_minimax_m3_nvfp4"
+    ],
+    "hf_MiniMaxAI_MiniMax-M3.1-Flash": [
+      "model_infosave_minimax_m3_1_flash_cmf"
     ],
     "hf_MiniMaxAI_Minimax-M3-preview": [
       "model_inferact_minimax_m3_eagle3"
@@ -2028,6 +2037,9 @@
     "hf_Vikhrmodels_Grounded-RAG-RU-v2": [
       "model_vikhrmodels_vikhr_nemo_12b_instruct_r_21_09_24"
     ],
+    "hf_Vortecks_LFM3-1.7B-Heretic-Abliterated": [
+      "model_vortecks_lfm3_1_7b_heretic_abliterated_gguf"
+    ],
     "hf_Vxtzq_CrowdGPT": [
       "model_crowdgpt_crowd_v1_5",
       "model_vxtzq_crowd_v1",
@@ -2691,6 +2703,7 @@
     "hf_deepseek-ai_DeepSeek-V4.1-Flash-1214": [
       "model_atomicchat_deepseek_v4_1_flash_1214_uncensored_dwarfstar_gguf",
       "model_atomicchat_deepseek_v4_1_flash_1214_uncensored_gsq_rco_gguf",
+      "model_harsha001_deepseek_v4_1_flash_1214_uncensored_rocmfpx_strixhalo_gguf",
       "model_lucebox_deepseek_v4_1_flash_1214_rocmfp_gguf",
       "model_peasantsmith_deepseek_v4_1_flash_1214_maya_gguf"
     ],
@@ -3134,7 +3147,7 @@
       "model_ibm_granite_granite_4_2_8b_fp8",
       "model_webai_official_twil_8b"
     ],
-    "hf_igorls_gemma-4-12B-it-heretic": [
+    "hf_igorls_gemma-4-12B-it-heretic-v1": [
       "model_igorls_gemma_4_12b_it_heretic_gguf"
     ],
     "hf_imone_OpenOrca_FLAN": [
@@ -3423,6 +3436,9 @@
     "hf_meta-models_Muse-Glimmer-1.5-30B": [
       "model_shafire_spectramind_q_muse_glimmer_1_5_30b_gguf"
     ],
+    "hf_meta-models_Muse-Glimmer-1.5-30B-INT4": [
+      "model_betelgeuse_ai_muse_glimmer_1_5_30b_betelgeuse_gguf"
+    ],
     "hf_meta-models_Muse-Spark-Open-816B-A42B": [
       "model_interchained_muse_spark_open_816b_a42b_gguf"
     ],
@@ -3561,6 +3577,9 @@
     "hf_mistralai_Mixtral-8x7B-v0.1": [
       "model_nousresearch_nous_hermes_2_mixtral_8x7b_dpo"
     ],
+    "hf_mistralai_NemoChonk-Flash-422B-A24B-Preview": [
+      "model_xylolabs_nemochonk_flash_422b_a24b_preview_gguf"
+    ],
     "hf_mistralai_NemoChonk-Nano-95B-A7B-Preview": [
       "model_me_daniel_nemochonk_nano_95b_a7b_preview_gguf",
       "model_ox_ox_nemochonk_nano_95b_a7b_preview_gguf",
@@ -3625,6 +3644,7 @@
     ],
     "hf_moonshotai_Kimi-K3.1-Pro": [
       "model_karlexai_kimi_k3_1_pro_gguf",
+      "model_kindlingai_kimi_k3_1_pro_exlr8",
       "model_kindlingai_kimi_k3_1_pro_exlr8_k1p5"
     ],
     "hf_moonshotai_Kimi-Linear-48B-A3B-Instruct": [
@@ -4806,6 +4826,7 @@
       "model_esatapedico_qwen3_8_27b_nvfp4_mtp_gguf"
     ],
     "hf_unsloth_Qwen4-35B-A3B-GGUF": [
+      "model_ildargiv_qwen4_35b_a3b_basalt_sm86_3060_12gb",
       "model_kujira_qwen4_35b_a3b_chips_abliterated_gguf",
       "model_kujirachan_qwen4_35b_a3b_chips_abliterated_gguf"
     ],
@@ -5922,6 +5943,9 @@
     "model_benkdover_qwen3_8_27b_heretic_abliterated_uncensored_gguf": [
       "hf_Qwen_Qwen3.8-27B"
     ],
+    "model_betelgeuse_ai_muse_glimmer_1_5_30b_betelgeuse_gguf": [
+      "hf_meta-models_Muse-Glimmer-1.5-30B-INT4"
+    ],
     "model_bg_digitalservices_gemma_4_26b_a4b_it_nvfp4": [
       "hf_google_gemma-4-26B-A4B-it"
     ],
@@ -6777,6 +6801,9 @@
     "model_harsha001_deepseek_v4_1_flash_1017_uncensored_gsq_rco_strixhalo_gguf": [
       "hf_deepseek-ai_DeepSeek-V4.1-Flash-1017"
     ],
+    "model_harsha001_deepseek_v4_1_flash_1214_uncensored_rocmfpx_strixhalo_gguf": [
+      "hf_deepseek-ai_DeepSeek-V4.1-Flash-1214"
+    ],
     "model_harvardok_qwen3_8_27b_heretic_abliterated_uncensored_gguf": [
       "hf_Qwen_Qwen3.8-27B"
     ],
@@ -6826,6 +6853,10 @@
       "hf_HuggingFaceH4_ultrachat_200k",
       "hf_HuggingFaceH4_ultrafeedback_binarized",
       "hf_mistralai_Mistral-7B-v0.1"
+    ],
+    "model_huggingfaceswarms_smolswarm_9b_gguf": [
+      "hf_HuggingFaceSwarms_FineSwarms-Math",
+      "hf_HuggingFaceSwarms_SmolSwarm-9B"
     ],
     "model_huggingfacetb_smollm2_135m_instruct": [
       "hf_HuggingFaceTB_SmolLM2-135M"
@@ -6999,11 +7030,14 @@
       "hf_google_medgemma-27b-it"
     ],
     "model_igorls_gemma_4_12b_it_heretic_gguf": [
-      "hf_igorls_gemma-4-12B-it-heretic"
+      "hf_igorls_gemma-4-12B-it-heretic-v1"
     ],
     "model_iker_latxa_llama_3_1_70b_instruct_w4a4_nvfp4": [
       "hf_HiTZ_Latxa-Llama-3.1-70B-Instruct",
       "hf_Iker_calibration-dataset"
+    ],
+    "model_ildargiv_qwen4_35b_a3b_basalt_sm86_3060_12gb": [
+      "hf_unsloth_Qwen4-35B-A3B-GGUF"
     ],
     "model_ilyagusev_saiga_llama3_8b": [
       "hf_IlyaGusev_saiga_scored"
@@ -7049,6 +7083,9 @@
       "hf_nbeerbower_mistral-nemo-bophades-12B",
       "hf_nbeerbower_mistral-nemo-gutenberg-12B-v4",
       "hf_nbeerbower_mistral-nemo-wissenschaft-12B"
+    ],
+    "model_infosave_minimax_m3_1_flash_cmf": [
+      "hf_MiniMaxAI_MiniMax-M3.1-Flash"
     ],
     "model_intel_ai_deepseek_v4_1_flash_mxfp4_mixed_ct_autoround": [
       "hf_deepseek-ai_DeepSeek-V4.1-Flash"
@@ -7276,6 +7313,9 @@
     ],
     "model_kindlingai_glm_5_3_exlr8_k2_k3_k4": [
       "hf_zai-org_GLM-5.3-BF16"
+    ],
+    "model_kindlingai_kimi_k3_1_pro_exlr8": [
+      "hf_moonshotai_Kimi-K3.1-Pro"
     ],
     "model_kindlingai_kimi_k3_1_pro_exlr8_k1p5": [
       "hf_moonshotai_Kimi-K3.1-Pro"
@@ -10700,6 +10740,9 @@
     "model_vishva007_qwen3_8_27b_w4a16_autoround_gptq": [
       "hf_Qwen_Qwen3.8-27B"
     ],
+    "model_vortecks_lfm3_1_7b_heretic_abliterated_gguf": [
+      "hf_Vortecks_LFM3-1.7B-Heretic-Abliterated"
+    ],
     "model_vultr_ling_3_1_flash_gguf": [
       "hf_inclusionAI_Ling-3.1-flash"
     ],
@@ -10807,6 +10850,9 @@
     ],
     "model_xylolabs_gemma_4_e4b_it_gguf": [
       "hf_google_gemma-4-E4B-it"
+    ],
+    "model_xylolabs_nemochonk_flash_422b_a24b_preview_gguf": [
+      "hf_mistralai_NemoChonk-Flash-422B-A24B-Preview"
     ],
     "model_xylolabs_nemochonk_nano_95b_a7b_preview_gsq_rco_gguf": [
       "hf_mistralai_NemoChonk-Nano-95B-A7B-Preview"

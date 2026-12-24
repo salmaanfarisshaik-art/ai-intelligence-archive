@@ -1168,6 +1168,12 @@
 - **URL**: [https://huggingface.co/datasets/meloqiao/us-stock-data](https://huggingface.co/datasets/meloqiao/us-stock-data)
 - **Tags**: format:parquet, library:dask, library:datasets, library:mlcroissant, library:polars, modality:tabular, region:us, size_categories:100K<n<1M
 
+## Lite-Coder/LiteCoder-Terminal-SFT
+- **ID**: hf_ds_69c9e212e047ead239dfb292
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/Lite-Coder/LiteCoder-Terminal-SFT](https://huggingface.co/datasets/Lite-Coder/LiteCoder-Terminal-SFT)
+- **Tags**: agent, arxiv:2605.29559, language:en, license:mit, region:us, sft, synthetic-data, task_categories:text-generation, terminal
+
 ## ayuo/hd_tmp
 - **ID**: hf_ds_69cd2a3acc9af6d091c033f0
 - **Source**: HuggingFace Datasets
@@ -1245,6 +1251,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/jasperai/monet](https://huggingface.co/datasets/jasperai/monet)
 - **Tags**: arxiv:2605.21272, captioning, image-text, language:en, license:apache-2.0, modality:image, modality:text, multimodal, region:us, size_categories:100M<n<1B, synthetic-data, task_categories:image-feature-extraction, task_categories:text-to-image, task_categories:zero-shot-image-classification, text-to-image
+
+## LindseyLarson3372/images
+- **ID**: hf_ds_69f247765ac7e6f59441448f
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/LindseyLarson3372/images](https://huggingface.co/datasets/LindseyLarson3372/images)
+- **Tags**: format:imagefolder, library:datasets, library:mlcroissant, modality:image, region:us, size_categories:10K<n<100K
 
 ## pulmo/ncbi-genbank-complete
 - **ID**: hf_ds_69f4c655e0ddba5ac1808715
@@ -1724,7 +1736,7 @@
 - **ID**: hf_ds_6ac0c8249057bb51ee0f006b
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/Battam/training-data-foundation](https://huggingface.co/datasets/Battam/training-data-foundation)
-- **Tags**: data-catalog, format:parquet, library:datasets, library:mlcroissant, library:pandas, library:polars, license:cc0-1.0, manifest, modality:tabular, modality:text, post-training, pre-training, provenance, region:us, size_categories:10K<n<100K, training-data, urls
+- **Tags**: data-catalog, format:parquet, library:datasets, library:mlcroissant, library:pandas, library:polars, license:cc0-1.0, manifest, modality:tabular, modality:text, post-training, pre-training, provenance, region:us, size_categories:100K<n<1M, training-data, urls
 
 ## roisincrtai/ptb-xl-1.0.3
 - **ID**: hf_ds_6ac0e3e0aadad5e0492a39f0
@@ -1815,6 +1827,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/DAGroup-PKU/Open-HumanWAM-50K](https://huggingface.co/datasets/DAGroup-PKU/Open-HumanWAM-50K)
 - **Tags**: arxiv:2611.06817, bimanual-manipulation, egocentric-video, embodied-ai, format:parquet, hand-motion, lerobot, library:datasets, library:lerobot, library:mlcroissant, library:pandas, library:polars, license:apache-2.0, modality:tabular, modality:text, modality:video, region:us, robot-learning, size_categories:10M<n<100M, task_categories:robotics, world-action-model
+
+## alexxhchen/comap-weibo-bilibili-data
+- **ID**: hf_ds_6aed007bf1e7b1fa8551aaaf
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/alexxhchen/comap-weibo-bilibili-data](https://huggingface.co/datasets/alexxhchen/comap-weibo-bilibili-data)
+- **Tags**: region:us
 
 ## OpenFinMind/stock_dataset
 - **ID**: hf_ds_6aed4ceaf1e7b1fa855ce572

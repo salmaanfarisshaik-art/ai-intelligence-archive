@@ -9,7 +9,7 @@
   "private": false,
   "sha": "38de455be4a3d6d300be7822250edf4218245763",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tBinance USDT OHLCV Klines (spot + perpetual futures)\n\t\n\nHistorical OHLCV candlestick (kline) data for Binance USDT markets — both\nspot and USDT-margined perpetual futures — stored as zstd-compressed Parquet.\n\n\t\n\t\t\n\t\n\t\n\t\tCoverage\n\t\n\n\n\t\n\t\t\n\nspot\nfutures (USDT perp)\n\n\n\t\t\nPairs\n~490\n~791 (includes delisted — survivorship-bias-free)\n\n\nTimeframes\n1m · 3m · 5m · 15m · 1h · 4h · 1d\n1m · 3m · 5m · 15m · 1h · 4h · 8h · 1d\n\n\nHistory\n2017-08 → 2025-05\n2020-05 → 2026-07\n\n\nExtras\n—\nsparse mark… See the full description on the dataset page: https://huggingface.co/datasets/rogerdehe/klines-binance.",
-  "downloads": 73857,
+  "downloads": 84469,
   "tags": [
     "task_categories:time-series-forecasting",
     "language:en",

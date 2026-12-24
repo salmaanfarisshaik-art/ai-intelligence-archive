@@ -1515,6 +1515,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_twangodev_librivox_mirror",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_zlab_princeton_sweeper_bench_traces",
       "match_type": "exact",
       "score": 1.0
@@ -1556,6 +1561,13 @@
       "entity_id": "dataset_twangodev_librivox_mirror",
       "match_type": "exact",
       "score": 1.0
+    }
+  ],
+  "422b": [
+    {
+      "entity_id": "model_xylolabs_nemochonk_flash_422b_a24b_preview_gguf",
+      "match_type": "exact",
+      "score": 5.0
     }
   ],
   "424": [
@@ -2850,13 +2862,6 @@
     },
     {
       "entity_id": "dataset_goker_comp_serp_data",
-      "match_type": "exact",
-      "score": 1.0
-    }
-  ],
-  "466": [
-    {
-      "entity_id": "dataset_twangodev_librivox_mirror",
       "match_type": "exact",
       "score": 1.0
     }
@@ -4690,6 +4695,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "hf_ds_69c9e212e047ead239dfb292",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences",
       "match_type": "exact",
       "score": 1.0
@@ -5918,6 +5928,11 @@
     },
     {
       "entity_id": "dataset_fpvlabs_stera_10m",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_gvecchio_matsynth",
       "match_type": "exact",
       "score": 1.5
     },

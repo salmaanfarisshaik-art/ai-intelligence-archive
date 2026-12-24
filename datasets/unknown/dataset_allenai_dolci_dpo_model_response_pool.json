@@ -1,0 +1,33 @@
+{
+  "_id": "6938a9658ffcb0517743450e",
+  "id": "allenai/Dolci-DPO-Model-Response-Pool",
+  "author": "allenai",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-01-05T16:25:19.000Z",
+  "likes": 7,
+  "private": false,
+  "sha": "0337e3ae3fe55b47bf5aab317124c921b531fd54",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tDolci DPO Model Response Pool\n\t\n\nThis dataset contains up to 2.5 million responses for each model in the Olmo 3 DPO model pool, totalling about 71 million prompt, response pairs. Prompts are sourced from allenai/Dolci-Instruct-SFT, with additional data from allenai/WildChat.\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Structure\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tConfigurations\n\t\n\nEach model has its own configuration. Load a specific model's responses with:\nfrom datasets import load_dataset\n\n# Load a single model's responses… See the full description on the dataset page: https://huggingface.co/datasets/allenai/Dolci-DPO-Model-Response-Pool.",
+  "downloads": 81558,
+  "tags": [
+    "language:en",
+    "license:odc-by",
+    "size_categories:10M<n<100M",
+    "format:parquet",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2512.13961",
+    "region:us",
+    "llm-responses",
+    "model-comparison",
+    "synthetic"
+  ],
+  "createdAt": "2025-12-09T22:57:41.000Z",
+  "key": "",
+  "unique_id": "dataset_allenai_dolci_dpo_model_response_pool",
+  "schema_version": "1.0"
+}

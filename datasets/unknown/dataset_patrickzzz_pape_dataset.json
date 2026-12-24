@@ -9,7 +9,7 @@
   "private": false,
   "sha": "9e2126634cb4c06d2144466e7d59b714631b6c10",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tPAPE\n\t\n\nPAPE (Plausible Anomalous Paired Edits) is a paired image-editing dataset for localizing semantic edits. Each sample edits one object in a real photograph twice: a semantically ordinary replacement, and a replacement that introduces one controlled semantic anomaly. Both edits have a binary change mask. Only pairs whose normal and abnormal masks have IoU of at least 0.5 are included.\nSource photographs come from COCO, ImageNet, and Places. Those photographs stay under the… See the full description on the dataset page: https://huggingface.co/datasets/PatrickZZZ/PAPE_Dataset.",
-  "downloads": 74078,
+  "downloads": 78623,
   "tags": [
     "task_categories:image-to-image",
     "task_categories:image-segmentation",

@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 96087
+**Total Entities Tracked**: 96090
 
 ## Category Distribution
 
@@ -12,7 +12,7 @@
 - **cs.CV**: 2293
 - **news**: 1542
 - **cs.AI**: 1365
-- **dataset**: 1307
+- **dataset**: 1310
 - **cs.CL**: 1304
 - **text-generation**: 1029
 - **cs.LG**: 840
@@ -112,7 +112,7 @@
 - **ArXiv**: 7088
 - **Hugging Face**: 2037
 - **OpenAI Blog**: 1511
-- **HuggingFace Datasets**: 307
+- **HuggingFace Datasets**: 310
 - **GitHub Trending**: 60
 - **BAIR Blog**: 31
 - **Backend**: 10
@@ -152,12 +152,12 @@
 
 ## Top Tags
 
-- **region:us**: 414
-- **library:datasets**: 133
-- **library:mlcroissant**: 133
+- **region:us**: 417
+- **library:datasets**: 134
+- **library:mlcroissant**: 134
 - **modality:text**: 114
 - **text-generation**: 109
-- **language:en**: 102
+- **language:en**: 103
 - **license:apache-2.0**: 96
 - **endpoints_compatible**: 91
 - **conversational**: 88
@@ -165,19 +165,19 @@
 - **safetensors**: 82
 - **transformers**: 79
 - **format:parquet**: 68
-- **license:mit**: 64
-- **modality:image**: 48
+- **license:mit**: 65
+- **modality:image**: 49
 - **library:dask**: 44
 - **library:pandas**: 43
+- **task_categories:text-generation**: 41
 - **en**: 40
-- **task_categories:text-generation**: 40
 - **text-generation-inference**: 40
 - **license:other**: 39
 - **modality:tabular**: 38
 - **size_categories:n<1K**: 36
+- **size_categories:100K<n<1M**: 32
 - **deploy:azure**: 31
 - **modality:video**: 31
-- **size_categories:100K<n<1M**: 31
 - **size_categories:10K<n<100K**: 31
 - **deploy:sagemaker**: 30
 - **eval-results**: 29
@@ -188,10 +188,10 @@
 - **task_categories:robotics**: 23
 - **size_categories:1M<n<10M**: 19
 - **arxiv:2505.09388**: 17
+- **format:imagefolder**: 17
 - **language:zh**: 17
 - **robotics**: 17
 - **api**: 16
-- **format:imagefolder**: 16
 - **fp8**: 16
 - **license:odc-by**: 16
 - **source_datasets:original**: 15

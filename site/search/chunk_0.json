@@ -1108,6 +1108,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_gvecchio_matsynth",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_helsinki_nlp_fineweb_edu_translated",
       "match_type": "exact",
       "score": 1.0
@@ -1234,6 +1239,11 @@
     },
     {
       "entity_id": "dataset_miniiohinkimsavol_copyright_detection_videos",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_mint_sjtu_robofac_dataset",
       "match_type": "exact",
       "score": 1.0
     },
@@ -3127,6 +3137,11 @@
     },
     {
       "entity_id": "model_harsha001_deepseek_v4_1_flash_1017_uncensored_gsq_rco_strixhalo_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_harsha001_deepseek_v4_1_flash_1214_uncensored_rocmfpx_strixhalo_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -5994,11 +6009,6 @@
     },
     {
       "entity_id": "dataset_tiger_lab_mmlu_pro",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_twangodev_librivox_mirror",
       "match_type": "exact",
       "score": 1.0
     },
@@ -9622,6 +9632,13 @@
   "06040": [
     {
       "entity_id": "dataset_mutonix_vript",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
+  "06056": [
+    {
+      "entity_id": "dataset_gvecchio_matsynth",
       "match_type": "exact",
       "score": 1.5
     }

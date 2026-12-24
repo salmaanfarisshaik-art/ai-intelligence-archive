@@ -378258,6 +378258,33 @@
     "local_path": "datasets/meloqiao/hf_ds_69c94788f69be9b927cace92.json"
   },
   {
+    "id": "hf_ds_69c9e212e047ead239dfb292",
+    "title": "Lite-Coder/LiteCoder-Terminal-SFT",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "agent",
+      "arxiv:2605.29559",
+      "language:en",
+      "license:mit",
+      "region:us",
+      "sft",
+      "synthetic-data",
+      "task_categories:text-generation",
+      "terminal"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/Lite-Coder"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/Lite-Coder/LiteCoder-Terminal-SFT",
+    "local_path": "datasets/lite-coder/hf_ds_69c9e212e047ead239dfb292.json"
+  },
+  {
     "id": "hf_ds_69cd2a3acc9af6d091c033f0",
     "title": "ayuo/hd_tmp",
     "category": "dataset",
@@ -378575,6 +378602,28 @@
     },
     "source_url": "https://huggingface.co/datasets/jasperai/monet",
     "local_path": "datasets/jasperai/hf_ds_69f0c6101cc98d8ac04c03cd.json"
+  },
+  {
+    "id": "hf_ds_69f247765ac7e6f59441448f",
+    "title": "LindseyLarson3372/images",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "format:imagefolder",
+      "library:datasets",
+      "library:mlcroissant",
+      "modality:image",
+      "region:us",
+      "size_categories:10K<n<100K"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/LindseyLarson3372/images",
+    "local_path": "datasets/lindseylarson3372/hf_ds_69f247765ac7e6f59441448f.json"
   },
   {
     "id": "hf_ds_69f4c655e0ddba5ac1808715",
@@ -380629,7 +380678,7 @@
       "pre-training",
       "provenance",
       "region:us",
-      "size_categories:10K<n<100K",
+      "size_categories:100K<n<1M",
       "training-data",
       "urls"
     ],
@@ -381010,6 +381059,23 @@
     },
     "source_url": "https://huggingface.co/datasets/DAGroup-PKU/Open-HumanWAM-50K",
     "local_path": "datasets/dagroup-pku/hf_ds_6ae993485240eb6b7ac68d30.json"
+  },
+  {
+    "id": "hf_ds_6aed007bf1e7b1fa8551aaaf",
+    "title": "alexxhchen/comap-weibo-bilibili-data",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "region:us"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/alexxhchen/comap-weibo-bilibili-data",
+    "local_path": "datasets/alexxhchen/hf_ds_6aed007bf1e7b1fa8551aaaf.json"
   },
   {
     "id": "hf_ds_6aed4ceaf1e7b1fa855ce572",

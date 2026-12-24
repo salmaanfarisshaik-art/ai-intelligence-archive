@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:52:48Z",
+  "generated_at": "2026-12-24T17:03:35Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -2457,6 +2457,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_betelgeuse_ai_muse_glimmer_1_5_30b_betelgeuse_gguf",
+      "target_id": "hf_meta-models_Muse-Glimmer-1.5-30B-INT4",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_bg_digitalservices_gemma_4_26b_a4b_it_nvfp4",
       "target_id": "hf_google_gemma-4-26B-A4B-it",
       "type": "derived_from"
@@ -4242,6 +4247,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_harsha001_deepseek_v4_1_flash_1214_uncensored_rocmfpx_strixhalo_gguf",
+      "target_id": "hf_deepseek-ai_DeepSeek-V4.1-Flash-1214",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_harvardok_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
       "target_id": "hf_Qwen_Qwen3.8-27B",
       "type": "derived_from"
@@ -4369,6 +4379,16 @@
     {
       "source_id": "model_huggingfaceh4_zephyr_7b_beta",
       "target_id": "hf_mistralai_Mistral-7B-v0.1",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_huggingfaceswarms_smolswarm_9b_gguf",
+      "target_id": "hf_HuggingFaceSwarms_FineSwarms-Math",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_huggingfaceswarms_smolswarm_9b_gguf",
+      "target_id": "hf_HuggingFaceSwarms_SmolSwarm-9B",
       "type": "derived_from"
     },
     {
@@ -4728,7 +4748,7 @@
     },
     {
       "source_id": "model_igorls_gemma_4_12b_it_heretic_gguf",
-      "target_id": "hf_igorls_gemma-4-12B-it-heretic",
+      "target_id": "hf_igorls_gemma-4-12B-it-heretic-v1",
       "type": "derived_from"
     },
     {
@@ -4740,6 +4760,11 @@
       "source_id": "model_iker_latxa_llama_3_1_70b_instruct_w4a4_nvfp4",
       "target_id": "hf_Iker_calibration-dataset",
       "type": "trained_on"
+    },
+    {
+      "source_id": "model_ildargiv_qwen4_35b_a3b_basalt_sm86_3060_12gb",
+      "target_id": "hf_unsloth_Qwen4-35B-A3B-GGUF",
+      "type": "derived_from"
     },
     {
       "source_id": "model_ilyagusev_saiga_llama3_8b",
@@ -4834,6 +4859,11 @@
     {
       "source_id": "model_inflatebot_mn_12b_mag_mell_r1",
       "target_id": "hf_nbeerbower_mistral-nemo-wissenschaft-12B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_infosave_minimax_m3_1_flash_cmf",
+      "target_id": "hf_MiniMaxAI_MiniMax-M3.1-Flash",
       "type": "derived_from"
     },
     {
@@ -5289,6 +5319,11 @@
     {
       "source_id": "model_kindlingai_glm_5_3_exlr8_k2_k3_k4",
       "target_id": "hf_zai-org_GLM-5.3-BF16",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_kindlingai_kimi_k3_1_pro_exlr8",
+      "target_id": "hf_moonshotai_Kimi-K3.1-Pro",
       "type": "derived_from"
     },
     {
@@ -12737,6 +12772,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_vortecks_lfm3_1_7b_heretic_abliterated_gguf",
+      "target_id": "hf_Vortecks_LFM3-1.7B-Heretic-Abliterated",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_vultr_ling_3_1_flash_gguf",
       "target_id": "hf_inclusionAI_Ling-3.1-flash",
       "type": "derived_from"
@@ -12934,6 +12974,11 @@
     {
       "source_id": "model_xylolabs_gemma_4_e4b_it_gguf",
       "target_id": "hf_google_gemma-4-E4B-it",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_xylolabs_nemochonk_flash_422b_a24b_preview_gguf",
+      "target_id": "hf_mistralai_NemoChonk-Flash-422B-A24B-Preview",
       "type": "derived_from"
     },
     {

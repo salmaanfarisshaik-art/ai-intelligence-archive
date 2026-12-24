@@ -9,7 +9,7 @@
   "private": false,
   "sha": "5ecafa8612a5d16d83869587a1018bf5e3d75d00",
   "description": "\n  SimReadyBench\n  A benchmark for simulation-ready asset reconstruction\n  \n    Chris von Csefalvay,\n    Pranav Doma, Achyuthan Unni Krishnan and\n    Tamas Foldi\n  \n  HCLTech\n  \n    \n    \n    \n    \n    \n  \n  \n    \n    \n  \n\n\nSimReadyBench tests whether AI agents can reconstruct simulation-ready OpenUSD objects from one image, an object description and dimensions. NV100 contains 100 objects with their source assets, task inputs and evaluation data.\nFormal fidelity is the primary score: it… See the full description on the dataset page: https://huggingface.co/datasets/hcltech-robotics/simreadybench.",
-  "downloads": 102026,
+  "downloads": 108310,
   "tags": [
     "task_categories:image-to-3d",
     "task_categories:text-to-3d",

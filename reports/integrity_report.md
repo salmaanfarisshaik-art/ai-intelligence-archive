@@ -2,8 +2,8 @@
 # Repository Integrity Report
 
 **Status:** unhealthy
-**Generated:** 2026-12-24T09:51:54.690211+00:00
-**Warnings:** 7484
+**Generated:** 2026-12-24T17:02:26.751233+00:00
+**Warnings:** 7485
 **Errors:** 331
 
 ## Issues
@@ -7615,6 +7615,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/ksolovev
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/eddmpython
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/tars-robotics
+- **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/Lite-Coder
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/lmarena-ai
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/Williamsanderson
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/willi19
