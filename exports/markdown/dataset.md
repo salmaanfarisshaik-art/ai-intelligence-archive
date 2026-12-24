@@ -1724,7 +1724,7 @@
 - **ID**: hf_ds_6ac0c8249057bb51ee0f006b
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/Battam/training-data-foundation](https://huggingface.co/datasets/Battam/training-data-foundation)
-- **Tags**: data-catalog, format:parquet, library:datasets, library:mlcroissant, library:pandas, library:polars, license:cc0-1.0, manifest, modality:tabular, modality:text, post-training, pre-training, provenance, region:us, size_categories:100K<n<1M, training-data, urls
+- **Tags**: data-catalog, format:parquet, library:datasets, library:mlcroissant, library:pandas, library:polars, license:cc0-1.0, manifest, modality:tabular, modality:text, post-training, pre-training, provenance, region:us, size_categories:10K<n<100K, training-data, urls
 
 ## roisincrtai/ptb-xl-1.0.3
 - **ID**: hf_ds_6ac0e3e0aadad5e0492a39f0

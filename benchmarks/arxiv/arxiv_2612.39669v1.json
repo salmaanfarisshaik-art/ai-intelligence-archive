@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.39669v1",
+  "schema_version": "1.0",
+  "name": "TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.39669v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.39669v1",
+    "updated": "2026-12-23T18:20:44Z",
+    "published": "2026-12-23T18:20:44Z",
+    "title": "TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State",
+    "summary": "Autoregressive skeleton models unify 3-D pose estimation, forecasting and in-betweening through discrete code generation. We present TriCycleJEPA, which couples code commitment with a recurrent human state trained by tri-modal joint-embedding prediction. Frame-level transitions advance the state, and joint-level corrections incorporate selected codes. Two training-only cycles across motion, pose-indexed appearance and language predict frozen target representations. At inference, state readouts and candidate-conditioned one-step predictions score alternatives in a joint video-motion codebook. Each selected code updates both the autoregressive prefix and the state used to evaluate later candidates. Across five training seeds, TriCycleJEPA achieves $49.728 \\pm 0.184$ mm MPJPE on Human3.6M pose estimation, improving over a matched Superman Qwen3 baseline by 1.674 mm. Controlled comparisons establish a 0.563 mm gain from code feedback beyond energy-guided selection and a 0.675 mm gain from recurrent state over a prefix-based reranker under the same cycle supervision. A factorial analysis shows that composed cross-modal prediction strengthens the benefit of recurrence. The complete model also improves forecasting and in-betweening on Human3.6M and zero-shot transfer to 3DPW.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-24T09:51:35Z",
+  "last_updated": "2026-12-23T18:20:44Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.39669v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

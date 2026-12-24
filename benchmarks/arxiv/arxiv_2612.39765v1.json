@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.39765v1",
+  "schema_version": "1.0",
+  "name": "SolarWM-Lite: Less Is More for Interactive World Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.39765v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.39765v1",
+    "updated": "2026-12-23T18:59:41Z",
+    "published": "2026-12-23T18:59:41Z",
+    "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+    "summary": "Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B camera-controlled world model. For data, we curate 67k clips, under 5% of a 1.43M-clip corpus, balancing event-rich dynamics, aligned audio, and clean camera motion. This reduces FVD by 23% with one-fifth the bidirectional adaptation steps while preserving MiniMax-H3's native audio-video and text-prompted event generation capabilities. For capabilities, we train each LoRA once on the teacher-forced causal model and plug it directly into the distilled 4-step student, adding text-triggered events or scene memory without re-distillation. Experiments show that our bidirectional model ranks first on the short-clip WBench benchmark, and our 4-step student with Memory LoRA ranks first on the long-rollout Orbia benchmark while generating 768p video at 24.4 FPS.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-24T09:51:35Z",
+  "last_updated": "2026-12-23T18:59:41Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.39765v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

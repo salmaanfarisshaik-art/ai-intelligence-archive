@@ -1450,6 +1450,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.24162v2](http://arxiv.org/abs/2606.24162v2)
 
+## CN-NewsTTS Bench: A Target-Level Automatic Benchmark for Raw-Input Chinese News TTS Pronunciation
+- **ID**: arxiv_2606.24714v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.24714v2](http://arxiv.org/abs/2606.24714v2)
+
 ## SHERLOC: Structured Diagnostic Localization for Code Repair Agents
 - **ID**: arxiv_2606.24820v2
 - **Source**: ArXiv
@@ -6479,4 +6484,39 @@
 - **ID**: arxiv_2612.38295v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.38295v1](http://arxiv.org/abs/2612.38295v1)
+
+## SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models
+- **ID**: arxiv_2612.39601v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39601v1](http://arxiv.org/abs/2612.39601v1)
+
+## Polyphase Looped Language Models
+- **ID**: arxiv_2612.39608v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39608v1](http://arxiv.org/abs/2612.39608v1)
+
+## Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability
+- **ID**: arxiv_2612.39664v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39664v1](http://arxiv.org/abs/2612.39664v1)
+
+## Learning Efficient Linguistic Protocols for Agent Communication
+- **ID**: arxiv_2612.39676v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39676v1](http://arxiv.org/abs/2612.39676v1)
+
+## The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer
+- **ID**: arxiv_2612.39682v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39682v1](http://arxiv.org/abs/2612.39682v1)
+
+## Marlin: Recurrent KV Memory for Looped Language Models
+- **ID**: arxiv_2612.39723v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39723v1](http://arxiv.org/abs/2612.39723v1)
+
+## WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?
+- **ID**: arxiv_2612.39766v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39766v1](http://arxiv.org/abs/2612.39766v1)
 

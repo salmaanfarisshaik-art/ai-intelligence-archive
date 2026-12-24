@@ -5,6 +5,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/1804.08328v2](http://arxiv.org/abs/1804.08328v2)
 
+## DAPL: Integration of Positive and Negative Descriptions in Text-Based Person Search
+- **ID**: arxiv_2405.07459v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2405.07459v4](http://arxiv.org/abs/2405.07459v4)
+
 ## Point2SSM++: Self-Supervised Learning of Anatomical Shape Models from Point Clouds
 - **ID**: arxiv_2405.09707v2
 - **Source**: ArXiv
@@ -464,6 +469,11 @@
 - **ID**: arxiv_2511.03819v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2511.03819v3](http://arxiv.org/abs/2511.03819v3)
+
+## PixCLIP: Achieving Fine-grained Visual Language Understanding via Any-granularity Pixel-Text Alignment Learning
+- **ID**: arxiv_2511.04601v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2511.04601v2](http://arxiv.org/abs/2511.04601v2)
 
 ## Towards Mitigating Hallucinations in Large Vision-Language Models by Refining Textual Embeddings
 - **ID**: arxiv_2511.05017v3
@@ -1069,6 +1079,11 @@
 - **ID**: arxiv_2604.08991v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.08991v3](http://arxiv.org/abs/2604.08991v3)
+
+## MedLVR: Latent Visual Reasoning for Reliable Medical Visual Question Answering
+- **ID**: arxiv_2604.09757v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.09757v3](http://arxiv.org/abs/2604.09757v3)
 
 ## Real-Time Human Reconstruction and Animation using Feed-Forward Gaussian Splatting
 - **ID**: arxiv_2604.10259v2
@@ -4670,6 +4685,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.03102v2](http://arxiv.org/abs/2609.03102v2)
 
+## RoboTok: A Scalable Data Engine for Internet Demonstration Video Retrieval and Dexterous Manipulation Learning
+- **ID**: arxiv_2609.03199v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.03199v3](http://arxiv.org/abs/2609.03199v3)
+
 ## Continuous Actions from Discrete Minds: Latent-Aligned Planning for End-to-End Autonomous Driving
 - **ID**: arxiv_2609.04070v1
 - **Source**: ArXiv
@@ -6560,6 +6580,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.10539v1](http://arxiv.org/abs/2610.10539v1)
 
+## Mid-Training Language Models on Raw Video
+- **ID**: arxiv_2610.11019v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.11019v2](http://arxiv.org/abs/2610.11019v2)
+
 ## Stride Independent Patching for Deep Learning
 - **ID**: arxiv_2610.12216v2
 - **Source**: ArXiv
@@ -7274,6 +7299,11 @@
 - **ID**: arxiv_2610.26801v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.26801v1](http://arxiv.org/abs/2610.26801v1)
+
+## Mise-en-Video: Fine-Grained 3D Control for Multi-Shot Video Generation
+- **ID**: arxiv_2610.26801v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.26801v2](http://arxiv.org/abs/2610.26801v2)
 
 ## What Language Adds, and at What Cost: Four Controlled Probes of Pathology Vision-Language Models
 - **ID**: arxiv_2610.26805v1
@@ -10100,6 +10130,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.06322v1](http://arxiv.org/abs/2612.06322v1)
 
+## Minding in 360$^\circ$: Perceiving and Predicting Beyond the 2D Plane for Omni-Scene Understanding
+- **ID**: arxiv_2612.06828v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06828v2](http://arxiv.org/abs/2612.06828v2)
+
 ## Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer
 - **ID**: arxiv_2612.07850v1
 - **Source**: ArXiv
@@ -10604,6 +10639,11 @@
 - **ID**: arxiv_2612.19038v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.19038v1](http://arxiv.org/abs/2612.19038v1)
+
+## Toward scalable virtual imaging trials: Synthesizing virtual patient populations using guided diffusion models informed by body size
+- **ID**: arxiv_2612.19554v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.19554v2](http://arxiv.org/abs/2612.19554v2)
 
 ## VRef-STG: Precise Spatio-Temporal Grounding with Visual Reference
 - **ID**: arxiv_2612.20330v2
@@ -11384,4 +11424,44 @@
 - **ID**: arxiv_2612.38309v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.38309v1](http://arxiv.org/abs/2612.38309v1)
+
+## On the Transmission of Image Quality Cues in Vision Encoders
+- **ID**: arxiv_2612.39597v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39597v1](http://arxiv.org/abs/2612.39597v1)
+
+## Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs
+- **ID**: arxiv_2612.39604v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39604v1](http://arxiv.org/abs/2612.39604v1)
+
+## SPAR: Learning VLM Risk from Structured Peer Agreement
+- **ID**: arxiv_2612.39637v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39637v1](http://arxiv.org/abs/2612.39637v1)
+
+## Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention
+- **ID**: arxiv_2612.39658v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39658v1](http://arxiv.org/abs/2612.39658v1)
+
+## TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State
+- **ID**: arxiv_2612.39669v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39669v1](http://arxiv.org/abs/2612.39669v1)
+
+## Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation
+- **ID**: arxiv_2612.39734v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39734v1](http://arxiv.org/abs/2612.39734v1)
+
+## ALBUM: Asset Localization By Unified Matching
+- **ID**: arxiv_2612.39740v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39740v1](http://arxiv.org/abs/2612.39740v1)
+
+## SolarWM-Lite: Less Is More for Interactive World Models
+- **ID**: arxiv_2612.39765v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39765v1](http://arxiv.org/abs/2612.39765v1)
 

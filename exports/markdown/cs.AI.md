@@ -195,6 +195,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2601.05500v6](http://arxiv.org/abs/2601.05500v6)
 
+## Symbolic Maximal Multi-Property LTLf Synthesis
+- **ID**: arxiv_2601.10651v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2601.10651v2](http://arxiv.org/abs/2601.10651v2)
+
 ## Global Consistency Repair for Natural-Language Claim Sets
 - **ID**: arxiv_2601.13600v2
 - **Source**: ArXiv
@@ -6735,6 +6740,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.35114v2](http://arxiv.org/abs/2612.35114v2)
 
+## Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering
+- **ID**: arxiv_2612.35256v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35256v3](http://arxiv.org/abs/2612.35256v3)
+
 ## BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout
 - **ID**: arxiv_2612.35410v1
 - **Source**: ArXiv
@@ -6779,4 +6789,39 @@
 - **ID**: arxiv_2612.38286v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.38286v1](http://arxiv.org/abs/2612.38286v1)
+
+## Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence
+- **ID**: arxiv_2612.39625v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39625v1](http://arxiv.org/abs/2612.39625v1)
+
+## From Artificial Intelligence to Synthesized Intelligence: Toward Honest, Capable, and Deterministic Cognition
+- **ID**: arxiv_2612.39655v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39655v1](http://arxiv.org/abs/2612.39655v1)
+
+## Session Master Kit: Running a Long-Lived Autonomous Loop
+- **ID**: arxiv_2612.39690v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39690v1](http://arxiv.org/abs/2612.39690v1)
+
+## ResearchTree: Measuring the Research Horizon of Language Models
+- **ID**: arxiv_2612.39702v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39702v1](http://arxiv.org/abs/2612.39702v1)
+
+## The Harness: One Agent Harness for Anything that Acts
+- **ID**: arxiv_2612.39739v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39739v1](http://arxiv.org/abs/2612.39739v1)
+
+## Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict
+- **ID**: arxiv_2612.39754v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39754v1](http://arxiv.org/abs/2612.39754v1)
+
+## Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work
+- **ID**: arxiv_2612.39769v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39769v1](http://arxiv.org/abs/2612.39769v1)
 

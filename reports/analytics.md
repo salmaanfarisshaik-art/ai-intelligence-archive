@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 96037
+**Total Entities Tracked**: 96087
 
 ## Category Distribution
 
@@ -9,24 +9,24 @@
 - **instruction_tuning**: 21000
 - **datasets**: 3381
 - **models**: 2394
-- **cs.CV**: 2277
+- **cs.CV**: 2293
 - **news**: 1542
-- **cs.AI**: 1356
+- **cs.AI**: 1365
 - **dataset**: 1307
-- **cs.CL**: 1296
+- **cs.CL**: 1304
 - **text-generation**: 1029
-- **cs.LG**: 831
-- **cs.RO**: 353
+- **cs.LG**: 840
+- **cs.RO**: 355
 - **cs.CR**: 154
-- **cs.SE**: 116
+- **cs.SE**: 117
 - **cs.IR**: 69
 - **cs.HC**: 63
 - **tool**: 60
-- **cs.SD**: 55
+- **cs.SD**: 56
 - **cs.CY**: 47
 - **cs.MA**: 35
 - **eess.IV**: 32
-- **quant-ph**: 25
+- **quant-ph**: 26
 - **stat.ML**: 22
 - **eess.AS**: 21
 - **cs.DB**: 18
@@ -63,10 +63,11 @@
 - **AI News**: 4
 - **cs.DL**: 4
 - **econ.TH**: 4
+- **physics.chem-ph**: 4
+- **cs.SI**: 3
 - **feature-extraction**: 3
 - **hep-th**: 3
 - **image-text-to-text**: 3
-- **physics.chem-ph**: 3
 - **physics.flu-dyn**: 3
 - **physics.med-ph**: 3
 - **q-bio.QM**: 3
@@ -74,9 +75,9 @@
 - **cs.CC**: 2
 - **cs.DS**: 2
 - **cs.OS**: 2
-- **cs.SI**: 2
 - **math.ST**: 2
 - **physics.optics**: 2
+- **q-bio.BM**: 2
 - **q-fin.PM**: 2
 - **q-fin.TR**: 2
 - **text-ranking**: 2
@@ -98,7 +99,6 @@
 - **physics.comp-ph**: 1
 - **physics.geo-ph**: 1
 - **physics.plasm-ph**: 1
-- **q-bio.BM**: 1
 - **q-bio.GN**: 1
 - **q-fin.GN**: 1
 - **q-fin.RM**: 1
@@ -109,7 +109,7 @@
 
 - **Stanford Alpaca**: 52000
 - ****: 32953
-- **ArXiv**: 7038
+- **ArXiv**: 7088
 - **Hugging Face**: 2037
 - **OpenAI Blog**: 1511
 - **HuggingFace Datasets**: 307
@@ -175,11 +175,11 @@
 - **license:other**: 39
 - **modality:tabular**: 38
 - **size_categories:n<1K**: 36
-- **size_categories:100K<n<1M**: 32
 - **deploy:azure**: 31
 - **modality:video**: 31
+- **size_categories:100K<n<1M**: 31
+- **size_categories:10K<n<100K**: 31
 - **deploy:sagemaker**: 30
-- **size_categories:10K<n<100K**: 30
 - **eval-results**: 29
 - **license:cc-by-4.0**: 29
 - **gguf**: 27

@@ -670,6 +670,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.10889v2](http://arxiv.org/abs/2605.10889v2)
 
+## Dynamic Skill Lifecycle Management for Agentic Reinforcement Learning
+- **ID**: arxiv_2605.10923v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.10923v4](http://arxiv.org/abs/2605.10923v4)
+
 ## Enabling Performant and Flexible Model-Internal Observability for LLM Inference
 - **ID**: arxiv_2605.11093v2
 - **Source**: ArXiv
@@ -1379,6 +1384,11 @@
 - **ID**: arxiv_2607.29621v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.29621v1](http://arxiv.org/abs/2607.29621v1)
+
+## Progressive Agent Skill Generation via Reinforcement Learning
+- **ID**: arxiv_2608.01678v5
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.01678v5](http://arxiv.org/abs/2608.01678v5)
 
 ## RoMeRL: Balancing Feedback Coverage and the Memory-Reward Trap in Self-Evolving Agent Memory via Reduced-Order Utility States
 - **ID**: arxiv_2608.02508v1
@@ -2540,6 +2550,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.04850v3](http://arxiv.org/abs/2610.04850v3)
 
+## Analysis of Hermitian Representations for Prediction on $S^2$
+- **ID**: arxiv_2610.06195v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.06195v2](http://arxiv.org/abs/2610.06195v2)
+
 ## Scaling Down the Scaling Laws: Parameter Efficiency and Compute-Optimal Training in Resource-Constrained Large Language Models
 - **ID**: arxiv_2610.06387v2
 - **Source**: ArXiv
@@ -3344,6 +3359,11 @@
 - **ID**: arxiv_2611.12884v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.12884v1](http://arxiv.org/abs/2611.12884v1)
+
+## Verifiable Agentic Traffic Class: A Policed Quality-of-Service Mechanism for Agentic AI Traffic, Evaluated from Simulation to Real-Kernel Adversarial Testing
+- **ID**: arxiv_2611.14211v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.14211v2](http://arxiv.org/abs/2611.14211v2)
 
 ## REAL Loss: Optimizing Real Expected Acceptance Length for Speculative Decoding
 - **ID**: arxiv_2611.14399v1
@@ -4154,4 +4174,29 @@
 - **ID**: arxiv_2612.38297v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.38297v1](http://arxiv.org/abs/2612.38297v1)
+
+## Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning
+- **ID**: arxiv_2612.39602v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39602v1](http://arxiv.org/abs/2612.39602v1)
+
+## Expert Learning and Aggregation for ECG Classification: Accurate Without Pre-training
+- **ID**: arxiv_2612.39629v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39629v1](http://arxiv.org/abs/2612.39629v1)
+
+## Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings
+- **ID**: arxiv_2612.39699v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39699v1](http://arxiv.org/abs/2612.39699v1)
+
+## Auditing language models trained to deny their behaviors: What statement likelihoods reveal
+- **ID**: arxiv_2612.39708v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39708v1](http://arxiv.org/abs/2612.39708v1)
+
+## DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts
+- **ID**: arxiv_2612.39741v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39741v1](http://arxiv.org/abs/2612.39741v1)
 

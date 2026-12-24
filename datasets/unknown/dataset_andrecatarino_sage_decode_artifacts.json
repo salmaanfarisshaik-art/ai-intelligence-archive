@@ -4,10 +4,10 @@
   "author": "andrecatarino",
   "disabled": false,
   "gated": "manual",
-  "lastModified": "2026-12-22T06:01:38.000Z",
+  "lastModified": "2026-12-24T05:19:56.000Z",
   "likes": 1,
   "private": false,
-  "sha": "f6b3cdb42244927249e978a93f919f90022b4b97",
+  "sha": "8264f29d1389b99dad742aa59f548535a766f67c",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tsage-decode run artifacts\n\t\n\nArtifacts for the sage-decode project: why edits to a code language model's internals rarely change the programs\nit writes (late-layer opposition, measured with executable oracles). Models: Qwen2.5-Coder-7B and\nDeepSeek-Coder-6.7B-base.\n\n\t\n\t\t\n\t\n\t\n\t\tLayout\n\t\n\n\n\t\n\t\t\npath\ncontents\n\n\n\t\t\nf118_run_20260905/\nevery run's outputs, mirroring the project's runs/ directory: per-experiment folders (fXXX/) with results (analysis.json), samples (*.jsonl), logs, and… See the full description on the dataset page: https://huggingface.co/datasets/andrecatarino/sage-decode-artifacts.",
   "downloads": 91860,
   "tags": [

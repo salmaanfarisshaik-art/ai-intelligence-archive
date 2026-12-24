@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2608.01678v5",
+  "schema_version": "1.0",
+  "name": "Progressive Agent Skill Generation via Reinforcement Learning",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2608.01678v5",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2608.01678v5",
+    "updated": "2026-12-23T18:51:12Z",
+    "published": "2026-08-03T04:14:59Z",
+    "title": "Progressive Agent Skill Generation via Reinforcement Learning",
+    "summary": "Recent large language model agents often use external skills as modular procedural units that condition inference and improve complex task solving. Thus, automatically generating high-quality skills from documents or experience has become an important problem. Existing skill generation methods largely rely on heuristics or pipeline-style consolidation, which must be specially designed for different evidence sources. In contrast, learning-based approaches offer a more unified way to model skill generation across heterogeneous sources. However, learning-based skill generation remains challenging because skills lack a natural supervision signal based on relevance or correctness; their value can largely be determined only by whether they improve the behavior of the agent on downstream tasks. To address this challenge, we propose Skill-$α$, a reinforcement learning method that learns a unified policy for progressive skill generation. Specifically, we construct each skill by repeatedly applying the learned policy to successive source evidence and introduce a novel rollback reward that evaluates each edit by comparing downstream execution under the original and edited skills on an anchored query. Extensive experiments show that Skill-$α$ generates more effective skills than methods based on heuristics or pipelines in both document-to-skill and experience-to-skill settings. Under the main GPT-4o worker, Skill-$α$ improves average downstream success rates over the strongest skill-generation baseline by 3.1 points on CL-Bench and 6.7 points on tau2-bench. Further ablations and analysis validate the importance of rollback reward and progressive generation.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-24T09:51:35Z",
+  "last_updated": "2026-12-23T18:51:12Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2608.01678v5"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

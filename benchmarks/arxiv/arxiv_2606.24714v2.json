@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2606.24714v2",
+  "schema_version": "1.0",
+  "name": "CN-NewsTTS Bench: A Target-Level Automatic Benchmark for Raw-Input Chinese News TTS Pronunciation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2606.24714v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2606.24714v2",
+    "updated": "2026-12-23T18:31:16Z",
+    "published": "2026-06-23T15:34:58Z",
+    "title": "CN-NewsTTS Bench: A Target-Level Automatic Benchmark for Raw-Input Chinese News TTS Pronunciation",
+    "summary": "Chinese news TTS can sound fluent while changing meaning when a score, range, model name, unit, percentage, or mixed Chinese-Latin-digit name is read with the wrong convention. CN-NewsTTS Bench v0.1 turns this production problem into an open target-level benchmark: seven dated product configurations synthesize identical raw text, and a fixed three-ASR protocol evaluates 1,240 targets in 1,000 synthetic news-style records. Because 992 public instances contain only 180 unique written targets, we use 20,000 written-target-cluster bootstrap replicates, equal-target macro averages, and paired intervals. Strict scores range from 0.244 to 0.879; three adjacent gaps remain unresolved. A masked non-target context error proxy ranges from 0.016 to 0.027. In a stratified 120-item audit, two Mandarin listeners reach 95.0% exact agreement (kappa = 0.902). After adjudication, automatic correct and wrong decisions have design-weighted precision of 0.914 and 0.986, while 0.779 of automatic unknowns are judged wrong. The results show that compact Chinese news forms remain a practical product problem even when non-target context is well recognized.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-24T09:51:35Z",
+  "last_updated": "2026-12-23T18:31:16Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2606.24714v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -50,6 +50,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.19090v1](http://arxiv.org/abs/2609.19090v1)
 
+## Arithmetic tensor geometry and the price of AI advice in quantum error correction
+- **ID**: arxiv_2609.19090v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.19090v2](http://arxiv.org/abs/2609.19090v2)
+
 ## Discovering state-of-the-art quantum circuits with large language models
 - **ID**: arxiv_2610.22367v1
 - **Source**: ArXiv

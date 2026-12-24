@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2601.10651v2",
+  "schema_version": "1.0",
+  "name": "Symbolic Maximal Multi-Property LTLf Synthesis",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2601.10651v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2601.10651v2",
+    "updated": "2026-12-23T18:19:57Z",
+    "published": "2026-01-15T18:18:33Z",
+    "title": "Symbolic Maximal Multi-Property LTLf Synthesis",
+    "summary": "We study LTLf synthesis with multiple properties, where satisfying all properties may be impossible. Instead of enumerating subsets of properties, we compute in one fixpoint computation the relation between product-game states and the goal sets that are realizable from them, and we synthesize strategies achieving maximal realizable sets. We develop a fully symbolic algorithm that introduces Boolean goal variables and exploits monotonicity to represent exponentially many goal combinations compactly. Our approach substantially outperforms the current state of the art, with speedups of up to two orders of magnitude.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-24T09:51:35Z",
+  "last_updated": "2026-12-23T18:19:57Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2601.10651v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

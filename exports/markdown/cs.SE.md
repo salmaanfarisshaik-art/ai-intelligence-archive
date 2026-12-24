@@ -580,3 +580,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.37611v1](http://arxiv.org/abs/2612.37611v1)
 
+## EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback
+- **ID**: arxiv_2612.39703v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39703v1](http://arxiv.org/abs/2612.39703v1)
+

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2609.19090v2",
+  "schema_version": "1.0",
+  "name": "Arithmetic tensor geometry and the price of AI advice in quantum error correction",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2609.19090v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "quant-ph",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2609.19090v2",
+    "updated": "2026-12-23T18:52:12Z",
+    "published": "2026-09-16T17:26:54Z",
+    "title": "Arithmetic tensor geometry and the price of AI advice in quantum error correction",
+    "summary": "How many trusted measurements should a quantum controller give up for advice from an artificial intelligence (AI) system? We define the price of advice as the smallest loss of guaranteed recovery needed to reach a chosen performance target in ordinary operation. The guarantee must hold even if an adversary chooses every report. We derive a lower bound from the information in the displaced measurements and solve for the exact price in a quantum memory with two possible rotation signs. Suppose a report is correct with probability $90\\%$ at each sign and count, and the chance of a wrong switch cannot exceed $1\\%$ at either sign. To reduce expected infidelity by an extra $10^{-5}$, a controller retaining $90\\%$ of its autonomous guarantee can spend up to 14 of 36 preparations per call. Retaining $99\\%$ permits only three. Keeping one extra bit per remaining preparation can make the report locally reproducible. For logical parity, layouts with equal arithmetic tensor geometry (ATG) values incur different prices.",
+    "primary_category": "quant-ph"
+  },
+  "retrieval_timestamp": "2026-12-24T09:51:35Z",
+  "last_updated": "2026-12-23T18:52:12Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2609.19090v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

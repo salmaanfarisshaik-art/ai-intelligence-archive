@@ -1765,3 +1765,13 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.38306v1](http://arxiv.org/abs/2612.38306v1)
 
+## Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses
+- **ID**: arxiv_2612.39744v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39744v1](http://arxiv.org/abs/2612.39744v1)
+
+## MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
+- **ID**: arxiv_2612.39768v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39768v1](http://arxiv.org/abs/2612.39768v1)
+

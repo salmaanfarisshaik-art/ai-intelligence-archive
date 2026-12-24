@@ -15,3 +15,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25761v2](http://arxiv.org/abs/2612.25761v2)
 
+## New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis
+- **ID**: arxiv_2612.39749v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39749v1](http://arxiv.org/abs/2612.39749v1)
+

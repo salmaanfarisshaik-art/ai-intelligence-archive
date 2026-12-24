@@ -275,3 +275,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25128v1](http://arxiv.org/abs/2612.25128v1)
 
+## Interpretable Speaker Verification via a Structured Speaker World Model
+- **ID**: arxiv_2612.39660v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39660v1](http://arxiv.org/abs/2612.39660v1)
+

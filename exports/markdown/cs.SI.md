@@ -10,3 +10,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.17987v1](http://arxiv.org/abs/2608.17987v1)
 
+## WSDM Cup: Writing Agents for Community Notes
+- **ID**: arxiv_2612.39668v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39668v1](http://arxiv.org/abs/2612.39668v1)
+

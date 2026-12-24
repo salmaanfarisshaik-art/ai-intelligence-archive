@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.06195v2",
+  "schema_version": "1.0",
+  "name": "Analysis of Hermitian Representations for Prediction on $S^2$",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.06195v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.06195v2",
+    "updated": "2026-12-23T18:34:01Z",
+    "published": "2026-10-05T12:10:16Z",
+    "title": "Analysis of Hermitian Representations for Prediction on $S^2$",
+    "summary": "We investigate two representations of prediction on the unit sphere, $\\mathcal{S}^2$: a three-dimensional vector and a $2\\times2$ Hermitian matrix. We establish their algebraic equivalence and characterise the effect of their parameterisations on optimisation. We analyse the prediction-invariant spectral degrees of freedom of the Hermitian representation, its trace and eigenvalue gap, and establish the relationship between the gap and maximum local prediction sensitivity to perturbations in the unnormalised vector. Through synthetic experiments and real-world surface-normal estimation, we examine the accessibility of prediction error from spectral quantities, its evolution during training, and their complementarity with respect to each other and feature-space quantities. We find that prediction-invariant spectral quantities can provide complementary information about prediction error without being explicitly optimised for this purpose.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-24T09:51:35Z",
+  "last_updated": "2026-12-23T18:34:01Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.06195v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}
