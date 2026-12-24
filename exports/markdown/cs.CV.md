@@ -105,6 +105,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2504.06185v3](http://arxiv.org/abs/2504.06185v3)
 
+## 
+- **ID**: arxiv_2504.07955v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2504.07955v3](http://arxiv.org/abs/2504.07955v3)
+
 ## Evaluating the Generalizability and Explainability of Firn Image Classification with Topological Features
 - **ID**: arxiv_2504.16150v2
 - **Source**: ArXiv
@@ -164,6 +169,11 @@
 - **ID**: arxiv_2505.13250v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2505.13250v2](http://arxiv.org/abs/2505.13250v2)
+
+## 
+- **ID**: arxiv_2505.16652v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2505.16652v3](http://arxiv.org/abs/2505.16652v3)
 
 ## Tracking the Flight: Exploring a Computational Framework for Analyzing Escape Responses in Plains Zebra (Equus quagga)
 - **ID**: arxiv_2505.16882v3
@@ -1974,6 +1984,11 @@
 - **ID**: arxiv_2606.27504v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.27504v2](http://arxiv.org/abs/2606.27504v2)
+
+## 
+- **ID**: arxiv_2606.28049v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.28049v2](http://arxiv.org/abs/2606.28049v2)
 
 ## MatMMExtract: An Open-Source Pipeline for Panel-Level Extraction of Grounded Image-Text Pairs from Materials Science Literature
 - **ID**: arxiv_2606.29667v2
@@ -9075,6 +9090,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.26629v1](http://arxiv.org/abs/2611.26629v1)
 
+## 
+- **ID**: arxiv_2611.27164v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.27164v2](http://arxiv.org/abs/2611.27164v2)
+
 ## ENC-QA: A Diagnostic Benchmark for Vision-Language Models on Electronic Navigational Charts
 - **ID**: arxiv_2611.27858v1
 - **Source**: ArXiv
@@ -9664,6 +9684,11 @@
 - **ID**: arxiv_2611.37956v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.37956v1](http://arxiv.org/abs/2611.37956v1)
+
+## 
+- **ID**: arxiv_2611.38008v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.38008v2](http://arxiv.org/abs/2611.38008v2)
 
 ## GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction
 - **ID**: arxiv_2611.41536v2
@@ -11105,6 +11130,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.31363v1](http://arxiv.org/abs/2612.31363v1)
 
+## 
+- **ID**: arxiv_2612.32816v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.32816v2](http://arxiv.org/abs/2612.32816v2)
+
 ## ContAff: Measuring Interaction Responsiveness in Contact-Aligned 3D Affordance Grounding
 - **ID**: arxiv_2612.33503v1
 - **Source**: ArXiv
@@ -11329,4 +11359,29 @@
 - **ID**: arxiv_2612.37755v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.37755v1](http://arxiv.org/abs/2612.37755v1)
+
+## 
+- **ID**: arxiv_2612.38290v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.38290v1](http://arxiv.org/abs/2612.38290v1)
+
+## 
+- **ID**: arxiv_2612.38300v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.38300v1](http://arxiv.org/abs/2612.38300v1)
+
+## 
+- **ID**: arxiv_2612.38305v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.38305v1](http://arxiv.org/abs/2612.38305v1)
+
+## 
+- **ID**: arxiv_2612.38307v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.38307v1](http://arxiv.org/abs/2612.38307v1)
+
+## 
+- **ID**: arxiv_2612.38309v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.38309v1](http://arxiv.org/abs/2612.38309v1)
 

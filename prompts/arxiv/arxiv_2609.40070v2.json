@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2609.40070v2",
+  "schema_version": "1.0",
+  "technique_name": "Inference Auctions",
+  "description": "When inference demand exceeds available compute capacity, model providers must decide which requests should be served first. Users have different tolerances for delay from an LLM API, but current priority pricing schemes compress these differences into coarse fixed-price service tiers. We design an inference auction that allows users to bid for faster service. Our auction allocates priority in an economically efficient way without sacrificing latency, and we develop fast algorithms for implement",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2609.40070v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2609.40070v2",
+    "updated": "2026-12-23T04:00:58Z",
+    "published": "2026-09-30T16:24:10Z",
+    "title": "Inference Auctions",
+    "summary": "When inference demand exceeds available compute capacity, model providers must decide which requests should be served first. Users have different tolerances for delay from an LLM API, but current priority pricing schemes compress these differences into coarse fixed-price service tiers. We design an inference auction that allows users to bid for faster service. Our auction allocates priority in an economically efficient way without sacrificing latency, and we develop fast algorithms for implementing prices that incentivize truthful bidding. We also design an autobidding agent for our inference auction, where users specify an inference budget and the autobidder dynamically adjusts its bids over time to maximize user utility subject to the budget constraint. Experiments validate the practicality of our auction: it increases system welfare while maintaining the cache utilization and latency advantages of SGLang, a state-of-the-art inference serving framework.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-24T02:16:26Z",
+  "last_updated": "2026-12-23T04:00:58Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2609.40070v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

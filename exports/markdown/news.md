@@ -7016,6 +7016,11 @@
 - **URL**: [https://openai.com/index/supporting-nonprofit-and-community-innovation](https://openai.com/index/supporting-nonprofit-and-community-innovation)
 
 ## 
+- **ID**: rss_https://openai.com/index/surprising-agent-behavior-in-eim1
+- **Source**: OpenAI Blog
+- **URL**: [https://openai.com/index/surprising-agent-behavior-in-eim1](https://openai.com/index/surprising-agent-behavior-in-eim1)
+
+## 
 - **ID**: rss_https://openai.com/index/swe-lancer
 - **Source**: OpenAI Blog
 - **URL**: [https://openai.com/index/swe-lancer](https://openai.com/index/swe-lancer)

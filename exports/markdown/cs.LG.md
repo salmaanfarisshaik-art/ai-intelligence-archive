@@ -830,6 +830,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.06479v2](http://arxiv.org/abs/2606.06479v2)
 
+## 
+- **ID**: arxiv_2606.07631v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.07631v3](http://arxiv.org/abs/2606.07631v3)
+
 ## INFUSER: Influence-Guided Self-Evolution Improves Reasoning
 - **ID**: arxiv_2606.09052v4
 - **Source**: ArXiv
@@ -1330,6 +1335,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.26000v1](http://arxiv.org/abs/2607.26000v1)
 
+## 
+- **ID**: arxiv_2607.26358v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.26358v3](http://arxiv.org/abs/2607.26358v3)
+
 ## Parameter-Free Dynamic Regret for Online Convex Optimization under Heavy-Tailed Noise
 - **ID**: arxiv_2607.27073v1
 - **Source**: ArXiv
@@ -1464,6 +1474,11 @@
 - **ID**: arxiv_2608.06352v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.06352v3](http://arxiv.org/abs/2608.06352v3)
+
+## 
+- **ID**: arxiv_2608.06352v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.06352v4](http://arxiv.org/abs/2608.06352v4)
 
 ## An Optimal Agnostic PAC Algorithm
 - **ID**: arxiv_2608.06363v1
@@ -2371,6 +2386,11 @@
 - **URL**: [http://arxiv.org/abs/2609.36453v3](http://arxiv.org/abs/2609.36453v3)
 
 ## 
+- **ID**: arxiv_2609.36657v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.36657v2](http://arxiv.org/abs/2609.36657v2)
+
+## 
 - **ID**: arxiv_2609.36942v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.36942v1](http://arxiv.org/abs/2609.36942v1)
@@ -2399,6 +2419,11 @@
 - **ID**: arxiv_2609.39626v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.39626v2](http://arxiv.org/abs/2609.39626v2)
+
+## 
+- **ID**: arxiv_2609.40070v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.40070v2](http://arxiv.org/abs/2609.40070v2)
 
 ## PhantomEnvironments: Training LLM Agents in Fictional Worlds
 - **ID**: arxiv_2609.40221v1
@@ -2600,6 +2625,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.10536v1](http://arxiv.org/abs/2610.10536v1)
 
+## 
+- **ID**: arxiv_2610.11152v6
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.11152v6](http://arxiv.org/abs/2610.11152v6)
+
 ## Long Text to Predictive Features: LLM-Guided Blockwise Feature Engineering via Executable Program Search
 - **ID**: arxiv_2610.12390v1
 - **Source**: ArXiv
@@ -2644,6 +2674,11 @@
 - **ID**: arxiv_2610.13909v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.13909v1](http://arxiv.org/abs/2610.13909v1)
+
+## 
+- **ID**: arxiv_2610.14001v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.14001v2](http://arxiv.org/abs/2610.14001v2)
 
 ## Drafting Agents, Not Just Tokens: Speculative Recursive Self-Improvement for Agentic Systems
 - **ID**: arxiv_2610.16491v2
@@ -3695,6 +3730,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02425v1](http://arxiv.org/abs/2612.02425v1)
 
+## 
+- **ID**: arxiv_2612.03711v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.03711v2](http://arxiv.org/abs/2612.03711v2)
+
 ## PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks
 - **ID**: arxiv_2612.04273v1
 - **Source**: ArXiv
@@ -4055,6 +4095,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.31328v1](http://arxiv.org/abs/2612.31328v1)
 
+## 
+- **ID**: arxiv_2612.32857v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.32857v2](http://arxiv.org/abs/2612.32857v2)
+
 ## Localized Deep Neural Actor-Critic for Decentralized Multi-Agent Reinforcement Learning: Finite-Time Global Convergence Guarantees
 - **ID**: arxiv_2612.33575v1
 - **Source**: ArXiv
@@ -4104,4 +4149,9 @@
 - **ID**: arxiv_2612.37744v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.37744v1](http://arxiv.org/abs/2612.37744v1)
+
+## 
+- **ID**: arxiv_2612.38297v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.38297v1](http://arxiv.org/abs/2612.38297v1)
 

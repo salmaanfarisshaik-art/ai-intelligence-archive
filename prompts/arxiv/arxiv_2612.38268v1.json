@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.38268v1",
+  "schema_version": "1.0",
+  "technique_name": "Edit-Path Cache Repair for Long-Context Editing",
+  "description": "Long-context inference reuses a prefetched key-value (KV) cache, yet the context is often edited after the cache is built. We study edited-cache repair, which updates the cache after an in-place edit so that generation matches full recomputation. Position repair realigns the reused states with their new positions, but they still encode the pre-edit prefix. We call this failure residual causal staleness. When the edited fact is consumed far downstream, generation returns the pre-edit answer. The ",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2612.38268v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.38268v1",
+    "updated": "2026-12-23T03:57:48Z",
+    "published": "2026-12-23T03:57:48Z",
+    "title": "Edit-Path Cache Repair for Long-Context Editing",
+    "summary": "Long-context inference reuses a prefetched key-value (KV) cache, yet the context is often edited after the cache is built. We study edited-cache repair, which updates the cache after an in-place edit so that generation matches full recomputation. Position repair realigns the reused states with their new positions, but they still encode the pre-edit prefix. We call this failure residual causal staleness. When the edited fact is consumed far downstream, generation returns the pre-edit answer. The staleness travels along an edit path from the entry right after the edit, through the states that consume the edited fact, to the question that reads them. We show that it enters a state through attention to the edited text and reaches generation through the attention paid to that state. We propose Edit-Path Cache Repair (EPCR), a training-free method that replays the entry and then the downstream windows that the edit reaches and generation reads, in causal order. On two public multi-hop editing benchmarks, EPCR outperforms position repair and selective recomputation for insertion, deletion, and replacement, averaging 94% agreement with full recomputation on MQuAKE. It holds at 31k tokens, is the only method strong for both near and far dependencies, and updates the cache 4.4-6.6x faster than full recomputation.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-24T02:16:26Z",
+  "last_updated": "2026-12-23T03:57:48Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.38268v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.32857v2",
+  "schema_version": "1.0",
+  "technique_name": "Linear-Time Generative Inference in Neural Probabilistic Circuits",
+  "description": "Neural Probabilistic Circuits (NPCs) combine a neural attribute recognizer with a probabilistic circuit that models attributes and class labels jointly. The original NPC predictor averages the circuit's class conditional probabilities under the recognizer's attribute distribution. Evaluating this average by enumeration takes time exponential in the number of attributes. We propose generative inference, which averages the circuit's joint scores under the same attribute distribution and normalizes",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2612.32857v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.32857v2",
+    "updated": "2026-12-23T03:58:39Z",
+    "published": "2026-12-20T05:07:48Z",
+    "title": "Linear-Time Generative Inference in Neural Probabilistic Circuits",
+    "summary": "Neural Probabilistic Circuits (NPCs) combine a neural attribute recognizer with a probabilistic circuit that models attributes and class labels jointly. The original NPC predictor averages the circuit's class conditional probabilities under the recognizer's attribute distribution. Evaluating this average by enumeration takes time exponential in the number of attributes. We propose generative inference, which averages the circuit's joint scores under the same attribute distribution and normalizes across classes. This approximates the original NPC predictor. We identify the resulting computation as a factorized soft-evidence query, which smooth and decomposable circuits can evaluate exactly in time linear in circuit size. One forward and one backward pass recover all class probabilities. The same differentiable computation supports training both the recognizer and circuit. We evaluate on six image benchmarks with 2 to 112 attribute groups, training and testing each method with its corresponding inference rule. On the four benchmarks where enumeration is feasible, our accuracy differs from enumerated NPC inference by at most 2.29 percentage points. On datasets with large attribute sets, such as CUB-200 and SUN, our method supports classification without enumeration and uses less circuit inference time than sampled discriminative inference.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-24T02:16:26Z",
+  "last_updated": "2026-12-23T03:58:39Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.32857v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

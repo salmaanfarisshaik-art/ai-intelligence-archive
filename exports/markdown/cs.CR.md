@@ -100,6 +100,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.01039v3](http://arxiv.org/abs/2604.01039v3)
 
+## 
+- **ID**: arxiv_2604.24794v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.24794v2](http://arxiv.org/abs/2604.24794v2)
+
 ## Enhancing Linux Privilege Escalation Attack Capabilities of Local LLM Agents
 - **ID**: arxiv_2604.27143v2
 - **Source**: ArXiv

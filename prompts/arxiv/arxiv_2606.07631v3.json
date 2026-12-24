@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2606.07631v3",
+  "schema_version": "1.0",
+  "technique_name": "Trait-space Monitoring for Emergent Misalignment During Supervised Finetuning",
+  "description": "Emergent misalignment (EM) occurs when narrow finetuning induces dangerous behavior outside the finetuning task. Detecting this shift through repeated behavioral evaluation is costly, motivating our checkpoint-level monitoring from internal representations. We define a fixed coordinate system from seven alignment-relevant activation directions and use it to track representational drift during LoRA finetuning of four open-source 7-9B language models. Finetuning drift in this space exhibits a domi",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2606.07631v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2606.07631v3",
+    "updated": "2026-12-23T04:11:35Z",
+    "published": "2026-05-31T04:28:21Z",
+    "title": "Trait-space Monitoring for Emergent Misalignment During Supervised Finetuning",
+    "summary": "Emergent misalignment (EM) occurs when narrow finetuning induces dangerous behavior outside the finetuning task. Detecting this shift through repeated behavioral evaluation is costly, motivating our checkpoint-level monitoring from internal representations. We define a fixed coordinate system from seven alignment-relevant activation directions and use it to track representational drift during LoRA finetuning of four open-source 7-9B language models. Finetuning drift in this space exhibits a dominant axis that explains 78.6% of variance and remains stable across datasets, extraction choices, and parameter-update capacities. Across 468 checkpoints from three EM-relevant held-out datasets, the resulting monitors attain 1.8% FNR, 2.0% FPR, and 0.989 AUROC, outperforming semantic, random, PCA, and SAE feature baselines. A matched benign-dangerous control shows that substantial representational drift can also occur under benign finetuning, while changes across the 7D profile still distinguish dangerous from benign runs. Experiments on two distinct EM datasets reveal that the underlying drift geometry generalizes, although detection accuracy varies. Stress tests across larger models, full finetuning, longer training horizons, and misaligned starting states show that the signal can persist across shifts in training configuration. Trait-space monitoring is thus an efficient white-box complement to EM behavioral evaluation during supervised finetuning.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-24T02:16:26Z",
+  "last_updated": "2026-12-23T04:11:35Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2606.07631v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

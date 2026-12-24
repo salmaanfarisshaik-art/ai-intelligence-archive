@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.38008v2",
+  "schema_version": "1.0",
+  "technique_name": "ReView: Online Zero-Shot 3D Instance Segmentation by Revisiting Past Views",
+  "description": "Online zero-shot 3D instance segmentation identifies objects during scanning without training on 3D instance annotations. Existing methods incrementally associate 2D masks to build 3D instances. However, segmentation errors and missed instances can persist as observations accumulate. Moreover, some methods assign identical confidence scores to all instances, leaving reliable and unreliable instances indistinguishable. We observe that masks from different past viewpoints can reveal errors in accu",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2611.38008v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.38008v2",
+    "updated": "2026-12-23T03:49:51Z",
+    "published": "2026-11-23T05:12:50Z",
+    "title": "ReView: Online Zero-Shot 3D Instance Segmentation by Revisiting Past Views",
+    "summary": "Online zero-shot 3D instance segmentation identifies objects during scanning without training on 3D instance annotations. Existing methods incrementally associate 2D masks to build 3D instances. However, segmentation errors and missed instances can persist as observations accumulate. Moreover, some methods assign identical confidence scores to all instances, leaving reliable and unreliable instances indistinguishable. We observe that masks from different past viewpoints can reveal errors in accumulated instances, while their agreement with an instance indicates its reliability. We therefore propose ReView, a training-free framework that revisits accumulated instances at query time using only observations collected so far, without changing the online association process. For each instance, ReView finds the best-matching 2D mask in each valid past view. In view-consensus refinement, these masks provide votes on visible points from views with sufficient agreement, removing wrongly included points and adding missing ones before connectivity cleanup. Reusing the same matches, ReView averages agreement across all valid views to obtain an observation-consistency confidence for ranking instances. To recover missed objects, track-based recovery adds candidates from temporal mask tracks after overlap checks and duplicate suppression. Experiments on ScanNet200 and SceneNN show that ReView achieves the highest AP among the compared online and offline methods. The project page is available at https://zhangyuanyang21.github.io/ReView-3DIS/.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-24T02:16:26Z",
+  "last_updated": "2026-12-23T03:49:51Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.38008v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

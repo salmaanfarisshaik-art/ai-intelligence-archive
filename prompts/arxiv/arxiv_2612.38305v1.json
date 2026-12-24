@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.38305v1",
+  "schema_version": "1.0",
+  "technique_name": "4DCVS: Feed-Forward 4D Reconstruction of High-Speed Scenes via Complementary Vision Sensors",
+  "description": "High-speed 4D reconstruction demands high temporal resolution, yet standard cameras suffer from exposure motion blur and large inter-frame displacements, requiring both deblurring and temporal interpolation. While high-speed cameras alleviate these issues, their bandwidth and power consumption limit practical use. The Complementary Vision Sensor (CVS) addresses this by pairing a standard RGB stream with hardware-synchronized spatial difference ($SD$) and temporal difference ($TD$) signals. We pr",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2612.38305v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.38305v1",
+    "updated": "2026-12-23T04:34:46Z",
+    "published": "2026-12-23T04:34:46Z",
+    "title": "4DCVS: Feed-Forward 4D Reconstruction of High-Speed Scenes via Complementary Vision Sensors",
+    "summary": "High-speed 4D reconstruction demands high temporal resolution, yet standard cameras suffer from exposure motion blur and large inter-frame displacements, requiring both deblurring and temporal interpolation. While high-speed cameras alleviate these issues, their bandwidth and power consumption limit practical use. The Complementary Vision Sensor (CVS) addresses this by pairing a standard RGB stream with hardware-synchronized spatial difference ($SD$) and temporal difference ($TD$) signals. We present a feed-forward framework that jointly reconstructs camera poses, depth, scene motion, and dynamic 3D Gaussians from consecutive blurry RGB frames and CVS differential measurements. Our feature encoder first deblurs RGB endpoints using exposure-time $TD$ and $SD$ signals to obtain deblurred representations, and then queries them with inter-frame $SD$ streams to interpolate dense temporal tokens. To improve generalization on real captures, beyond 3D-annotated datasets, we leverage unlabeled videos regularized by pseudo-labels from foundation models and differentiable rendering. Evaluations on synthetic benchmarks and real CVS captures achieve state-of-the-art performance, outperforming both RGB reconstruction baselines and CVS-guided multi-stage pipelines across all tasks.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-24T02:16:26Z",
+  "last_updated": "2026-12-23T04:34:46Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.38305v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

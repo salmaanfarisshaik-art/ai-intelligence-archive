@@ -4575,6 +4575,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.20247v2](http://arxiv.org/abs/2610.20247v2)
 
+## 
+- **ID**: arxiv_2610.20417v5
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.20417v5](http://arxiv.org/abs/2610.20417v5)
+
 ## ReaDy: Recurrent States as Dynamic Context for Speculative Drafting in Hybrid Linear Attention Large Language Models
 - **ID**: arxiv_2610.20503v1
 - **Source**: ArXiv
@@ -6459,4 +6464,19 @@
 - **ID**: arxiv_2612.37633v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.37633v1](http://arxiv.org/abs/2612.37633v1)
+
+## 
+- **ID**: arxiv_2612.38268v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.38268v1](http://arxiv.org/abs/2612.38268v1)
+
+## 
+- **ID**: arxiv_2612.38272v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.38272v1](http://arxiv.org/abs/2612.38272v1)
+
+## 
+- **ID**: arxiv_2612.38295v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.38295v1](http://arxiv.org/abs/2612.38295v1)
 

@@ -6595,6 +6595,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.27227v1](http://arxiv.org/abs/2612.27227v1)
 
+## 
+- **ID**: arxiv_2612.28626v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.28626v2](http://arxiv.org/abs/2612.28626v2)
+
 ## Training Thermodynamic Language Models for Code by Semantic Mutational Learning
 - **ID**: arxiv_2612.29391v1
 - **Source**: ArXiv
@@ -6680,6 +6685,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.31313v1](http://arxiv.org/abs/2612.31313v1)
 
+## 
+- **ID**: arxiv_2612.32416v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.32416v2](http://arxiv.org/abs/2612.32416v2)
+
 ## Assurance-Driven Decomposition of ML-Enabled Systems: A Collaborative Framework for Verifiable Intermediate Outputs in High-Stakes Human-in-the-Loop Domains
 - **ID**: arxiv_2612.33526v1
 - **Source**: ArXiv
@@ -6764,4 +6774,9 @@
 - **ID**: arxiv_2612.37726v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.37726v1](http://arxiv.org/abs/2612.37726v1)
+
+## 
+- **ID**: arxiv_2612.38286v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.38286v1](http://arxiv.org/abs/2612.38286v1)
 

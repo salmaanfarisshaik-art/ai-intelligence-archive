@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.27164v2",
+  "schema_version": "1.0",
+  "technique_name": "PhysForce: Physics-aware Force Control for Interactive Video World Model",
+  "description": "Interactive video world models aim to predict how visual environments evolve in response to user interventions, including physically consistent state changes induced by applied forces. Existing methods often represent forces as motion trajectories, which may introduce inappropriate motion priors, causing the model to over-rely on encoded displacement patterns. More fundamentally, the model's internal representations do not reliably localize force-induced state changes, making it difficult to ass",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2611.27164v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.27164v2",
+    "updated": "2026-12-23T04:27:30Z",
+    "published": "2026-11-20T05:49:14Z",
+    "title": "PhysForce: Physics-aware Force Control for Interactive Video World Model",
+    "summary": "Interactive video world models aim to predict how visual environments evolve in response to user interventions, including physically consistent state changes induced by applied forces. Existing methods often represent forces as motion trajectories, which may introduce inappropriate motion priors, causing the model to over-rely on encoded displacement patterns. More fundamentally, the model's internal representations do not reliably localize force-induced state changes, making it difficult to associate applied forces with their resulting physical responses. Also, limited force-annotated data make it difficult to produce physically consistent and temporally stable predictions in unseen scenarios. To address these limitations, we propose PhysForce, a two-stage framework that integrates supervised fine-tuning and reinforcement learning through three complementary components. During supervised fine-tuning, (1) the Latent Force Intervention Encoder maps force location, direction, and magnitude into the video latent space without exposing future motion; and (2) the Physics Attribution Network associates force interventions with localized changes in the latent state, strengthening the learning of physical responses to applied forces. During reinforcement learning, (3) Physics-Aware Reinforcement Learning uses self-supervised rewards on out-of-distribution videos to improve physical consistency and generalization. Extensive experiments show that PhysForce improves force responsiveness, physical consistency, and generalization, demonstrating its effectiveness for interactive video world models.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-24T02:16:26Z",
+  "last_updated": "2026-12-23T04:27:30Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.27164v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2606.28049v2",
+  "schema_version": "1.0",
+  "technique_name": "AirGroundBench: How Well Do Multimodal Large Language Models Perceive, Align, Reason, and Act in Air-Ground Embodied Environments?",
+  "description": "Air-ground embodied systems combine global aerial coverage with local ground-level sensing and interaction, providing complementary information for search and rescue, disaster response, infrastructure inspection, and autonomous navigation. However, integrating heterogeneous observations under large viewpoint changes, scale gaps, asymmetric occlusions, and inconsistent reference frames remains challenging for MLLMs. Existing benchmarks often evaluate platforms, views, or capabilities in isolation",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2606.28049v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2606.28049v2",
+    "updated": "2026-12-23T04:17:12Z",
+    "published": "2026-06-26T12:51:22Z",
+    "title": "AirGroundBench: How Well Do Multimodal Large Language Models Perceive, Align, Reason, and Act in Air-Ground Embodied Environments?",
+    "summary": "Air-ground embodied systems combine global aerial coverage with local ground-level sensing and interaction, providing complementary information for search and rescue, disaster response, infrastructure inspection, and autonomous navigation. However, integrating heterogeneous observations under large viewpoint changes, scale gaps, asymmetric occlusions, and inconsistent reference frames remains challenging for MLLMs. Existing benchmarks often evaluate platforms, views, or capabilities in isolation. To address this gap, we introduce AirGroundBench, a dataset and benchmark for evaluating perception, cross-agent alignment, spatial reasoning, and embodied action in heterogeneous air-ground environments. It contains 13 simulated and real-world scenarios, 20 collaboration configurations, 1,221 synchronized aerial-ground observations, over 46K VQA questions, and 115 closed-loop VLN trajectories across 10 tasks. Structured object identities, coordinates, and geometric annotations support fine-grained analysis. Evaluations of over 20 proprietary, open-source, and spatial reasoning-oriented MLLMs reveal substantial challenges in alignment, reasoning, and action. Fine-tuning Qwen3.5 and LLaVA-OneVision improves in-domain performance and shows promising transfer to external benchmarks and real-world observations, highlighting the value of AirGroundBench for evaluation and capability learning.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-24T02:16:26Z",
+  "last_updated": "2026-12-23T04:17:12Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2606.28049v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.38290v1",
+  "schema_version": "1.0",
+  "technique_name": "QIRTrack: Quality-Identity Routing for Single Object Tracking",
+  "description": "Single object tracking localises a specified target throughout a video. Yet trackers can remain confident during persistent localisation errors, termed confident drift. Existing vision language trackers may trigger semantic intervention too late. Moreover, combining localisation quality and identity evidence into a single confidence score can conceal their informative agreement and conflict. To address these issues, we propose QIRTrack, a selective external verification and recovery framework fo",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2612.38290v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.38290v1",
+    "updated": "2026-12-23T04:20:37Z",
+    "published": "2026-12-23T04:20:37Z",
+    "title": "QIRTrack: Quality-Identity Routing for Single Object Tracking",
+    "summary": "Single object tracking localises a specified target throughout a video. Yet trackers can remain confident during persistent localisation errors, termed confident drift. Existing vision language trackers may trigger semantic intervention too late. Moreover, combining localisation quality and identity evidence into a single confidence score can conceal their informative agreement and conflict. To address these issues, we propose QIRTrack, a selective external verification and recovery framework for mitigating confident drift. It comprises two complementary components: a Bounding Box Quality Predictor (BQP), which estimates localisation quality from visual features, causal trajectories and box geometry to determine when semantic verification is needed; and a Quadrant-based Intervention Controller (QIC), which organises quality estimates and multimodal large language model identity judgements into four quadrants, exploiting their agreement and conflict to guide recovery. Candidate verification guards state updates, while a protected identity codebook maintains reliable historical references for future checks. Experiments across three benchmarks and three trackers show improved tracking accuracy and reduced confident drift, with 18.22% fewer error frames within fixed confident drift events on LaSOT with ARTrackV2-B256.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-24T02:16:26Z",
+  "last_updated": "2026-12-23T04:20:37Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.38290v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

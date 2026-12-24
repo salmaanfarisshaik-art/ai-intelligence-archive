@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.03711v2",
+  "schema_version": "1.0",
+  "technique_name": "How Far Should Unlearning Go? Reference-Calibrated Unlearning for Large Language Models",
+  "description": "Large language model unlearning aims to remove the influence of specific training data while preserving model utility. Continued updates can push target preferences below the retain-only model's level, causing distributional overshoot.   We propose Reference-Calibrated Unlearning, which separates target behavior estimation from training control. The Reference Construction Layer uses the frozen base model (Base) as a proxy or adapts it on the retain set via LoRA Reference Construction (LRC). In t",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2612.03711v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.03711v2",
+    "updated": "2026-12-23T04:04:27Z",
+    "published": "2026-12-02T12:12:23Z",
+    "title": "How Far Should Unlearning Go? Reference-Calibrated Unlearning for Large Language Models",
+    "summary": "Large language model unlearning aims to remove the influence of specific training data while preserving model utility. Continued updates can push target preferences below the retain-only model's level, causing distributional overshoot.\n  We propose Reference-Calibrated Unlearning, which separates target behavior estimation from training control. The Reference Construction Layer uses the frozen base model (Base) as a proxy or adapts it on the retain set via LoRA Reference Construction (LRC). In the Process Control Layer, Reference-Guided Early Stopping (RGES) tracks the behavioral gap between the model and the proxy to select a checkpoint and decide when to stop. Reference-Guided Distillation (RGD) uses reference predictions to supervise updates directly.\n  Without extra proxy training, Base-guided RGES improves mean Forget Quality over final checkpoints in four of six TOFU settings. In our timing runs, default LRC used less than half the GPU-hours of full retraining. In all eight main comparisons on TOFU and MUSE-News, LRC-selected checkpoints outperform Base-selected and final checkpoints on mean forget-set scores but trail final checkpoints in mean utility on TOFU.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-24T02:16:26Z",
+  "last_updated": "2026-12-23T04:04:27Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.03711v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

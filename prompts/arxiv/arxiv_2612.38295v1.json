@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.38295v1",
+  "schema_version": "1.0",
+  "technique_name": "Route by Think, Not Just Semantics: LLM Routing via Cognitive Embeddings",
+  "description": "Large Language Models (LLMs) exhibit highly heterogeneous capabilities across domains and tasks, making it increasingly important to route each query to the most cost-effective model that can answer it reliably. Existing LLM routers typically rely on textual features or Semantic Embeddings of queries. However, semantic similarity does not necessarily imply routing similarity. Specifically, semantically similar queries may require substantially different capabilities, while semantically different",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2612.38295v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.38295v1",
+    "updated": "2026-12-23T04:24:21Z",
+    "published": "2026-12-23T04:24:21Z",
+    "title": "Route by Think, Not Just Semantics: LLM Routing via Cognitive Embeddings",
+    "summary": "Large Language Models (LLMs) exhibit highly heterogeneous capabilities across domains and tasks, making it increasingly important to route each query to the most cost-effective model that can answer it reliably. Existing LLM routers typically rely on textual features or Semantic Embeddings of queries. However, semantic similarity does not necessarily imply routing similarity. Specifically, semantically similar queries may require substantially different capabilities, while semantically different queries may be best handled by the same model. We present CogRouter, which learns query-candidate suitability from contextualized query representations and recorded response quality. A frozen Qwen3 embedding encoder supplies the query input, and a learned projection and matching head relate it to candidate capabilities. Each candidate is represented by combining its capability description with a learnable Cognitive Embedding derived from historical performance, capturing complementary semantic and empirical capability signals. To avoid discarding equally best routing choices, we further propose a tie-aware pairwise training strategy that preserves all tied-best candidates and avoids artificial ordering among them. Extensive experiments on xRouteBench and RouterBench demonstrate that CogRouter outperforms state-of-the-art LLM routing methods by up to 13.81% and 20.09% in routing quality. Our code is available at https://anonymous.4open.science/r/CogRouter-F45C/.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-24T02:16:26Z",
+  "last_updated": "2026-12-23T04:24:21Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.38295v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

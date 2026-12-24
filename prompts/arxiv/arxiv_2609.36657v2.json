@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2609.36657v2",
+  "schema_version": "1.0",
+  "technique_name": "Constitutional adapters: Inference-time interventions for misalignment and misuse",
+  "description": "Training models to act in accordance with an explicitly defined set of principles, or \"constitution,\" has shown promise as a robust and transparent mechanism for AI alignment. However, the generality and flexibility of such methods remain unclear. Here, we show that constitution-consistent behavior can be distilled from synthetic corpora into lightweight objects (low-rank adapters and steering vectors). Such objects increase jailbreak defense success and measured alignment -- particularly at lon",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2609.36657v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2609.36657v2",
+    "updated": "2026-12-23T03:54:33Z",
+    "published": "2026-09-29T03:59:09Z",
+    "title": "Constitutional adapters: Inference-time interventions for misalignment and misuse",
+    "summary": "Training models to act in accordance with an explicitly defined set of principles, or \"constitution,\" has shown promise as a robust and transparent mechanism for AI alignment. However, the generality and flexibility of such methods remain unclear. Here, we show that constitution-consistent behavior can be distilled from synthetic corpora into lightweight objects (low-rank adapters and steering vectors). Such objects increase jailbreak defense success and measured alignment -- particularly at long context lengths and against multi-turn attacks, where they outperform both prompted and steered baselines. Subtracting control-trained from constitution-trained objects further accentuates these effects, yielding defenses we call \"constitutional adapters\" (CAs). CAs can be trained on a base model, transferred zero-shot to its post-trained checkpoint, and scaled at inference time to predictably trade off defense for benign compliance. Taken together, these results recommend CAs as a lightweight, portable, and tunable lever for mitigating misalignment and misuse in API deployments.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-24T02:16:26Z",
+  "last_updated": "2026-12-23T03:54:33Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2609.36657v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

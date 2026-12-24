@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2504.07955v3",
+  "schema_version": "1.0",
+  "technique_name": "BoxDreamer: Dreaming Box Corners for Generalizable Object Pose Estimation",
+  "description": "This paper presents a generalizable RGB-based approach for object pose estimation, specifically designed to address challenges in sparse-view settings. While existing methods can estimate the poses of unseen objects, their generalization ability remains limited in scenarios involving occlusions and sparse reference views, restricting their real-world applicability. To overcome these limitations, we introduce corner points of the object bounding box as an intermediate representation of the object",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2504.07955v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2504.07955v3",
+    "updated": "2026-12-23T03:48:40Z",
+    "published": "2025-04-10T17:58:35Z",
+    "title": "BoxDreamer: Dreaming Box Corners for Generalizable Object Pose Estimation",
+    "summary": "This paper presents a generalizable RGB-based approach for object pose estimation, specifically designed to address challenges in sparse-view settings. While existing methods can estimate the poses of unseen objects, their generalization ability remains limited in scenarios involving occlusions and sparse reference views, restricting their real-world applicability. To overcome these limitations, we introduce corner points of the object bounding box as an intermediate representation of the object pose. The 3D object corners can be reliably recovered from sparse input views, while the 2D corner points in the target view are estimated through a novel reference-based point synthesizer, which works well even in scenarios involving occlusions. As object semantic points, object corners naturally establish 2D-3D correspondences for object pose estimation with a PnP algorithm. Extensive experiments on the YCB-Video and Occluded-LINEMOD datasets show that our approach outperforms state-of-the-art methods, highlighting the effectiveness of the proposed representation and significantly enhancing the generalization capabilities of object pose estimation, which is crucial for real-world applications.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-24T02:16:26Z",
+  "last_updated": "2026-12-23T03:48:40Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2504.07955v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

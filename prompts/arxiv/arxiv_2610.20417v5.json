@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.20417v5",
+  "schema_version": "1.0",
+  "technique_name": "Evaluating Confidence Scores for LLM Entity Extraction from Cyber Threat Reports",
+  "description": "When a threat report names several groups that used the same exploit, a language model may confidently extract all of them. An analyst reviewing a single campaign needs to know which names belong in that campaign's record. We evaluated three models against records for 93 campaigns drawn from 73 documents. For two models, two of the authors independently audited 360 predictions and ranked all predictions by how often they recurred across repeated calls. For actors, vulnerabilities and initial acc",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2610.20417v5",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.20417v5",
+    "updated": "2026-12-23T04:41:56Z",
+    "published": "2026-10-14T16:13:09Z",
+    "title": "Evaluating Confidence Scores for LLM Entity Extraction from Cyber Threat Reports",
+    "summary": "When a threat report names several groups that used the same exploit, a language model may confidently extract all of them. An analyst reviewing a single campaign needs to know which names belong in that campaign's record. We evaluated three models against records for 93 campaigns drawn from 73 documents. For two models, two of the authors independently audited 360 predictions and ranked all predictions by how often they recurred across repeated calls. For actors, vulnerabilities and initial access techniques, precision in the top 30% exceeded overall precision by at least ten percentage points. The gain for vulnerabilities fell below that threshold when we excluded a catalog of attack signatures that we had mistakenly linked to one campaign. The catalog alone accounted for 80-87% of each model's false positives for vulnerabilities. Both primary models also routinely listed an unrelated vulnerability when we inserted a sentence linking it to the incident. A narrower prompt reduced these listings to 16-24% of valid outputs, yet the remaining entries still received high scores. A binding-level check rejected 44-45 of 45 misattributed vulnerabilities that an event-relevance question accepted, at lower recall. Extraction frequency can guide an analyst's review, while attribution requires independent evidence.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-24T02:16:26Z",
+  "last_updated": "2026-12-23T04:41:56Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.20417v5"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}
