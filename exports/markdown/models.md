@@ -1216,6 +1216,10 @@
 - **ID**: model_benkdover_qwen3_8_27b_heretic_abliterated_uncensored_gguf
 - **Source**: 
 
+## Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF
+- **ID**: model_betelgeuse_ai_muse_glimmer_1_5_30b_betelgeuse_gguf
+- **Source**: 
+
 ## bg-digitalservices/Gemma-4-26B-A4B-it-NVFP4
 - **ID**: model_bg_digitalservices_gemma_4_26b_a4b_it_nvfp4
 - **Source**: 
@@ -2764,6 +2768,10 @@
 - **ID**: model_harsha001_deepseek_v4_1_flash_1017_uncensored_gsq_rco_strixhalo_gguf
 - **Source**: 
 
+## Harsha001/DeepSeek-V4.1-Flash-1214-Uncensored-ROCmFPX-StrixHalo-GGUF
+- **ID**: model_harsha001_deepseek_v4_1_flash_1214_uncensored_rocmfpx_strixhalo_gguf
+- **Source**: 
+
 ## harvardok/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
 - **ID**: model_harvardok_qwen3_8_27b_heretic_abliterated_uncensored_gguf
 - **Source**: 
@@ -2846,6 +2854,10 @@
 
 ## HuggingFaceM4/tiny-random-LlamaForCausalLM
 - **ID**: model_huggingfacem4_tiny_random_llamaforcausallm
+- **Source**: 
+
+## HuggingFaceSwarms/SmolSwarm-9B-GGUF
+- **ID**: model_huggingfaceswarms_smolswarm_9b_gguf
 - **Source**: 
 
 ## HuggingFaceTB/SmolLM2-135M
@@ -3140,6 +3152,10 @@
 - **ID**: model_iker_latxa_llama_3_1_70b_instruct_w4a4_nvfp4
 - **Source**: 
 
+## ildargiv/Qwen4-35B-A3B-Basalt-sm86-3060-12gb
+- **ID**: model_ildargiv_qwen4_35b_a3b_basalt_sm86_3060_12gb
+- **Source**: 
+
 ## IlyaGusev/gemma-2-2b-it-abliterated
 - **ID**: model_ilyagusev_gemma_2_2b_it_abliterated
 - **Source**: 
@@ -3218,6 +3234,10 @@
 
 ## inflatebot/MN-12B-Mag-Mell-R1
 - **ID**: model_inflatebot_mn_12b_mag_mell_r1
+- **Source**: 
+
+## infosave/MiniMax-M3.1-Flash-cmf
+- **ID**: model_infosave_minimax_m3_1_flash_cmf
 - **Source**: 
 
 ## intel-ai/DeepSeek-V4.1-Flash-MXFP4-Mixed-CT-AutoRound
@@ -3570,6 +3590,10 @@
 
 ## kindlingai/glm-5.3-exlr8-k2-k3-k4
 - **ID**: model_kindlingai_glm_5_3_exlr8_k2_k3_k4
+- **Source**: 
+
+## kindlingai/kimi-k3.1-pro-exlr8
+- **ID**: model_kindlingai_kimi_k3_1_pro_exlr8
 - **Source**: 
 
 ## kindlingai/Kimi-K3.1-Pro-exlr8-k1p5
@@ -9112,6 +9136,10 @@
 - **ID**: model_vltx_vertalily_1_2_1b_gguf
 - **Source**: 
 
+## Vortecks/LFM3-1.7B-Heretic-Abliterated-GGUF
+- **ID**: model_vortecks_lfm3_1_7b_heretic_abliterated_gguf
+- **Source**: 
+
 ## voyageai/voyage-4-nano
 - **ID**: model_voyageai_voyage_4_nano
 - **Source**: 
@@ -9306,6 +9334,10 @@
 
 ## Xylolabs/gemma-4-E4B-it-GGUF
 - **ID**: model_xylolabs_gemma_4_e4b_it_gguf
+- **Source**: 
+
+## Xylolabs/NemoChonk-Flash-422B-A24B-Preview-GGUF
+- **ID**: model_xylolabs_nemochonk_flash_422b_a24b_preview_gguf
 - **Source**: 
 
 ## Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF

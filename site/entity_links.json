@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:03:35Z",
+  "generated_at": "2026-12-24T22:30:55Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -11425,6 +11425,11 @@
       "source_id": "model_thorodinson246_nl2sh_1_5b_q4_k_m",
       "target_id": "hf_Qwen_Qwen2.5-Coder-1.5B-Instruct",
       "type": "derived_from"
+    },
+    {
+      "source_id": "model_thorodinson246_nl2sh_1_5b_q4_k_m",
+      "target_id": "hf_ThorOdinson246_nl2sh-train",
+      "type": "trained_on"
     },
     {
       "source_id": "model_thuml_sundial_base_128m",
