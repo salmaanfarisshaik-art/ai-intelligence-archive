@@ -1,14 +1,14 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 96187
+**Total Entities Tracked**: 96215
 
 ## Category Distribution
 
 - **skills**: 31000
 - **prompts**: 27178
 - **instruction_tuning**: 21000
-- **datasets**: 3388
-- **models**: 2403
+- **datasets**: 3409
+- **models**: 2410
 - **cs.CV**: 2321
 - **news**: 1542
 - **cs.AI**: 1385
@@ -109,7 +109,7 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 32969
+- ****: 32997
 - **ArXiv**: 7168
 - **Hugging Face**: 2037
 - **OpenAI Blog**: 1511
@@ -154,8 +154,8 @@
 ## Top Tags
 
 - **region:us**: 418
-- **library:datasets**: 133
-- **library:mlcroissant**: 133
+- **library:datasets**: 132
+- **library:mlcroissant**: 132
 - **modality:text**: 113
 - **text-generation**: 109
 - **language:en**: 103
@@ -167,7 +167,7 @@
 - **transformers**: 79
 - **format:parquet**: 67
 - **license:mit**: 65
-- **modality:image**: 49
+- **modality:image**: 48
 - **library:dask**: 43
 - **library:pandas**: 43
 - **task_categories:text-generation**: 41
@@ -179,8 +179,8 @@
 - **size_categories:100K<n<1M**: 32
 - **deploy:azure**: 31
 - **modality:video**: 31
-- **size_categories:10K<n<100K**: 31
 - **deploy:sagemaker**: 30
+- **size_categories:10K<n<100K**: 30
 - **eval-results**: 29
 - **license:cc-by-4.0**: 29
 - **gguf**: 27

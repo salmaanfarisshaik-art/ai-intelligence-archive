@@ -1185,6 +1185,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_atom_in_the_universe_bild_deduped_2
+- **Source**: 
+
+## 
 - **ID**: dataset_atom_in_the_universe_bild_deduped_3
 - **Source**: 
 
@@ -1733,6 +1737,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_bunqi_oanda_gbpusd_gbpusd
+- **Source**: 
+
+## 
 - **ID**: dataset_bunqi_oanda_nas100usd_us_nas_100
 - **Source**: 
 
@@ -1741,7 +1749,15 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_bunqi_oanda_us30usd_us_wall_st_30
+- **Source**: 
+
+## 
 - **ID**: dataset_bunqi_oanda_usdjpy_usdjpy
+- **Source**: 
+
+## 
+- **ID**: dataset_bunqi_oanda_xagusd_silver
 - **Source**: 
 
 ## 
@@ -2302,6 +2318,10 @@
 
 ## 
 - **ID**: dataset_croviatrust_tacet_disclosure_ledger
+- **Source**: 
+
+## 
+- **ID**: dataset_cryushio_ashare_market_base
 - **Source**: 
 
 ## 
@@ -3065,6 +3085,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_estradax_polymarket_5m_updown
+- **Source**: 
+
+## 
 - **ID**: dataset_ethnic_voices_tz_ethnic_voices_tanzania
 - **Source**: 
 
@@ -3270,6 +3294,10 @@
 
 ## 
 - **ID**: dataset_filapro_cad_recode_v1_5
+- **Source**: 
+
+## 
+- **ID**: dataset_final_bench_osc_superconductor
 - **Source**: 
 
 ## 
@@ -3946,6 +3974,10 @@
 
 ## 
 - **ID**: dataset_hanhutdev_up_fall_dataset
+- **Source**: 
+
+## 
+- **ID**: dataset_hanshuo123i_polyhaven_textures_1k
 - **Source**: 
 
 ## 
@@ -4694,6 +4726,10 @@
 
 ## 
 - **ID**: dataset_hypercactus0_leantransitioncorpus
+- **Source**: 
+
+## 
+- **ID**: dataset_hysi_lab_unwebtv_multilingual_audio_archive
 - **Source**: 
 
 ## 
@@ -6777,6 +6813,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_joseph3222_polymarket_orderbook
+- **Source**: 
+
+## 
 - **ID**: dataset_joshhf_fisher_sparsity_rl_artifacts
 - **Source**: 
 
@@ -6969,6 +7009,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_kingsun250_aigi_26
+- **Source**: 
+
+## 
 - **ID**: dataset_kkail8_tavgbench_1m
 - **Source**: 
 
@@ -7066,6 +7110,10 @@
 
 ## 
 - **ID**: dataset_kucklily_q_eval_100k
+- **Source**: 
+
+## 
+- **ID**: dataset_kyegorov_mcd_rppg
 - **Source**: 
 
 ## 
@@ -7405,6 +7453,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_ling_jl4oby_caipan_wenshu_parquet
+- **Source**: 
+
+## 
 - **ID**: dataset_lingada_3dharnessbench
 - **Source**: 
 
@@ -7698,6 +7750,10 @@
 
 ## 
 - **ID**: dataset_lovearonaplana_stable_diffusion
+- **Source**: 
+
+## 
+- **ID**: dataset_lsmpp_omni_refiner_kontext
 - **Source**: 
 
 ## 
@@ -10409,6 +10465,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_raywu918daytrade_daytrade
+- **Source**: 
+
+## 
 - **ID**: dataset_reach_vb_random_images
 - **Source**: 
 
@@ -10957,6 +11017,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_sehwanmoon_multimed_tss
+- **Source**: 
+
+## 
 - **ID**: dataset_semianalysisai_cc_traces_weka_062126
 - **Source**: 
 
@@ -11094,6 +11158,10 @@
 
 ## 
 - **ID**: dataset_shibin4_dogspeak_dataset
+- **Source**: 
+
+## 
+- **ID**: dataset_shifat2110724169_job_market_intel_corpus
 - **Source**: 
 
 ## 
@@ -11334,6 +11402,10 @@
 
 ## 
 - **ID**: dataset_spatial_reason_sleepwalk_dataset
+- **Source**: 
+
+## 
+- **ID**: dataset_spawning_pd12m
 - **Source**: 
 
 ## 
@@ -12189,6 +12261,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_true00_like_see_clear
+- **Source**: 
+
+## 
 - **ID**: dataset_truongquocanh2003_truongquocanh2003
 - **Source**: 
 
@@ -12250,6 +12326,10 @@
 
 ## 
 - **ID**: dataset_ucla_vail_urbanverse_assets_sim_ready
+- **Source**: 
+
+## 
+- **ID**: dataset_ucla_vail_urbanverse_training_scenes
 - **Source**: 
 
 ## 
@@ -12918,6 +12998,10 @@
 
 ## 
 - **ID**: dataset_xiuhuywh_drim_coldstartsft
+- **Source**: 
+
+## 
+- **ID**: dataset_xlangai_agentnet
 - **Source**: 
 
 ## 

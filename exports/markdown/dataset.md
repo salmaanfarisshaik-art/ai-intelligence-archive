@@ -962,7 +962,7 @@
 - **ID**: hf_ds_697716f663bd3f05cc3c7760
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/VoiceOfML/VOMEBOOK](https://huggingface.co/datasets/VoiceOfML/VOMEBOOK)
-- **Tags**: library:datasets, library:mlcroissant, license:gpl-3.0, modality:document, modality:image, region:us, size_categories:10K<n<100K
+- **Tags**: license:gpl-3.0, region:us
 
 ## utter-project/EuroWeb-2512
 - **ID**: hf_ds_69822b12f4c99fc122169639

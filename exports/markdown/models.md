@@ -1200,6 +1200,10 @@
 - **ID**: model_bccard_qwen3_30b_a3b_fp8_dynamic
 - **Source**: 
 
+## bdh79/NemoChonk-Nano-95B-A7B-Uncensored-Q8_0-MXFP4-12GB-GGUF
+- **ID**: model_bdh79_nemochonk_nano_95b_a7b_uncensored_q8_0_mxfp4_12gb_gguf
+- **Source**: 
+
 ## Beetle-FineWeb3-24B/beetle-monolingual-fineweb3-eng
 - **ID**: model_beetle_fineweb3_24b_beetle_monolingual_fineweb3_eng
 - **Source**: 
@@ -1962,6 +1966,10 @@
 
 ## desert-ant-labs/title
 - **ID**: model_desert_ant_labs_title
+- **Source**: 
+
+## detectivevoke/Mistral-5-Nano-Concise-GGUF
+- **ID**: model_detectivevoke_mistral_5_nano_concise_gguf
 - **Source**: 
 
 ## DevQuasar-13/THUDM.GLM-Z1-32B-0414-GGUF
@@ -3660,6 +3668,10 @@
 - **ID**: model_kujirachan_muse_glimmer_1_5_30b_chips_abliterated_gguf
 - **Source**: 
 
+## Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-GGUF
+- **ID**: model_kujirachan_muse_glimmer_1_5_30b_gsq_rco_chips_abliterated_gguf
+- **Source**: 
+
 ## Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF
 - **ID**: model_kujirachan_qwen4_35b_a3b_chips_abliterated_gguf
 - **Source**: 
@@ -5132,6 +5144,10 @@
 - **ID**: model_moonshotai_moonlight_16b_a3b_instruct
 - **Source**: 
 
+## morikomorizz/GRM-2.6-Plus-GGUF
+- **ID**: model_morikomorizz_grm_2_6_plus_gguf
+- **Source**: 
+
 ## mradermacher/Gemma-4-31B-Heretic-i1-GGUF
 - **ID**: model_mradermacher_gemma_4_31b_heretic_i1_gguf
 - **Source**: 
@@ -5302,6 +5318,10 @@
 
 ## NousResearch/Hermes-4-14B
 - **ID**: model_nousresearch_hermes_4_14b
+- **Source**: 
+
+## NousResearch/Hermes-4.3-36B-GGUF
+- **ID**: model_nousresearch_hermes_4_3_36b_gguf
 - **Source**: 
 
 ## NousResearch/Llama-2-7b-chat-hf
@@ -5606,6 +5626,10 @@
 
 ## nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-NVFP4
 - **ID**: model_nvidia_nvidia_nemotron_labs_dory1_0_4b_nvfp4
+- **Source**: 
+
+## nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
+- **ID**: model_nvidia_nvidia_nemotron_labs_dory2_0_4b_gguf
 - **Source**: 
 
 ## nvidia/NVIDIA-Nemotron-Nano-12B-v2
@@ -9342,6 +9366,10 @@
 
 ## Xylolabs/NemoChonk-Flash-422B-A24B-Preview-GGUF
 - **ID**: model_xylolabs_nemochonk_flash_422b_a24b_preview_gguf
+- **Source**: 
+
+## Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GGUF
+- **ID**: model_xylolabs_nemochonk_nano_95b_a7b_preview_gguf
 - **Source**: 
 
 ## Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF
