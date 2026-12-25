@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2301.01201v7",
+  "schema_version": "1.0",
+  "technique_name": "Uncertainty in Real-Time Semantic Segmentation on Embedded Systems",
+  "description": "Application for semantic segmentation models in areas such as autonomous vehicles and human computer interaction require real-time predictive capabilities. The challenges of addressing real-time application is amplified by the need to operate on resource constrained hardware. Whilst development of real-time methods for these platforms has increased, these models are unable to sufficiently reason about uncertainty present when applied on embedded real-time systems. This paper addresses this by co",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2301.01201v7",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2301.01201v7",
+    "updated": "2026-12-24T03:46:34Z",
+    "published": "2022-12-20T07:32:12Z",
+    "title": "Uncertainty in Real-Time Semantic Segmentation on Embedded Systems",
+    "summary": "Application for semantic segmentation models in areas such as autonomous vehicles and human computer interaction require real-time predictive capabilities. The challenges of addressing real-time application is amplified by the need to operate on resource constrained hardware. Whilst development of real-time methods for these platforms has increased, these models are unable to sufficiently reason about uncertainty present when applied on embedded real-time systems. This paper addresses this by combining deep feature extraction from pre-trained models with Bayesian regression and moment propagation for uncertainty aware predictions. We demonstrate how the proposed method can yield meaningful epistemic uncertainty on embedded hardware in real-time whilst maintaining predictive performance.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-25T02:55:00Z",
+  "last_updated": "2026-12-24T03:46:34Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2301.01201v7"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

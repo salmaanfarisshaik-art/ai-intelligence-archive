@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2506.17733v4",
+  "schema_version": "1.0",
+  "technique_name": "YOLOv13: Real-Time Object Detection with Hypergraph-Enhanced Adaptive Visual Perception",
+  "description": "The YOLO series is widely used for real-time object detection owing to its balance between detection accuracy and computational efficiency. However, both the convolutional architectures of YOLO11 and earlier versions and the area-based self-attention mechanism introduced in YOLOv12 are limited to local information aggregation and pairwise correlation modeling, lacking the capability to capture global multi-to-multi high-order correlations, which limits detection performance in complex scenarios.",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2506.17733v4",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2506.17733v4",
+    "updated": "2026-12-24T04:31:12Z",
+    "published": "2025-06-21T15:15:03Z",
+    "title": "YOLOv13: Real-Time Object Detection with Hypergraph-Enhanced Adaptive Visual Perception",
+    "summary": "The YOLO series is widely used for real-time object detection owing to its balance between detection accuracy and computational efficiency. However, both the convolutional architectures of YOLO11 and earlier versions and the area-based self-attention mechanism introduced in YOLOv12 are limited to local information aggregation and pairwise correlation modeling, lacking the capability to capture global multi-to-multi high-order correlations, which limits detection performance in complex scenarios. In this paper, we propose YOLOv13, an accurate and lightweight object detector. We introduce Hypergraph-based Adaptive Correlation Enhancement (HyperACE), which uses hypergraph computation to capture latent high-order correlations beyond pairwise interactions. HyperACE efficiently fuses and enhances features across spatial locations and scales. Subsequently, we propose a Full-Pipeline Aggregation-and-Distribution (FullPAD) paradigm based on HyperACE, which effectively achieves fine-grained information flow and representation synergy within the entire network by distributing correlation-enhanced features to the full pipeline. Finally, we propose to leverage depthwise separable convolutions to replace vanilla large-kernel convolutions, and design a series of blocks that significantly reduce parameters and computational complexity without sacrificing performance. We conduct extensive experiments on the widely used MS COCO benchmark, and the experimental results demonstrate that our method achieves state-of-the-art performance with fewer parameters and FLOPs. Specifically, our YOLOv13-N achieves a 7.2% relative improvement in $AP^{val}_{50:95}$ over YOLO26-N on MS COCO. In addition, under crowded scenarios with densely distributed objects, YOLOv13-S achieves a 23.5% relative improvement in $AP^{test}_{50:95}$ over YOLO26-S. The code is available at: https://github.com/iMoonLab/yolov13.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-25T02:55:00Z",
+  "last_updated": "2026-12-24T04:31:12Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2506.17733v4"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

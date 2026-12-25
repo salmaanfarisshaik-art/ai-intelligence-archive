@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.36696v2",
+  "schema_version": "1.0",
+  "technique_name": "FAQC-DETR:Foreground Prior-Guided Asymmetric Query Competition for Maritime Small Object Detection",
+  "description": "In maritime search and rescue, background pruning reduces computation but risks missing small objects. Spatial weighting mitigates this risk by focusing on potential objects while retaining image-wide information. However, stronger visual responses to background clutter can still cause missed detections. In this paper, we propose Foreground Prior-Guided Asymmetric Query Competition (FAQC-DETR), a detection transformer that employs a soft foreground prior to help objects with weak visual response",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2612.36696v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.36696v2",
+    "updated": "2026-12-24T03:45:51Z",
+    "published": "2026-12-22T10:09:39Z",
+    "title": "FAQC-DETR:Foreground Prior-Guided Asymmetric Query Competition for Maritime Small Object Detection",
+    "summary": "In maritime search and rescue, background pruning reduces computation but risks missing small objects. Spatial weighting mitigates this risk by focusing on potential objects while retaining image-wide information. However, stronger visual responses to background clutter can still cause missed detections. In this paper, we propose Foreground Prior-Guided Asymmetric Query Competition (FAQC-DETR), a detection transformer that employs a soft foreground prior to help objects with weak visual responses compete for limited query slots while retaining all image regions. Specifically, we first construct this prior through ambiguity-weighted matching of local embeddings against back ground prototypes. Because the prior may favor clutter or miss objects resembling the surrounding water, we further propose an asymmetric query competition mechanism. Candidate positions whose prior exceeds the mean receive a bounded gain that decreases as visual confidence rises, whereas all others retain their original scores. Finally, we propose lightweight multi-scale fusion to form the decoder's complete feature memory more efficiently. Experiments on the SeaDronesSee and TinyWOD datasets show that FAQC-DETR outperforms state-of-the-art methods on key detection metrics while requiring lower computational cost. Moreover, we deploy and test FAQC-DETR in field trials, confirming effective real-time detection amid strong background clutter. Our open-source code is available at https://github.com/crossdomainrobot/FPS-DETR.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-25T02:55:00Z",
+  "last_updated": "2026-12-24T03:45:51Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.36696v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

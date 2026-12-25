@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.03266v3",
+  "schema_version": "1.0",
+  "technique_name": "DoctorGym: Beyond Complete-Chart Shortcuts---Auditing Clinical Agents from Autonomous Inquiry to Verified Order Execution",
+  "description": "Feeding a retrospective chart all at once leaks the physician's diagnostic trajectory: every repeat test already encodes what a clinician suspected and ordered. DoctorGym strips away this complete-chart shortcut on the same patients, auditing agents from autonomous inquiry to post-signature updates and verified order execution. On 228 matched cases, six primary models grade 227--228 supplied charts yet 479/494 autonomous failures precede grading; MedGemma 2 beats Gemma 4 on passive CXR F1 yet dr",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2612.03266v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.03266v3",
+    "updated": "2026-12-24T04:03:26Z",
+    "published": "2026-12-02T06:46:30Z",
+    "title": "DoctorGym: Beyond Complete-Chart Shortcuts---Auditing Clinical Agents from Autonomous Inquiry to Verified Order Execution",
+    "summary": "Feeding a retrospective chart all at once leaks the physician's diagnostic trajectory: every repeat test already encodes what a clinician suspected and ordered. DoctorGym strips away this complete-chart shortcut on the same patients, auditing agents from autonomous inquiry to post-signature updates and verified order execution. On 228 matched cases, six primary models grade 227--228 supplied charts yet 479/494 autonomous failures precede grading; MedGemma 2 beats Gemma 4 on passive CXR F1 yet drops 30.7 points on autonomous workups at 26B (0/228 at E4B). Pairing 228 disjoint low-risk no-repeat controls exposes blanket over-ordering across all 12 frontier models (Spearman $ρ=-0.82$): positive-only leader Kimi K3.1 Pro orders potassium on 99.6% of controls ($J=+0.004$), while GPT-6.1 Sol ($J=+0.443$) and Gemini 3.5 Flash ($J=+0.417$) lead discrimination. Across all 12 frontier models on 128 OpenEMR visits, completions span 5--121 (rubric 0.1463--0.7370), with cited rationale halving relative to choice. After signing, row visibility misses 60/61 citation failures ($N=512$, Qwen3.5-27B), and final orders conceal earlier errors on 27/65 passing reversible pairs ($N=512$). Using verified checks as rewards points to a credit assignment bottleneck across inquiry, choice, and execution.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-25T02:55:00Z",
+  "last_updated": "2026-12-24T04:03:26Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.03266v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

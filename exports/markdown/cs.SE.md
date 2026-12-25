@@ -535,6 +535,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.34875v1](http://arxiv.org/abs/2611.34875v1)
 
+## 
+- **ID**: arxiv_2611.40353v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.40353v2](http://arxiv.org/abs/2611.40353v2)
+
 ## Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug
 - **ID**: arxiv_2612.02421v1
 - **Source**: ArXiv

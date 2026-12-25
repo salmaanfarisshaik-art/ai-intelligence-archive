@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.14827v2",
+  "schema_version": "1.0",
+  "technique_name": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
+  "description": "Mobile applications serve as essential gateways to daily services, making accurate usage prediction critical for enhancing service quality and responsiveness. In this paper, we propose AgentApp, a center-user multi-agent framework that bridges personalized and collective patterns via adaptive collaboration. Specifically, AgentApp employs a collective pattern builder on the cloud center-side to construct a behavioral knowledge base and retrieve shared usage patterns. On the local user-side, a per",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2612.14827v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.14827v2",
+    "updated": "2026-12-24T04:07:06Z",
+    "published": "2026-12-09T11:46:58Z",
+    "title": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
+    "summary": "Mobile applications serve as essential gateways to daily services, making accurate usage prediction critical for enhancing service quality and responsiveness. In this paper, we propose AgentApp, a center-user multi-agent framework that bridges personalized and collective patterns via adaptive collaboration. Specifically, AgentApp employs a collective pattern builder on the cloud center-side to construct a behavioral knowledge base and retrieve shared usage patterns. On the local user-side, a personalized pattern profiler maintains long- and short-term memories of individual habits and intent, an app usage predictor performs context-aware reasoning by adaptively integrating collective and personalized insights, and an adaptive collaboration reflector refines the knowledge base and personalized memories while optimizing agent coordination. Evaluated on two real-world datasets, AgentApp consistently outperforms state-of-the-art baselines, with an average ACC@1 improvement of over 11\\%. Further analyses demonstrate robustness and transferability, confirming that the collective knowledge base is both scalable and reusable.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-25T02:55:00Z",
+  "last_updated": "2026-12-24T04:07:06Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.14827v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

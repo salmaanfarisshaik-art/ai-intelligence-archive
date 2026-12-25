@@ -245,6 +245,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2511.15375v2](http://arxiv.org/abs/2511.15375v2)
 
+## 
+- **ID**: arxiv_2511.20718v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2511.20718v4](http://arxiv.org/abs/2511.20718v4)
+
 ## CausalProfiler: Generating Synthetic Benchmarks for Rigorous and Transparent Evaluation of Causal Machine Learning
 - **ID**: arxiv_2511.22842v3
 - **Source**: ArXiv
@@ -1025,6 +1030,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.22516v2](http://arxiv.org/abs/2606.22516v2)
 
+## 
+- **ID**: arxiv_2606.25434v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.25434v2](http://arxiv.org/abs/2606.25434v2)
+
 ## Tensorion: A Tensor-Aware Generalization of the Muon Optimizer
 - **ID**: arxiv_2606.25975v2
 - **Source**: ArXiv
@@ -1314,6 +1324,11 @@
 - **ID**: arxiv_2607.22931v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.22931v2](http://arxiv.org/abs/2607.22931v2)
+
+## 
+- **ID**: arxiv_2607.24553v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.24553v2](http://arxiv.org/abs/2607.24553v2)
 
 ## Sparse Autoencoders Encode Both Concepts and Functions: The Downstream Geometry of Feature Effects
 - **ID**: arxiv_2607.24645v1
@@ -3565,6 +3580,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.24827v1](http://arxiv.org/abs/2611.24827v1)
 
+## 
+- **ID**: arxiv_2611.24827v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.24827v2](http://arxiv.org/abs/2611.24827v2)
+
 ## Auditing black-box clinical prediction models with a large language model through queries alone: a blinded test with planted flaws
 - **ID**: arxiv_2611.24877v1
 - **Source**: ArXiv
@@ -4199,4 +4219,9 @@
 - **ID**: arxiv_2612.39741v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.39741v1](http://arxiv.org/abs/2612.39741v1)
+
+## 
+- **ID**: arxiv_2612.40287v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.40287v1](http://arxiv.org/abs/2612.40287v1)
 

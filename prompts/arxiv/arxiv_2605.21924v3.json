@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2605.21924v3",
+  "schema_version": "1.0",
+  "technique_name": "Visual-Advantage On-Policy Distillation for Vision-Language Models",
+  "description": "On-policy knowledge distillation has proven effective for language models, yet its application to vision-language models (VLMs) remains underexplored. We find that standard on-policy distillation improves task accuracy but yields a smaller increase in the teacher-scored visual sensitivity of student rollouts than our method does. To make this difference observable, we introduce visual advantage (VA), the non-negatively rectified token-level log-probability difference when the teacher scores a st",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2605.21924v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2605.21924v3",
+    "updated": "2026-12-24T04:11:27Z",
+    "published": "2026-05-21T02:48:36Z",
+    "title": "Visual-Advantage On-Policy Distillation for Vision-Language Models",
+    "summary": "On-policy knowledge distillation has proven effective for language models, yet its application to vision-language models (VLMs) remains underexplored. We find that standard on-policy distillation improves task accuracy but yields a smaller increase in the teacher-scored visual sensitivity of student rollouts than our method does. To make this difference observable, we introduce visual advantage (VA), the non-negatively rectified token-level log-probability difference when the teacher scores a student-generated rollout with the original versus pixelated image, keeping the question and preceding tokens fixed. VA is concentrated in a small minority of tokens, and controlled token-loss masking shows that the highest-VA 10% of tokens carry a disproportionate share of useful visual supervision. This motivates a distillation objective that treats them differently from language scaffolding, so their contribution is not diluted by the abundant surrounding language tokens. We propose Visual-Advantage On-Policy Distillation (VA-OPD), which uses VA at two granularities: rollout-level reweighting by trajectory-averaged VA, and token-level KL averaged within high-VA and low-VA groups separately. We train on two math datasets (Geometry3K and ViRL39K) and evaluate on eight benchmarks covering both mathematical reasoning and visual understanding, across three teacher sizes (4B, 8B, and 32B) on the Qwen3-VL family. VA-OPD improves over standard on-policy distillation on every benchmark, with aggregate gains increasing along the tested teacher-size and data-scale comparisons.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-25T02:55:00Z",
+  "last_updated": "2026-12-24T04:11:27Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2605.21924v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

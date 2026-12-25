@@ -6150,6 +6150,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.02456v1](http://arxiv.org/abs/2612.02456v1)
 
+## 
+- **ID**: arxiv_2612.03266v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.03266v3](http://arxiv.org/abs/2612.03266v3)
+
 ## What Survives Preregistered Testing in Multi-Agent Handoffs?
 - **ID**: arxiv_2612.04274v1
 - **Source**: ArXiv
@@ -6255,6 +6260,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.11711v2](http://arxiv.org/abs/2612.11711v2)
 
+## 
+- **ID**: arxiv_2612.12373v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.12373v3](http://arxiv.org/abs/2612.12373v3)
+
 ## NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction
 - **ID**: arxiv_2612.13547v1
 - **Source**: ArXiv
@@ -6274,6 +6284,11 @@
 - **ID**: arxiv_2612.13675v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.13675v1](http://arxiv.org/abs/2612.13675v1)
+
+## 
+- **ID**: arxiv_2612.14827v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.14827v2](http://arxiv.org/abs/2612.14827v2)
 
 ## cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents
 - **ID**: arxiv_2612.15388v1
@@ -6601,6 +6616,11 @@
 - **URL**: [http://arxiv.org/abs/2612.27227v1](http://arxiv.org/abs/2612.27227v1)
 
 ## 
+- **ID**: arxiv_2612.28470v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.28470v3](http://arxiv.org/abs/2612.28470v3)
+
+## 
 - **ID**: arxiv_2612.28626v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.28626v2](http://arxiv.org/abs/2612.28626v2)
@@ -6824,4 +6844,29 @@
 - **ID**: arxiv_2612.39769v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.39769v1](http://arxiv.org/abs/2612.39769v1)
+
+## 
+- **ID**: arxiv_2612.40251v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.40251v1](http://arxiv.org/abs/2612.40251v1)
+
+## 
+- **ID**: arxiv_2612.40254v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.40254v1](http://arxiv.org/abs/2612.40254v1)
+
+## 
+- **ID**: arxiv_2612.40264v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.40264v1](http://arxiv.org/abs/2612.40264v1)
+
+## 
+- **ID**: arxiv_2612.40269v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.40269v1](http://arxiv.org/abs/2612.40269v1)
+
+## 
+- **ID**: arxiv_2612.40277v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.40277v1](http://arxiv.org/abs/2612.40277v1)
 

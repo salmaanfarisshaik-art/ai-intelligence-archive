@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2501.19337v6",
+  "schema_version": "1.0",
+  "technique_name": "A Race Difference in Next-Token Entropy on a Standard Name List Is Much Smaller Among Equally Rare Names",
+  "description": "Language models are often audited for racial bias by changing the first name in a text. However, standard name lists confound race with how many people hold a name: on the race-IAT list, Black-associated names are held by 28 times fewer people. In twelve open models, the entropy of the next-token distribution was higher after the list's Black-associated names (0.89 standard deviations). We tested whether this difference holds in 238 pairs of Black- and White-associated names held by equally few ",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2501.19337v6",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2501.19337v6",
+    "updated": "2026-12-24T03:48:13Z",
+    "published": "2025-01-31T17:36:12Z",
+    "title": "A Race Difference in Next-Token Entropy on a Standard Name List Is Much Smaller Among Equally Rare Names",
+    "summary": "Language models are often audited for racial bias by changing the first name in a text. However, standard name lists confound race with how many people hold a name: on the race-IAT list, Black-associated names are held by 28 times fewer people. In twelve open models, the entropy of the next-token distribution was higher after the list's Black-associated names (0.89 standard deviations). We tested whether this difference holds in 238 pairs of Black- and White-associated names held by equally few people, with the analysis fixed before data collection. It did not. The difference averaged 0.04, was at most a third of the list difference in any model family, and varied in sign across models. Across 1,570 names, entropy fell as more people held a name. A name-list difference in entropy should not be read as a response to race. Earlier versions of this preprint did so, and this version corrects them.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-25T02:55:00Z",
+  "last_updated": "2026-12-24T03:48:13Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2501.19337v6"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

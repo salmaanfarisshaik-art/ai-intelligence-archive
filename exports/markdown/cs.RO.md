@@ -380,6 +380,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.29622v1](http://arxiv.org/abs/2607.29622v1)
 
+## 
+- **ID**: arxiv_2608.00946v5
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.00946v5](http://arxiv.org/abs/2608.00946v5)
+
 ## WAM-Diff2: Hierarchical AR-to-Diffusion Distillation for Highly Efficient Autonomous Driving VLA
 - **ID**: arxiv_2608.01035v4
 - **Source**: ArXiv
@@ -1765,6 +1770,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.38306v1](http://arxiv.org/abs/2612.38306v1)
 
+## 
+- **ID**: arxiv_2612.39173v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39173v2](http://arxiv.org/abs/2612.39173v2)
+
 ## Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses
 - **ID**: arxiv_2612.39744v1
 - **Source**: ArXiv
@@ -1774,4 +1784,9 @@
 - **ID**: arxiv_2612.39768v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.39768v1](http://arxiv.org/abs/2612.39768v1)
+
+## 
+- **ID**: arxiv_2612.40282v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.40282v1](http://arxiv.org/abs/2612.40282v1)
 

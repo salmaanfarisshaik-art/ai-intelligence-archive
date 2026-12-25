@@ -5,6 +5,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/1804.08328v2](http://arxiv.org/abs/1804.08328v2)
 
+## 
+- **ID**: arxiv_2301.01201v7
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2301.01201v7](http://arxiv.org/abs/2301.01201v7)
+
 ## DAPL: Integration of Positive and Negative Descriptions in Text-Based Person Search
 - **ID**: arxiv_2405.07459v4
 - **Source**: ArXiv
@@ -259,6 +264,11 @@
 - **ID**: arxiv_2506.14243v4
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2506.14243v4](http://arxiv.org/abs/2506.14243v4)
+
+## 
+- **ID**: arxiv_2506.17733v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2506.17733v4](http://arxiv.org/abs/2506.17733v4)
 
 ## CDG-MAE: Cross-view Masked Modeling using Diffusion Generated Views
 - **ID**: arxiv_2506.18164v2
@@ -1349,6 +1359,11 @@
 - **ID**: arxiv_2605.20708v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.20708v2](http://arxiv.org/abs/2605.20708v2)
+
+## 
+- **ID**: arxiv_2605.21924v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.21924v3](http://arxiv.org/abs/2605.21924v3)
 
 ## MKG-CARE: Case-Aware Reasoning with Multimodal Knowledge Graphs for Explainable Medical Image Diagnosis
 - **ID**: arxiv_2605.22547v3
@@ -9370,6 +9385,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.31735v2](http://arxiv.org/abs/2611.31735v2)
 
+## 
+- **ID**: arxiv_2611.31891v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.31891v2](http://arxiv.org/abs/2611.31891v2)
+
 ## EditText: Structure-Aware Generation and Selective Visual Transport for Fine-Grained Text Editing
 - **ID**: arxiv_2611.32134v2
 - **Source**: ArXiv
@@ -11320,6 +11340,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.35528v1](http://arxiv.org/abs/2612.35528v1)
 
+## 
+- **ID**: arxiv_2612.36696v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.36696v2](http://arxiv.org/abs/2612.36696v2)
+
 ## MORSE: Moving-Object Segmentation and Metric Localization via Radar-Visual Bundle Adjustment
 - **ID**: arxiv_2612.37628v1
 - **Source**: ArXiv
@@ -11425,6 +11450,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.38309v1](http://arxiv.org/abs/2612.38309v1)
 
+## 
+- **ID**: arxiv_2612.38659v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.38659v2](http://arxiv.org/abs/2612.38659v2)
+
 ## On the Transmission of Image Quality Cues in Vision Encoders
 - **ID**: arxiv_2612.39597v1
 - **Source**: ArXiv
@@ -11464,4 +11494,19 @@
 - **ID**: arxiv_2612.39765v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.39765v1](http://arxiv.org/abs/2612.39765v1)
+
+## 
+- **ID**: arxiv_2612.40267v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.40267v1](http://arxiv.org/abs/2612.40267v1)
+
+## 
+- **ID**: arxiv_2612.40291v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.40291v1](http://arxiv.org/abs/2612.40291v1)
+
+## 
+- **ID**: arxiv_2612.40294v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.40294v1](http://arxiv.org/abs/2612.40294v1)
 

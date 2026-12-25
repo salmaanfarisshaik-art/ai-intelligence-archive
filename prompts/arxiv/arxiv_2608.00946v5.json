@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2608.00946v5",
+  "schema_version": "1.0",
+  "technique_name": "GraRe: Grasp Candidate Re-Ranking for Frozen 6-DoF Grasp Detectors",
+  "description": "Existing 6-DoF grasp detectors typically rank grasp candidates by detector confidence. However, our analysis on GraspNet-1Billion shows that detector confidence is often poorly aligned with grasp quality, leaving successful grasp candidates at low ranks. Motivated by this observation, we study whether learned re-ranking can improve candidate ordering while keeping detector parameters and grasp candidates unchanged. We propose GraRe, which estimates grasp quality from candidate attributes, shell-",
+  "example": "",
+  "source_url": "http://arxiv.org/abs/2608.00946v5",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.RO",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2608.00946v5",
+    "updated": "2026-12-24T04:09:06Z",
+    "published": "2026-08-02T02:55:32Z",
+    "title": "GraRe: Grasp Candidate Re-Ranking for Frozen 6-DoF Grasp Detectors",
+    "summary": "Existing 6-DoF grasp detectors typically rank grasp candidates by detector confidence. However, our analysis on GraspNet-1Billion shows that detector confidence is often poorly aligned with grasp quality, leaving successful grasp candidates at low ranks. Motivated by this observation, we study whether learned re-ranking can improve candidate ordering while keeping detector parameters and grasp candidates unchanged. We propose GraRe, which estimates grasp quality from candidate attributes, shell-stratified local geometry, and object context. Candidate attributes condition the local geometric and object-context representations, and a Transformer fuses all three feature types. The predicted quality is combined with detector confidence to produce the final ranking. Experiments on GraspNet-1Billion with five frozen detectors show consistent improvements, with gains of up to 13.56 points in Average AP. Real-robot experiments further demonstrate robust grasping in cluttered scenes. These results show that improving candidate ranking provides a practical way to enhance frozen 6-DoF grasp detectors. The project page is available at https://minakanmi-yuki.github.io/GraRe/",
+    "primary_category": "cs.RO"
+  },
+  "retrieval_timestamp": "2026-12-25T02:55:00Z",
+  "last_updated": "2026-12-24T04:09:06Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2608.00946v5"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}
