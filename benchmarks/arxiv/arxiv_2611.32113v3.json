@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.32113v3",
+  "schema_version": "1.0",
+  "name": "Loop-JEPA: Training Large Language Models as Predictive Radar World Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.32113v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.32113v3",
+    "updated": "2026-12-24T18:29:07Z",
+    "published": "2026-11-24T07:33:14Z",
+    "title": "Loop-JEPA: Training Large Language Models as Predictive Radar World Models",
+    "summary": "We study how to train general-purpose large language models as predictive radar world models. This requires learning how motion evolves when observations cease and how the same motion manifests under different electromagnetic propagation conditions. To this end, we propose Loop-JEPA, which trains a single language backbone to encode radar observations, recursively advance a physical state, and express its predictions in natural language. Physical targets supervise each closed-loop step, while a moving-average teacher encodes the next window to align the first predicted state. A virtual reconfigurable intelligent surface varies propagation at fixed motion, pairing signal-quality prediction with action consistency. Across 54 test comparisons on 18 backbones, rollout jointly lowers 6 s walking, 6 s drone, and 3 s tilt errors in 44 cases, versus 14 for direct readout from the same checkpoint. Action agreement between paired test views reaches 69.6% for Loop-JEPA and 13.7%-19.7% for the three baselines. When a current-state linear alignment is reused across 306 directed validation handoffs, latent supervision lowers 6 s walking error by 6.40 cm. For 18 s walking forecasts with matched continuation steps, global readout favors recurrent over parallel prediction on all 18 backbones. Summing increments reverses every comparison.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-25T09:54:25Z",
+  "last_updated": "2026-12-24T18:29:07Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.32113v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

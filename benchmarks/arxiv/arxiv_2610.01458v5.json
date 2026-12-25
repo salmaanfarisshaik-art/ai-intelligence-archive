@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.01458v5",
+  "schema_version": "1.0",
+  "name": "Rethinking Probability-Based Reinforcement Learning From Posterior Concentration",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.01458v5",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.01458v5",
+    "updated": "2026-12-24T18:45:15Z",
+    "published": "2026-10-01T10:53:23Z",
+    "title": "Rethinking Probability-Based Reinforcement Learning From Posterior Concentration",
+    "summary": "Verifier-free reinforcement learning with probability-based rewards offers a promising way to train LLMs on general reasoning tasks where external verifiers are unavailable. Yet the reliability of these rewards, especially in long-horizon reasoning, remains underexplored. This work identifies a length-dependent failure mode of probability rewards, which we call the Posterior Concentration Phenomenon (PCP). We show that the probability of a reference answer conditioned on a reasoning trace often collapses to a low-variance interval as the trace becomes lengthy. This phenomenon results in nearly indistinguishable rewards, which, under GRPO-based settings, makes probability-based policy optimization unstable and inefficient. Motivated by this, we propose Reinforcement Learning with Concentration-aware Posterior Rewards (RLCPR), a verifier-free RL framework to explicitly account for PCP for better optimization stability and token efficiency. It has two components: uncertainty-aware data sampling, which reduces concentration-prone rollouts before generation, and concentration-aware regularization, which penalizes unnecessarily long traces when posterior rewards collapse. Extensive experiments show that RLCPR achieves the highest average accuracy on both evaluated backbones. On Qwen3-4B-Base, it outperforms all baselines on six of seven benchmarks by up to 3.2 percentage points, while using fewer cumulative rollout tokens.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-25T09:54:25Z",
+  "last_updated": "2026-12-24T18:45:15Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.01458v5"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -10,6 +10,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2301.01201v7](http://arxiv.org/abs/2301.01201v7)
 
+## AutoRecon: Automated 3D Object Discovery and Reconstruction
+- **ID**: arxiv_2305.08810v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2305.08810v2](http://arxiv.org/abs/2305.08810v2)
+
 ## DAPL: Integration of Positive and Negative Descriptions in Text-Based Person Search
 - **ID**: arxiv_2405.07459v4
 - **Source**: ArXiv
@@ -1419,6 +1424,11 @@
 - **ID**: arxiv_2605.30320v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.30320v2](http://arxiv.org/abs/2605.30320v2)
+
+## RoboStressBench: Benchmarking VLM Robustness to Physical Visual Stress in Embodied Scenes
+- **ID**: arxiv_2606.00828v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.00828v2](http://arxiv.org/abs/2606.00828v2)
 
 ## COLLAR: Cascaded Object-Level Latent Refinement for High-Fidelity Conditional Generation
 - **ID**: arxiv_2606.00954v2
@@ -5514,6 +5524,11 @@
 - **ID**: arxiv_2609.23409v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.23409v2](http://arxiv.org/abs/2609.23409v2)
+
+## Toward a foundation model for forest point clouds
+- **ID**: arxiv_2609.24787v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.24787v2](http://arxiv.org/abs/2609.24787v2)
 
 ## DTKDP: A Dual Teacher Knowledge Distillation and Pruning Framework for Lightweight Oriented SAR Ship Detection
 - **ID**: arxiv_2609.24872v1
@@ -11509,4 +11524,84 @@
 - **ID**: arxiv_2612.40294v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.40294v1](http://arxiv.org/abs/2612.40294v1)
+
+## Allo3DLM: Video-Free Motion Captioning in the Context of Environment
+- **ID**: arxiv_2612.41351v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41351v1](http://arxiv.org/abs/2612.41351v1)
+
+## Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation
+- **ID**: arxiv_2612.41358v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41358v1](http://arxiv.org/abs/2612.41358v1)
+
+## Disease Foundation
+- **ID**: arxiv_2612.41372v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41372v1](http://arxiv.org/abs/2612.41372v1)
+
+## Every Sign Counts: Human-in-the-Loop Mining for Sign Spotting in News Videos
+- **ID**: arxiv_2612.41394v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41394v1](http://arxiv.org/abs/2612.41394v1)
+
+## Discriminative Flow Matching: A Teacher-Guided Feature Regularize
+- **ID**: arxiv_2612.41405v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41405v1](http://arxiv.org/abs/2612.41405v1)
+
+## DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos
+- **ID**: arxiv_2612.41409v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41409v1](http://arxiv.org/abs/2612.41409v1)
+
+## GeoPlan: Geometric Foundation Model as a Planner
+- **ID**: arxiv_2612.41410v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41410v1](http://arxiv.org/abs/2612.41410v1)
+
+## VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?
+- **ID**: arxiv_2612.41416v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41416v1](http://arxiv.org/abs/2612.41416v1)
+
+## Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?
+- **ID**: arxiv_2612.41441v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41441v1](http://arxiv.org/abs/2612.41441v1)
+
+## PixRenderer: VAE-Free Streaming Generative Reference Rendering
+- **ID**: arxiv_2612.41443v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41443v1](http://arxiv.org/abs/2612.41443v1)
+
+## Strongly Language-Centric Causal World Models
+- **ID**: arxiv_2612.41447v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41447v1](http://arxiv.org/abs/2612.41447v1)
+
+## RGBX-SR: RGB-Guided Intrinsic Super-Resolution
+- **ID**: arxiv_2612.41449v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41449v1](http://arxiv.org/abs/2612.41449v1)
+
+## StreamFork: Ultra-Fast Parallel Streaming Video Reasoning
+- **ID**: arxiv_2612.41453v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41453v1](http://arxiv.org/abs/2612.41453v1)
+
+## WorldShop: Training-Free Scene Editing for Interactive World Models
+- **ID**: arxiv_2612.41455v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41455v1](http://arxiv.org/abs/2612.41455v1)
+
+## One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction
+- **ID**: arxiv_2612.41456v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41456v1](http://arxiv.org/abs/2612.41456v1)
+
+## Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions
+- **ID**: arxiv_2612.41457v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41457v1](http://arxiv.org/abs/2612.41457v1)
 

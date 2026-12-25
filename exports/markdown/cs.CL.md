@@ -25,6 +25,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2312.06315v2](http://arxiv.org/abs/2312.06315v2)
 
+## A Practical Method for Generating String Counterfactuals
+- **ID**: arxiv_2402.11355v6
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2402.11355v6](http://arxiv.org/abs/2402.11355v6)
+
 ## Saving the legacy of Hero Ibash: Evaluating Four Language Models for Aminoacian
 - **ID**: arxiv_2402.18121v2
 - **Source**: ArXiv
@@ -6524,4 +6529,24 @@
 - **ID**: arxiv_2612.39766v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.39766v1](http://arxiv.org/abs/2612.39766v1)
+
+## DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support
+- **ID**: arxiv_2612.41344v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41344v1](http://arxiv.org/abs/2612.41344v1)
+
+## At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases
+- **ID**: arxiv_2612.41423v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41423v1](http://arxiv.org/abs/2612.41423v1)
+
+## Auditing LLM-as-a-Judge Biases in Decision Models
+- **ID**: arxiv_2612.41429v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41429v1](http://arxiv.org/abs/2612.41429v1)
+
+## RSIBench: Can AI Agents Improve Their Own Harnesses?
+- **ID**: arxiv_2612.41450v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41450v1](http://arxiv.org/abs/2612.41450v1)
 

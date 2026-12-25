@@ -1,5 +1,15 @@
 # Cs.Lg Export
 
+## Linear Adversarial Concept Erasure
+- **ID**: arxiv_2201.12091v9
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2201.12091v9](http://arxiv.org/abs/2201.12091v9)
+
+## Kernelized Concept Erasure
+- **ID**: arxiv_2201.12191v7
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2201.12191v7](http://arxiv.org/abs/2201.12191v7)
+
 ## Fast, Interpretable, and Deterministic Time Series Classification With a Bag-of-Receptive-Fields
 - **ID**: arxiv_2311.18029v2
 - **Source**: ArXiv
@@ -9,6 +19,11 @@
 - **ID**: arxiv_2402.08156v9
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2402.08156v9](http://arxiv.org/abs/2402.08156v9)
+
+## Representation Surgery: Theory and Practice of Affine Steering
+- **ID**: arxiv_2402.09631v8
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2402.09631v8](http://arxiv.org/abs/2402.09631v8)
 
 ## Implicit Regularization via Spectral Neural Networks and Non-linear Matrix Sensing
 - **ID**: arxiv_2402.17595v2
@@ -2620,6 +2635,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.09108v2](http://arxiv.org/abs/2610.09108v2)
 
+## BraVista: A Visual Language Framework for Multi-Task EEG Decoding
+- **ID**: arxiv_2610.09355v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.09355v2](http://arxiv.org/abs/2610.09355v2)
+
 ## Fully Interpretable Minimal Transformers: From Geometry to Algorithm
 - **ID**: arxiv_2610.09838v2
 - **Source**: ArXiv
@@ -3650,6 +3670,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.31194v1](http://arxiv.org/abs/2611.31194v1)
 
+## Loop-JEPA: Training Large Language Models as Predictive Radar World Models
+- **ID**: arxiv_2611.32113v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.32113v3](http://arxiv.org/abs/2611.32113v3)
+
 ## Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming?
 - **ID**: arxiv_2611.33031v1
 - **Source**: ArXiv
@@ -4224,4 +4249,14 @@
 - **ID**: arxiv_2612.40287v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.40287v1](http://arxiv.org/abs/2612.40287v1)
+
+## CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps
+- **ID**: arxiv_2612.41338v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41338v1](http://arxiv.org/abs/2612.41338v1)
+
+## Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning
+- **ID**: arxiv_2612.41432v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41432v1](http://arxiv.org/abs/2612.41432v1)
 

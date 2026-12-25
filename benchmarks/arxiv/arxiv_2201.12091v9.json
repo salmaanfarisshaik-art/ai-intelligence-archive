@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2201.12091v9",
+  "schema_version": "1.0",
+  "name": "Linear Adversarial Concept Erasure",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2201.12091v9",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2201.12091v9",
+    "updated": "2026-12-24T18:14:45Z",
+    "published": "2022-01-28T13:00:17Z",
+    "title": "Linear Adversarial Concept Erasure",
+    "summary": "Modern neural models trained on textual data rely on pre-trained representations that emerge without direct supervision. As these representations are increasingly being used in real-world applications, the inability to control their content becomes an increasingly important problem. We formulate the problem of identifying and erasing a linear subspace that corresponds to a given concept, in order to prevent linear predictors from recovering the concept. We model this problem as a constrained, linear maximin game, and show that existing solutions are generally not optimal for this task. We derive a closed-form solution for certain objectives, and propose a convex relaxation, R-LACE, that works well for others. When evaluated in the context of binary gender removal, the method recovers a low-dimensional subspace whose removal mitigates bias by intrinsic and extrinsic evaluation. We show that the method is highly expressive, effectively mitigating bias in deep nonlinear classifiers while maintaining tractability and interpretability.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-25T09:54:25Z",
+  "last_updated": "2026-12-24T18:14:45Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2201.12091v9"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

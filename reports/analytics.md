@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 96135
+**Total Entities Tracked**: 96185
 
 ## Category Distribution
 
@@ -9,15 +9,15 @@
 - **instruction_tuning**: 21000
 - **datasets**: 3388
 - **models**: 2402
-- **cs.CV**: 2302
+- **cs.CV**: 2321
 - **news**: 1542
-- **cs.AI**: 1374
+- **cs.AI**: 1385
+- **cs.CL**: 1310
 - **dataset**: 1310
-- **cs.CL**: 1305
 - **text-generation**: 1029
-- **cs.LG**: 845
-- **cs.RO**: 358
-- **cs.CR**: 154
+- **cs.LG**: 852
+- **cs.RO**: 361
+- **cs.CR**: 155
 - **cs.SE**: 118
 - **cs.IR**: 69
 - **cs.HC**: 63
@@ -29,10 +29,10 @@
 - **quant-ph**: 26
 - **stat.ML**: 22
 - **eess.AS**: 21
-- **cs.DB**: 18
+- **cs.DB**: 19
 - **cs.GT**: 18
+- **cs.GR**: 16
 - **API**: 15
-- **cs.GR**: 15
 - **cs.DC**: 14
 - **cs.AR**: 13
 - **cs.NI**: 13
@@ -48,8 +48,8 @@
 - **Security**: 10
 - **Tool**: 10
 - **cond-mat.mtrl-sci**: 10
+- **cs.LO**: 10
 - **cs.MM**: 10
-- **cs.LO**: 9
 - **eess.SY**: 9
 - **cs.CE**: 7
 - **eess.SP**: 7
@@ -93,6 +93,7 @@
 - **hep-ex**: 1
 - **hep-ph**: 1
 - **math.AG**: 1
+- **math.GR**: 1
 - **math.MG**: 1
 - **math.NA**: 1
 - **math.NT**: 1
@@ -109,7 +110,7 @@
 
 - **Stanford Alpaca**: 52000
 - ****: 32968
-- **ArXiv**: 7118
+- **ArXiv**: 7168
 - **Hugging Face**: 2037
 - **OpenAI Blog**: 1511
 - **HuggingFace Datasets**: 310
@@ -155,7 +156,7 @@
 - **region:us**: 417
 - **library:datasets**: 134
 - **library:mlcroissant**: 134
-- **modality:text**: 114
+- **modality:text**: 115
 - **text-generation**: 109
 - **language:en**: 103
 - **license:apache-2.0**: 96

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2305.08810v2",
+  "schema_version": "1.0",
+  "name": "AutoRecon: Automated 3D Object Discovery and Reconstruction",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2305.08810v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2305.08810v2",
+    "updated": "2026-12-24T18:21:18Z",
+    "published": "2023-05-15T17:16:46Z",
+    "title": "AutoRecon: Automated 3D Object Discovery and Reconstruction",
+    "summary": "A fully automated object reconstruction pipeline is crucial for digital content creation. While the area of 3D reconstruction has witnessed profound developments, the removal of background to obtain a clean object model still relies on different forms of manual labor, such as bounding box labeling, mask annotations, and mesh manipulations. In this paper, we propose a novel framework named AutoRecon for the automated discovery and reconstruction of an object from multi-view images. We demonstrate that foreground objects can be robustly located and segmented from SfM point clouds by leveraging self-supervised 2D vision transformer features. Then, we reconstruct decomposed neural scene representations with dense supervision provided by the decomposed point clouds, resulting in accurate object reconstruction and segmentation. Experiments on the DTU, BlendedMVS and CO3D-V2 datasets demonstrate the effectiveness and robustness of AutoRecon.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-25T09:54:25Z",
+  "last_updated": "2026-12-24T18:21:18Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2305.08810v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

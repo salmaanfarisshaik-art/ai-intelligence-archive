@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.41439v1",
+  "schema_version": "1.0",
+  "name": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.41439v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.RO",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.41439v1",
+    "updated": "2026-12-24T18:58:21Z",
+    "published": "2026-12-24T18:58:21Z",
+    "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+    "summary": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR, and IMU observations, persistent instance identities, per-session 6DoF poses and complete meshes, and event annotations explaining object changes. Five tasks evaluate both the construction of place histories and their use for mapping, prediction, and event inference. Experiments show that time supports prediction within familiar routines, while events become important when timestamp-event correspondence is disrupted. Under this condition, adding events to an LLM baseline using history and time raises receptacle accuracy on changed objects from 39.5% to 79.9%. These findings establish the importance of evaluating temporal regularities and activity context separately when developing seasoned robots.",
+    "primary_category": "cs.RO"
+  },
+  "retrieval_timestamp": "2026-12-25T09:54:25Z",
+  "last_updated": "2026-12-24T18:58:21Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.41439v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -25,6 +25,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2508.00782v2](http://arxiv.org/abs/2508.00782v2)
 
+## BlitzGS: City-Scale Gaussian Splatting at Lightning Speed
+- **ID**: arxiv_2605.13794v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.13794v3](http://arxiv.org/abs/2605.13794v3)
+
 ## Real-Time Neural Hair G-Buffer Anti-Aliasing
 - **ID**: arxiv_2605.17557v3
 - **Source**: ArXiv

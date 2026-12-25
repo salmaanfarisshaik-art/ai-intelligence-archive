@@ -770,3 +770,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.37651v1](http://arxiv.org/abs/2612.37651v1)
 
+## Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses
+- **ID**: arxiv_2612.41397v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41397v1](http://arxiv.org/abs/2612.41397v1)
+

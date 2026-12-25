@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2201.12191v7",
+  "schema_version": "1.0",
+  "name": "Kernelized Concept Erasure",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2201.12191v7",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2201.12191v7",
+    "updated": "2026-12-24T18:01:37Z",
+    "published": "2022-01-28T15:45:13Z",
+    "title": "Kernelized Concept Erasure",
+    "summary": "The representation space of neural models for textual data emerges in an unsupervised manner during training. Understanding how those representations encode human-interpretable concepts is a fundamental problem. One prominent approach for the identification of concepts in neural representations is searching for a linear subspace whose erasure prevents the prediction of the concept from the representations. However, while many linear erasure algorithms are tractable and interpretable, neural networks do not necessarily represent concepts in a linear manner. To identify non-linearly encoded concepts, we propose a kernelization of a linear maximin game for concept erasure. We demonstrate that it is possible to prevent specific non-linear adversaries from predicting the concept. However, the protection does not transfer to different non-linear adversaries. Therefore, exhaustively erasing a non-linearly encoded concept remains an open problem.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-25T09:54:25Z",
+  "last_updated": "2026-12-24T18:01:37Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2201.12191v7"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

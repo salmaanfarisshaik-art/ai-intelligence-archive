@@ -1,5 +1,10 @@
 # Cs.Db Export
 
+## CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG
+- **ID**: arxiv_2411.00744v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2411.00744v3](http://arxiv.org/abs/2411.00744v3)
+
 ## Bridging Business Intent and Data: A Benchmark for Automatic Relational Data Product Generation
 - **ID**: arxiv_2512.15798v2
 - **Source**: ArXiv

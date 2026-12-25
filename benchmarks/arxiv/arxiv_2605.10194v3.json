@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2605.10194v3",
+  "schema_version": "1.0",
+  "name": "STEPS: Selective On-Policy Self-Distillation for Reasoning",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2605.10194v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2605.10194v3",
+    "updated": "2026-12-24T18:11:32Z",
+    "published": "2026-05-11T08:45:03Z",
+    "title": "STEPS: Selective On-Policy Self-Distillation for Reasoning",
+    "summary": "On-policy self-distillation (OPSD) uses a model as its own teacher under privileged context, providing token-level supervision on the model's own reasoning trajectories. However, persistent all-token guidance can degrade training in our math RL setting. Such guidance may unnecessarily constrain non-critical tokens and reinforce biases induced by privileged information unavailable at inference. Motivated by these risks, we propose STEPS, a selective OPSD framework that controls the location, direction, and duration of distillation. STEPS identifies critical spans in student rollouts, applies forward KL to key spans or reverse KL to error spans, and gradually transitions to pure GRPO after a short distillation phase. Across four models from three families, STEPS improves mean accuracy over GRPO. On Qwen3-8B, it raises average accuracy across four math benchmarks and GPQA-Diamond by an absolute 2.76% with a strong annotator. Using the training policy as its own annotator yields an absolute mean gain of 1.90%, with an estimated 2.7% training-time overhead amortized over 300 steps. Controlled ablations support semantic span selection, class-specific KL directions, and the hand-off to GRPO. Together, these results support brief, targeted self-distillation as an efficient complement to reward-driven reasoning training.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-25T09:54:25Z",
+  "last_updated": "2026-12-24T18:11:32Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2605.10194v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

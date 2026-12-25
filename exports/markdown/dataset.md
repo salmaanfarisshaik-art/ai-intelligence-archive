@@ -782,7 +782,7 @@
 - **ID**: hf_ds_688670cc47dae32a87b04dbf
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/ahashanahmed/csv](https://huggingface.co/datasets/ahashanahmed/csv)
-- **Tags**: region:us
+- **Tags**: modality:text, region:us
 
 ## HuggingFaceM4/FineVision
 - **ID**: hf_ds_6887a1762cef2ff976d3eeeb

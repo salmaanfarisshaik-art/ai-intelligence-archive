@@ -1790,3 +1790,18 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.40282v1](http://arxiv.org/abs/2612.40282v1)
 
+## RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
+- **ID**: arxiv_2612.41437v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41437v1](http://arxiv.org/abs/2612.41437v1)
+
+## Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots
+- **ID**: arxiv_2612.41439v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41439v1](http://arxiv.org/abs/2612.41439v1)
+
+## WAM Beats VLA on Most Tasks in a Controlled Comparison
+- **ID**: arxiv_2612.41454v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41454v1](http://arxiv.org/abs/2612.41454v1)
+

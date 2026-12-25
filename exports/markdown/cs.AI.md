@@ -385,6 +385,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2603.18712v3](http://arxiv.org/abs/2603.18712v3)
 
+## AutoMOOSE: An Agentic AI for Autonomous Phase-Field Simulation
+- **ID**: arxiv_2603.20986v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2603.20986v3](http://arxiv.org/abs/2603.20986v3)
+
 ## LogitScope: A Framework for Analyzing LLM Uncertainty Through Information Metrics
 - **ID**: arxiv_2603.24929v2
 - **Source**: ArXiv
@@ -559,6 +564,11 @@
 - **ID**: arxiv_2605.07707v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.07707v3](http://arxiv.org/abs/2605.07707v3)
+
+## STEPS: Selective On-Policy Self-Distillation for Reasoning
+- **ID**: arxiv_2605.10194v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.10194v3](http://arxiv.org/abs/2605.10194v3)
 
 ## RankQ: Offline-to-Online Reinforcement Learning via Self-Supervised Action Ranking
 - **ID**: arxiv_2605.11151v3
@@ -4030,6 +4040,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.40330v1](http://arxiv.org/abs/2609.40330v1)
 
+## Rethinking Probability-Based Reinforcement Learning From Posterior Concentration
+- **ID**: arxiv_2610.01458v5
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.01458v5](http://arxiv.org/abs/2610.01458v5)
+
 ## Mingbird: A Local-First Agent Harness Enabling Small Open Models to Complete Real Tasks
 - **ID**: arxiv_2610.02001v2
 - **Source**: ArXiv
@@ -5084,6 +5099,11 @@
 - **ID**: arxiv_2611.04458v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.04458v2](http://arxiv.org/abs/2611.04458v2)
+
+## Structured Learning of Behaviorally Relevant Neural Dynamics in Multimodal Neural Time-series
+- **ID**: arxiv_2611.05167v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.05167v2](http://arxiv.org/abs/2611.05167v2)
 
 ## JHiMA-WebRL: A Joint Hierarchical Multi-Agent Reinforcement Learning Framework for Long-Horizon Web Tasks
 - **ID**: arxiv_2611.05263v1
@@ -6760,6 +6780,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.35114v2](http://arxiv.org/abs/2612.35114v2)
 
+## From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering
+- **ID**: arxiv_2612.35255v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.35255v2](http://arxiv.org/abs/2612.35255v2)
+
 ## Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering
 - **ID**: arxiv_2612.35256v3
 - **Source**: ArXiv
@@ -6840,6 +6865,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.39754v1](http://arxiv.org/abs/2612.39754v1)
 
+## Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict
+- **ID**: arxiv_2612.39754v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39754v2](http://arxiv.org/abs/2612.39754v2)
+
 ## Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work
 - **ID**: arxiv_2612.39769v1
 - **Source**: ArXiv
@@ -6869,4 +6899,29 @@
 - **ID**: arxiv_2612.40277v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.40277v1](http://arxiv.org/abs/2612.40277v1)
+
+## RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents
+- **ID**: arxiv_2612.41368v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41368v1](http://arxiv.org/abs/2612.41368v1)
+
+## Waterproof River: An AI Tutor for Waterproof
+- **ID**: arxiv_2612.41392v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41392v1](http://arxiv.org/abs/2612.41392v1)
+
+## Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss
+- **ID**: arxiv_2612.41406v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41406v1](http://arxiv.org/abs/2612.41406v1)
+
+## MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution
+- **ID**: arxiv_2612.41428v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41428v1](http://arxiv.org/abs/2612.41428v1)
+
+## Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure
+- **ID**: arxiv_2612.41435v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41435v1](http://arxiv.org/abs/2612.41435v1)
 

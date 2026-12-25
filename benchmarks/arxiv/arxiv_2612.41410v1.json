@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.41410v1",
+  "schema_version": "1.0",
+  "name": "GeoPlan: Geometric Foundation Model as a Planner",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.41410v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.41410v1",
+    "updated": "2026-12-24T18:44:36Z",
+    "published": "2026-12-24T18:44:36Z",
+    "title": "GeoPlan: Geometric Foundation Model as a Planner",
+    "summary": "We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-$Ω$ into an effective end-to-end planner. By reusing the GFM's cross-frame processing and camera-pose prediction capabilities, GeoPlan generates future trajectories without an additional planning head. Specifically, we introduce learnable prompts as placeholders for future image frames, enabling the GFM to predict the corresponding camera poses, which form a planned trajectory after scale recovery and coordinate transformation. Architectural compatibility with the original GFM further enables privileged self-distillation from its reconstructions of future frames, improving planning and enabling pre-training on unposed in-the-wild driving videos. Experiments on both open-loop and closed-loop benchmarks demonstrate competitive planning performance, strong label efficiency, and favorable scaling with video pre-training data across trajectory-label budgets.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-25T09:54:25Z",
+  "last_updated": "2026-12-24T18:44:36Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.41410v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

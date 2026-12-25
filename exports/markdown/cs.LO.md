@@ -45,3 +45,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.24788v1](http://arxiv.org/abs/2611.24788v1)
 
+## CoreCalc: A Core Sequent Calculus Tool
+- **ID**: arxiv_2612.41391v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41391v1](http://arxiv.org/abs/2612.41391v1)
+

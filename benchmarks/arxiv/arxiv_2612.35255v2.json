@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.35255v2",
+  "schema_version": "1.0",
+  "name": "From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.35255v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.35255v2",
+    "updated": "2026-12-24T18:51:50Z",
+    "published": "2026-12-21T17:16:30Z",
+    "title": "From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering",
+    "summary": "In simulation question answering, an agent can often infer which dynamics to compute from the question itself. We ask how an agent should prepare an executable world model when it must choose its tools before the question arrives. We study two uses of imagination. An agent imagines questions about an observed scenario to select existing tools, then uses those questions to specify and implement computations it believes are missing. We compare four acquisition policies on 990 questions across four simulated environments. With fallback prediction available, selecting tools by development frequency yields the highest accuracy in all twelve model--environment comparisons. Of 3,158 proposed tools, 30 pass validation. Among the 3,128 rejections, 1,730 final programs run without reported errors but answer no validation questions. None of the 1,166 proposals initially rejected for insufficient coverage passes after revision. Generated tools directly supply four correct answers to two distinct questions. The policy that only imagines questions answers all four correctly with fallback prediction and abstains on all four without it. Thus, when fallback prediction is available, every measured gain in accuracy from offering construction comes from other cases. Assessing what imagination adds to a world model requires tracking both where a program can make a prediction and whether the agent already has a way to answer.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-25T09:54:25Z",
+  "last_updated": "2026-12-24T18:51:50Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.35255v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:56:03Z",
+  "generated_at": "2026-12-25T09:55:29Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -9140,6 +9140,11 @@
       "source_id": "model_orion_zhen_qwen2_5_coder_7b_instruct_awq",
       "target_id": "hf_alvarobartt_openhermes-preferences-coding",
       "type": "trained_on"
+    },
+    {
+      "source_id": "model_os_software_qwen4_35b_a3b_ja_clean_uncensored_heretic_gguf",
+      "target_id": "hf_satost112_Qwen4-35B-A3B-ja-clean",
+      "type": "derived_from"
     },
     {
       "source_id": "model_os_software_qwen4_35b_a3b_uncensored_heretic_v2_gguf",
