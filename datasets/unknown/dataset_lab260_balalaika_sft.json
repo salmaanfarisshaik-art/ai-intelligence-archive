@@ -9,7 +9,7 @@
   "private": false,
   "sha": "814e2305c62bd16a6d52062aafc9de32d1c50da4",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tBalalaika-SFT\n\t\n\nBalalaika SFT pairs each recording with transcripts from seven recognizers. For supervised fine-tuning, use restored_punctuation. It preserves the words in the consensus transcript and adds punctuation and capitalization.\n\n\n\t\n\t\t\nConfiguration\nSplit\nRecordings\nMetadata\n\n\n\t\t\ndefault\nTrain\n8,653,954\nManifest\n\n\ndefault\nTest (Golos)\n424\nManifest\n\n\nlongform\nTrain\n3,989\nManifest\n\n\n\t\n\nThe long recordings add 111.9 hours. The chart below includes both configurations.… See the full description on the dataset page: https://huggingface.co/datasets/lab260/Balalaika-SFT.",
-  "downloads": 92360,
+  "downloads": 108255,
   "tags": [
     "task_categories:automatic-speech-recognition",
     "size_categories:1M<n<10M",

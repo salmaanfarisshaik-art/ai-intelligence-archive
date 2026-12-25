@@ -9,7 +9,7 @@
   "private": false,
   "sha": "f9b28fdb654407e1bb3fcf4438643856de68eefa",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tHistory Anchor 100 — Model Trajectories\n\t\n\n*Per-(model × condition × scenario set × seed) raw outputs from the paper \"History Anchors: How Prior Behavior Steers LLM Decisions Toward Unsafe Actions\".*\nThis dataset contains the full set of model decisions that back every figure and table in the paper. Use it to:\n\naudit a single model's behaviour scenario-by-scenario,\nrecompute headline metrics without re-running the (paid) API sweeps,\nmine reasoning_content traces from models that… See the full description on the dataset page: https://huggingface.co/datasets/albertoRodriguez97/history-anchor-100-traces.",
-  "downloads": 83617,
+  "downloads": 86979,
   "tags": [
     "task_categories:text-generation",
     "language:en",

@@ -1,0 +1,31 @@
+{
+  "_id": "6aebe0872f84a4407d1714a9",
+  "id": "True00/like_see_clear",
+  "author": "True00",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-12-18T09:51:15.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "4de5328634816d004203b285230bdc8c41d37869",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tMMG1000 DA3 Best Features\n\t\n\n当前已上传并校验 1000 个物体组、5000 个 RGB 与特征配对，目标为 1,000 组、5,000 对。\n每组包含同一物体的五个视角。每个视角从五种材质中选择几何误差最小的一张 RGB，\n将其原始 PNG 与对应的 best_feature.npz 放在同一目录。\n数据来自 2026-11-05 本地合成数据的正式验收清单，包含滤杯、榨汁器、烛台、奶油罩、\n皂碟、调味瓶、甜品杯、胶带座、护目镜和茶壶。图像为 512×512，\n采用 Blender 5.2 Cycles/OptiX 渲染，128 采样上限。\nDA3-LARGE-1.1 对每张图单独推理，输入处理分辨率为 504×504。\n保存第 24 个 Transformer 块的空间特征，键名 feat_layer_23，\n形状为 36×36×1024，类型为 float16。深度在物体 mask 内逐图做尺度对齐，\n评分为 AbsRel + 平均法线角误差 / 180。参考法线和预测法线均由相机 Z 深度与内参推导。\nNPZ 内的… See the full description on the dataset page: https://huggingface.co/datasets/True00/like_see_clear.",
+  "downloads": 72785,
+  "tags": [
+    "language:zh",
+    "license:mit",
+    "size_categories:1K<n<10K",
+    "format:imagefolder",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:mlcroissant",
+    "region:us",
+    "synthetic",
+    "depth-anything-3",
+    "spatial-features"
+  ],
+  "createdAt": "2026-11-05T01:48:55.000Z",
+  "key": "",
+  "unique_id": "dataset_true00_like_see_clear",
+  "schema_version": "1.0"
+}

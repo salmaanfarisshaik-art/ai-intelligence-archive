@@ -9,7 +9,7 @@
   "private": false,
   "sha": "dbad8ad71224482740cd9c9d353591adbf62fe04",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tDCLM-Edu\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDescription\n\t\n\nThis is a filtered version of DCLM dataset using FineWeb-Edu educational quality classifier. We annotate each web page based on the educational quality\non a scale from 0 to 5 and only keep samples with a score higher than 2. This dataset is intended for small language models training and was used to train SmolLM2-135M and SmolLM2-360M.\nNote: As show in the performance section, we find that further filtering the dataset to only keep samples… See the full description on the dataset page: https://huggingface.co/datasets/HuggingFaceTB/dclm-edu.",
-  "downloads": 83872,
+  "downloads": 92040,
   "tags": [
     "language:en",
     "license:cc-by-4.0",

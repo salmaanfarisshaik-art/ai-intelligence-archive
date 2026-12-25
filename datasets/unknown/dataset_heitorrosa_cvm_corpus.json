@@ -9,7 +9,7 @@
   "private": false,
   "sha": "bbf4914b8a9455570389a8ed9457a998acf8a299",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tCVM Filings Corpus (PT-BR)\n\t\n\nBrazilian CVM regulatory filings in Portuguese, cleaned and chunked for language-model pretraining. Built for DAPT on financial Portuguese.\n\n\t\n\t\t\n\t\n\t\n\t\tContents\n\t\n\n\n\t\n\t\t\nPath\nWhat\n\n\n\t\t\noutput/corpus.jsonl\nFull corpus (7.2 GB). Chunk schema: text, company, cnpj, category, subject, date, year, document_id, chunk_id, extraction_quality.\n\n\noutput/corpus-250M.jsonl\nDSIR-selected 250M-token subset (token count by chars÷4 proxy ≈ 150M whitespace tokens): 187… See the full description on the dataset page: https://huggingface.co/datasets/heitorrosa/cvm-corpus.",
-  "downloads": 68477,
+  "downloads": 71059,
   "tags": [
     "task_categories:text-generation",
     "task_categories:fill-mask",

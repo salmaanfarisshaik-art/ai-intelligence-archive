@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 96185
+**Total Entities Tracked**: 96187
 
 ## Category Distribution
 
@@ -8,12 +8,12 @@
 - **prompts**: 27178
 - **instruction_tuning**: 21000
 - **datasets**: 3388
-- **models**: 2402
+- **models**: 2403
 - **cs.CV**: 2321
 - **news**: 1542
 - **cs.AI**: 1385
+- **dataset**: 1311
 - **cs.CL**: 1310
-- **dataset**: 1310
 - **text-generation**: 1029
 - **cs.LG**: 852
 - **cs.RO**: 361
@@ -109,11 +109,11 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 32968
+- ****: 32969
 - **ArXiv**: 7168
 - **Hugging Face**: 2037
 - **OpenAI Blog**: 1511
-- **HuggingFace Datasets**: 310
+- **HuggingFace Datasets**: 311
 - **GitHub Trending**: 60
 - **BAIR Blog**: 31
 - **Backend**: 10
@@ -153,22 +153,22 @@
 
 ## Top Tags
 
-- **region:us**: 417
-- **library:datasets**: 134
-- **library:mlcroissant**: 134
-- **modality:text**: 115
+- **region:us**: 418
+- **library:datasets**: 133
+- **library:mlcroissant**: 133
+- **modality:text**: 113
 - **text-generation**: 109
 - **language:en**: 103
 - **license:apache-2.0**: 96
 - **endpoints_compatible**: 91
 - **conversational**: 88
-- **library:polars**: 86
+- **library:polars**: 85
 - **safetensors**: 82
 - **transformers**: 79
-- **format:parquet**: 68
+- **format:parquet**: 67
 - **license:mit**: 65
 - **modality:image**: 49
-- **library:dask**: 44
+- **library:dask**: 43
 - **library:pandas**: 43
 - **task_categories:text-generation**: 41
 - **en**: 40

@@ -1,0 +1,32 @@
+{
+  "_id": "6b2698fdfa481a4771fcb4f4",
+  "id": "ling-jl4oby/caipan-wenshu-parquet",
+  "author": "ling-jl4oby",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-12-24T01:07:13.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "19c661dd1edf3d97f9b5bf9126736e4ab6239dfe",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\t中国裁判文书 Parquet 备份（1985–2021）\n\t\n\n私有备份仓库，勿公开。按年份/月份组织的 Parquet 文件：<year>/<year>-<MM>.parquet。\n\n\t\n\t\t\n\t\n\t\n\t\t来源\n\t\n\n\n1985–2019、2021：Archive.org caipan 镜像（马克数据网整理的中国裁判文书网公开文书），原始 ZIP 转换后删除。\n2020：HuggingFace banned-historical-archives/legal-judgments 月度 CSV 转换；该源无「所属地区」「案件类型编码」字段，转换后为空，其余字段映射到统一 schema。\n\n\n\t\n\t\t\n\t\n\t\n\t\t字段（15 列，均为字符串）\n\t\n\n原始链接、案号、案件名称、法院、所属地区、案件类型、案件类型编码、来源、审理程序、裁判日期、公开日期、当事人、案由、法律依据、全文。按裁判日期分月。\n\n\t\n\t\t\n\t\n\t\n\t\t口径与已知问题\n\t\n\n\n2018 年为源数据缺口（约 658 万行，远低于 2017 年约 1,186 万、2019 年约 1,075… See the full description on the dataset page: https://huggingface.co/datasets/ling-jl4oby/caipan-wenshu-parquet.",
+  "downloads": 81597,
+  "tags": [
+    "language:zh",
+    "license:other",
+    "size_categories:10M<n<100M",
+    "format:parquet",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us",
+    "legal",
+    "chinese",
+    "judgments"
+  ],
+  "createdAt": "2026-12-19T14:47:25.000Z",
+  "key": "",
+  "unique_id": "dataset_ling_jl4oby_caipan_wenshu_parquet",
+  "schema_version": "1.0"
+}

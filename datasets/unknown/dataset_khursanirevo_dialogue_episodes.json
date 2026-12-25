@@ -9,7 +9,7 @@
   "private": false,
   "sha": "9445d020d5f83aa164f7fea4cc6e3b47347982d5",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tMulti-Language Dialogue Episodes Dataset\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Description\n\t\n\nThis dataset contains dialogue episodes with multi-language transcripts and separated speaker audio.\n\n\t\n\t\t\n\t\n\t\n\t\tFeatures\n\t\n\n\n24,076 dialogue segments from 138 videos\nMulti-language transcripts in 9 languages\nSeparated speakers - 2-channel audio\nMulti-channel audio - stereo WAV files (24kHz)\n\n\n\t\n\t\t\n\t\n\t\n\t\tUsage\n\t\n\nfrom datasets import load_dataset\n\nds = load_dataset(\"khursanirevo/dialogue-episodes\")… See the full description on the dataset page: https://huggingface.co/datasets/khursanirevo/dialogue-episodes.",
-  "downloads": 128211,
+  "downloads": 140276,
   "tags": [
     "task_categories:automatic-speech-recognition",
     "task_categories:translation",

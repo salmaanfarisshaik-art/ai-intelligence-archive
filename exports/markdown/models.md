@@ -6116,6 +6116,10 @@
 - **ID**: model_ornith_ai_ornith_1_5_9b_nvfp4
 - **Source**: 
 
+## OS-Software/Qwen4-35B-A3B-ja-clean-Uncensored-Heretic-GGUF
+- **ID**: model_os_software_qwen4_35b_a3b_ja_clean_uncensored_heretic_gguf
+- **Source**: 
+
 ## OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF
 - **ID**: model_os_software_qwen4_35b_a3b_uncensored_heretic_v2_gguf
 - **Source**: 

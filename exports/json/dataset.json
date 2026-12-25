@@ -2702,17 +2702,11 @@
     "source": "HuggingFace Datasets",
     "tags": [
       "chess",
-      "format:parquet",
       "game",
       "games",
-      "library:dask",
-      "library:datasets",
-      "library:mlcroissant",
-      "library:polars",
       "license:cc0-1.0",
       "lichess",
       "modality:tabular",
-      "modality:text",
       "region:us",
       "size_categories:1B<n<10B",
       "tabular"
@@ -4321,7 +4315,6 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "modality:text",
       "region:us"
     ],
     "links": {
@@ -7163,6 +7156,23 @@
     },
     "source_url": "https://huggingface.co/datasets/Syn4D/Syn4D",
     "local_path": "datasets/syn4d/hf_ds_6a382f6fa519cd301493b37b.json"
+  },
+  {
+    "id": "hf_ds_6a3b28639710ae8bd4d9e09f",
+    "title": "mvp-lab/LLaVA-OneVision-2-Data-Part2",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "region:us"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/mvp-lab/LLaVA-OneVision-2-Data-Part2",
+    "local_path": "datasets/mvp-lab/hf_ds_6a3b28639710ae8bd4d9e09f.json"
   },
   {
     "id": "hf_ds_6a3c7a1553592e72bcb15f7c",

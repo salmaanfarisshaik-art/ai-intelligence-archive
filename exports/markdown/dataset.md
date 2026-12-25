@@ -452,7 +452,7 @@
 - **ID**: hf_ds_66f27f215dfdba5747322656
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/Lichess/standard-chess-games](https://huggingface.co/datasets/Lichess/standard-chess-games)
-- **Tags**: chess, format:parquet, game, games, library:dask, library:datasets, library:mlcroissant, library:polars, license:cc0-1.0, lichess, modality:tabular, modality:text, region:us, size_categories:1B<n<10B, tabular
+- **Tags**: chess, game, games, license:cc0-1.0, lichess, modality:tabular, region:us, size_categories:1B<n<10B, tabular
 
 ## tropos-labs/eigen-face-dataset-256
 - **ID**: hf_ds_66f8ee950d2109c10ec04b30
@@ -782,7 +782,7 @@
 - **ID**: hf_ds_688670cc47dae32a87b04dbf
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/ahashanahmed/csv](https://huggingface.co/datasets/ahashanahmed/csv)
-- **Tags**: modality:text, region:us
+- **Tags**: region:us
 
 ## HuggingFaceM4/FineVision
 - **ID**: hf_ds_6887a1762cef2ff976d3eeeb
@@ -1449,6 +1449,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/Syn4D/Syn4D](https://huggingface.co/datasets/Syn4D/Syn4D)
 - **Tags**: arxiv:2605.05207, license:cc-by-4.0, region:us
+
+## mvp-lab/LLaVA-OneVision-2-Data-Part2
+- **ID**: hf_ds_6a3b28639710ae8bd4d9e09f
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/mvp-lab/LLaVA-OneVision-2-Data-Part2](https://huggingface.co/datasets/mvp-lab/LLaVA-OneVision-2-Data-Part2)
+- **Tags**: region:us
 
 ## wamaraga/nisamina-garifuna-cab-tts
 - **ID**: hf_ds_6a3c7a1553592e72bcb15f7c

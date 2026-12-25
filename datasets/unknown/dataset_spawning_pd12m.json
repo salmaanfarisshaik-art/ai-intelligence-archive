@@ -1,0 +1,33 @@
+{
+  "_id": "66f5a5d9763d438dab13f188",
+  "id": "Spawning/PD12M",
+  "author": "Spawning",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2025-01-09T17:42:14.000Z",
+  "likes": 476,
+  "private": false,
+  "sha": "867988b01138799b89d3ffdd5b4f7e1455951f32",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tPD12M\n\t\n\n\n\n\t\n\t\t\n\t\n\t\n\t\tSummary\n\t\n\nAt 12.4 million image-caption pairs, PD12M is the largest public domain image-text dataset to date, with sufficient size to train foundation models while minimizing copyright concerns. Through the Source.Plus platform, we also introduce novel, community-driven dataset governance mechanisms that reduce harm and support reproducibility over time.\nJordan Meyer    Nicholas Padgett Cullen Miller    Laura Exline\nPaper     Datasheet     Project… See the full description on the dataset page: https://huggingface.co/datasets/Spawning/PD12M.",
+  "downloads": 74641,
+  "tags": [
+    "language:en",
+    "license:cdla-permissive-2.0",
+    "size_categories:10M<n<100M",
+    "format:parquet",
+    "modality:image",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2410.23144",
+    "region:us",
+    "image"
+  ],
+  "createdAt": "2024-09-26T18:20:09.000Z",
+  "key": "",
+  "unique_id": "dataset_spawning_pd12m",
+  "schema_version": "1.0"
+}

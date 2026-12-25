@@ -1,0 +1,25 @@
+{
+  "_id": "6b0d535e883ed7061e971b81",
+  "id": "hanshuo123i/polyhaven-textures-1k",
+  "author": "hanshuo123i",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-11-30T10:46:55.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "1e9f0c560ef92f1422dbaa3f2e8776f4903648f1",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tPoly Haven 1K 游戏材质库\n\t\n\n从 material-index.jsonl 按材质名、类别或标签搜索。每行代表一套材质，textures 标出可用的贴图用途，路径相对于本目录。baseColor 有多个条目时，选择其中一个配色。sourceSpecificMaps 保留用途需要结合原素材判断的贴图。manifest.json 记录出处、作者和每张图的字节数、MD5。\n\n\t\n\t\t\n索引字段\nBlender 接法\nThree.js 接法\n\n\n\t\t\nbaseColor\nImage Texture 设为 sRGB，连接 Principled BSDF 的 Base Color\n设为 SRGBColorSpace，用作 map\n\n\nnormalOpenGL\n设为 Non-Color，经过 Tangent Space Normal Map 节点\n用作 normalMap，保持 OpenGL 方向\n\n\nroughness、metalness\nNon-Color，接 Roughness 和 Metallic\n用作 roughnessMap 和… See the full description on the dataset page: https://huggingface.co/datasets/hanshuo123i/polyhaven-textures-1k.",
+  "downloads": 76226,
+  "tags": [
+    "size_categories:1K<n<10K",
+    "format:imagefolder",
+    "modality:image",
+    "library:datasets",
+    "library:mlcroissant",
+    "region:us"
+  ],
+  "createdAt": "2026-11-30T10:43:42.000Z",
+  "key": "",
+  "unique_id": "dataset_hanshuo123i_polyhaven_textures_1k",
+  "schema_version": "1.0"
+}
