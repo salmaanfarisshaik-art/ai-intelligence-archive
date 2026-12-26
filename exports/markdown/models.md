@@ -20,6 +20,10 @@
 - **ID**: model_0bserverx_rvn_qwen3_8_flash_next_abliterated_uncensored_gguf
 - **Source**: 
 
+## 0xref/Nemotron-Labs-Cascade-3-30B-A3B-FiskQ-GGUF
+- **ID**: model_0xref_nemotron_labs_cascade_3_30b_a3b_fiskq_gguf
+- **Source**: 
+
 ## 0xSero/deepseek-v4-flash-0731-spark
 - **ID**: model_0xsero_deepseek_v4_flash_0731_spark
 - **Source**: 
@@ -226,6 +230,10 @@
 
 ## aj9o9/Qwen3.8-27B-DSpine-b16-GGUF
 - **ID**: model_aj9o9_qwen3_8_27b_dspine_b16_gguf
+- **Source**: 
+
+## aktor-lab/Qwen4-35B-A3B-Basalt-NVFP4
+- **ID**: model_aktor_lab_qwen4_35b_a3b_basalt_nvfp4
 - **Source**: 
 
 ## Alennnndy/Qwen3.6-27B-AWQ-4bit
@@ -3492,6 +3500,10 @@
 - **ID**: model_jiunsong_supergemma4_26b_uncensored_gguf_v2
 - **Source**: 
 
+## joaoalvarenga/Muse-Glimmer-1.5-30B-GGUF-uncensored
+- **ID**: model_joaoalvarenga_muse_glimmer_1_5_30b_gguf_uncensored
+- **Source**: 
+
 ## JonathanColetti/Qwen3.8-27B-Uncensored-GGUF
 - **ID**: model_jonathancoletti_qwen3_8_27b_uncensored_gguf
 - **Source**: 
@@ -4932,8 +4944,16 @@
 - **ID**: model_mikeinnyc_qwen3_8_27b_gptq_int4_sym_g128_mtp_bf16
 - **Source**: 
 
+## milemileman/MileOne-RP-Qwen4-35B-A3B
+- **ID**: model_milemileman_mileone_rp_qwen4_35b_a3b
+- **Source**: 
+
 ## Milos/slovak-gpt-j-405M
 - **ID**: model_milos_slovak_gpt_j_405m
+- **Source**: 
+
+## minas2025/Qwen-3.5-9B-StupidChat-Uncensored
+- **ID**: model_minas2025_qwen_3_5_9b_stupidchat_uncensored
 - **Source**: 
 
 ## MiniMaxAI/MiniMax-M1-40k
@@ -5158,6 +5178,14 @@
 
 ## morikomorizz/GRM-2.6-Plus-GGUF
 - **ID**: model_morikomorizz_grm_2_6_plus_gguf
+- **Source**: 
+
+## morikomorizz/Nex-N2-Pro-MTP-GGUF
+- **ID**: model_morikomorizz_nex_n2_pro_mtp_gguf
+- **Source**: 
+
+## MouseWurX/Qwen4-35B-A3B-Uncensored-GGUF
+- **ID**: model_mousewurx_qwen4_35b_a3b_uncensored_gguf
 - **Source**: 
 
 ## mradermacher/Gemma-4-31B-Heretic-i1-GGUF
@@ -5984,6 +6012,10 @@
 - **ID**: model_orcarouter_glm_5_3_flash_uncensored_fp8
 - **Source**: 
 
+## orcarouter/Hy4.1-flash-abliterated-GGUF
+- **ID**: model_orcarouter_hy4_1_flash_abliterated_gguf
+- **Source**: 
+
 ## orcarouter/Hy4-flash-abliterated-GGUF
 - **ID**: model_orcarouter_hy4_flash_abliterated_gguf
 - **Source**: 
@@ -6310,6 +6342,10 @@
 
 ## peiyi9979/math-shepherd-mistral-7b-prm
 - **ID**: model_peiyi9979_math_shepherd_mistral_7b_prm
+- **Source**: 
+
+## pengsonal/DeepSeek-V4-All-Devices-GGUF
+- **ID**: model_pengsonal_deepseek_v4_all_devices_gguf
 - **Source**: 
 
 ## pentacoxian-dev/Qwen3.8-Flash-Next-IQ3E-Q8D-MTP-GGUF
@@ -7300,6 +7336,10 @@
 - **ID**: model_readyart_gemma_4_31b_it_scotoma_2_gguf
 - **Source**: 
 
+## ReadyArt/Vesper-31B-Nocturne-GGUF
+- **ID**: model_readyart_vesper_31b_nocturne_gguf
+- **Source**: 
+
 ## ReadyArt/Wicked-Stuff-31B-Final-GGUF
 - **ID**: model_readyart_wicked_stuff_31b_final_gguf
 - **Source**: 
@@ -7550,6 +7590,10 @@
 
 ## RoadToNowhere/Qwen3-32B-abliterated-Q4_K_M-GGUF
 - **ID**: model_roadtonowhere_qwen3_32b_abliterated_q4_k_m_gguf
+- **Source**: 
+
+## robertdemottojr83/Qwen3-Coder-Next-GGUF
+- **ID**: model_robertdemottojr83_qwen3_coder_next_gguf
 - **Source**: 
 
 ## roneneldan/TinyStories-1M
@@ -7886,6 +7930,10 @@
 
 ## state-spaces/mamba-790m-hf
 - **ID**: model_state_spaces_mamba_790m_hf
+- **Source**: 
+
+## STBustamento/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF
+- **ID**: model_stbustamento_qwen4_35b_a3b_uncensored_heretic_v3_gguf
 - **Source**: 
 
 ## stefanruseti/newsvibe-categories-multilingual-llama-1b
@@ -8250,6 +8298,10 @@
 
 ## TrevorJS/gemma-4-26B-A4B-it-uncensored
 - **ID**: model_trevorjs_gemma_4_26b_a4b_it_uncensored
+- **Source**: 
+
+## TrevorJS/gemma-4-26B-A4B-it-uncensored-GGUF
+- **ID**: model_trevorjs_gemma_4_26b_a4b_it_uncensored_gguf
 - **Source**: 
 
 ## TrevorJS/gemma-4-31B-it-uncensored
@@ -9004,6 +9056,10 @@
 - **ID**: model_unsloth_qwen3_8b_gguf
 - **Source**: 
 
+## unsloth/Qwen3-Coder-30B-A3B-Instruct-1M-GGUF
+- **ID**: model_unsloth_qwen3_coder_30b_a3b_instruct_1m_gguf
+- **Source**: 
+
 ## unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF
 - **ID**: model_unsloth_qwen3_coder_30b_a3b_instruct_gguf
 - **Source**: 
@@ -9260,6 +9316,10 @@
 - **ID**: model_wizardlmteam_wizardmath_7b_v1_1
 - **Source**: 
 
+## WonseokJayJung/ZERA-35B-Lite-GGUF
+- **ID**: model_wonseokjayjung_zera_35b_lite_gguf
+- **Source**: 
+
 ## wraps/moondream-caption
 - **ID**: model_wraps_moondream_caption
 - **Source**: 
@@ -9360,6 +9420,10 @@
 - **ID**: model_xtools_at_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic
 - **Source**: 
 
+## Xylolabs/Aion-1.0-Instruct-2.3B-GGUF
+- **ID**: model_xylolabs_aion_1_0_instruct_2_3b_gguf
+- **Source**: 
+
 ## Xylolabs/ERNIE-5.5-Flash-Preview-GGUF
 - **ID**: model_xylolabs_ernie_5_5_flash_preview_gguf
 - **Source**: 
@@ -9386,6 +9450,10 @@
 
 ## Xylolabs/NemoChonk-Flash-422B-A24B-Preview-GGUF
 - **ID**: model_xylolabs_nemochonk_flash_422b_a24b_preview_gguf
+- **Source**: 
+
+## Xylolabs/NemoChonk-Flash-422B-A24B-Preview-Uncensored-GGUF
+- **ID**: model_xylolabs_nemochonk_flash_422b_a24b_preview_uncensored_gguf
 - **Source**: 
 
 ## Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GGUF
