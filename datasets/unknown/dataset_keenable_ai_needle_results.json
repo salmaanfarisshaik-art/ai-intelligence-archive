@@ -4,10 +4,10 @@
   "author": "keenable-ai",
   "disabled": false,
   "gated": false,
-  "lastModified": "2026-12-25T21:56:04.000Z",
+  "lastModified": "2026-12-26T01:56:17.000Z",
   "likes": 1,
   "private": false,
-  "sha": "b8860b21721f6021e7bd1580263826b8394807d8",
+  "sha": "d7450d46ff60c9e273772e979415e3cb5facab17",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tNEEDLE benchmark results\n\t\n\nRaw results of NEEDLE, a live open-source benchmark of web\nsearch APIs for AI agents. Keenable operates it. Each run sends the same queries to every engine, one\nrequest at a time, and scores what each engine returned: its ranking, titles and snippets. This\ndataset holds the queries of every run, the gold answers, every result of every engine, and every\nscore, so anyone can check a run or score it again.\n\nDashboard: https://keenableai.github.io/needle/… See the full description on the dataset page: https://huggingface.co/datasets/keenable-ai/needle-results.",
   "downloads": 105242,
   "tags": [

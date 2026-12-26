@@ -782,7 +782,7 @@
 - **ID**: hf_ds_688670cc47dae32a87b04dbf
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/ahashanahmed/csv](https://huggingface.co/datasets/ahashanahmed/csv)
-- **Tags**: region:us
+- **Tags**: format:text, library:datasets, library:mlcroissant, modality:text, region:us, size_categories:n<1K
 
 ## HuggingFaceM4/FineVision
 - **ID**: hf_ds_6887a1762cef2ff976d3eeeb
@@ -962,7 +962,7 @@
 - **ID**: hf_ds_697716f663bd3f05cc3c7760
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/VoiceOfML/VOMEBOOK](https://huggingface.co/datasets/VoiceOfML/VOMEBOOK)
-- **Tags**: license:gpl-3.0, region:us
+- **Tags**: library:datasets, library:mlcroissant, license:gpl-3.0, modality:document, modality:image, region:us, size_categories:10K<n<100K
 
 ## utter-project/EuroWeb-2512
 - **ID**: hf_ds_69822b12f4c99fc122169639
