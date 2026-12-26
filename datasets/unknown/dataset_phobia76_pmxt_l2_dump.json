@@ -1,0 +1,31 @@
+{
+  "_id": "69c44af9ca37f988ed2ed616",
+  "id": "phobia76/pmxt-l2-dump",
+  "author": "phobia76",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-11-23T12:35:15.000Z",
+  "likes": 4,
+  "private": false,
+  "sha": "8d6dc5dd6c5acec12cd89934fdbbb8b82351293b",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tPMXT Polymarket Orderbook Backup\n\t\n\n这个数据集仓库用于保全 PMXT 公开提供的 Polymarket 小时 parquet 对象；它是一个非官方镜像/备份，不是 PMXT 官方仓库。\n\n\t\n\t\t\n\t\n\t\n\t\tSource And Attribution\n\t\n\n\nOriginal source: PMXT Database Dumps\nCurrent primary source listing: PMXT Polymarket v2\nCurrent primary object endpoint used by this mirror: https://r2v2.pmxt.dev/polymarket_orderbook_YYYY-MM-DDTHH.parquet\nHistorical v1 listing: PMXT Polymarket v1\n如果上游 PMXT archive 可用，请优先使用上游来源。\n\n\n\t\n\t\t\n\t\n\t\n\t\tLicense\n\t\n\n\n上游 PMXT archive 当前页面声明数据按 CC BY… See the full description on the dataset page: https://huggingface.co/datasets/phobia76/pmxt-l2-dump.",
+  "downloads": 70549,
+  "tags": [
+    "task_categories:tabular-classification",
+    "language:en",
+    "language:zh",
+    "license:cc-by-4.0",
+    "size_categories:100B<n<1T",
+    "format:parquet",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us"
+  ],
+  "createdAt": "2026-03-25T20:52:09.000Z",
+  "key": "",
+  "unique_id": "dataset_phobia76_pmxt_l2_dump",
+  "schema_version": "1.0"
+}

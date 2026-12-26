@@ -1,0 +1,32 @@
+{
+  "_id": "6942a5660c5ab8715b6616ae",
+  "id": "Lite-Coder/LiteCoder-SFT-Terminal-preview",
+  "author": "Lite-Coder",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2025-12-17T16:21:29.000Z",
+  "likes": 4,
+  "private": false,
+  "sha": "779ed5612c6c916c2c5f09c4121540812553dc88",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tLiteCoder-SFT-Terminal-preview\n\t\n\nLiteCoder-SFT-Terminal-preview is a dataset consisting of 940 synthetic trajectories for enhancing model's agentic abilities and is part of our recent efforts to develop capable small and medium-sized code agent models.\nNotably, with fewer than 1,000 training samples, our LiteCoder-4b-Terminal-preview model trained on this dataset achieves competitive results. By relying entirely on a fully synthetic pipeline—without converting any existing… See the full description on the dataset page: https://huggingface.co/datasets/Lite-Coder/LiteCoder-SFT-Terminal-preview.",
+  "downloads": 68237,
+  "tags": [
+    "license:mit",
+    "size_categories:n<1K",
+    "format:json",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2406.08464",
+    "region:us",
+    "agents",
+    "terminal",
+    "code"
+  ],
+  "createdAt": "2025-12-17T12:43:18.000Z",
+  "key": "",
+  "unique_id": "dataset_lite_coder_litecoder_sft_terminal_preview",
+  "schema_version": "1.0"
+}

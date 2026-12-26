@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 96215
+**Total Entities Tracked**: 96222
 
 ## Category Distribution
 
@@ -8,11 +8,11 @@
 - **prompts**: 27178
 - **instruction_tuning**: 21000
 - **datasets**: 3409
-- **models**: 2410
+- **models**: 2415
 - **cs.CV**: 2321
 - **news**: 1542
 - **cs.AI**: 1385
-- **dataset**: 1311
+- **dataset**: 1313
 - **cs.CL**: 1310
 - **text-generation**: 1029
 - **cs.LG**: 852
@@ -109,11 +109,11 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 32997
+- ****: 33002
 - **ArXiv**: 7168
 - **Hugging Face**: 2037
 - **OpenAI Blog**: 1511
-- **HuggingFace Datasets**: 311
+- **HuggingFace Datasets**: 313
 - **GitHub Trending**: 60
 - **BAIR Blog**: 31
 - **Backend**: 10
@@ -153,7 +153,7 @@
 
 ## Top Tags
 
-- **region:us**: 418
+- **region:us**: 420
 - **library:datasets**: 134
 - **library:mlcroissant**: 134
 - **modality:text**: 114
@@ -170,7 +170,7 @@
 - **modality:image**: 49
 - **library:dask**: 43
 - **library:pandas**: 43
-- **task_categories:text-generation**: 41
+- **task_categories:text-generation**: 42
 - **en**: 40
 - **text-generation-inference**: 40
 - **license:other**: 39

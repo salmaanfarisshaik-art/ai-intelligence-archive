@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:27:52Z",
+  "generated_at": "2026-12-26T16:02:40Z",
   "related": {
     "hf_01-ai_Yi-1.5-34B": [
       "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
@@ -232,6 +232,9 @@
     ],
     "hf_DavidAU_Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B": [
       "model_davidau_llama_3_2_8x3b_moe_dark_champion_instruct_uncensored_abliterated_18_4b_gguf"
+    ],
+    "hf_DavidAU_Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP": [
+      "model_minas2025_qwen_3_5_9b_stupidchat_uncensored"
     ],
     "hf_DavidAU_Qwen3.6-12B-IQ-Ultra-Heretic-Uncensored-Thinking-V2-Hightop": [
       "model_kevinjk51_qwen3_6_12b_iq_ultra_heretic_uncensored_thinking_v2_hightop_gguf"
@@ -1032,6 +1035,9 @@
       "model_bdh79_nemochonk_nano_95b_a7b_uncensored_q8_0_mxfp4_12gb_gguf",
       "model_samurai_hps_nemochonk_nano_95b_a7b_uncensored_mxfp4_basalt"
     ],
+    "hf_OpenUncensored_Qwen4-35B-A3B-Uncensored": [
+      "model_mousewurx_qwen4_35b_a3b_uncensored_gguf"
+    ],
     "hf_OrionLLM_GRM-2.6-Plus": [
       "model_morikomorizz_grm_2_6_plus_gguf"
     ],
@@ -1591,6 +1597,7 @@
       "model_quanttrio_qwen3_coder_30b_a3b_instruct_awq",
       "model_quanttrio_qwen3_coder_30b_a3b_instruct_gptq_int8",
       "model_stelterlab_qwen3_coder_30b_a3b_instruct_awq",
+      "model_unsloth_qwen3_coder_30b_a3b_instruct_1m_gguf",
       "model_unsloth_qwen3_coder_30b_a3b_instruct_gguf"
     ],
     "hf_Qwen_Qwen3-Coder-480B-A35B-Instruct": [
@@ -1608,6 +1615,7 @@
       "model_qtum_qwen3_coder_next_awq",
       "model_redhatai_qwen3_coder_next_fp8_dynamic",
       "model_redhatai_qwen3_coder_next_nvfp4",
+      "model_robertdemottojr83_qwen3_coder_next_gguf",
       "model_saricles_qwen3_coder_next_nvfp4_gb10",
       "model_unsloth_qwen3_coder_next_fp8",
       "model_unsloth_qwen3_coder_next_gguf"
@@ -1837,6 +1845,7 @@
       "hf_strata-engine_Qwen4-35B-A3B-Strata",
       "model_agentionai_qwen4_35b_a3b_ap_gguf",
       "model_aimlapi_qwen4_35b_a3b_uncensored_abliterated_gsq_rco_gguf",
+      "model_aktor_lab_qwen4_35b_a3b_basalt_nvfp4",
       "model_banyohavlusu23_qwen4_35b_a3b_fable_5_coding_distilled_gguf",
       "model_bartowski_qwen4_35b_a3b_gguf",
       "model_cdiamond_qwen4_35b_a3b_1m_operator_imatrix_nvfp4_mtp_gguf",
@@ -1847,6 +1856,7 @@
       "model_joshuaswarren_selfforge_35b",
       "model_master_is_six_qwen4_35b_a3b_uncensored_gguf",
       "model_me_daniel_qwen4_35b_a3b_abliterated_gguf",
+      "model_milemileman_mileone_rp_qwen4_35b_a3b",
       "model_ngquocvinh_qwen4_35b_a3b_gguf",
       "model_orcarouter_qwen4_35b_a3b_abliterated_gguf",
       "model_os_software_qwen4_35b_a3b_uncensored_heretic_v2_gguf",
@@ -1861,7 +1871,9 @@
       "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_3_5_10_6gb",
       "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_3_5_17_1gb",
       "model_shoemoney_qwen4_35b_a3b_shoemoney_ai_gguf_uncensored_nsfw",
+      "model_stbustamento_qwen4_35b_a3b_uncensored_heretic_v3_gguf",
       "model_strata_engine_qwen4_35b_a3b_strata",
+      "model_wonseokjayjung_zera_35b_lite_gguf",
       "model_yanyun233_qwen4_35b_a3b_pi_agent_v4_mixed_gguf"
     ],
     "hf_Qwen_Qwen4-35B-A3B-FP8": [
@@ -1875,6 +1887,9 @@
     ],
     "hf_RadixArk_Qwen4-35B-A3B-Dflash2": [
       "model_incoai_qwen4_35b_a3b_dflash2"
+    ],
+    "hf_ReadyArt_Vesper-31B-Nocturne": [
+      "model_readyart_vesper_31b_nocturne_gguf"
     ],
     "hf_ReadyArt_Wicked-Stuff-31B-Final": [
       "model_readyart_wicked_stuff_31b_final_gguf"
@@ -2023,7 +2038,8 @@
       "model_trevorjs_gemma_4_12b_it_uncensored_gguf"
     ],
     "hf_TrevorJS_gemma-4-26B-A4B-it-uncensored": [
-      "model_aeon_7_gemma_4_26b_a4b_it_uncensored_nvfp4"
+      "model_aeon_7_gemma_4_26b_a4b_it_uncensored_nvfp4",
+      "model_trevorjs_gemma_4_26b_a4b_it_uncensored_gguf"
     ],
     "hf_TrevorJS_gemma-4-E2B-it-uncensored": [
       "model_trevorjs_gemma_4_e2b_it_uncensored_gguf"
@@ -2096,6 +2112,9 @@
     ],
     "hf_XingChen-AGI_Xing4.0-29B-A4B": [
       "model_venastine_research_xing4_0_29b_a4b_gguf"
+    ],
+    "hf_Xylolabs_NemoChonk-Flash-422B-A24B-Preview-Uncensored": [
+      "model_xylolabs_nemochonk_flash_422b_a24b_preview_uncensored_gguf"
     ],
     "hf_Xylolabs_NemoChonk-Nano-95B-A7B-Preview-Uncensored": [
       "model_xylolabs_nemochonk_nano_95b_a7b_preview_uncensored_gguf"
@@ -3456,11 +3475,17 @@
     "hf_meta-models_Muse-Glimmer-1.5-30B": [
       "model_shafire_spectramind_q_muse_glimmer_1_5_30b_gguf"
     ],
+    "hf_meta-models_Muse-Glimmer-1.5-30B-GGUF": [
+      "model_joaoalvarenga_muse_glimmer_1_5_30b_gguf_uncensored"
+    ],
     "hf_meta-models_Muse-Glimmer-1.5-30B-INT4": [
       "model_betelgeuse_ai_muse_glimmer_1_5_30b_betelgeuse_gguf"
     ],
     "hf_meta-models_Muse-Spark-Open-816B-A42B": [
       "model_interchained_muse_spark_open_816b_a42b_gguf"
+    ],
+    "hf_microsoft_Aion-1.0-Instruct-2.3B": [
+      "model_xylolabs_aion_1_0_instruct_2_3b_gguf"
     ],
     "hf_microsoft_Florence-2-base-ft": [
       "model_onnx_community_florence_2_base_ft"
@@ -3675,6 +3700,9 @@
       "model_bartowski_moonshotai_kimi_linear_48b_a3b_instruct_gguf",
       "model_yujiepan_kimi_linear_tiny_random"
     ],
+    "hf_mradermacher_DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF": [
+      "model_pengsonal_deepseek_v4_all_devices_gguf"
+    ],
     "hf_mrfakename_mistral-small-3.1-24b-instruct-2503-hf": [
       "model_maziyarpanahi_mistral_small_3_1_24b_instruct_2503_hf_gguf"
     ],
@@ -3695,6 +3723,9 @@
     ],
     "hf_neuralmagic_calibration": [
       "model_mratsim_minimax_m2_5_bf16_int4_awq"
+    ],
+    "hf_nex-agi_Nex-N2-Pro": [
+      "model_morikomorizz_nex_n2_pro_mtp_gguf"
     ],
     "hf_nex-agi_Nex-N2-mini": [
       "model_cyankiwi_nex_n2_mini_awq_int4"
@@ -4011,6 +4042,7 @@
       "model_unsloth_nemotron_3_nano_30b_a3b_gguf"
     ],
     "hf_nvidia_Nemotron-Labs-Cascade-3-30B-A3B": [
+      "model_0xref_nemotron_labs_cascade_3_30b_a3b_fiskq_gguf",
       "model_bartowski_nemotron_labs_cascade_3_30b_a3b_gguf",
       "model_jpluethe_nemotron_labs_cascade_3_30b_a3b_gguf",
       "model_netprojects_nemotron_labs_cascade_3_30b_a3b_gguf"
@@ -4746,6 +4778,9 @@
     "hf_tencent_Hy4-flash": [
       "model_hletrd_hy4_flash_uncensored_gguf"
     ],
+    "hf_tencent_Hy4.1-flash": [
+      "model_orcarouter_hy4_1_flash_abliterated_gguf"
+    ],
     "hf_tencent_Qwen3.8-27B-DSpine-b16": [
       "model_aj9o9_qwen3_8_27b_dspine_b16_gguf"
     ],
@@ -5102,6 +5137,9 @@
     "model_0bserverx_rvn_qwen3_8_flash_next_abliterated_uncensored_gguf": [
       "hf_0bserverx_RVN-Qwen3.8-Flash-Next-Abliterated-Uncensored"
     ],
+    "model_0xref_nemotron_labs_cascade_3_30b_a3b_fiskq_gguf": [
+      "hf_nvidia_Nemotron-Labs-Cascade-3-30B-A3B"
+    ],
     "model_0xsero_deepseek_v4_flash_0731_spark": [
       "hf_deepseek-ai_DeepSeek-V4-Flash-0731"
     ],
@@ -5245,6 +5283,9 @@
     ],
     "model_aj9o9_qwen3_8_27b_dspine_b16_gguf": [
       "hf_tencent_Qwen3.8-27B-DSpine-b16"
+    ],
+    "model_aktor_lab_qwen4_35b_a3b_basalt_nvfp4": [
+      "hf_Qwen_Qwen4-35B-A3B"
     ],
     "model_alennnndy_qwen3_6_27b_awq_4bit": [
       "hf_Qwen_Qwen3.6-27B"
@@ -7294,6 +7335,9 @@
     "model_jiunsong_supergemma4_26b_uncensored_gguf_v2": [
       "hf_google_gemma-4-26B-A4B-it"
     ],
+    "model_joaoalvarenga_muse_glimmer_1_5_30b_gguf_uncensored": [
+      "hf_meta-models_Muse-Glimmer-1.5-30B-GGUF"
+    ],
     "model_jonathancoletti_qwen3_8_27b_uncensored_gguf": [
       "hf_Qwen_Qwen3.8-27B"
     ],
@@ -8172,6 +8216,12 @@
     "model_mikeinnyc_qwen3_8_27b_gptq_int4_sym_g128_mtp_bf16": [
       "hf_Qwen_Qwen3.8-27B"
     ],
+    "model_milemileman_mileone_rp_qwen4_35b_a3b": [
+      "hf_Qwen_Qwen4-35B-A3B"
+    ],
+    "model_minas2025_qwen_3_5_9b_stupidchat_uncensored": [
+      "hf_DavidAU_Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP"
+    ],
     "model_mistralai_mistral_7b_instruct_v0_1": [
       "hf_mistralai_Mistral-7B-v0.1"
     ],
@@ -8270,6 +8320,12 @@
     ],
     "model_morikomorizz_grm_2_6_plus_gguf": [
       "hf_OrionLLM_GRM-2.6-Plus"
+    ],
+    "model_morikomorizz_nex_n2_pro_mtp_gguf": [
+      "hf_nex-agi_Nex-N2-Pro"
+    ],
+    "model_mousewurx_qwen4_35b_a3b_uncensored_gguf": [
+      "hf_OpenUncensored_Qwen4-35B-A3B-Uncensored"
     ],
     "model_mradermacher_gemma_4_31b_heretic_i1_gguf": [
       "hf_Luni_Gemma-4-31B-Heretic"
@@ -8971,6 +9027,9 @@
     "model_orcarouter_glm_5_3_flash_uncensored_fp8": [
       "hf_zai-org_GLM-5.3-Flash"
     ],
+    "model_orcarouter_hy4_1_flash_abliterated_gguf": [
+      "hf_tencent_Hy4.1-flash"
+    ],
     "model_orcarouter_hy4_flash_abliterated_gguf": [
       "hf_orcarouter_Hy4-flash-abliterated"
     ],
@@ -9089,6 +9148,9 @@
     ],
     "model_peculiar_ragdoll_sharp_spark_x2_5_4b_gguf": [
       "hf_XHToken_Spark-X2.5-4B"
+    ],
+    "model_pengsonal_deepseek_v4_all_devices_gguf": [
+      "hf_mradermacher_DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF"
     ],
     "model_pentacoxian_dev_qwen3_8_flash_next_iq3e_q8d_mtp_gguf": [
       "hf_Qwen_Qwen3.8-Flash-Next"
@@ -9654,6 +9716,9 @@
     "model_readyart_gemma_4_31b_it_scotoma_2_gguf": [
       "hf_ReadyArt_gemma-4-31B-it-scotoma-2"
     ],
+    "model_readyart_vesper_31b_nocturne_gguf": [
+      "hf_ReadyArt_Vesper-31B-Nocturne"
+    ],
     "model_readyart_wicked_stuff_31b_final_gguf": [
       "hf_ReadyArt_Wicked-Stuff-31B-Final"
     ],
@@ -9813,6 +9878,9 @@
     ],
     "model_roadtonowhere_qwen3_32b_abliterated_q4_k_m_gguf": [
       "hf_huihui-ai_Qwen3-32B-abliterated"
+    ],
+    "model_robertdemottojr83_qwen3_coder_next_gguf": [
+      "hf_Qwen_Qwen3-Coder-Next"
     ],
     "model_roneneldan_tinystories_1m": [
       "hf_roneneldan_TinyStories"
@@ -10034,6 +10102,9 @@
       "hf_Intel_orca_dpo_pairs",
       "hf_WizardLM_WizardLM_evol_instruct_V2_196k",
       "hf_meta-math_MetaMathQA"
+    ],
+    "model_stbustamento_qwen4_35b_a3b_uncensored_heretic_v3_gguf": [
+      "hf_Qwen_Qwen4-35B-A3B"
     ],
     "model_stelterlab_mistral_small_24b_instruct_2501_awq": [
       "hf_mistralai_Mistral-Small-24B-Instruct-2501"
@@ -10270,6 +10341,9 @@
     ],
     "model_trevorjs_gemma_4_26b_a4b_it_uncensored": [
       "hf_google_gemma-4-26B-A4B-it"
+    ],
+    "model_trevorjs_gemma_4_26b_a4b_it_uncensored_gguf": [
+      "hf_TrevorJS_gemma-4-26B-A4B-it-uncensored"
     ],
     "model_trevorjs_gemma_4_31b_it_uncensored": [
       "hf_google_gemma-4-31B-it"
@@ -10722,6 +10796,9 @@
     "model_unsloth_qwen3_8b_gguf": [
       "hf_Qwen_Qwen3-8B"
     ],
+    "model_unsloth_qwen3_coder_30b_a3b_instruct_1m_gguf": [
+      "hf_Qwen_Qwen3-Coder-30B-A3B-Instruct"
+    ],
     "model_unsloth_qwen3_coder_30b_a3b_instruct_gguf": [
       "hf_Qwen_Qwen3-Coder-30B-A3B-Instruct"
     ],
@@ -10886,6 +10963,9 @@
     "model_windowsxp811203_qwen3_8_flash_next_abliterated_gguf": [
       "hf_windowsxp811203_Qwen3.8-Flash-Next-Abliterated"
     ],
+    "model_wonseokjayjung_zera_35b_lite_gguf": [
+      "hf_Qwen_Qwen4-35B-A3B"
+    ],
     "model_wraps_moondream_caption": [
       "hf_vikhyatk_moondream2",
       "hf_wraps_flux1_dev-small"
@@ -10924,6 +11004,9 @@
     "model_xtools_at_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic": [
       "hf_Jackrong_DeepSeek-V4-Pro-Qwen3.5-9B"
     ],
+    "model_xylolabs_aion_1_0_instruct_2_3b_gguf": [
+      "hf_microsoft_Aion-1.0-Instruct-2.3B"
+    ],
     "model_xylolabs_ernie_5_5_flash_preview_gguf": [
       "hf_baidu_ERNIE-5.5-Flash-Preview"
     ],
@@ -10944,6 +11027,9 @@
     ],
     "model_xylolabs_nemochonk_flash_422b_a24b_preview_gguf": [
       "hf_mistralai_NemoChonk-Flash-422B-A24B-Preview"
+    ],
+    "model_xylolabs_nemochonk_flash_422b_a24b_preview_uncensored_gguf": [
+      "hf_Xylolabs_NemoChonk-Flash-422B-A24B-Preview-Uncensored"
     ],
     "model_xylolabs_nemochonk_nano_95b_a7b_preview_gguf": [
       "hf_mistralai_NemoChonk-Nano-95B-A7B-Preview"

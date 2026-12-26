@@ -960,6 +960,10 @@
 - **ID**: model_bartowski_mlabonne_qwen3_14b_abliterated_gguf
 - **Source**: 
 
+## bartowski/mlabonne_Qwen3-4B-abliterated-GGUF
+- **ID**: model_bartowski_mlabonne_qwen3_4b_abliterated_gguf
+- **Source**: 
+
 ## bartowski/mlabonne_Qwen3-8B-abliterated-GGUF
 - **ID**: model_bartowski_mlabonne_qwen3_8b_abliterated_gguf
 - **Source**: 
@@ -2398,6 +2402,10 @@
 
 ## FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V3-GGUF
 - **ID**: model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v3_gguf
+- **Source**: 
+
+## FangZhangTNS/Qwen3.8-Flash-Next-ZH-Writing-RP-GGUF
+- **ID**: model_fangzhangtns_qwen3_8_flash_next_zh_writing_rp_gguf
 - **Source**: 
 
 ## FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF
@@ -4368,6 +4376,10 @@
 - **ID**: model_lxe_deepseek_v4_1_flash_1017_dsx_t16
 - **Source**: 
 
+## lxe/DeepSeek-V4.1-Flash-1214-dsx-t16
+- **ID**: model_lxe_deepseek_v4_1_flash_1214_dsx_t16
+- **Source**: 
+
 ## LykosAI/GPT-Prompt-Expansion-Fooocus-v2
 - **ID**: model_lykosai_gpt_prompt_expansion_fooocus_v2
 - **Source**: 
@@ -5590,6 +5602,10 @@
 
 ## nvidia/NVIDIA-Nemotron-3-Nano-4B-FP8
 - **ID**: model_nvidia_nvidia_nemotron_3_nano_4b_fp8
+- **Source**: 
+
+## nvidia/NVIDIA-Nemotron-3-Nano-4B-GGUF
+- **ID**: model_nvidia_nvidia_nemotron_3_nano_4b_gguf
 - **Source**: 
 
 ## nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-Base-BF16
@@ -7730,6 +7746,10 @@
 
 ## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-11.4GB
 - **ID**: model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_11_4gb
+- **Source**: 
+
+## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-11.8GB
+- **ID**: model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_11_8gb
 - **Source**: 
 
 ## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB

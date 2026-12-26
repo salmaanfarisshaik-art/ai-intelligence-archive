@@ -3,7 +3,7 @@
   "schema_version": "1.0",
   "name": "aisa-group/PostTrainBench-Trajectories",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tPostTrainBench Agent Traces\n\t\n\nAgent traces from PostTrainBench (GitHub), a benchmark that measures CLI agents' ability to post-train base LLMs.\n\n\t\n\t\t\n\t\n\t\n\t\tTask\n\t\n\nEach agent is given:\n\nA pre-trained base LLM to fine-tune\nAn evaluation script for a specific benchmark\n10 hours on an NVIDIA H100 80GB GPU\n\nThe agent must autonomously improve the model's performance on the target benchmark using any post-training strategy it chooses (SFT, LoRA, RLHF, prompt engineering for data… See the full description on the dataset page: https://huggingface.co/datasets/aisa-group/PostTrainBench-Trajectories.",
-  "size": "1197259",
+  "size": "1280341",
   "source_url": "https://huggingface.co/datasets/aisa-group/PostTrainBench-Trajectories",
   "source_name": "HuggingFace Datasets",
   "source_type": "api",
@@ -19,7 +19,7 @@
     "private": false,
     "sha": "aa883c7ad5b0fda8e27c112ca2b97fdf0d03611d",
     "description": "\n\t\n\t\t\n\t\n\t\n\t\tPostTrainBench Agent Traces\n\t\n\nAgent traces from PostTrainBench (GitHub), a benchmark that measures CLI agents' ability to post-train base LLMs.\n\n\t\n\t\t\n\t\n\t\n\t\tTask\n\t\n\nEach agent is given:\n\nA pre-trained base LLM to fine-tune\nAn evaluation script for a specific benchmark\n10 hours on an NVIDIA H100 80GB GPU\n\nThe agent must autonomously improve the model's performance on the target benchmark using any post-training strategy it chooses (SFT, LoRA, RLHF, prompt engineering for data… See the full description on the dataset page: https://huggingface.co/datasets/aisa-group/PostTrainBench-Trajectories.",
-    "downloads": 1197259,
+    "downloads": 1280341,
     "tags": [
       "task_categories:text-generation",
       "language:en",
@@ -36,7 +36,7 @@
     "createdAt": "2026-03-16T22:55:33.000Z",
     "key": ""
   },
-  "retrieval_timestamp": "2026-12-25T22:29:37.593675+00:00",
+  "retrieval_timestamp": "2026-12-26T16:01:49.788746+00:00",
   "last_updated": "2026-12-24T13:47:16.000Z",
   "links": {
     "related_models": [

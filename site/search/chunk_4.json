@@ -1185,11 +1185,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_brownu_deform360",
       "match_type": "exact",
       "score": 1.0
@@ -1573,6 +1568,11 @@
       "entity_id": "model_xylolabs_nemochonk_flash_422b_a24b_preview_gguf",
       "match_type": "exact",
       "score": 5.0
+    },
+    {
+      "entity_id": "model_xylolabs_nemochonk_flash_422b_a24b_preview_uncensored_gguf",
+      "match_type": "exact",
+      "score": 5.0
     }
   ],
   "424": [
@@ -1725,11 +1725,6 @@
     },
     {
       "entity_id": "alpaca_7442496068061692586",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_jed351_traditional_chinese_web_data",
       "match_type": "exact",
       "score": 1.0
     },
@@ -2046,6 +2041,11 @@
     },
     {
       "entity_id": "dataset_sinoosoida_speechru",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_twangodev_librivox_mirror",
       "match_type": "exact",
       "score": 1.0
     },
@@ -2706,6 +2706,11 @@
       "entity_id": "alpaca_-3687013879750240764",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "dataset_battam_training_data_foundation",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "45k": [
@@ -2995,14 +3000,16 @@
       "score": 1.0
     }
   ],
+  "471": [
+    {
+      "entity_id": "dataset_twangodev_librivox_mirror",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "472": [
     {
       "entity_id": "alpaca_8024959140431150952",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_twangodev_librivox_mirror",
       "match_type": "exact",
       "score": 1.0
     }
@@ -3823,11 +3830,6 @@
   ],
   "498": [
     {
-      "entity_id": "dataset_battam_training_data_foundation",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "dataset_twangodev_librivox_mirror",
       "match_type": "exact",
       "score": 1.0
@@ -4307,6 +4309,11 @@
       "score": 3.0
     },
     {
+      "entity_id": "model_pengsonal_deepseek_v4_all_devices_gguf",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "model_prefeitura_rio_rio_3_0_open_mini",
       "match_type": "exact",
       "score": 3.0
@@ -4738,6 +4745,11 @@
     },
     {
       "entity_id": "dataset_lamsheeper_data_attribution_vtok101_distr_attribution_baselines",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_lite_coder_litecoder_sft_terminal_preview",
       "match_type": "exact",
       "score": 1.0
     },

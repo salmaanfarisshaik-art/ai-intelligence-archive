@@ -380762,6 +380762,23 @@
     "local_path": "datasets/mteb/hf_ds_6a1f3e49aa35c86b3f108f05.json"
   },
   {
+    "id": "hf_ds_6a20d8a56d4828d1453f249d",
+    "title": "prasadonly/webtoepub-library",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "region:us"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/prasadonly/webtoepub-library",
+    "local_path": "datasets/prasadonly/hf_ds_6a20d8a56d4828d1453f249d.json"
+  },
+  {
     "id": "hf_ds_6a2109cc17dad4ca26c80eb7",
     "title": "MINT-SJTU/RW-RL-Dataset",
     "category": "dataset",
@@ -382177,6 +382194,33 @@
     },
     "source_url": "https://huggingface.co/datasets/sjkhfuk/fofo",
     "local_path": "datasets/sjkhfuk/hf_ds_6aa585f5e13985455758f8eb.json"
+  },
+  {
+    "id": "hf_ds_6ab1b53ce2b21dd0968a05c8",
+    "title": "openalphalab/gdelt-news",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "gdelt",
+      "multilingual",
+      "news",
+      "parquet",
+      "reconstruction",
+      "region:us",
+      "task_categories:text-classification",
+      "task_categories:text-generation",
+      "task_categories:text-retrieval"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/openalphalab"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/openalphalab/gdelt-news",
+    "local_path": "datasets/openalphalab/hf_ds_6ab1b53ce2b21dd0968a05c8.json"
   },
   {
     "id": "hf_ds_6ab2f38ecd83850711c542c8",
@@ -401846,6 +401890,16 @@
     "local_path": "models/bartowski/model_bartowski_mlabonne_qwen3_14b_abliterated_gguf.json"
   },
   {
+    "id": "model_bartowski_mlabonne_qwen3_4b_abliterated_gguf",
+    "title": "bartowski/mlabonne_Qwen3-4B-abliterated-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/bartowski/model_bartowski_mlabonne_qwen3_4b_abliterated_gguf.json"
+  },
+  {
     "id": "model_bartowski_mlabonne_qwen3_8b_abliterated_gguf",
     "title": "bartowski/mlabonne_Qwen3-8B-abliterated-GGUF",
     "category": "models",
@@ -405444,6 +405498,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/fangzhangtns/model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v3_gguf.json"
+  },
+  {
+    "id": "model_fangzhangtns_qwen3_8_flash_next_zh_writing_rp_gguf",
+    "title": "FangZhangTNS/Qwen3.8-Flash-Next-ZH-Writing-RP-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/fangzhangtns/model_fangzhangtns_qwen3_8_flash_next_zh_writing_rp_gguf.json"
   },
   {
     "id": "model_fangzhangtns_qwen4_35b_a3b_pruned_abliterated_zh_writing_rp_gguf",
@@ -410366,6 +410430,16 @@
     "local_path": "models/lxe/model_lxe_deepseek_v4_1_flash_1017_dsx_t16.json"
   },
   {
+    "id": "model_lxe_deepseek_v4_1_flash_1214_dsx_t16",
+    "title": "lxe/DeepSeek-V4.1-Flash-1214-dsx-t16",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/lxe/model_lxe_deepseek_v4_1_flash_1214_dsx_t16.json"
+  },
+  {
     "id": "model_lykosai_gpt_prompt_expansion_fooocus_v2",
     "title": "LykosAI/GPT-Prompt-Expansion-Fooocus-v2",
     "category": "models",
@@ -413424,6 +413498,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/nvidia/model_nvidia_nvidia_nemotron_3_nano_4b_fp8.json"
+  },
+  {
+    "id": "model_nvidia_nvidia_nemotron_3_nano_4b_gguf",
+    "title": "nvidia/NVIDIA-Nemotron-3-Nano-4B-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/nvidia/model_nvidia_nvidia_nemotron_3_nano_4b_gguf.json"
   },
   {
     "id": "model_nvidia_nvidia_nemotron_3_super_120b_a12b_base_bf16",
@@ -418774,6 +418858,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/shinmegamiboson/model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_11_4gb.json"
+  },
+  {
+    "id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_11_8gb",
+    "title": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-11.8GB",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/shinmegamiboson/model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_11_8gb.json"
   },
   {
     "id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_14_7gb",

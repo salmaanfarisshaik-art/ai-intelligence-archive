@@ -6842,6 +6842,23 @@
     "local_path": "datasets/mteb/hf_ds_6a1f3e49aa35c86b3f108f05.json"
   },
   {
+    "id": "hf_ds_6a20d8a56d4828d1453f249d",
+    "title": "prasadonly/webtoepub-library",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "region:us"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/prasadonly/webtoepub-library",
+    "local_path": "datasets/prasadonly/hf_ds_6a20d8a56d4828d1453f249d.json"
+  },
+  {
     "id": "hf_ds_6a2109cc17dad4ca26c80eb7",
     "title": "MINT-SJTU/RW-RL-Dataset",
     "category": "dataset",
@@ -8257,6 +8274,33 @@
     },
     "source_url": "https://huggingface.co/datasets/sjkhfuk/fofo",
     "local_path": "datasets/sjkhfuk/hf_ds_6aa585f5e13985455758f8eb.json"
+  },
+  {
+    "id": "hf_ds_6ab1b53ce2b21dd0968a05c8",
+    "title": "openalphalab/gdelt-news",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "gdelt",
+      "multilingual",
+      "news",
+      "parquet",
+      "reconstruction",
+      "region:us",
+      "task_categories:text-classification",
+      "task_categories:text-generation",
+      "task_categories:text-retrieval"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/openalphalab"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/openalphalab/gdelt-news",
+    "local_path": "datasets/openalphalab/hf_ds_6ab1b53ce2b21dd0968a05c8.json"
   },
   {
     "id": "hf_ds_6ab2f38ecd83850711c542c8",

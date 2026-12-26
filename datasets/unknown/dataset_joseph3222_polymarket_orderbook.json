@@ -9,7 +9,7 @@
   "private": false,
   "sha": "efe472f1f00a62f2cab1fed2851da439d9c1fe11",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tPolymarket Orderbook Archive\n\t\n\nTick-by-tick Polymarket CLOB (central limit order book) event stream for every\nmarket, 2026-02-22 → 2026-08-10, plus a query-ready 1-minute full-depth L2\nsnapshot rollup derived from it. Parquet, partitioned by UTC day, one file per\nday.\n\n\t\n\t\t\nConfig\nWhat\nDays\nSize\nTypical file\n\n\n\t\t\norderbook\nraw WebSocket event stream (book, price_change, last_trade_price, tick_size_change)\n164\n~1.18 TB\n8 GB (max 14 GB)\n\n\norderbook_1min\nfull L2 book at the end of… See the full description on the dataset page: https://huggingface.co/datasets/Joseph3222/polymarket-orderbook.",
-  "downloads": 72277,
+  "downloads": 78226,
   "tags": [
     "language:en",
     "license:cc-by-4.0",

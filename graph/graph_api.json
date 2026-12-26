@@ -37027,6 +37027,11 @@
     },
     {
       "relationship": "related_models",
+      "source": "hf_ds_6ab1b53ce2b21dd0968a05c8",
+      "target": "datasets/openalphalab"
+    },
+    {
+      "relationship": "related_models",
       "source": "hf_ds_6ab65a7f909092518dca860f",
       "target": "datasets/XiaomiMiMo"
     },
@@ -37826,7 +37831,7 @@
       "target": "2610.27621"
     }
   ],
-  "generated_at": "2026-12-26T09:26:59.482409+00:00",
+  "generated_at": "2026-12-26T16:01:58.208861+00:00",
   "generated_by": "AI Intelligence Archive",
   "generator_phase": "phase_5",
   "nodes": [
@@ -199992,6 +199997,11 @@
     },
     {
       "category": "dataset",
+      "id": "hf_ds_6a20d8a56d4828d1453f249d",
+      "label": "prasadonly/webtoepub-library"
+    },
+    {
+      "category": "dataset",
       "id": "hf_ds_6a2109cc17dad4ca26c80eb7",
       "label": "MINT-SJTU/RW-RL-Dataset"
     },
@@ -200264,6 +200274,11 @@
       "category": "dataset",
       "id": "hf_ds_6aa585f5e13985455758f8eb",
       "label": "sjkhfuk/fofo"
+    },
+    {
+      "category": "dataset",
+      "id": "hf_ds_6ab1b53ce2b21dd0968a05c8",
+      "label": "openalphalab/gdelt-news"
     },
     {
       "category": "dataset",
@@ -209227,6 +209242,11 @@
     },
     {
       "category": "models",
+      "id": "model_bartowski_mlabonne_qwen3_4b_abliterated_gguf",
+      "label": "bartowski/mlabonne_Qwen3-4B-abliterated-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_bartowski_mlabonne_qwen3_8b_abliterated_gguf",
       "label": "bartowski/mlabonne_Qwen3-8B-abliterated-GGUF"
     },
@@ -211024,6 +211044,11 @@
       "category": "models",
       "id": "model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v3_gguf",
       "label": "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V3-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_fangzhangtns_qwen3_8_flash_next_zh_writing_rp_gguf",
+      "label": "FangZhangTNS/Qwen3.8-Flash-Next-ZH-Writing-RP-GGUF"
     },
     {
       "category": "models",
@@ -213487,6 +213512,11 @@
     },
     {
       "category": "models",
+      "id": "model_lxe_deepseek_v4_1_flash_1214_dsx_t16",
+      "label": "lxe/DeepSeek-V4.1-Flash-1214-dsx-t16"
+    },
+    {
+      "category": "models",
       "id": "model_lykosai_gpt_prompt_expansion_fooocus_v2",
       "label": "LykosAI/GPT-Prompt-Expansion-Fooocus-v2"
     },
@@ -215014,6 +215044,11 @@
       "category": "models",
       "id": "model_nvidia_nvidia_nemotron_3_nano_4b_fp8",
       "label": "nvidia/NVIDIA-Nemotron-3-Nano-4B-FP8"
+    },
+    {
+      "category": "models",
+      "id": "model_nvidia_nvidia_nemotron_3_nano_4b_gguf",
+      "label": "nvidia/NVIDIA-Nemotron-3-Nano-4B-GGUF"
     },
     {
       "category": "models",
@@ -217689,6 +217724,11 @@
       "category": "models",
       "id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_11_4gb",
       "label": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-11.4GB"
+    },
+    {
+      "category": "models",
+      "id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_11_8gb",
+      "label": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-11.8GB"
     },
     {
       "category": "models",
@@ -518907,6 +518947,6 @@
     }
   ],
   "schema_version": "1.0",
-  "total_edges": 7565,
-  "total_nodes": 96215
+  "total_edges": 7566,
+  "total_nodes": 96222
 }

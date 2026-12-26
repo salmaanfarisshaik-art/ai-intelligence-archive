@@ -9,7 +9,7 @@
   "private": false,
   "sha": "91d97a5b9d761e285ac3e1b4f239797bbd21c4b8",
   "description": "\n  STS22.v2\n  An MTEB dataset\n  Massive Text Embedding Benchmark\n\n\nSemEval 2022 Task 8: Multilingual News Article Similarity. Version 2 filters updated on STS22 by removing pairs where one of entries contain empty sentences.\n\n\t\n\t\t\n\n\n\n\n\t\t\nTask category\nt2t\n\n\nDomains\nNews, Written\n\n\nReference\nhttps://competitions.codalab.org/competitions/33835\n\n\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tHow to evaluate on this task\n\t\n\nYou can evaluate an embedding model on this dataset using the following code:\nimport mteb\n\ntask =… See the full description on the dataset page: https://huggingface.co/datasets/mteb/sts22-crosslingual-sts.",
-  "downloads": 80647,
+  "downloads": 88582,
   "tags": [
     "task_categories:sentence-similarity",
     "task_ids:semantic-similarity-scoring",

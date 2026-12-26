@@ -5,11 +5,11 @@
   "disabled": false,
   "gated": false,
   "lastModified": "2026-12-20T06:02:03.000Z",
-  "likes": 3,
+  "likes": 4,
   "private": false,
   "sha": "7943d4c4460117f7e6e933384e286b5e52c88afa",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tA股历史行情与财务数据\n\t\n\n本数据集包含中国 A 股的日线、估值、5 分钟线、1 分钟线、季度财务、分红公告、后复权因子、交易日历、股票池、行业与题材快照、龙虎榜，以及收盘涨停，格式为 Parquet（zstd 压缩）。\n\n\t\n\t\t\n\t\n\t\n\t\t字段约定\n\t\n\n\nstock_code：6 位数字代码，不带交易所前缀（例如 000001）。\n价格：人民币元，不复权。\nvolume：股。\namount：人民币元。\nturn：换手率，单位为百分比（0.60 表示 0.60%）。\ncirc_mv：流通市值，单位为人民币元。\n5 分钟线 datetime 为 K 线结束时刻（09:35 至 15:00，已剔除零成交 K 线）。\n1 分钟线 datetime 为源数据的 K 线时刻（09:30 为当日第一根）。\n财务比率是小数（0.10 表示 10%）。财务金额是人民币元。\ndeducted_net_profit：归母扣非净利润。contract_liab：合同负债。ocf_ps：每股经营现金流。回测按披露日 pub_date 过滤，不要用 stat_date。… See the full description on the dataset page: https://huggingface.co/datasets/CryUshio/ashare-market-base.",
-  "downloads": 67891,
+  "downloads": 73594,
   "tags": [
     "license:other",
     "size_categories:1B<n<10B",

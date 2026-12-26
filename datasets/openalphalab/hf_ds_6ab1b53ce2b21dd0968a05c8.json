@@ -1,0 +1,47 @@
+{
+  "unique_id": "hf_ds_6ab1b53ce2b21dd0968a05c8",
+  "schema_version": "1.0",
+  "name": "openalphalab/gdelt-news",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tGDELT News Reconstructions\n\t\n\n\nContent: multilingual news text reconstructed from GDELT Web News NGrams 3.0, including Type 1 and Type 2.\nFormat: Zstandard-compressed Parquet only, with small manifests and a coverage checkpoint.\nColumns: date, language, source_url, text, observation_id, type, metadata.\nMetadata: source-file timestamp, source checksum and reconstruction diagnostics. Observation IDs are stable for the same source group. No country, publisher, author or external… See the full description on the dataset page: https://huggingface.co/datasets/openalphalab/gdelt-news.",
+  "size": "637569",
+  "source_url": "https://huggingface.co/datasets/openalphalab/gdelt-news",
+  "source_name": "HuggingFace Datasets",
+  "source_type": "api",
+  "category": "dataset",
+  "raw_payload": {
+    "_id": "6ab1b53ce2b21dd0968a05c8",
+    "id": "openalphalab/gdelt-news",
+    "author": "openalphalab",
+    "disabled": false,
+    "gated": false,
+    "lastModified": "2026-12-26T16:01:04.000Z",
+    "likes": 3,
+    "private": false,
+    "sha": "96617e5ea028f33ef280ceb9ab877bfd5923ed30",
+    "description": "\n\t\n\t\t\n\t\n\t\n\t\tGDELT News Reconstructions\n\t\n\n\nContent: multilingual news text reconstructed from GDELT Web News NGrams 3.0, including Type 1 and Type 2.\nFormat: Zstandard-compressed Parquet only, with small manifests and a coverage checkpoint.\nColumns: date, language, source_url, text, observation_id, type, metadata.\nMetadata: source-file timestamp, source checksum and reconstruction diagnostics. Observation IDs are stable for the same source group. No country, publisher, author or external… See the full description on the dataset page: https://huggingface.co/datasets/openalphalab/gdelt-news.",
+    "downloads": 637569,
+    "tags": [
+      "task_categories:text-retrieval",
+      "task_categories:text-generation",
+      "task_categories:text-classification",
+      "region:us",
+      "gdelt",
+      "news",
+      "multilingual",
+      "reconstruction",
+      "parquet"
+    ],
+    "createdAt": "2026-09-21T22:52:44.000Z",
+    "key": ""
+  },
+  "retrieval_timestamp": "2026-12-26T16:01:49.788746+00:00",
+  "last_updated": "2026-12-26T16:01:04.000Z",
+  "links": {
+    "related_models": [
+      "datasets/openalphalab"
+    ],
+    "related_papers": [],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1378,6 +1378,12 @@
 - **URL**: [https://huggingface.co/datasets/mteb/results](https://huggingface.co/datasets/mteb/results)
 - **Tags**: format:parquet, library:dask, library:datasets, library:mlcroissant, library:polars, license:cc0-1.0, modality:text, region:us, size_categories:1M<n<10M
 
+## prasadonly/webtoepub-library
+- **ID**: hf_ds_6a20d8a56d4828d1453f249d
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/prasadonly/webtoepub-library](https://huggingface.co/datasets/prasadonly/webtoepub-library)
+- **Tags**: region:us
+
 ## MINT-SJTU/RW-RL-Dataset
 - **ID**: hf_ds_6a2109cc17dad4ca26c80eb7
 - **Source**: HuggingFace Datasets
@@ -1707,6 +1713,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/sjkhfuk/fofo](https://huggingface.co/datasets/sjkhfuk/fofo)
 - **Tags**: region:us
+
+## openalphalab/gdelt-news
+- **ID**: hf_ds_6ab1b53ce2b21dd0968a05c8
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/openalphalab/gdelt-news](https://huggingface.co/datasets/openalphalab/gdelt-news)
+- **Tags**: gdelt, multilingual, news, parquet, reconstruction, region:us, task_categories:text-classification, task_categories:text-generation, task_categories:text-retrieval
 
 ## btcusddata/binance-ai-data
 - **ID**: hf_ds_6ab2f38ecd83850711c542c8
