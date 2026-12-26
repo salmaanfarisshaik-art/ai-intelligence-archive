@@ -1,52 +1,57 @@
 # Change Summary
 
-**Total Changes:** 96
+**Total Changes:** 101
 
 ## Added
 None
 
 ## Modified
-- data/metadata/analytics.json
 - data/metadata/api_manifest.json
 - data/metadata/connector_manifest.json
-- data/metadata/entity_index.json
 - data/metadata/feature_manifest.json
 - data/metadata/repository_manifest.json
 - data/metadata/schema_manifest.json
-- data/metadata/tag_index.json
 - datasets/actiquest-dev/hf_ds_6a79b653bbedf556ad7b0f1d.json
-- datasets/ahashanahmed/hf_ds_688670cc47dae32a87b04dbf.json
 - datasets/alexxhchen/hf_ds_6aed007bf1e7b1fa8551aaaf.json
-- datasets/benjy/hf_ds_6785649a41a64e1582b8bb05.json
 - datasets/btcusddata/hf_ds_6ab2f38ecd83850711c542c8.json
 - datasets/eddmpython/hf_ds_69c2419dda894d8e5757461f.json
 - datasets/google/hf_ds_6ad4893ea6e143550bed4f47.json
 - datasets/houroux/hf_ds_6a60f60a2ba28c2abe73a24a.json
 - datasets/kakologarchives/hf_ds_645e3fcc43abb116540da202.json
 - datasets/linxy/hf_ds_6a5057faeddbe6c98682ed1a.json
-- datasets/m-a-p/hf_ds_675d7e29e24babdf1842d270.json
 - datasets/nvidia/hf_ds_6a429172c50c64cfb0a54dfb.json
-- datasets/openai/hf_ds_625552d2b339bb03abe3432d.json
-- datasets/updatebao/hf_ds_67eb39ec9c3049765889d084.json
-- datasets/voiceofml/hf_ds_697716f663bd3f05cc3c7760.json
-- exports/csv/all_entities.csv
-- exports/csv/dataset.csv
-- exports/json/all_entities.json
-- exports/json/dataset.json
-- exports/markdown/dataset.md
 - graph/edges.json
 - graph/graph_api.json
 - graph/nodes.json
 - models/0bserverx/hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF.json
-- models/joshuaswarren/hf_joshuaswarren_SelfForge-35B.json
+- models/deepseek-ai/hf_deepseek-ai_DeepSeek-R1.json
+- models/deepseek-ai/hf_deepseek-ai_DeepSeek-V3.2.json
+- models/dphn/hf_dphn_dolphin-2.9.1-yi-1.5-34b.json
+- models/facebook/hf_facebook_opt-125m.json
+- models/meta-llama/hf_meta-llama_Llama-3.1-8B-Instruct.json
+- models/openai-community/hf_openai-community_gpt2.json
+- models/openai/hf_openai_gpt-oss-20b.json
 - models/os-software/hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF.json
 - models/prism-ml/hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF.json
+- models/qwen/hf_Qwen_Qwen2.5-7B-Instruct.json
+- models/qwen/hf_Qwen_Qwen3-0.6B.json
+- models/qwen/hf_Qwen_Qwen3-1.7B.json
+- models/qwen/hf_Qwen_Qwen3-14B-AWQ.json
+- models/qwen/hf_Qwen_Qwen3-14B-FP8.json
+- models/qwen/hf_Qwen_Qwen3-14B.json
+- models/qwen/hf_Qwen_Qwen3-32B.json
 - models/qwen/hf_Qwen_Qwen3-4B-GGUF.json
+- models/qwen/hf_Qwen_Qwen3-4B.json
+- models/qwen/hf_Qwen_Qwen3-8B.json
+- models/qwen/hf_Qwen_Qwen3-Embedding-0.6B.json
+- models/qwen/hf_Qwen_Qwen3-Embedding-4B.json
+- models/qwen/hf_Qwen_Qwen3-Embedding-8B.json
+- models/qwen/hf_Qwen_Qwen3-Reranker-4B.json
 - models/strata-engine/hf_strata-engine_Qwen4-35B-A3B-Strata.json
-- models/ukisai/hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF.json
+- models/trl-internal-testing/hf_trl-internal-testing_tiny-Qwen3ForCausalLM.json
+- models/vikhyatk/hf_vikhyatk_moondream2.json
 - releases/CHANGELOG.generated.md
 - releases/latest_release.json
-- reports/analytics.md
 - reports/change_summary.json
 - reports/change_summary.md
 - reports/dashboard.md

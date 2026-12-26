@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:47:10Z",
+  "generated_at": "2026-12-26T09:27:51Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -2162,6 +2162,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_bartowski_mlabonne_qwen3_4b_abliterated_gguf",
+      "target_id": "hf_mlabonne_Qwen3-4B-abliterated",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_bartowski_mlabonne_qwen3_8b_abliterated_gguf",
       "target_id": "hf_mlabonne_Qwen3-8B-abliterated",
       "type": "derived_from"
@@ -3908,6 +3913,16 @@
     },
     {
       "source_id": "model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v3_gguf",
+      "target_id": "hf_huihui-ai_Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_fangzhangtns_qwen3_8_flash_next_zh_writing_rp_gguf",
+      "target_id": "hf_Qwen_Qwen3.8-Flash-Next",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_fangzhangtns_qwen3_8_flash_next_zh_writing_rp_gguf",
       "target_id": "hf_huihui-ai_Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
       "type": "derived_from"
     },
@@ -6427,6 +6442,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_lxe_deepseek_v4_1_flash_1214_dsx_t16",
+      "target_id": "hf_deepseek-ai_DeepSeek-V4.1-Flash-1214",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_ma7ee7_qwen3_8_4b_distilled_gguf",
       "target_id": "hf_Ma7ee7_Qwen3.8_4B_Distilled",
       "type": "derived_from"
@@ -8228,6 +8248,66 @@
     },
     {
       "source_id": "model_nvidia_nvidia_nemotron_3_nano_4b_fp8",
+      "target_id": "hf_nvidia_Nemotron-Science-v1",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_nvidia_nvidia_nemotron_3_nano_4b_gguf",
+      "target_id": "hf_nvidia_NVIDIA-Nemotron-3-Nano-4B-FP8",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_nvidia_nvidia_nemotron_3_nano_4b_gguf",
+      "target_id": "hf_nvidia_Nemotron-Agentic-v1",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_nvidia_nvidia_nemotron_3_nano_4b_gguf",
+      "target_id": "hf_nvidia_Nemotron-CC-v2",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_nvidia_nvidia_nemotron_3_nano_4b_gguf",
+      "target_id": "hf_nvidia_Nemotron-Competitive-Programming-v1",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_nvidia_nvidia_nemotron_3_nano_4b_gguf",
+      "target_id": "hf_nvidia_Nemotron-Instruction-Following-Chat-v1",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_nvidia_nvidia_nemotron_3_nano_4b_gguf",
+      "target_id": "hf_nvidia_Nemotron-Math-Proofs-v1",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_nvidia_nvidia_nemotron_3_nano_4b_gguf",
+      "target_id": "hf_nvidia_Nemotron-Post-Training-Dataset-v2",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_nvidia_nvidia_nemotron_3_nano_4b_gguf",
+      "target_id": "hf_nvidia_Nemotron-RL-Agentic-Conversational-Tool-Use-Pivot-v1",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_nvidia_nvidia_nemotron_3_nano_4b_gguf",
+      "target_id": "hf_nvidia_Nemotron-RL-agent-calendar_scheduling",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_nvidia_nvidia_nemotron_3_nano_4b_gguf",
+      "target_id": "hf_nvidia_Nemotron-RL-instruction_following",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_nvidia_nvidia_nemotron_3_nano_4b_gguf",
+      "target_id": "hf_nvidia_Nemotron-RL-instruction_following-structured_outputs",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_nvidia_nvidia_nemotron_3_nano_4b_gguf",
       "target_id": "hf_nvidia_Nemotron-Science-v1",
       "type": "trained_on"
     },
@@ -10888,6 +10968,11 @@
     },
     {
       "source_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_11_4gb",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_11_8gb",
       "target_id": "hf_Qwen_Qwen4-35B-A3B",
       "type": "derived_from"
     },
