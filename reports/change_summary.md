@@ -1,84 +1,48 @@
 # Change Summary
 
-**Total Changes:** 122
+**Total Changes:** 86
 
 ## Added
 None
 
 ## Modified
-- data/metadata/analytics.json
 - data/metadata/api_manifest.json
-- data/metadata/category_index.json
 - data/metadata/connector_manifest.json
-- data/metadata/entity_index.json
 - data/metadata/feature_manifest.json
-- data/metadata/relationship_graph.json
-- data/metadata/repo_metrics.json
 - data/metadata/repository_manifest.json
 - data/metadata/schema_manifest.json
-- data/metadata/tag_index.json
 - datasets/agibot-world/hf_ds_69b0d60653fc22f5d5d3c07f.json
 - datasets/alexxhchen/hf_ds_6aed007bf1e7b1fa8551aaaf.json
 - datasets/allenai/hf_ds_63977bb96bdef8095268ded0.json
-- datasets/anisoleai/hf_ds_6a153f136ea5882878c26693.json
 - datasets/btcusddata/hf_ds_6ab2f38ecd83850711c542c8.json
 - datasets/eddmpython/hf_ds_69c2419dda894d8e5757461f.json
 - datasets/google/hf_ds_6ad4893ea6e143550bed4f47.json
 - datasets/houroux/hf_ds_6a60f60a2ba28c2abe73a24a.json
 - datasets/hublabs/hf_ds_6af5ee05f9e1e18cb55478eb.json
-- datasets/huggingfacem4/hf_ds_661823b590a8b6724f1c6534.json
 - datasets/kakologarchives/hf_ds_645e3fcc43abb116540da202.json
 - datasets/m-a-p/hf_ds_675d7e29e24babdf1842d270.json
-- datasets/mlfoundations/hf_ds_669caf535bd3f749a3c87c11.json
 - datasets/nvidia/hf_ds_6a429172c50c64cfb0a54dfb.json
 - datasets/openai/hf_ds_625552d2b339bb03abe3432d.json
 - datasets/openalphalab/hf_ds_6ab1b53ce2b21dd0968a05c8.json
 - datasets/voiceofml/hf_ds_697716f663bd3f05cc3c7760.json
 - datasets/wikimedia/hf_ds_621ffdd236468d709f184284.json
-- exports/csv/all_entities.csv
-- exports/csv/dataset.csv
-- exports/csv/datasets.csv
-- exports/csv/models.csv
-- exports/json/all_entities.json
-- exports/json/dataset.json
-- exports/json/datasets.json
-- exports/json/models.json
-- exports/markdown/dataset.md
-- exports/markdown/datasets.md
-- exports/markdown/models.md
 - graph/edges.json
 - graph/graph_api.json
 - graph/nodes.json
-- models/0bserverx/hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF.json
-- models/jonathancoletti/hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF.json
-- models/joshuaswarren/hf_joshuaswarren_SelfForge-35B.json
-- models/meta-llama/hf_meta-llama_Llama-3.1-8B-Instruct.json
-- models/openai-community/hf_openai-community_gpt2.json
-- models/openai/hf_openai_gpt-oss-120b.json
-- models/openai/hf_openai_gpt-oss-20b.json
 - models/ornith-ai/hf_ornith-ai_Ornith-1.5-9B-GGUF.json
 - models/os-software/hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF.json
 - models/prism-ml/hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF.json
-- models/qwen/hf_Qwen_Qwen3-0.6B.json
-- models/qwen/hf_Qwen_Qwen3-14B.json
-- models/qwen/hf_Qwen_Qwen3-4B-Instruct-2507.json
-- models/qwen/hf_Qwen_Qwen3-4B.json
-- models/qwen/hf_Qwen_Qwen3-8B.json
-- models/qwen/hf_Qwen_Qwen3-Coder-30B-A3B-Instruct.json
-- models/qwen/hf_Qwen_Qwen3-Embedding-8B.json
-- models/qwen/hf_Qwen_Qwen3-Reranker-4B.json
+- models/qwen/hf_Qwen_Qwen3-4B-GGUF.json
 - models/strata-engine/hf_strata-engine_Qwen4-35B-A3B-Strata.json
+- models/ukisai/hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF.json
 - releases/CHANGELOG.generated.md
 - releases/latest_release.json
-- reports/analytics.md
 - reports/change_summary.json
 - reports/change_summary.md
 - reports/dashboard.md
 - reports/integrity_report.md
 - reports/integrity_status.json
 - reports/project_status.json
-- reports/repository_metrics.md
-- site/index.json
 - site/search_index.json
 - site/timeline.json
 - tools/github-trending/gh_1024554267.json
