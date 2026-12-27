@@ -536,6 +536,10 @@
 - **ID**: model_atomicchat_deepseek_v4_flash_0731_gguf
 - **Source**: 
 
+## AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF
+- **ID**: model_atomicchat_glm_5_4_uncensored_gsq_rco_gguf
+- **Source**: 
+
 ## AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF
 - **ID**: model_atomicchat_lfm2_5_24b_a2b_uncensored_gguf
 - **Source**: 
@@ -732,6 +736,10 @@
 - **ID**: model_bartowski_c4ai_command_r7b_12_2024_gguf
 - **Source**: 
 
+## bartowski/CalmeRys-78B-Orpo-v0.1-GGUF
+- **ID**: model_bartowski_calmerys_78b_orpo_v0_1_gguf
+- **Source**: 
+
 ## bartowski/cerebras_GLM-4.7-REAP-218B-A32B-GGUF
 - **ID**: model_bartowski_cerebras_glm_4_7_reap_218b_a32b_gguf
 - **Source**: 
@@ -850,6 +858,10 @@
 
 ## bartowski/huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF
 - **ID**: model_bartowski_huihui_ai_deepseek_r1_distill_llama_70b_abliterated_gguf
+- **Source**: 
+
+## bartowski/huihui-ai_Huihui-gpt-oss-20b-BF16-abliterated-GGUF
+- **ID**: model_bartowski_huihui_ai_huihui_gpt_oss_20b_bf16_abliterated_gguf
 - **Source**: 
 
 ## bartowski/huihui-ai_Qwen3-14B-abliterated-GGUF
@@ -1010,6 +1022,10 @@
 
 ## bartowski/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF
 - **ID**: model_bartowski_nvidia_nemotron_3_5_lightning_30b_a3b_gguf
+- **Source**: 
+
+## bartowski/nvidia_Nemotron-Cascade-2-30B-A3B-GGUF
+- **ID**: model_bartowski_nvidia_nemotron_cascade_2_30b_a3b_gguf
 - **Source**: 
 
 ## bartowski/Phi-3.5-mini-instruct-GGUF
@@ -1884,6 +1900,10 @@
 - **ID**: model_deepseek_ai_deepseek_v2
 - **Source**: 
 
+## deepseek-ai/DeepSeek-V2-Chat
+- **ID**: model_deepseek_ai_deepseek_v2_chat
+- **Source**: 
+
 ## deepseek-ai/DeepSeek-V2-Lite
 - **ID**: model_deepseek_ai_deepseek_v2_lite
 - **Source**: 
@@ -1976,6 +1996,10 @@
 - **ID**: model_dendriteholdings_ingot_iii_affine_9b
 - **Source**: 
 
+## desert-ant-labs/inkling-2-mini
+- **ID**: model_desert_ant_labs_inkling_2_mini
+- **Source**: 
+
 ## desert-ant-labs/title
 - **ID**: model_desert_ant_labs_title
 - **Source**: 
@@ -2038,6 +2062,10 @@
 
 ## DogContext/GLM-5.3-Flash-Uncensored-Q2-ds4
 - **ID**: model_dogcontext_glm_5_3_flash_uncensored_q2_ds4
+- **Source**: 
+
+## don0ox1/Qwen3-8B-Roleplay-CN-v7
+- **ID**: model_don0ox1_qwen3_8b_roleplay_cn_v7
 - **Source**: 
 
 ## dongfangshuo/Dongfangshuo-Qwen3.8-27B-NSFW-Novel
@@ -2540,6 +2568,10 @@
 - **ID**: model_gadflyii_qwen3_coder_next_nvfp4
 - **Source**: 
 
+## galinilin/cellgemma-e4b-GGUF
+- **ID**: model_galinilin_cellgemma_e4b_gguf
+- **Source**: 
+
 ## gbuzhf/MiniCPM-V-4.7-35B-A3B-Uncensored-Sangreal-ICE
 - **ID**: model_gbuzhf_minicpm_v_4_7_35b_a3b_uncensored_sangreal_ice
 - **Source**: 
@@ -2806,6 +2838,10 @@
 
 ## hesamation/Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled-GGUF
 - **ID**: model_hesamation_qwen3_6_35b_a3b_claude_4_6_opus_reasoning_distilled_gguf
+- **Source**: 
+
+## hif1000/qwen4-35b-a3b-gguf
+- **ID**: model_hif1000_qwen4_35b_a3b_gguf
 - **Source**: 
 
 ## Hikari07jp/Ternary-Bonsai-2-27B-Abliterated-GGUF
@@ -3244,6 +3280,10 @@
 - **ID**: model_incoai_qwen4_35b_a3b_dflash2
 - **Source**: 
 
+## infboras/Qwen4-35B-A3B-UD-Q6_K_XL-Basalt
+- **ID**: model_infboras_qwen4_35b_a3b_ud_q6_k_xl_basalt
+- **Source**: 
+
 ## Inferact/GLM-5.3-NVFP4
 - **ID**: model_inferact_glm_5_3_nvfp4
 - **Source**: 
@@ -3650,6 +3690,10 @@
 
 ## kosbu/Llama-3.3-70B-Instruct-AWQ
 - **ID**: model_kosbu_llama_3_3_70b_instruct_awq
+- **Source**: 
+
+## kpetzr/Qwen4-35B-A3B-Unbound-MXFP8-Basalt
+- **ID**: model_kpetzr_qwen4_35b_a3b_unbound_mxfp8_basalt
 - **Source**: 
 
 ## KRAFTON/Raon-1-mini-gguf
@@ -4368,6 +4412,10 @@
 - **ID**: model_lucebox_deepseek_v4_1_flash_1214_rocmfp_gguf
 - **Source**: 
 
+## Lucebox/LuceDS41-128G-GGUF
+- **ID**: model_lucebox_luceds41_128g_gguf
+- **Source**: 
+
 ## Lucebox/LuceLoop-26B-Fast-GGUF
 - **ID**: model_lucebox_luceloop_26b_fast_gguf
 - **Source**: 
@@ -4442,6 +4490,10 @@
 
 ## maternion/MiniCPM5-15B-A2.5B-GGUF
 - **ID**: model_maternion_minicpm5_15b_a2_5b_gguf
+- **Source**: 
+
+## maternion/Nemotron-Labs-Dory2.0-4B-GGUF
+- **ID**: model_maternion_nemotron_labs_dory2_0_4b_gguf
 - **Source**: 
 
 ## Maximilian228/OrcaRouter-Qwen3.8-Flash-Next-Uncensored-NVFP4-GPTQ-Strata
@@ -4590,6 +4642,10 @@
 
 ## MaziyarPanahi/Nemotron-Orchestrator-8B-GGUF
 - **ID**: model_maziyarpanahi_nemotron_orchestrator_8b_gguf
+- **Source**: 
+
+## MaziyarPanahi/NeuralMarcoro14-7B-GGUF
+- **ID**: model_maziyarpanahi_neuralmarcoro14_7b_gguf
 - **Source**: 
 
 ## MaziyarPanahi/NVIDIA-Nemotron-Nano-12B-v2-GGUF
@@ -5120,6 +5176,10 @@
 - **ID**: model_mobilint_qwen3_vl_2b_instruct
 - **Source**: 
 
+## MochiC/CanWrite-Preview-31B-GGUF
+- **ID**: model_mochic_canwrite_preview_31b_gguf
+- **Source**: 
+
 ## Model-SafeTensors/L3-Aethora-15B
 - **ID**: model_model_safetensors_l3_aethora_15b
 - **Source**: 
@@ -5188,12 +5248,24 @@
 - **ID**: model_mousewurx_qwen4_35b_a3b_uncensored_gguf
 - **Source**: 
 
+## MouseWurX/Wicked-Qwen4-35B-A3B-GGUF
+- **ID**: model_mousewurx_wicked_qwen4_35b_a3b_gguf
+- **Source**: 
+
 ## mradermacher/Gemma-4-31B-Heretic-i1-GGUF
 - **ID**: model_mradermacher_gemma_4_31b_heretic_i1_gguf
 - **Source**: 
 
+## mradermacher/gpt-oss-120b-Uncensored-GGUF
+- **ID**: model_mradermacher_gpt_oss_120b_uncensored_gguf
+- **Source**: 
+
 ## mradermacher/gpt-oss-120b-Uncensored-i1-GGUF
 - **ID**: model_mradermacher_gpt_oss_120b_uncensored_i1_gguf
+- **Source**: 
+
+## mradermacher/Qwen4-35B-A3B-Uncensored-v3_4-i1-GGUF
+- **ID**: model_mradermacher_qwen4_35b_a3b_uncensored_v3_4_i1_gguf
 - **Source**: 
 
 ## mratsim/GLM-4-32B-0414.w4a16-gptq
@@ -5278,6 +5350,10 @@
 
 ## ncfrey/ChemGPT-19M
 - **ID**: model_ncfrey_chemgpt_19m
+- **Source**: 
+
+## nchapman/Qwen4-35B-A3B-Heretic-LoRA
+- **ID**: model_nchapman_qwen4_35b_a3b_heretic_lora
 - **Source**: 
 
 ## neopolita/Qwen3.6-11B-A3B-Niwaki-4bit-GGUF
@@ -5878,6 +5954,10 @@
 
 ## openbmb/MiniCPM5-15B-A2.5B
 - **ID**: model_openbmb_minicpm5_15b_a2_5b
+- **Source**: 
+
+## openbmb/MiniCPM5-15B-A2.5B-DSpark-GGUF
+- **ID**: model_openbmb_minicpm5_15b_a2_5b_dspark_gguf
 - **Source**: 
 
 ## openbmb/MiniCPM5-15B-A2.5B-GGUF
@@ -7332,6 +7412,10 @@
 - **ID**: model_rcorvohan_qwen3_5_122b_a10b_opus_reasoning_gguf
 - **Source**: 
 
+## ReadyArt/Dark-Craving-26B-A4B-v3.0-GGUF
+- **ID**: model_readyart_dark_craving_26b_a4b_v3_0_gguf
+- **Source**: 
+
 ## ReadyArt/gemma-4-31B-it-scotoma-2-GGUF
 - **ID**: model_readyart_gemma_4_31b_it_scotoma_2_gguf
 - **Source**: 
@@ -7796,6 +7880,10 @@
 - **ID**: model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_11_8gb
 - **Source**: 
 
+## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.0GB
+- **ID**: model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_14_0gb
+- **Source**: 
+
 ## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB
 - **ID**: model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_14_7gb
 - **Source**: 
@@ -7806,6 +7894,10 @@
 
 ## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB
 - **ID**: model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_3_5_17_1gb
+- **Source**: 
+
+## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-5.3-17.5GB
+- **ID**: model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_5_3_17_5gb
 - **Source**: 
 
 ## shoemoney/qwen4-35b-a3b-shoemoney-ai-gguf-uncensored-nsfw
@@ -7900,6 +7992,10 @@
 - **ID**: model_speakleash_bielik_11b_v3_0_instruct_awq
 - **Source**: 
 
+## spiritfather/cyberneurova-Qwen3.8-Flash-Next-GGUF
+- **ID**: model_spiritfather_cyberneurova_qwen3_8_flash_next_gguf
+- **Source**: 
+
 ## SPK1337/Qwen4-35B-A3B-Uncensored-Unsloth-NInfer-v3
 - **ID**: model_spk1337_qwen4_35b_a3b_uncensored_unsloth_ninfer_v3
 - **Source**: 
@@ -7934,6 +8030,10 @@
 
 ## STBustamento/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF
 - **ID**: model_stbustamento_qwen4_35b_a3b_uncensored_heretic_v3_gguf
+- **Source**: 
+
+## stealth-model/Qwen4
+- **ID**: model_stealth_model_qwen4
 - **Source**: 
 
 ## stefanruseti/newsvibe-categories-multilingual-llama-1b
@@ -8542,6 +8642,10 @@
 
 ## Unbabel/TowerInstruct-13B-v0.1
 - **ID**: model_unbabel_towerinstruct_13b_v0_1
+- **Source**: 
+
+## unsloth/Apertus-70B-Instruct-2509-GGUF
+- **ID**: model_unsloth_apertus_70b_instruct_2509_gguf
 - **Source**: 
 
 ## unsloth/DeepSeek-R1-0528-GGUF
@@ -9468,8 +9572,16 @@
 - **ID**: model_xylolabs_nemochonk_nano_95b_a7b_preview_uncensored_gguf
 - **Source**: 
 
+## Xylolabs/Ornith-1.5-9B-GGUF
+- **ID**: model_xylolabs_ornith_1_5_9b_gguf
+- **Source**: 
+
 ## Xylolabs/Qwen3.5-2B-GGUF
 - **ID**: model_xylolabs_qwen3_5_2b_gguf
+- **Source**: 
+
+## Xylolabs/Qwen3.6-35B-A3B-GGUF
+- **ID**: model_xylolabs_qwen3_6_35b_a3b_gguf
 - **Source**: 
 
 ## YanissAmz/Hy3-295B-A21B-GGUF

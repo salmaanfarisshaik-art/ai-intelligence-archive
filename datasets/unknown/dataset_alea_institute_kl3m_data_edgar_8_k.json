@@ -1,0 +1,31 @@
+{
+  "_id": "6aff3de7d3f936ddfbaea244",
+  "id": "alea-institute/kl3m-data-edgar-8-k",
+  "author": "alea-institute",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-12-22T05:18:42.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "c31d725cb91b3d484b58af84d530fa39a41a4d81",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tKL3M Data: SEC EDGAR Form 8-K and Form 6-K Current Reports\n\t\n\nTokenized current reports and exhibits, including the Form 8-K and Form 6-K families described below. Use form to select the filing family and accession to group exhibits.\nThis dataset holds the text of every current report on Form 8-K and every report of a foreign private issuer on Form 6-K disseminated by the SEC's EDGAR system from\n1998-01-02 to 2026-09-16: the main document and every EX-* exhibit, one row per… See the full description on the dataset page: https://huggingface.co/datasets/alea-institute/kl3m-data-edgar-8-k.",
+  "downloads": 78864,
+  "tags": [
+    "license:cc-by-4.0",
+    "size_categories:1M<n<10M",
+    "format:parquet",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2504.07854",
+    "arxiv:2503.17247",
+    "region:us"
+  ],
+  "createdAt": "2026-11-19T18:20:23.000Z",
+  "key": "",
+  "unique_id": "dataset_alea_institute_kl3m_data_edgar_8_k",
+  "schema_version": "1.0"
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:14:48.035172+00:00",
+  "generated_at": "2026-12-27T19:27:12.945583+00:00",
   "generated_by": "AI Intelligence Archive",
   "generator_phase": "phase_5",
   "nodes": [
@@ -140920,6 +140920,11 @@
     },
     {
       "category": "datasets",
+      "id": "dataset_0001ama_multimodal_data_annotator_dataset",
+      "label": ""
+    },
+    {
+      "category": "datasets",
       "id": "dataset_0x3_dns_challenge",
       "label": ""
     },
@@ -142885,6 +142890,11 @@
     },
     {
       "category": "datasets",
+      "id": "dataset_bigscience_xp3mt",
+      "label": ""
+    },
+    {
+      "category": "datasets",
       "id": "dataset_binxk_pushshift_reddit",
       "label": ""
     },
@@ -142916,6 +142926,11 @@
     {
       "category": "datasets",
       "id": "dataset_bk939448_system_arc_data",
+      "label": ""
+    },
+    {
+      "category": "datasets",
+      "id": "dataset_blairducrayoppat_openvino_arc140v_lunarlake",
       "label": ""
     },
     {
@@ -143961,6 +143976,11 @@
     {
       "category": "datasets",
       "id": "dataset_dalle_mini_wit",
+      "label": ""
+    },
+    {
+      "category": "datasets",
+      "id": "dataset_dalle_mini_yfcc100m_openai_subset",
       "label": ""
     },
     {
@@ -150300,6 +150320,11 @@
     },
     {
       "category": "datasets",
+      "id": "dataset_linslab_maniladder_dataset",
+      "label": ""
+    },
+    {
+      "category": "datasets",
       "id": "dataset_linxy_usdt_m_perpetual_futures",
       "label": ""
     },
@@ -150975,6 +151000,11 @@
     },
     {
       "category": "datasets",
+      "id": "dataset_masakhane_afrimgsm",
+      "label": ""
+    },
+    {
+      "category": "datasets",
       "id": "dataset_mastrotv1_data",
       "label": ""
     },
@@ -151316,6 +151346,11 @@
     {
       "category": "datasets",
       "id": "dataset_mint_sjtu_la_33k",
+      "label": ""
+    },
+    {
+      "category": "datasets",
+      "id": "dataset_mint_sjtu_la_33k_v",
       "label": ""
     },
     {
@@ -151686,6 +151721,11 @@
     {
       "category": "datasets",
       "id": "dataset_mueller91_replaydf",
+      "label": ""
+    },
+    {
+      "category": "datasets",
+      "id": "dataset_muennighoff_multi_eurlex",
       "label": ""
     },
     {
@@ -156995,6 +157035,11 @@
     },
     {
       "category": "datasets",
+      "id": "dataset_weijian_sun_agibotworld_lerobot",
+      "label": ""
+    },
+    {
+      "category": "datasets",
       "id": "dataset_weipang142857_blob_rsw_0923",
       "label": ""
     },
@@ -157031,6 +157076,11 @@
     {
       "category": "datasets",
       "id": "dataset_wikimedia_wikisource",
+      "label": ""
+    },
+    {
+      "category": "datasets",
+      "id": "dataset_wikimedia_wit_base",
       "label": ""
     },
     {
@@ -162652,6 +162702,11 @@
       "category": "dataset",
       "id": "hf_ds_6af5ee05f9e1e18cb55478eb",
       "label": "HubLabs/HubEgo-100K"
+    },
+    {
+      "category": "dataset",
+      "id": "hf_ds_6b04cc4a3ab8d264f17862ae",
+      "label": "chitoyuuri/polymarket-l2-v3-1-archive"
     },
     {
       "category": "dataset",
@@ -170960,6 +171015,11 @@
     },
     {
       "category": "models",
+      "id": "model_atomicchat_glm_5_4_uncensored_gsq_rco_gguf",
+      "label": "AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_atomicchat_lfm2_5_24b_a2b_uncensored_gguf",
       "label": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF"
     },
@@ -171205,6 +171265,11 @@
     },
     {
       "category": "models",
+      "id": "model_bartowski_calmerys_78b_orpo_v0_1_gguf",
+      "label": "bartowski/CalmeRys-78B-Orpo-v0.1-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_bartowski_cerebras_glm_4_7_reap_218b_a32b_gguf",
       "label": "bartowski/cerebras_GLM-4.7-REAP-218B-A32B-GGUF"
     },
@@ -171352,6 +171417,11 @@
       "category": "models",
       "id": "model_bartowski_huihui_ai_deepseek_r1_distill_llama_70b_abliterated_gguf",
       "label": "bartowski/huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_bartowski_huihui_ai_huihui_gpt_oss_20b_bf16_abliterated_gguf",
+      "label": "bartowski/huihui-ai_Huihui-gpt-oss-20b-BF16-abliterated-GGUF"
     },
     {
       "category": "models",
@@ -171552,6 +171622,11 @@
       "category": "models",
       "id": "model_bartowski_nvidia_nemotron_3_5_lightning_30b_a3b_gguf",
       "label": "bartowski/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_bartowski_nvidia_nemotron_cascade_2_30b_a3b_gguf",
+      "label": "bartowski/nvidia_Nemotron-Cascade-2-30B-A3B-GGUF"
     },
     {
       "category": "models",
@@ -172645,6 +172720,11 @@
     },
     {
       "category": "models",
+      "id": "model_deepseek_ai_deepseek_v2_chat",
+      "label": "deepseek-ai/DeepSeek-V2-Chat"
+    },
+    {
+      "category": "models",
       "id": "model_deepseek_ai_deepseek_v2_lite",
       "label": "deepseek-ai/DeepSeek-V2-Lite"
     },
@@ -172760,6 +172840,11 @@
     },
     {
       "category": "models",
+      "id": "model_desert_ant_labs_inkling_2_mini",
+      "label": "desert-ant-labs/inkling-2-mini"
+    },
+    {
+      "category": "models",
       "id": "model_desert_ant_labs_title",
       "label": "desert-ant-labs/title"
     },
@@ -172837,6 +172922,11 @@
       "category": "models",
       "id": "model_dogcontext_glm_5_3_flash_uncensored_q2_ds4",
       "label": "DogContext/GLM-5.3-Flash-Uncensored-Q2-ds4"
+    },
+    {
+      "category": "models",
+      "id": "model_don0ox1_qwen3_8b_roleplay_cn_v7",
+      "label": "don0ox1/Qwen3-8B-Roleplay-CN-v7"
     },
     {
       "category": "models",
@@ -173465,6 +173555,11 @@
     },
     {
       "category": "models",
+      "id": "model_galinilin_cellgemma_e4b_gguf",
+      "label": "galinilin/cellgemma-e4b-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_gbuzhf_minicpm_v_4_7_35b_a3b_uncensored_sangreal_ice",
       "label": "gbuzhf/MiniCPM-V-4.7-35B-A3B-Uncensored-Sangreal-ICE"
     },
@@ -173797,6 +173892,11 @@
       "category": "models",
       "id": "model_hesamation_qwen3_6_35b_a3b_claude_4_6_opus_reasoning_distilled_gguf",
       "label": "hesamation/Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_hif1000_qwen4_35b_a3b_gguf",
+      "label": "hif1000/qwen4-35b-a3b-gguf"
     },
     {
       "category": "models",
@@ -174345,6 +174445,11 @@
     },
     {
       "category": "models",
+      "id": "model_infboras_qwen4_35b_a3b_ud_q6_k_xl_basalt",
+      "label": "infboras/Qwen4-35B-A3B-UD-Q6_K_XL-Basalt"
+    },
+    {
+      "category": "models",
       "id": "model_inferact_glm_5_3_nvfp4",
       "label": "Inferact/GLM-5.3-NVFP4"
     },
@@ -174852,6 +174957,11 @@
       "category": "models",
       "id": "model_kosbu_llama_3_3_70b_instruct_awq",
       "label": "kosbu/Llama-3.3-70B-Instruct-AWQ"
+    },
+    {
+      "category": "models",
+      "id": "model_kpetzr_qwen4_35b_a3b_unbound_mxfp8_basalt",
+      "label": "kpetzr/Qwen4-35B-A3B-Unbound-MXFP8-Basalt"
     },
     {
       "category": "models",
@@ -175750,6 +175860,11 @@
     },
     {
       "category": "models",
+      "id": "model_lucebox_luceds41_128g_gguf",
+      "label": "Lucebox/LuceDS41-128G-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_lucebox_luceloop_26b_fast_gguf",
       "label": "Lucebox/LuceLoop-26B-Fast-GGUF"
     },
@@ -175842,6 +175957,11 @@
       "category": "models",
       "id": "model_maternion_minicpm5_15b_a2_5b_gguf",
       "label": "maternion/MiniCPM5-15B-A2.5B-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_maternion_nemotron_labs_dory2_0_4b_gguf",
+      "label": "maternion/Nemotron-Labs-Dory2.0-4B-GGUF"
     },
     {
       "category": "models",
@@ -176027,6 +176147,11 @@
       "category": "models",
       "id": "model_maziyarpanahi_nemotron_orchestrator_8b_gguf",
       "label": "MaziyarPanahi/Nemotron-Orchestrator-8B-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_maziyarpanahi_neuralmarcoro14_7b_gguf",
+      "label": "MaziyarPanahi/NeuralMarcoro14-7B-GGUF"
     },
     {
       "category": "models",
@@ -176690,6 +176815,11 @@
     },
     {
       "category": "models",
+      "id": "model_mochic_canwrite_preview_31b_gguf",
+      "label": "MochiC/CanWrite-Preview-31B-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_model_safetensors_l3_aethora_15b",
       "label": "Model-SafeTensors/L3-Aethora-15B"
     },
@@ -176775,13 +176905,28 @@
     },
     {
       "category": "models",
+      "id": "model_mousewurx_wicked_qwen4_35b_a3b_gguf",
+      "label": "MouseWurX/Wicked-Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_mradermacher_gemma_4_31b_heretic_i1_gguf",
       "label": "mradermacher/Gemma-4-31B-Heretic-i1-GGUF"
     },
     {
       "category": "models",
+      "id": "model_mradermacher_gpt_oss_120b_uncensored_gguf",
+      "label": "mradermacher/gpt-oss-120b-Uncensored-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_mradermacher_gpt_oss_120b_uncensored_i1_gguf",
       "label": "mradermacher/gpt-oss-120b-Uncensored-i1-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_mradermacher_qwen4_35b_a3b_uncensored_v3_4_i1_gguf",
+      "label": "mradermacher/Qwen4-35B-A3B-Uncensored-v3_4-i1-GGUF"
     },
     {
       "category": "models",
@@ -176887,6 +177032,11 @@
       "category": "models",
       "id": "model_ncfrey_chemgpt_19m",
       "label": "ncfrey/ChemGPT-19M"
+    },
+    {
+      "category": "models",
+      "id": "model_nchapman_qwen4_35b_a3b_heretic_lora",
+      "label": "nchapman/Qwen4-35B-A3B-Heretic-LoRA"
     },
     {
       "category": "models",
@@ -177637,6 +177787,11 @@
       "category": "models",
       "id": "model_openbmb_minicpm5_15b_a2_5b",
       "label": "openbmb/MiniCPM5-15B-A2.5B"
+    },
+    {
+      "category": "models",
+      "id": "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
+      "label": "openbmb/MiniCPM5-15B-A2.5B-DSpark-GGUF"
     },
     {
       "category": "models",
@@ -179455,6 +179610,11 @@
     },
     {
       "category": "models",
+      "id": "model_readyart_dark_craving_26b_a4b_v3_0_gguf",
+      "label": "ReadyArt/Dark-Craving-26B-A4B-v3.0-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_readyart_gemma_4_31b_it_scotoma_2_gguf",
       "label": "ReadyArt/gemma-4-31B-it-scotoma-2-GGUF"
     },
@@ -180035,6 +180195,11 @@
     },
     {
       "category": "models",
+      "id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_14_0gb",
+      "label": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.0GB"
+    },
+    {
+      "category": "models",
       "id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_14_7gb",
       "label": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB"
     },
@@ -180047,6 +180212,11 @@
       "category": "models",
       "id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_3_5_17_1gb",
       "label": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB"
+    },
+    {
+      "category": "models",
+      "id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_5_3_17_5gb",
+      "label": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-5.3-17.5GB"
     },
     {
       "category": "models",
@@ -180165,6 +180335,11 @@
     },
     {
       "category": "models",
+      "id": "model_spiritfather_cyberneurova_qwen3_8_flash_next_gguf",
+      "label": "spiritfather/cyberneurova-Qwen3.8-Flash-Next-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_spk1337_qwen4_35b_a3b_uncensored_unsloth_ninfer_v3",
       "label": "SPK1337/Qwen4-35B-A3B-Uncensored-Unsloth-NInfer-v3"
     },
@@ -180207,6 +180382,11 @@
       "category": "models",
       "id": "model_stbustamento_qwen4_35b_a3b_uncensored_heretic_v3_gguf",
       "label": "STBustamento/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_stealth_model_qwen4",
+      "label": "stealth-model/Qwen4"
     },
     {
       "category": "models",
@@ -180967,6 +181147,11 @@
       "category": "models",
       "id": "model_unbabel_towerinstruct_13b_v0_1",
       "label": "Unbabel/TowerInstruct-13B-v0.1"
+    },
+    {
+      "category": "models",
+      "id": "model_unsloth_apertus_70b_instruct_2509_gguf",
+      "label": "unsloth/Apertus-70B-Instruct-2509-GGUF"
     },
     {
       "category": "models",
@@ -182125,8 +182310,18 @@
     },
     {
       "category": "models",
+      "id": "model_xylolabs_ornith_1_5_9b_gguf",
+      "label": "Xylolabs/Ornith-1.5-9B-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_xylolabs_qwen3_5_2b_gguf",
       "label": "Xylolabs/Qwen3.5-2B-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_xylolabs_qwen3_6_35b_a3b_gguf",
+      "label": "Xylolabs/Qwen3.6-35B-A3B-GGUF"
     },
     {
       "category": "models",
@@ -481280,5 +481475,5 @@
     }
   ],
   "schema_version": "1.0",
-  "total_nodes": 96255
+  "total_nodes": 96294
 }

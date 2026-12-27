@@ -8119,7 +8119,13 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "region:us"
+      "library:datasets",
+      "library:mlcroissant",
+      "modality:audio",
+      "modality:document",
+      "modality:image",
+      "region:us",
+      "size_categories:n<1K"
     ],
     "links": {
       "related_models": [],
@@ -9000,6 +9006,35 @@
     },
     "source_url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K",
     "local_path": "datasets/hublabs/hf_ds_6af5ee05f9e1e18cb55478eb.json"
+  },
+  {
+    "id": "hf_ds_6b04cc4a3ab8d264f17862ae",
+    "title": "chitoyuuri/polymarket-l2-v3-1-archive",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "clob",
+      "license:cc-by-nc-4.0",
+      "market-microstructure",
+      "modality:timeseries",
+      "order-book",
+      "parquet",
+      "polymarket",
+      "polymarket-l2",
+      "prediction-markets",
+      "region:us",
+      "timeseries"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/chitoyuuri"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/chitoyuuri/polymarket-l2-v3-1-archive",
+    "local_path": "datasets/chitoyuuri/hf_ds_6b04cc4a3ab8d264f17862ae.json"
   },
   {
     "id": "hf_ds_6b12cb77c35445edffde9b69",
