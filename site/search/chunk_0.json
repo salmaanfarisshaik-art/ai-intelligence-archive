@@ -3144,6 +3144,13 @@
       "score": 1.5
     }
   ],
+  "00641": [
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
   "00649": [
     {
       "entity_id": "model_abenzerps_inkling_2_mini_gsq_rco_gguf",
@@ -3187,6 +3194,11 @@
     },
     {
       "entity_id": "model_ista_daslab_qwen3_8_27b_gsq_rco_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_mousewurx_wicked_qwen4_35b_a3b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -4565,6 +4577,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_bigscience_xp3mt",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_coherelabs_xp3x",
       "match_type": "exact",
       "score": 1.5
@@ -4634,6 +4651,13 @@
       "score": 1.0
     }
   ],
+  "01817": [
+    {
+      "entity_id": "dataset_dalle_mini_yfcc100m_openai_subset",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
   "01840": [
     {
       "entity_id": "model_redhatai_gpt_oss_20b_speculator_eagle3",
@@ -4688,6 +4712,13 @@
     },
     {
       "entity_id": "model_parler_tts_parler_tts_mini_multilingual_v1_1",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
+  "01913": [
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
       "match_type": "exact",
       "score": 1.5
     }
@@ -6701,6 +6732,13 @@
       "score": 1.5
     }
   ],
+  "03385": [
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
   "03393": [
     {
       "entity_id": "model_ibm_granite_granite_docling_258m",
@@ -8029,6 +8067,13 @@
       "score": 1.5
     }
   ],
+  "04396": [
+    {
+      "entity_id": "model_mousewurx_wicked_qwen4_35b_a3b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
   "044": [
     {
       "entity_id": "dataset_cadene_droid",
@@ -8056,6 +8101,11 @@
   "04434": [
     {
       "entity_id": "model_deepseek_ai_deepseek_v2",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_deepseek_ai_deepseek_v2_chat",
       "match_type": "exact",
       "score": 1.5
     },
@@ -8614,6 +8664,11 @@
   "05147": [
     {
       "entity_id": "model_nvidia_nvidia_nemotron_3_5_lightning_30b_a3b_nvfp4_dspark",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -11945,6 +12000,11 @@
       "entity_id": "dataset_salesforce_wikitext",
       "match_type": "exact",
       "score": 1.5
+    },
+    {
+      "entity_id": "model_mousewurx_wicked_qwen4_35b_a3b_gguf",
+      "match_type": "exact",
+      "score": 1.5
     }
   ],
   "07845": [
@@ -11991,6 +12051,11 @@
     },
     {
       "entity_id": "model_openbmb_minicpm5_15b_a2_5b",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -15158,6 +15223,11 @@
     }
   ],
   "0gb": [
+    {
+      "entity_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_14_0gb",
+      "match_type": "exact",
+      "score": 2.0
+    },
     {
       "entity_id": "dataset_allenai_olmo_mix_1124",
       "match_type": "exact",

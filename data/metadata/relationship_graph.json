@@ -162381,6 +162381,11 @@
       "category": "dataset"
     },
     {
+      "id": "hf_ds_6a5ce112c028c3a08d56c1fd",
+      "label": "alyaalmsouti/Pleural-Line-Segmentation-Masks",
+      "category": "dataset"
+    },
+    {
       "id": "hf_ds_6a60568ac2d6c31b7f81bdc8",
       "label": "scorpionjacketguy/physics-course-vids",
       "category": "dataset"
@@ -169178,6 +169183,11 @@
     {
       "id": "hf_openbmb_MiniCPM5-1B-GGUF",
       "label": "openbmb/MiniCPM5-1B-GGUF",
+      "category": "text-generation"
+    },
+    {
+      "id": "hf_openbmb_MiniCPM5-2B",
+      "label": "openbmb/MiniCPM5-2B",
       "category": "text-generation"
     },
     {
@@ -518225,6 +518235,11 @@
     {
       "source": "hf_ds_6a589a522b06fed92d136d43",
       "target": "datasets/laion",
+      "relationship": "related_models"
+    },
+    {
+      "source": "hf_ds_6a5ce112c028c3a08d56c1fd",
+      "target": "datasets/alyaalmsouti",
       "relationship": "related_models"
     },
     {

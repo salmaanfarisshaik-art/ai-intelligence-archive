@@ -36962,6 +36962,11 @@
     },
     {
       "relationship": "related_models",
+      "source": "hf_ds_6a5ce112c028c3a08d56c1fd",
+      "target": "datasets/alyaalmsouti"
+    },
+    {
+      "relationship": "related_models",
       "source": "hf_ds_6a60f60a2ba28c2abe73a24a",
       "target": "datasets/Houroux"
     },
@@ -37831,7 +37836,7 @@
       "target": "2610.27621"
     }
   ],
-  "generated_at": "2026-12-27T06:52:02.221793+00:00",
+  "generated_at": "2026-12-27T14:14:48.035172+00:00",
   "generated_by": "AI Intelligence Archive",
   "generator_phase": "phase_5",
   "nodes": [
@@ -200217,6 +200222,11 @@
     },
     {
       "category": "dataset",
+      "id": "hf_ds_6a5ce112c028c3a08d56c1fd",
+      "label": "alyaalmsouti/Pleural-Line-Segmentation-Masks"
+    },
+    {
+      "category": "dataset",
       "id": "hf_ds_6a60568ac2d6c31b7f81bdc8",
       "label": "scorpionjacketguy/physics-course-vids"
     },
@@ -207014,6 +207024,11 @@
       "category": "text-generation",
       "id": "hf_openbmb_MiniCPM5-1B-GGUF",
       "label": "openbmb/MiniCPM5-1B-GGUF"
+    },
+    {
+      "category": "text-generation",
+      "id": "hf_openbmb_MiniCPM5-2B",
+      "label": "openbmb/MiniCPM5-2B"
     },
     {
       "category": "text-generation",
@@ -519102,6 +519117,6 @@
     }
   ],
   "schema_version": "1.0",
-  "total_edges": 7566,
-  "total_nodes": 96253
+  "total_edges": 7567,
+  "total_nodes": 96255
 }

@@ -6632,6 +6632,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_wikimedia_wit_base",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "alpaca_-1345252479537518640",
       "match_type": "exact",
       "score": 1.0
@@ -18988,6 +18993,11 @@
     },
     {
       "entity_id": "dataset_wendlerc_renderedtext",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
       "match_type": "exact",
       "score": 1.0
     },
@@ -46494,6 +46504,13 @@
       "score": 1.0
     }
   ],
+  "webnovel": [
+    {
+      "entity_id": "model_mochic_canwrite_preview_31b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
   "weborganizer": [
     {
       "entity_id": "dataset_weborganizer_corpus_200b",
@@ -52130,6 +52147,11 @@
   "weijian": [
     {
       "entity_id": "dataset_chunyi99_animallift",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_weijian_sun_agibotworld_lerobot",
       "match_type": "exact",
       "score": 1.0
     }
@@ -59746,6 +59768,11 @@
     },
     {
       "entity_id": "dataset_coherelabs_global_mmlu",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_dalle_mini_yfcc100m_openai_subset",
       "match_type": "exact",
       "score": 1.0
     },
@@ -94198,6 +94225,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_dalle_mini_yfcc100m_openai_subset",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_databricks_officeqa",
       "match_type": "exact",
       "score": 1.0
@@ -110902,6 +110934,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "model_mousewurx_wicked_qwen4_35b_a3b_gguf",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "alpaca_-2756742316339015301",
       "match_type": "exact",
       "score": 1.0
@@ -110941,6 +110978,13 @@
       "entity_id": "alpaca_5618804778225751116",
       "match_type": "exact",
       "score": 1.0
+    }
+  ],
+  "wicktrim": [
+    {
+      "entity_id": "model_mousewurx_wicked_qwen4_35b_a3b_gguf",
+      "match_type": "exact",
+      "score": 1.5
     }
   ],
   "wide": [
@@ -113454,6 +113498,11 @@
       "score": 2.5
     },
     {
+      "entity_id": "dataset_wikimedia_wit_base",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "dataset_ytxfsgamerz_argus_dataset",
       "match_type": "exact",
       "score": 1.5
@@ -113534,6 +113583,11 @@
     },
     {
       "entity_id": "dataset_wikimedia_structured_wikipedia",
+      "match_type": "exact",
+      "score": 4.5
+    },
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
       "match_type": "exact",
       "score": 4.5
     },
@@ -126085,6 +126139,11 @@
     }
   ],
   "wit": [
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
+      "match_type": "exact",
+      "score": 5.0
+    },
     {
       "entity_id": "hf_ds_dalle-mini_wit",
       "match_type": "exact",
@@ -142858,6 +142917,11 @@
     },
     {
       "entity_id": "dataset_monology_pile_uncopyrighted",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "dataset_muennighoff_multi_eurlex",
       "match_type": "exact",
       "score": 2.0
     },
@@ -159977,6 +160041,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_blairducrayoppat_openvino_arc140v_lunarlake",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_blip3o_blip3o_pretrain_long_caption",
       "match_type": "exact",
       "score": 1.0
@@ -161188,6 +161257,11 @@
     },
     {
       "entity_id": "dataset_mint_sjtu_la_33k",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_mint_sjtu_la_33k_v",
       "match_type": "exact",
       "score": 1.0
     },
@@ -162693,6 +162767,11 @@
     },
     {
       "entity_id": "hf_ds_6a5485bf73e76a43b79498f6",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6a5ce112c028c3a08d56c1fd",
       "match_type": "exact",
       "score": 1.0
     },
@@ -168733,6 +168812,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_bigscience_xp3mt",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_coherelabs_xp3x",
       "match_type": "exact",
       "score": 1.5
@@ -168764,6 +168848,11 @@
     },
     {
       "entity_id": "dataset_legacy_datasets_wikipedia",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_masakhane_afrimgsm",
       "match_type": "exact",
       "score": 1.5
     },
@@ -213739,7 +213828,17 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_mochic_canwrite_preview_31b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_mratsim_minimax_m2_5_bf16_int4_awq",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_spiritfather_cyberneurova_qwen3_8_flash_next_gguf",
       "match_type": "exact",
       "score": 1.5
     },

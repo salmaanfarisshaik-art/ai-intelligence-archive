@@ -4188,6 +4188,12 @@
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/openbmb/MiniCPM5-1B-GGUF](https://huggingface.co/openbmb/MiniCPM5-1B-GGUF)
 
+## openbmb/MiniCPM5-2B
+- **ID**: hf_openbmb_MiniCPM5-2B
+- **Source**: Hugging Face
+- **URL**: [https://huggingface.co/openbmb/MiniCPM5-2B](https://huggingface.co/openbmb/MiniCPM5-2B)
+- **Tags**: arxiv:2506.07900, arxiv:2602.09003, conversational, dataset:openbmb/Ultra-FineWeb, dataset:openbmb/Ultra-FineWeb-L3, dataset:openbmb/UltraData-Code, dataset:openbmb/UltraData-Math, dataset:openbmb/UltraData-RL-2609, dataset:openbmb/UltraData-SFT-2605, dataset:openbmb/UltraData-SFT-Agent-2609, dataset:openbmb/UltraX-Preview, deploy:sagemaker, edge-ai, en, endpoints_compatible, eval-results, license:apache-2.0, llama, long-context, minicpm, minicpm5, on-device, region:us, safetensors, text-generation, text-generation-inference, tool-calling, transformers, zh
+
 ## optimum-intel-internal-testing/opt-125m
 - **ID**: hf_optimum-intel-internal-testing_opt-125m
 - **Source**: Hugging Face

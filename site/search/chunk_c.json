@@ -345,6 +345,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_bigscience_xp3mt",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_coherelabs_xp3x",
       "match_type": "exact",
       "score": 1.5
@@ -456,6 +461,11 @@
     },
     {
       "entity_id": "dataset_wikimedia_wikisource",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
       "match_type": "exact",
       "score": 1.5
     },
@@ -8397,6 +8407,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -9214,6 +9229,13 @@
       "entity_id": "alpaca_2278089000725929032",
       "match_type": "exact",
       "score": 1.0
+    }
+  ],
+  "calmerys": [
+    {
+      "entity_id": "model_bartowski_calmerys_78b_orpo_v0_1_gguf",
+      "match_type": "exact",
+      "score": 5.0
     }
   ],
   "calming": [
@@ -10505,6 +10527,11 @@
     },
     {
       "entity_id": "dataset_l1997i_durlar_s",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "dataset_linslab_maniladder_dataset",
       "match_type": "exact",
       "score": 2.0
     },
@@ -32446,6 +32473,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_blairducrayoppat_openvino_arc140v_lunarlake",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_builddotai_egocentric_100k",
       "match_type": "exact",
       "score": 1.0
@@ -36827,6 +36859,13 @@
       "score": 1.0
     }
   ],
+  "canwrite": [
+    {
+      "entity_id": "model_mochic_canwrite_preview_31b_gguf",
+      "match_type": "exact",
+      "score": 5.0
+    }
+  ],
   "canyon": [
     {
       "entity_id": "alpaca_-8789225865633330057",
@@ -38824,6 +38863,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_bigscience_xp3mt",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_choucsan_mimo_claude_code_traces_1k",
       "match_type": "exact",
       "score": 1.0
@@ -40704,6 +40748,11 @@
     },
     {
       "entity_id": "dataset_rekaai_rekadaily_10k_processed",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
       "match_type": "exact",
       "score": 1.5
     },
@@ -46355,6 +46404,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_masakhane_afrimgsm",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_microsoft_ms_marco",
       "match_type": "exact",
       "score": 1.0
@@ -46881,6 +46935,11 @@
     },
     {
       "entity_id": "dataset_wikimedia_wikisource",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
       "match_type": "exact",
       "score": 1.0
     },
@@ -49534,6 +49593,11 @@
     },
     {
       "entity_id": "alpaca_9186194786133973427",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_blairducrayoppat_openvino_arc140v_lunarlake",
       "match_type": "exact",
       "score": 1.0
     },
@@ -52886,6 +52950,11 @@
     },
     {
       "entity_id": "model_bartowski_nemotron_labs_cascade_3_30b_a3b_gguf",
+      "match_type": "exact",
+      "score": 6.5
+    },
+    {
+      "entity_id": "model_bartowski_nvidia_nemotron_cascade_2_30b_a3b_gguf",
       "match_type": "exact",
       "score": 6.5
     },
@@ -59878,6 +59947,11 @@
       "score": 4.5
     },
     {
+      "entity_id": "dataset_wikimedia_wit_base",
+      "match_type": "exact",
+      "score": 4.5
+    },
+    {
       "entity_id": "dataset_withdev_dartlab_data",
       "match_type": "exact",
       "score": 4.5
@@ -60533,7 +60607,17 @@
       "score": 3.0
     },
     {
+      "entity_id": "dataset_bigscience_xp3mt",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "dataset_bitrobot_hiw_500_lerobot",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
+      "entity_id": "dataset_blairducrayoppat_openvino_arc140v_lunarlake",
       "match_type": "exact",
       "score": 3.0
     },
@@ -61599,11 +61683,6 @@
     },
     {
       "entity_id": "dataset_kapturecx_bolaindia",
-      "match_type": "exact",
-      "score": 3.0
-    },
-    {
-      "entity_id": "dataset_keenable_ai_needle_results",
       "match_type": "exact",
       "score": 3.0
     },
@@ -63733,6 +63812,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "dataset_0001ama_multimodal_data_annotator_dataset",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_0x3_dns_challenge",
       "match_type": "exact",
       "score": 1.5
@@ -63769,11 +63853,6 @@
     },
     {
       "entity_id": "dataset_aasdfip_habitat_web_pose_train",
-      "match_type": "exact",
-      "score": 1.5
-    },
-    {
-      "entity_id": "dataset_actiquest_dev_tarakanov_notes",
       "match_type": "exact",
       "score": 1.5
     },
@@ -64114,11 +64193,6 @@
     },
     {
       "entity_id": "dataset_ath_maas_captcha",
-      "match_type": "exact",
-      "score": 1.5
-    },
-    {
-      "entity_id": "dataset_ato295_bnp_feed",
       "match_type": "exact",
       "score": 1.5
     },
@@ -65269,11 +65343,6 @@
     },
     {
       "entity_id": "dataset_gutoportelaa_dom_pi_pdfs_2025",
-      "match_type": "exact",
-      "score": 1.5
-    },
-    {
-      "entity_id": "dataset_gwcfc_gwcfc_models",
       "match_type": "exact",
       "score": 1.5
     },
@@ -67703,6 +67772,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_keenable_ai_needle_results",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_khalidsyfullah_privacy_utility_evaluation_results",
       "match_type": "exact",
       "score": 1.5
@@ -67924,6 +67998,11 @@
     },
     {
       "entity_id": "dataset_lingyu_robotics_lingyu_realworld_robotics_dataset",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_linslab_maniladder_dataset",
       "match_type": "exact",
       "score": 1.5
     },
@@ -68303,6 +68382,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_masakhane_afrimgsm",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_mastrotv1_data",
       "match_type": "exact",
       "score": 1.5
@@ -68424,6 +68508,11 @@
     },
     {
       "entity_id": "dataset_mint_sjtu_la_33k",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_mint_sjtu_la_33k_v",
       "match_type": "exact",
       "score": 1.5
     },
@@ -69888,11 +69977,6 @@
       "score": 1.5
     },
     {
-      "entity_id": "dataset_strutf_future_space",
-      "match_type": "exact",
-      "score": 1.5
-    },
-    {
       "entity_id": "dataset_strutf_where_is_my_crypto_going",
       "match_type": "exact",
       "score": 1.5
@@ -70649,11 +70733,6 @@
     },
     {
       "entity_id": "dataset_yanfang_sc_wds",
-      "match_type": "exact",
-      "score": 1.5
-    },
-    {
-      "entity_id": "dataset_yangnanami_wanxiang",
       "match_type": "exact",
       "score": 1.5
     },
@@ -79047,6 +79126,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_blairducrayoppat_openvino_arc140v_lunarlake",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_blanchon_cs2_dataset_render",
       "match_type": "exact",
       "score": 1.5
@@ -81707,6 +81791,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_weijian_sun_agibotworld_lerobot",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_whoisjutanlee_2_1tbofdata",
       "match_type": "exact",
       "score": 1.5
@@ -81723,6 +81812,11 @@
     },
     {
       "entity_id": "dataset_wikimedia_wikisource",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
       "match_type": "exact",
       "score": 1.5
     },
@@ -81983,6 +82077,11 @@
     },
     {
       "entity_id": "model_loyalai_underdog_saluki_27b_1_0",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_maziyarpanahi_neuralmarcoro14_7b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -82589,6 +82688,11 @@
   ],
   "ccharnkij": [
     {
+      "entity_id": "model_mradermacher_gpt_oss_120b_uncensored_gguf",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "model_mradermacher_gpt_oss_120b_uncensored_i1_gguf",
       "match_type": "exact",
       "score": 3.0
@@ -82998,6 +83102,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_wikimedia_wit_base",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "arxiv_2512.06933v4",
       "match_type": "exact",
       "score": 1.2
@@ -83213,6 +83322,11 @@
     },
     {
       "entity_id": "dataset_wikimedia_wikipedia",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
       "match_type": "exact",
       "score": 1.5
     },
@@ -84432,6 +84546,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_galinilin_cellgemma_e4b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "alpaca_-1562443124527482734",
       "match_type": "exact",
       "score": 1.0
@@ -84647,6 +84766,13 @@
       "entity_id": "alpaca_-7881301606445616102",
       "match_type": "exact",
       "score": 1.0
+    }
+  ],
+  "cellgemma": [
+    {
+      "entity_id": "model_galinilin_cellgemma_e4b_gguf",
+      "match_type": "exact",
+      "score": 5.0
     }
   ],
   "cello": [
@@ -104527,6 +104653,11 @@
       "entity_id": "alpaca_8506044563407827420",
       "match_type": "exact",
       "score": 1.0
+    },
+    {
+      "entity_id": "dataset_blairducrayoppat_openvino_arc140v_lunarlake",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "characterize": [
@@ -108330,6 +108461,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "model_deepseek_ai_deepseek_v2_chat",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "model_deepseek_ai_deepseek_v2_lite_chat",
       "match_type": "exact",
       "score": 2.0
@@ -108506,6 +108642,11 @@
     },
     {
       "entity_id": "model_atomicchat_deepseek_v4_flash_0731_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_atomicchat_glm_5_4_uncensored_gsq_rco_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -111879,6 +112020,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_bartowski_calmerys_78b_orpo_v0_1_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_bartowski_hermes_3_llama_3_1_70b_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -111895,6 +112041,11 @@
     },
     {
       "entity_id": "model_dphn_dolphin_2_9_1_yi_1_5_34b",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_maziyarpanahi_neuralmarcoro14_7b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -113444,6 +113595,11 @@
     },
     {
       "entity_id": "dataset_tamago117_cluster_haptic_texture_dataset",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_weijian_sun_agibotworld_lerobot",
       "match_type": "exact",
       "score": 1.0
     },
@@ -120775,6 +120931,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_don0ox1_qwen3_8b_roleplay_cn_v7",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_fangzhangtns_qwen3_8_flash_next_reap_pruned_abliterated_zh_writing_rp_v2_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -120791,6 +120952,11 @@
     },
     {
       "entity_id": "model_fangzhangtns_qwen4_35b_a3b_pruned_abliterated_zh_writing_rp_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_mochic_canwrite_preview_31b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -129848,6 +130014,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_mint_sjtu_la_33k_v",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_modelpulse_model_pulse_data",
       "match_type": "exact",
       "score": 1.0
@@ -133669,6 +133840,11 @@
     },
     {
       "entity_id": "dataset_wikimedia_wikipedia",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
       "match_type": "exact",
       "score": 1.5
     },
@@ -146564,6 +146740,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_muennighoff_multi_eurlex",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_opengvlab_sa_med2d_20m",
       "match_type": "exact",
       "score": 1.0
@@ -146595,6 +146776,11 @@
     },
     {
       "entity_id": "hf_ds_686743434bec712618e60217",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6a5ce112c028c3a08d56c1fd",
       "match_type": "exact",
       "score": 1.0
     },
@@ -159060,6 +159246,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_dalle_mini_yfcc100m_openai_subset",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_enalis_leafbenchv2",
       "match_type": "exact",
       "score": 1.0
@@ -165754,6 +165945,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "model_don0ox1_qwen3_8b_roleplay_cn_v7",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "alpaca_-4888196998687613598",
       "match_type": "exact",
       "score": 1.0
@@ -166281,6 +166477,11 @@
     },
     {
       "entity_id": "dataset_allenai_c4",
+      "match_type": "exact",
+      "score": 2.5
+    },
+    {
+      "entity_id": "dataset_blairducrayoppat_openvino_arc140v_lunarlake",
       "match_type": "exact",
       "score": 2.5
     },
@@ -171535,6 +171736,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_linslab_maniladder_dataset",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_linxy_usdt_m_perpetual_futures",
       "match_type": "exact",
       "score": 1.0
@@ -171955,6 +172161,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_masakhane_afrimgsm",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_matchlab_infinigensv",
       "match_type": "exact",
       "score": 1.0
@@ -172166,6 +172377,11 @@
     },
     {
       "entity_id": "dataset_mint_sjtu_la_33k",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_mint_sjtu_la_33k_v",
       "match_type": "exact",
       "score": 1.0
     },
@@ -175415,6 +175631,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_weijian_sun_agibotworld_lerobot",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_weixu_zhang_visrl_bench_results",
       "match_type": "exact",
       "score": 1.0
@@ -175441,6 +175662,11 @@
     },
     {
       "entity_id": "dataset_wikimedia_wikisource",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
       "match_type": "exact",
       "score": 1.0
     },
@@ -176766,6 +176992,11 @@
     },
     {
       "entity_id": "hf_ds_6a589a522b06fed92d136d43",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6a5ce112c028c3a08d56c1fd",
       "match_type": "exact",
       "score": 1.0
     },
@@ -181126,6 +181357,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_bigscience_xp3mt",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_bytedance_seed_multi_swe_bench_trajs",
       "match_type": "exact",
       "score": 1.5
@@ -181747,6 +181983,11 @@
     },
     {
       "entity_id": "model_deepseek_ai_deepseek_v2",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_deepseek_ai_deepseek_v2_chat",
       "match_type": "exact",
       "score": 1.5
     },
@@ -182607,6 +182848,11 @@
     },
     {
       "entity_id": "model_openbmb_minicpm5_15b_a2_5b",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -197038,6 +197284,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_bigscience_xp3mt",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_blip3o_blip3o_pretrain_long_caption",
       "match_type": "exact",
       "score": 1.0
@@ -197099,6 +197350,11 @@
     },
     {
       "entity_id": "dataset_ctmedtech_ddr_dataset",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_dalle_mini_yfcc100m_openai_subset",
       "match_type": "exact",
       "score": 1.0
     },
@@ -217067,6 +217323,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_dalle_mini_yfcc100m_openai_subset",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_databricks_databricks_dolly_15k",
       "match_type": "exact",
       "score": 1.0
@@ -227900,6 +228161,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_blairducrayoppat_openvino_arc140v_lunarlake",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_csoai_councilof_ai_evidence",
       "match_type": "exact",
       "score": 1.0
@@ -229957,6 +230223,11 @@
       "score": 3.0
     },
     {
+      "entity_id": "model_maziyarpanahi_neuralmarcoro14_7b_gguf",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "model_maziyarpanahi_sqlcoder_7b_2_gguf",
       "match_type": "exact",
       "score": 3.0
@@ -230527,6 +230798,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_atomicchat_glm_5_4_uncensored_gsq_rco_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_atomicchat_lfm2_5_24b_a2b_uncensored_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -230862,6 +231138,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_bartowski_huihui_ai_huihui_gpt_oss_20b_bf16_abliterated_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_bartowski_huihui_ai_qwen3_14b_abliterated_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -231038,6 +231319,11 @@
     },
     {
       "entity_id": "model_bartowski_nvidia_nemotron_3_5_lightning_30b_a3b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_bartowski_nvidia_nemotron_cascade_2_30b_a3b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -231962,6 +232248,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_deepseek_ai_deepseek_v2_chat",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_deepseek_ai_deepseek_v2_lite",
       "match_type": "exact",
       "score": 1.5
@@ -232138,6 +232429,11 @@
     },
     {
       "entity_id": "model_dogcontext_glm_5_3_flash_uncensored_q2_ds4",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_don0ox1_qwen3_8b_roleplay_cn_v7",
       "match_type": "exact",
       "score": 1.5
     },
@@ -232602,6 +232898,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_galinilin_cellgemma_e4b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_gbuzhf_minicpm_v_4_7_35b_a3b_uncensored_sangreal_ice",
       "match_type": "exact",
       "score": 1.5
@@ -232883,6 +233184,11 @@
     },
     {
       "entity_id": "model_hesamation_qwen3_6_35b_a3b_claude_4_6_opus_reasoning_distilled_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_hif1000_qwen4_35b_a3b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -234292,6 +234598,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_maternion_nemotron_labs_dory2_0_4b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_maximilian228_orcarouter_qwen3_8_flash_next_uncensored_nvfp4_gptq_strata",
       "match_type": "exact",
       "score": 1.5
@@ -234637,6 +234948,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_mochic_canwrite_preview_31b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_model_safetensors_l3_aethora_15b",
       "match_type": "exact",
       "score": 1.5
@@ -234717,12 +235033,27 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_mousewurx_wicked_qwen4_35b_a3b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_mradermacher_gemma_4_31b_heretic_i1_gguf",
       "match_type": "exact",
       "score": 1.5
     },
     {
+      "entity_id": "model_mradermacher_gpt_oss_120b_uncensored_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_mradermacher_gpt_oss_120b_uncensored_i1_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_mradermacher_qwen4_35b_a3b_uncensored_v3_4_i1_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -235223,6 +235554,11 @@
     },
     {
       "entity_id": "model_openbmb_minicpm5_15b_a2_5b",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -236722,6 +237058,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_readyart_dark_craving_26b_a4b_v3_0_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_readyart_gemma_4_31b_it_scotoma_2_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -237147,6 +237488,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_spiritfather_cyberneurova_qwen3_8_flash_next_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_spk1337_qwen4_35b_a3b_uncensored_unsloth_ninfer_v3",
       "match_type": "exact",
       "score": 1.5
@@ -237183,6 +237529,11 @@
     },
     {
       "entity_id": "model_state_spaces_mamba_790m_hf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_stealth_model_qwen4",
       "match_type": "exact",
       "score": 1.5
     },
@@ -237773,6 +238124,11 @@
     },
     {
       "entity_id": "model_unbabel_towerinstruct_13b_v0_1",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_unsloth_apertus_70b_instruct_2509_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -238802,7 +239158,17 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_xylolabs_ornith_1_5_9b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_xylolabs_qwen3_5_2b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_xylolabs_qwen3_6_35b_a3b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -248007,6 +248373,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_unsloth_apertus_70b_instruct_2509_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "alpaca_-3717485644829721519",
       "match_type": "exact",
       "score": 1.0
@@ -255351,6 +255722,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_muennighoff_multi_eurlex",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_nicoboou_idrcell100k",
       "match_type": "exact",
       "score": 1.0
@@ -255526,6 +255902,11 @@
     },
     {
       "entity_id": "dataset_marsh123_vira",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_masakhane_afrimgsm",
       "match_type": "exact",
       "score": 1.0
     },
@@ -263948,6 +264329,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "dataset_muennighoff_multi_eurlex",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/extracting-concepts-from-gpt-4",
       "match_type": "exact",
       "score": 2.0
@@ -271744,6 +272130,11 @@
     },
     {
       "entity_id": "dataset_anon8231489123_sharegpt_vicuna_unfiltered",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_blairducrayoppat_openvino_arc140v_lunarlake",
       "match_type": "exact",
       "score": 1.0
     },
@@ -281674,6 +282065,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_0001ama_multimodal_data_annotator_dataset",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_aise_tudelft_mosaic_refactoring",
       "match_type": "exact",
       "score": 1.0
@@ -290176,6 +290572,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "dataset_weijian_sun_agibotworld_lerobot",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "hf_ds_621ffdd236468d709f181db0",
       "match_type": "exact",
       "score": 2.0
@@ -291722,6 +292123,11 @@
     },
     {
       "entity_id": "dataset_cornell_movie_review_data_rotten_tomatoes",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_dalle_mini_yfcc100m_openai_subset",
       "match_type": "exact",
       "score": 1.0
     },
@@ -295165,6 +295571,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "hf_ds_6a5ce112c028c3a08d56c1fd",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "hf_ds_6a621659c3e05052122482a1",
       "match_type": "exact",
       "score": 1.0
@@ -296655,6 +297066,11 @@
       "entity_id": "rss_https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online",
       "match_type": "exact",
       "score": 2.0
+    },
+    {
+      "entity_id": "model_readyart_dark_craving_26b_a4b_v3_0_gguf",
+      "match_type": "exact",
+      "score": 1.5
     },
     {
       "entity_id": "model_readyart_vesper_31b_nocturne_gguf",
@@ -300701,6 +301117,11 @@
     },
     {
       "entity_id": "model_openbmb_minicpm5_15b_a2_5b",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -306847,6 +307268,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_blairducrayoppat_openvino_arc140v_lunarlake",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_mcgill_nlp_agent_reward_bench",
       "match_type": "exact",
       "score": 1.0
@@ -312650,6 +313076,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_atomicchat_glm_5_4_uncensored_gsq_rco_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_atomicchat_lfm2_5_24b_a2b_uncensored_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -312810,6 +313241,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_bartowski_calmerys_78b_orpo_v0_1_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_bartowski_cerebras_glm_4_7_reap_218b_a32b_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -312951,6 +313387,11 @@
     },
     {
       "entity_id": "model_bartowski_huihui_ai_deepseek_r1_distill_llama_70b_abliterated_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_bartowski_huihui_ai_huihui_gpt_oss_20b_bf16_abliterated_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -313141,6 +313582,11 @@
     },
     {
       "entity_id": "model_bartowski_nvidia_nemotron_3_5_lightning_30b_a3b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_bartowski_nvidia_nemotron_cascade_2_30b_a3b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -314020,6 +314466,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_deepseek_ai_deepseek_v2_chat",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_deepseek_ai_deepseek_v2_lite",
       "match_type": "exact",
       "score": 1.5
@@ -314085,6 +314536,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_desert_ant_labs_inkling_2_mini",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_desert_ant_labs_title",
       "match_type": "exact",
       "score": 1.5
@@ -314146,6 +314602,11 @@
     },
     {
       "entity_id": "model_dogcontext_glm_5_3_flash_uncensored_q2_ds4",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_don0ox1_qwen3_8b_roleplay_cn_v7",
       "match_type": "exact",
       "score": 1.5
     },
@@ -314756,6 +315217,11 @@
     },
     {
       "entity_id": "model_hesamation_qwen3_6_35b_a3b_claude_4_6_opus_reasoning_distilled_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_hif1000_qwen4_35b_a3b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -316405,6 +316871,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_maternion_nemotron_labs_dory2_0_4b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_maximilian228_orcarouter_qwen3_8_flash_next_uncensored_nvfp4_gptq_strata",
       "match_type": "exact",
       "score": 1.5
@@ -316551,6 +317022,11 @@
     },
     {
       "entity_id": "model_maziyarpanahi_nemotron_orchestrator_8b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_maziyarpanahi_neuralmarcoro14_7b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -317100,6 +317576,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_mochic_canwrite_preview_31b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_model_safetensors_l3_aethora_15b",
       "match_type": "exact",
       "score": 1.5
@@ -317175,12 +317656,27 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_mousewurx_wicked_qwen4_35b_a3b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_mradermacher_gemma_4_31b_heretic_i1_gguf",
       "match_type": "exact",
       "score": 1.5
     },
     {
+      "entity_id": "model_mradermacher_gpt_oss_120b_uncensored_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_mradermacher_gpt_oss_120b_uncensored_i1_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_mradermacher_qwen4_35b_a3b_uncensored_v3_4_i1_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -317876,6 +318372,11 @@
     },
     {
       "entity_id": "model_openbmb_minicpm5_15b_a2_5b",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -319465,6 +319966,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_readyart_dark_craving_26b_a4b_v3_0_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_readyart_gemma_4_31b_it_scotoma_2_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -319935,6 +320441,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_14_0gb",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_14_7gb",
       "match_type": "exact",
       "score": 1.5
@@ -319946,6 +320457,11 @@
     },
     {
       "entity_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_3_5_17_1gb",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_5_3_17_5gb",
       "match_type": "exact",
       "score": 1.5
     },
@@ -320055,12 +320571,22 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_spiritfather_cyberneurova_qwen3_8_flash_next_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_squ11z1_mythos_nano",
       "match_type": "exact",
       "score": 1.5
     },
     {
       "entity_id": "model_stabilityai_stablelm_zephyr_3b",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_stealth_model_qwen4",
       "match_type": "exact",
       "score": 1.5
     },
@@ -320596,6 +321122,11 @@
     },
     {
       "entity_id": "model_ukisai_swift_1_5_qwen3_8_27b_gsq_rco_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_unsloth_apertus_70b_instruct_2509_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -321595,7 +322126,17 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_xylolabs_ornith_1_5_9b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_xylolabs_qwen3_5_2b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_xylolabs_qwen3_6_35b_a3b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -330729,6 +331270,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_blairducrayoppat_openvino_arc140v_lunarlake",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_data_foundation_lab_cybergym_pro_go",
       "match_type": "exact",
       "score": 1.0
@@ -330775,6 +331321,11 @@
     },
     {
       "entity_id": "dataset_vchitect_vchitect_t2v_dataverse",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
       "match_type": "exact",
       "score": 1.0
     },
@@ -335359,6 +335910,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_blairducrayoppat_openvino_arc140v_lunarlake",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_fancyzhx_amazon_polarity",
       "match_type": "exact",
       "score": 1.0
@@ -337213,6 +337769,11 @@
     },
     {
       "entity_id": "hf_ds_6860e1f20ec2862c77415b90",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6a5ce112c028c3a08d56c1fd",
       "match_type": "exact",
       "score": 1.0
     }
@@ -350796,6 +351357,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_linslab_maniladder_dataset",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_meibo002114_fip1",
       "match_type": "exact",
       "score": 1.0
@@ -356707,6 +357273,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_galinilin_cellgemma_e4b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_gkraker04_nanbeige4_2_3b_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -357052,6 +357623,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_maternion_nemotron_labs_dory2_0_4b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_me_daniel_nemochonk_nano_95b_a7b_preview_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -357063,6 +357639,11 @@
     },
     {
       "entity_id": "model_michaelw9999_qwen3_6_35b_a3b_nvfp4_mtp_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_mousewurx_wicked_qwen4_35b_a3b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -357432,7 +358013,17 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_spiritfather_cyberneurova_qwen3_8_flash_next_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_stbustamento_qwen4_35b_a3b_uncensored_heretic_v3_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_stealth_model_qwen4",
       "match_type": "exact",
       "score": 1.5
     },
@@ -357632,7 +358223,17 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_xylolabs_ornith_1_5_9b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_xylolabs_qwen3_5_2b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_xylolabs_qwen3_6_35b_a3b_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -359899,6 +360500,11 @@
     }
   ],
   "craving": [
+    {
+      "entity_id": "model_readyart_dark_craving_26b_a4b_v3_0_gguf",
+      "match_type": "exact",
+      "score": 5.0
+    },
     {
       "entity_id": "alpaca_8109520978822876689",
       "match_type": "exact",
@@ -374577,6 +375183,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "hf_ds_6a5ce112c028c3a08d56c1fd",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "rss_https://openai.com/index/dall-e-2-update",
       "match_type": "exact",
       "score": 1.0
@@ -379075,6 +379686,16 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_mochic_canwrite_preview_31b_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_spiritfather_cyberneurova_qwen3_8_flash_next_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "alpaca_-1046774250354954201",
       "match_type": "exact",
       "score": 1.0
@@ -379711,6 +380332,11 @@
     },
     {
       "entity_id": "dataset_common_canvas_commoncatalog_cc_by_sa",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_dalle_mini_yfcc100m_openai_subset",
       "match_type": "exact",
       "score": 1.0
     },
@@ -380729,6 +381355,11 @@
       "score": 3.0
     },
     {
+      "entity_id": "dataset_bigscience_xp3mt",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "dataset_cais_mmlu",
       "match_type": "exact",
       "score": 3.0
@@ -381129,6 +381760,11 @@
       "score": 3.0
     },
     {
+      "entity_id": "dataset_wikimedia_wit_base",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "dataset_wmt_wmt_t2t",
       "match_type": "exact",
       "score": 3.0
@@ -381200,6 +381836,11 @@
     },
     {
       "entity_id": "dataset_bigcode_the_stack_smol",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_blairducrayoppat_openvino_arc140v_lunarlake",
       "match_type": "exact",
       "score": 1.5
     },
@@ -388368,6 +389009,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_bigscience_xp3mt",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_coherelabs_xp3x",
       "match_type": "exact",
       "score": 1.0
@@ -389146,6 +389792,11 @@
     },
     {
       "entity_id": "dataset_bigscience_xp3all",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_bigscience_xp3mt",
       "match_type": "exact",
       "score": 1.5
     },
@@ -390984,6 +391635,11 @@
     },
     {
       "entity_id": "dataset_wikimedia_wikisource",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
       "match_type": "exact",
       "score": 1.5
     },
@@ -426574,6 +427230,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_blairducrayoppat_openvino_arc140v_lunarlake",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_brightdata_goodreads_books",
       "match_type": "exact",
       "score": 1.5
@@ -426725,6 +427386,11 @@
     },
     {
       "entity_id": "dataset_lucazanella_videocon_syn",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_masakhane_afrimgsm",
       "match_type": "exact",
       "score": 1.5
     },
@@ -428253,6 +428919,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_desert_ant_labs_inkling_2_mini",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_edge0_edge0_120b_q3k",
       "match_type": "exact",
       "score": 1.5
@@ -428338,6 +429009,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_14_0gb",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_14_7gb",
       "match_type": "exact",
       "score": 1.5
@@ -428349,6 +429025,11 @@
     },
     {
       "entity_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_3_5_17_1gb",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_shinmegamiboson_qwen4_35b_a3b_lookatmyquant_5_3_17_5gb",
       "match_type": "exact",
       "score": 1.5
     },
@@ -432544,6 +433225,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_0001ama_multimodal_data_annotator_dataset",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_adhyanshverma_open_github_major_repos",
       "match_type": "exact",
       "score": 1.0
@@ -432925,6 +433611,11 @@
     },
     {
       "entity_id": "dataset_wei82_precancer_omics_data",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
       "match_type": "exact",
       "score": 1.0
     },
@@ -437291,6 +437982,11 @@
     },
     {
       "entity_id": "model_deepseek_ai_deepseek_v2",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_deepseek_ai_deepseek_v2_chat",
       "match_type": "exact",
       "score": 1.5
     },
@@ -445674,6 +446370,11 @@
     },
     {
       "entity_id": "dataset_wikimedia_wikipedia",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "dataset_wikimedia_wit_base",
       "match_type": "exact",
       "score": 1.5
     },
@@ -457798,6 +458499,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_wikimedia_wit_base",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_bosonai_higgs_audio_v3_tts_4b",
       "match_type": "exact",
       "score": 1.5
@@ -458893,6 +459599,11 @@
     },
     {
       "entity_id": "model_audreyt_cyberneurova_deepseek_v4_flash_abliterated_gguf",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "model_spiritfather_cyberneurova_qwen3_8_flash_next_gguf",
       "match_type": "exact",
       "score": 2.0
     }

@@ -5557,13 +5557,19 @@
       "agibot",
       "dual-arm",
       "embodied-ai",
+      "format:imagefolder",
       "imitation-learning",
       "language:en",
       "lerobot",
+      "library:datasets",
+      "library:lerobot",
+      "library:mlcroissant",
       "license:cc-by-nc-sa-4.0",
+      "modality:image",
+      "modality:video",
       "real-world",
       "region:us",
-      "size_categories:1K<n<10K",
+      "size_categories:100K<n<1M",
       "task_categories:robotics"
     ],
     "links": {
@@ -7622,6 +7628,39 @@
     "local_path": "datasets/laion/hf_ds_6a589a522b06fed92d136d43.json"
   },
   {
+    "id": "hf_ds_6a5ce112c028c3a08d56c1fd",
+    "title": "alyaalmsouti/Pleural-Line-Segmentation-Masks",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "arxiv:2607.17551",
+      "format:imagefolder",
+      "language:en",
+      "library:datasets",
+      "library:mlcroissant",
+      "license:other",
+      "lung-ultrasound",
+      "medical-imaging",
+      "modality:image",
+      "pleural-line",
+      "region:us",
+      "size_categories:100K<n<1M",
+      "task_categories:image-segmentation",
+      "task_categories:video-classification",
+      "ultrasound"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/alyaalmsouti"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/alyaalmsouti/Pleural-Line-Segmentation-Masks",
+    "local_path": "datasets/alyaalmsouti/hf_ds_6a5ce112c028c3a08d56c1fd.json"
+  },
+  {
     "id": "hf_ds_6a60568ac2d6c31b7f81bdc8",
     "title": "scorpionjacketguy/physics-course-vids",
     "category": "dataset",
@@ -8080,13 +8119,7 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "library:datasets",
-      "library:mlcroissant",
-      "modality:audio",
-      "modality:document",
-      "modality:image",
-      "region:us",
-      "size_categories:n<1K"
+      "region:us"
     ],
     "links": {
       "related_models": [],

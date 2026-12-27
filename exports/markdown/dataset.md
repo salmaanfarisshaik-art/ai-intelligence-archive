@@ -1088,7 +1088,7 @@
 - **ID**: hf_ds_69b0d60653fc22f5d5d3c07f
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/agibot-world/AgiBotWorld2026](https://huggingface.co/datasets/agibot-world/AgiBotWorld2026)
-- **Tags**: agibot, dual-arm, embodied-ai, imitation-learning, language:en, lerobot, license:cc-by-nc-sa-4.0, real-world, region:us, size_categories:1K<n<10K, task_categories:robotics
+- **Tags**: agibot, dual-arm, embodied-ai, format:imagefolder, imitation-learning, language:en, lerobot, library:datasets, library:lerobot, library:mlcroissant, license:cc-by-nc-sa-4.0, modality:image, modality:video, real-world, region:us, size_categories:100K<n<1M, task_categories:robotics
 
 ## chuhaojie/MELD
 - **ID**: hf_ds_69b169093bb915e5a938f797
@@ -1558,6 +1558,12 @@
 - **URL**: [https://huggingface.co/datasets/laion/voice-acting-cutscene-prompts](https://huggingface.co/datasets/laion/voice-acting-cutscene-prompts)
 - **Tags**: emotion, format:parquet, language:de, language:en, library:dask, library:datasets, library:mlcroissant, library:polars, license:cc-by-4.0, modality:tabular, modality:text, region:us, size_categories:1M<n<10M, synthetic, task_categories:text-generation, text-to-speech, voice-acting
 
+## alyaalmsouti/Pleural-Line-Segmentation-Masks
+- **ID**: hf_ds_6a5ce112c028c3a08d56c1fd
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/alyaalmsouti/Pleural-Line-Segmentation-Masks](https://huggingface.co/datasets/alyaalmsouti/Pleural-Line-Segmentation-Masks)
+- **Tags**: arxiv:2607.17551, format:imagefolder, language:en, library:datasets, library:mlcroissant, license:other, lung-ultrasound, medical-imaging, modality:image, pleural-line, region:us, size_categories:100K<n<1M, task_categories:image-segmentation, task_categories:video-classification, ultrasound
+
 ## scorpionjacketguy/physics-course-vids
 - **ID**: hf_ds_6a60568ac2d6c31b7f81bdc8
 - **Source**: HuggingFace Datasets
@@ -1664,7 +1670,7 @@
 - **ID**: hf_ds_6a79b653bbedf556ad7b0f1d
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/actiquest-dev/tarakanov-notes](https://huggingface.co/datasets/actiquest-dev/tarakanov-notes)
-- **Tags**: library:datasets, library:mlcroissant, modality:audio, modality:document, modality:image, region:us, size_categories:n<1K
+- **Tags**: region:us
 
 ## ahnaftaz/locus-commit-pool-v1
 - **ID**: hf_ds_6a80b0577ce7785d1c42af57

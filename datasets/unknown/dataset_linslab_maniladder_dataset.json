@@ -1,0 +1,25 @@
+{
+  "_id": "69e6dd46b4f9651bf7221f66",
+  "id": "Linslab/ManiLadder_Dataset",
+  "author": "Linslab",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-11-16T10:58:48.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "15001badcd76321cffe2a84d198a50e1eab0da0d",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tManiLadder Dataset\n\t\n\nRaw scripted demonstrations for the 112 ManiLadder tasks. Each task has its own\nfolder at the repository root:\n<task>/\n  metadata.json\n  traj_0.h5\n  traj_1.h5\n  ...\n  videos/<camera>_ep<N>.mp4\n\nTrajectory counts, camera names and extra files (statistics, provenance notes,\nrelease notes) vary by task.\n\n\t\n\t\t\n\t\n\t\n\t\tDownload a task\n\t\n\nfrom huggingface_hub import snapshot_download\n\nsnapshot_download(\n    repo_id=\"Linslab/ManiLadder_Dataset\",\n    repo_type=\"dataset\"… See the full description on the dataset page: https://huggingface.co/datasets/Linslab/ManiLadder_Dataset.",
+  "downloads": 71315,
+  "tags": [
+    "license:mit",
+    "size_categories:1K<n<10K",
+    "modality:video",
+    "library:datasets",
+    "library:mlcroissant",
+    "region:us"
+  ],
+  "createdAt": "2026-04-21T02:13:26.000Z",
+  "key": "",
+  "unique_id": "dataset_linslab_maniladder_dataset",
+  "schema_version": "1.0"
+}
