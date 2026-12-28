@@ -985,6 +985,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_artefactory_argimi_ardian_finance_10k_text_image
+- **Source**: 
+
+## 
 - **ID**: dataset_artfawl_vintixdatasetii
 - **Source**: 
 
@@ -1522,6 +1526,10 @@
 
 ## 
 - **ID**: dataset_beyondxia1212_drivaerrim
+- **Source**: 
+
+## 
+- **ID**: dataset_bezirganyan_luma
 - **Source**: 
 
 ## 
@@ -2854,6 +2862,10 @@
 
 ## 
 - **ID**: dataset_duynd1204_processed_medical_dataset
+- **Source**: 
+
+## 
+- **ID**: dataset_dvelopery0115_ngf_mcb
 - **Source**: 
 
 ## 

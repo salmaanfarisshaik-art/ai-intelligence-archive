@@ -1,0 +1,60 @@
+{
+  "unique_id": "hf_ds_6ad8325da4131568065e8d0b",
+  "schema_version": "1.0",
+  "name": "Hydromancer/hyperliquid-reservoir",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tHyperliquid Market Data: More Than a Year of Trades, Order Books, Liquidations and Positions\n\t\n\nThis dataset comes from Reservoir, Hydromancer's free archive of Hyperliquid market data.\nIt covers more than a year, 18 November 2025 to 20 December 2026, for every market on every venue: Hyperliquid's own perps, all nine HIP-3 venues, spot pairs and HIP-4 prediction markets. Liquidations, ADL and HIP-4 fills go back further, to the start of Reservoir's history.\nFor the freshest data on… See the full description on the dataset page: https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir.",
+  "size": "781221",
+  "source_url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir",
+  "source_name": "HuggingFace Datasets",
+  "source_type": "api",
+  "category": "dataset",
+  "raw_payload": {
+    "_id": "6ad8325da4131568065e8d0b",
+    "id": "Hydromancer/hyperliquid-reservoir",
+    "author": "Hydromancer",
+    "disabled": false,
+    "gated": false,
+    "lastModified": "2026-12-22T06:38:39.000Z",
+    "likes": 7,
+    "private": false,
+    "sha": "bd39d99988d8f8248898bb6bba36ea839bf63e36",
+    "description": "\n\t\n\t\t\n\t\n\t\n\t\tHyperliquid Market Data: More Than a Year of Trades, Order Books, Liquidations and Positions\n\t\n\nThis dataset comes from Reservoir, Hydromancer's free archive of Hyperliquid market data.\nIt covers more than a year, 18 November 2025 to 20 December 2026, for every market on every venue: Hyperliquid's own perps, all nine HIP-3 venues, spot pairs and HIP-4 prediction markets. Liquidations, ADL and HIP-4 fills go back further, to the start of Reservoir's history.\nFor the freshest data on… See the full description on the dataset page: https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir.",
+    "downloads": 781221,
+    "tags": [
+      "task_categories:time-series-forecasting",
+      "license:cc-by-4.0",
+      "size_categories:1B<n<10B",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:dask",
+      "library:polars",
+      "library:mlcroissant",
+      "region:us",
+      "hyperliquid",
+      "crypto",
+      "perpetual-futures",
+      "liquidations",
+      "ohlcv",
+      "order-book",
+      "trades",
+      "defi",
+      "finance",
+      "time-series",
+      "parquet"
+    ],
+    "createdAt": "2026-10-21T03:32:45.000Z",
+    "key": ""
+  },
+  "retrieval_timestamp": "2026-12-28T23:40:13.333951+00:00",
+  "last_updated": "2026-12-22T06:38:39.000Z",
+  "links": {
+    "related_models": [
+      "datasets/Hydromancer"
+    ],
+    "related_papers": [],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

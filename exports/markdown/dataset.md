@@ -1004,7 +1004,7 @@
 - **ID**: hf_ds_698c9e10c98ef9ef0a6f27b3
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/evaleval/EEE_datastore](https://huggingface.co/datasets/evaleval/EEE_datastore)
-- **Tags**: annotations_creators:found, annotations_creators:machine-generated, arxiv:2606.14516, benchmarks, evalevalai, evaluation, format:parquet, leaderboards, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, meta-evaluation, modality:text, model-evaluation, multilingual, region:us, size_categories:1K<n<10K, source_datasets:original, task_categories:other
+- **Tags**: annotations_creators:found, annotations_creators:machine-generated, arxiv:2606.14516, benchmarks, evalevalai, evaluation, format:parquet, leaderboards, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, meta-evaluation, modality:text, model-evaluation, multilingual, region:us, size_categories:10K<n<100K, source_datasets:original, task_categories:other
 
 ## sjkhfuk/rdp
 - **ID**: hf_ds_6990e1d8b5d312712696ef21
@@ -1100,7 +1100,7 @@
 - **ID**: hf_ds_69b0d60653fc22f5d5d3c07f
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/agibot-world/AgiBotWorld2026](https://huggingface.co/datasets/agibot-world/AgiBotWorld2026)
-- **Tags**: agibot, dual-arm, embodied-ai, imitation-learning, language:en, lerobot, license:cc-by-nc-sa-4.0, real-world, region:us, size_categories:1K<n<10K, task_categories:robotics
+- **Tags**: agibot, dual-arm, embodied-ai, format:imagefolder, imitation-learning, language:en, lerobot, library:datasets, library:lerobot, library:mlcroissant, license:cc-by-nc-sa-4.0, modality:image, modality:video, real-world, region:us, size_categories:100K<n<1M, task_categories:robotics
 
 ## chuhaojie/MELD
 - **ID**: hf_ds_69b169093bb915e5a938f797
@@ -1833,6 +1833,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/adscli/copycheck-videos](https://huggingface.co/datasets/adscli/copycheck-videos)
 - **Tags**: license:other, region:us
+
+## Hydromancer/hyperliquid-reservoir
+- **ID**: hf_ds_6ad8325da4131568065e8d0b
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir](https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir)
+- **Tags**: crypto, defi, finance, format:parquet, hyperliquid, library:dask, library:datasets, library:mlcroissant, library:polars, license:cc-by-4.0, liquidations, modality:tabular, modality:text, ohlcv, order-book, parquet, perpetual-futures, region:us, size_categories:1B<n<10B, task_categories:time-series-forecasting, time-series, trades
 
 ## visionhdstream/data-vision-01
 - **ID**: hf_ds_6ada2ff08f0f9c17f60ebac9

@@ -334629,6 +334629,16 @@
     "local_path": "datasets/unknown/dataset_artefactory_argimi_ardian_finance_10k_text.json"
   },
   {
+    "id": "dataset_artefactory_argimi_ardian_finance_10k_text_image",
+    "title": "",
+    "category": "datasets",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "datasets/unknown/dataset_artefactory_argimi_ardian_finance_10k_text_image.json"
+  },
+  {
     "id": "dataset_artfawl_vintixdatasetii",
     "title": "",
     "category": "datasets",
@@ -335977,6 +335987,16 @@
     "links": {},
     "source_url": "",
     "local_path": "datasets/unknown/dataset_beyondxia1212_drivaerrim.json"
+  },
+  {
+    "id": "dataset_bezirganyan_luma",
+    "title": "",
+    "category": "datasets",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "datasets/unknown/dataset_bezirganyan_luma.json"
   },
   {
     "id": "dataset_bezzam_coraal",
@@ -339307,6 +339327,16 @@
     "links": {},
     "source_url": "",
     "local_path": "datasets/unknown/dataset_duynd1204_processed_medical_dataset.json"
+  },
+  {
+    "id": "dataset_dvelopery0115_ngf_mcb",
+    "title": "",
+    "category": "datasets",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "datasets/unknown/dataset_dvelopery0115_ngf_mcb.json"
   },
   {
     "id": "dataset_dvijayan_vilhyra_vision_dataset",
@@ -379492,7 +379522,7 @@
       "model-evaluation",
       "multilingual",
       "region:us",
-      "size_categories:1K<n<10K",
+      "size_categories:10K<n<100K",
       "source_datasets:original",
       "task_categories:other"
     ],
@@ -379836,13 +379866,19 @@
       "agibot",
       "dual-arm",
       "embodied-ai",
+      "format:imagefolder",
       "imitation-learning",
       "language:en",
       "lerobot",
+      "library:datasets",
+      "library:lerobot",
+      "library:mlcroissant",
       "license:cc-by-nc-sa-4.0",
+      "modality:image",
+      "modality:video",
       "real-world",
       "region:us",
-      "size_categories:1K<n<10K",
+      "size_categories:100K<n<1M",
       "task_categories:robotics"
     ],
     "links": {
@@ -383009,6 +383045,46 @@
     },
     "source_url": "https://huggingface.co/datasets/adscli/copycheck-videos",
     "local_path": "datasets/adscli/hf_ds_6ad82fcedf69b48f86bb012f.json"
+  },
+  {
+    "id": "hf_ds_6ad8325da4131568065e8d0b",
+    "title": "Hydromancer/hyperliquid-reservoir",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "crypto",
+      "defi",
+      "finance",
+      "format:parquet",
+      "hyperliquid",
+      "library:dask",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:polars",
+      "license:cc-by-4.0",
+      "liquidations",
+      "modality:tabular",
+      "modality:text",
+      "ohlcv",
+      "order-book",
+      "parquet",
+      "perpetual-futures",
+      "region:us",
+      "size_categories:1B<n<10B",
+      "task_categories:time-series-forecasting",
+      "time-series",
+      "trades"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/Hydromancer"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir",
+    "local_path": "datasets/hydromancer/hf_ds_6ad8325da4131568065e8d0b.json"
   },
   {
     "id": "hf_ds_6ada2ff08f0f9c17f60ebac9",
@@ -401376,6 +401452,16 @@
     "local_path": "models/atomicchat/model_atomicchat_ling_3_0_flash_gguf.json"
   },
   {
+    "id": "model_atomicchat_muse_glimmer_1_5_30b_hermes_agent_lora",
+    "title": "AtomicChat/Muse-Glimmer-1.5-30B-Hermes-Agent-LoRA",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/atomicchat/model_atomicchat_muse_glimmer_1_5_30b_hermes_agent_lora.json"
+  },
+  {
     "id": "model_atomicchat_nanbeige4_3_33b_gguf",
     "title": "AtomicChat/Nanbeige4.3-33B-GGUF",
     "category": "models",
@@ -403906,6 +403992,16 @@
     "local_path": "models/coherelabs/model_coherelabs_north_mini_code_1_0_fp8.json"
   },
   {
+    "id": "model_cole17e_qwen3_8_27b_heretic_abliterated_uncensored_gguf",
+    "title": "cole17e/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/cole17e/model_cole17e_qwen3_8_27b_heretic_abliterated_uncensored_gguf.json"
+  },
+  {
     "id": "model_contextualai_ctxl_rerank_v2_instruct_multilingual_1b",
     "title": "ContextualAI/ctxl-rerank-v2-instruct-multilingual-1b",
     "category": "models",
@@ -403964,6 +404060,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/cudecnik/model_cudecnik_qwen4_35b_a3b_steering_matrix.json"
+  },
+  {
+    "id": "model_cueorb_cue_models_gguf",
+    "title": "CueOrb/Cue-Models-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/cueorb/model_cueorb_cue_models_gguf.json"
   },
   {
     "id": "model_culturerevolt_gemma_4_12b_heretic_abliterated_gguf",
@@ -409316,6 +409422,16 @@
     "local_path": "models/kujira/model_kujira_underdog_saluki_27b_1_0_mtp_gguf.json"
   },
   {
+    "id": "model_kujirachan_hy4_1_flash_chips_abliterated_gguf",
+    "title": "Kujirachan/Hy4.1-flash-CHiPS-Abliterated-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/kujirachan/model_kujirachan_hy4_1_flash_chips_abliterated_gguf.json"
+  },
+  {
     "id": "model_kujirachan_inkling_2_mini_chips_abliterated_gguf",
     "title": "Kujirachan/Inkling-2-Mini-CHiPS-Abliterated-GGUF",
     "category": "models",
@@ -409344,6 +409460,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/kujirachan/model_kujirachan_muse_glimmer_1_5_30b_gsq_rco_chips_abliterated_gguf.json"
+  },
+  {
+    "id": "model_kujirachan_nemochonk_nano_95b_a7b_preview_chips_abliterated_gguf",
+    "title": "Kujirachan/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/kujirachan/model_kujirachan_nemochonk_nano_95b_a7b_preview_chips_abliterated_gguf.json"
   },
   {
     "id": "model_kujirachan_qwen4_35b_a3b_chips_abliterated_gguf",
@@ -410246,6 +410372,16 @@
     "local_path": "models/llmfan46/model_llmfan46_gemma_4_garnet_v2_31b_it_ultra_uncensored_heretic.json"
   },
   {
+    "id": "model_llmfan46_gpt_oss_120b_ultra_heretic_gguf",
+    "title": "llmfan46/gpt-oss-120b-ultra-heretic-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/llmfan46/model_llmfan46_gpt_oss_120b_ultra_heretic_gguf.json"
+  },
+  {
     "id": "model_llmfan46_laguna_s_2_1_uncensored_heretic_vision_gguf",
     "title": "llmfan46/Laguna-S-2.1-Uncensored-Heretic-Vision-GGUF",
     "category": "models",
@@ -410994,6 +411130,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/lordneel/model_lordneel_agents_a1_gguf.json"
+  },
+  {
+    "id": "model_losew_qwen4_35b_a3b_openuncensored_gguf",
+    "title": "Losew/Qwen4-35B-A3B-OpenUncensored-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/losew/model_losew_qwen4_35b_a3b_openuncensored_gguf.json"
   },
   {
     "id": "model_loyalai_loyal_6gb",
@@ -413126,6 +413272,16 @@
     "local_path": "models/mousewurx/model_mousewurx_qwen4_35b_a3b_uncensored_gguf.json"
   },
   {
+    "id": "model_mousewurx_wicked_nemochonk_95b_a7b_mistral_5_nano_gguf",
+    "title": "MouseWurX/Wicked-NemoChonk-95B-A7B-Mistral-5-Nano-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/mousewurx/model_mousewurx_wicked_nemochonk_95b_a7b_mistral_5_nano_gguf.json"
+  },
+  {
     "id": "model_mousewurx_wicked_qwen4_35b_a3b_gguf",
     "title": "MouseWurX/Wicked-Qwen4-35B-A3B-GGUF",
     "category": "models",
@@ -413244,6 +413400,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/mungert/model_mungert_dmind_3_gguf.json"
+  },
+  {
+    "id": "model_mungert_lfm3_1_7b_gguf",
+    "title": "Mungert/LFM3-1.7B-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/mungert/model_mungert_lfm3_1_7b_gguf.json"
   },
   {
     "id": "model_mungert_qwen3_coder_next_gguf",
@@ -413734,6 +413900,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/null-space/model_null_space_qwen3_235b_a22b_abliterated_fp8.json"
+  },
+  {
+    "id": "model_numaro_qwen4_35b_a3b_numaroq_gguf",
+    "title": "Numaro/Qwen4-35B-A3B-NumaroQ-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/numaro/model_numaro_qwen4_35b_a3b_numaroq_gguf.json"
   },
   {
     "id": "model_nvfp4_qwen3_coder_30b_a3b_instruct_fp4",
@@ -414714,6 +414890,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/ocicek/model_ocicek_qwen3_6_27b_nvfp4.json"
+  },
+  {
+    "id": "model_om_ai_lab_vlx_seek_1_5_10b",
+    "title": "om-ai-lab/VLX-Seek-1.5-10B",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/om-ai-lab/model_om_ai_lab_vlx_seek_1_5_10b.json"
   },
   {
     "id": "model_omlab_vlx_seek_1_5_10b",
@@ -421886,6 +422072,16 @@
     "local_path": "models/unsloth/model_unsloth_glm_4_5_air_gguf.json"
   },
   {
+    "id": "model_unsloth_glm_4_5_gguf",
+    "title": "unsloth/GLM-4.5-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/unsloth/model_unsloth_glm_4_5_gguf.json"
+  },
+  {
     "id": "model_unsloth_glm_4_6_gguf",
     "title": "unsloth/GLM-4.6-GGUF",
     "category": "models",
@@ -423884,6 +424080,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/xylolabs/model_xylolabs_gemma_4_e4b_it_gguf.json"
+  },
+  {
+    "id": "model_xylolabs_glm_5_4_gguf",
+    "title": "Xylolabs/GLM-5.4-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/xylolabs/model_xylolabs_glm_5_4_gguf.json"
   },
   {
     "id": "model_xylolabs_nemochonk_flash_422b_a24b_preview_gguf",

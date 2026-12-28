@@ -14,17 +14,23 @@
     "author": "agibot-world",
     "disabled": false,
     "gated": false,
-    "lastModified": "2026-12-28T10:58:17.000Z",
+    "lastModified": "2026-12-28T14:57:41.000Z",
     "likes": 323,
     "private": false,
-    "sha": "c9f04b67fdc0161ab759ef393aec9220c5dfb254",
+    "sha": "aa66af3dd64a9a7070bbcfcef031411c757dce19",
     "description": "\n\n\n\t\n\t\t\n\t\n\t\n\t\tAgiBot World 2026\n\t\n\nReal-World Embodied Intelligence Dataset\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nAs robotics research advances into real-world scenarios, the demand for authentic, high-quality data has become increasingly urgent. Following AGIBOT WORLD's \"ImageNet moment,\" we now release the AGIBOT WORLD 2026 dataset. Built upon massive real-world scenes, it systematically spans pivotal research directions in embodied intelligence, designed to power the next generation of… See the full description on the dataset page: https://huggingface.co/datasets/agibot-world/AgiBotWorld2026.",
     "downloads": 5422922,
     "tags": [
       "task_categories:robotics",
       "language:en",
       "license:cc-by-nc-sa-4.0",
-      "size_categories:1K<n<10K",
+      "size_categories:100K<n<1M",
+      "format:imagefolder",
+      "modality:image",
+      "modality:video",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:lerobot",
       "region:us",
       "agibot",
       "imitation-learning",
@@ -36,8 +42,8 @@
     "createdAt": "2026-03-11T02:40:06.000Z",
     "key": ""
   },
-  "retrieval_timestamp": "2026-12-28T13:55:21.517040+00:00",
-  "last_updated": "2026-12-28T10:58:17.000Z",
+  "retrieval_timestamp": "2026-12-28T23:40:13.333951+00:00",
+  "last_updated": "2026-12-28T14:57:41.000Z",
   "links": {
     "related_models": [
       "datasets/agibot-world"

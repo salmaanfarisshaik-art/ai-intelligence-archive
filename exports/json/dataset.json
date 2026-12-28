@@ -5247,7 +5247,7 @@
       "model-evaluation",
       "multilingual",
       "region:us",
-      "size_categories:1K<n<10K",
+      "size_categories:10K<n<100K",
       "source_datasets:original",
       "task_categories:other"
     ],
@@ -5591,13 +5591,19 @@
       "agibot",
       "dual-arm",
       "embodied-ai",
+      "format:imagefolder",
       "imitation-learning",
       "language:en",
       "lerobot",
+      "library:datasets",
+      "library:lerobot",
+      "library:mlcroissant",
       "license:cc-by-nc-sa-4.0",
+      "modality:image",
+      "modality:video",
       "real-world",
       "region:us",
-      "size_categories:1K<n<10K",
+      "size_categories:100K<n<1M",
       "task_categories:robotics"
     ],
     "links": {
@@ -8764,6 +8770,46 @@
     },
     "source_url": "https://huggingface.co/datasets/adscli/copycheck-videos",
     "local_path": "datasets/adscli/hf_ds_6ad82fcedf69b48f86bb012f.json"
+  },
+  {
+    "id": "hf_ds_6ad8325da4131568065e8d0b",
+    "title": "Hydromancer/hyperliquid-reservoir",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "crypto",
+      "defi",
+      "finance",
+      "format:parquet",
+      "hyperliquid",
+      "library:dask",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:polars",
+      "license:cc-by-4.0",
+      "liquidations",
+      "modality:tabular",
+      "modality:text",
+      "ohlcv",
+      "order-book",
+      "parquet",
+      "perpetual-futures",
+      "region:us",
+      "size_categories:1B<n<10B",
+      "task_categories:time-series-forecasting",
+      "time-series",
+      "trades"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/Hydromancer"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir",
+    "local_path": "datasets/hydromancer/hf_ds_6ad8325da4131568065e8d0b.json"
   },
   {
     "id": "hf_ds_6ada2ff08f0f9c17f60ebac9",

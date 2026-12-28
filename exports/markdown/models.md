@@ -556,6 +556,10 @@
 - **ID**: model_atomicchat_ling_3_0_flash_gguf
 - **Source**: 
 
+## AtomicChat/Muse-Glimmer-1.5-30B-Hermes-Agent-LoRA
+- **ID**: model_atomicchat_muse_glimmer_1_5_30b_hermes_agent_lora
+- **Source**: 
+
 ## AtomicChat/Nanbeige4.3-33B-GGUF
 - **ID**: model_atomicchat_nanbeige4_3_33b_gguf
 - **Source**: 
@@ -1568,6 +1572,10 @@
 - **ID**: model_coherelabs_north_mini_code_1_0_fp8
 - **Source**: 
 
+## cole17e/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
+- **ID**: model_cole17e_qwen3_8_27b_heretic_abliterated_uncensored_gguf
+- **Source**: 
+
 ## ContextualAI/ctxl-rerank-v2-instruct-multilingual-1b
 - **ID**: model_contextualai_ctxl_rerank_v2_instruct_multilingual_1b
 - **Source**: 
@@ -1590,6 +1598,10 @@
 
 ## Cudecnik/Qwen4-35B-A3B-steering-matrix
 - **ID**: model_cudecnik_qwen4_35b_a3b_steering_matrix
+- **Source**: 
+
+## CueOrb/Cue-Models-GGUF
+- **ID**: model_cueorb_cue_models_gguf
 - **Source**: 
 
 ## culturerevolt/gemma-4-12b-heretic-abliterated-GGUF
@@ -3732,6 +3744,10 @@
 - **ID**: model_kujira_underdog_saluki_27b_1_0_mtp_gguf
 - **Source**: 
 
+## Kujirachan/Hy4.1-flash-CHiPS-Abliterated-GGUF
+- **ID**: model_kujirachan_hy4_1_flash_chips_abliterated_gguf
+- **Source**: 
+
 ## Kujirachan/Inkling-2-Mini-CHiPS-Abliterated-GGUF
 - **ID**: model_kujirachan_inkling_2_mini_chips_abliterated_gguf
 - **Source**: 
@@ -3742,6 +3758,10 @@
 
 ## Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-GGUF
 - **ID**: model_kujirachan_muse_glimmer_1_5_30b_gsq_rco_chips_abliterated_gguf
+- **Source**: 
+
+## Kujirachan/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-GGUF
+- **ID**: model_kujirachan_nemochonk_nano_95b_a7b_preview_chips_abliterated_gguf
 - **Source**: 
 
 ## Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF
@@ -4104,6 +4124,10 @@
 - **ID**: model_llmfan46_gemma_4_garnet_v2_31b_it_ultra_uncensored_heretic
 - **Source**: 
 
+## llmfan46/gpt-oss-120b-ultra-heretic-GGUF
+- **ID**: model_llmfan46_gpt_oss_120b_ultra_heretic_gguf
+- **Source**: 
+
 ## llmfan46/Laguna-S-2.1-Uncensored-Heretic-Vision-GGUF
 - **ID**: model_llmfan46_laguna_s_2_1_uncensored_heretic_vision_gguf
 - **Source**: 
@@ -4402,6 +4426,10 @@
 
 ## LordNeel/Agents-A1-GGUF
 - **ID**: model_lordneel_agents_a1_gguf
+- **Source**: 
+
+## Losew/Qwen4-35B-A3B-OpenUncensored-GGUF
+- **ID**: model_losew_qwen4_35b_a3b_openuncensored_gguf
 - **Source**: 
 
 ## LoyalAI/loyal-6gb
@@ -5256,6 +5284,10 @@
 - **ID**: model_mousewurx_qwen4_35b_a3b_uncensored_gguf
 - **Source**: 
 
+## MouseWurX/Wicked-NemoChonk-95B-A7B-Mistral-5-Nano-GGUF
+- **ID**: model_mousewurx_wicked_nemochonk_95b_a7b_mistral_5_nano_gguf
+- **Source**: 
+
 ## MouseWurX/Wicked-Qwen4-35B-A3B-GGUF
 - **ID**: model_mousewurx_wicked_qwen4_35b_a3b_gguf
 - **Source**: 
@@ -5302,6 +5334,10 @@
 
 ## Mungert/DMind-3-GGUF
 - **ID**: model_mungert_dmind_3_gguf
+- **Source**: 
+
+## Mungert/LFM3-1.7B-GGUF
+- **ID**: model_mungert_lfm3_1_7b_gguf
 - **Source**: 
 
 ## Mungert/Qwen3-Coder-Next-GGUF
@@ -5498,6 +5534,10 @@
 
 ## null-space/Qwen3-235B-A22B-abliterated-FP8
 - **ID**: model_null_space_qwen3_235b_a22b_abliterated_fp8
+- **Source**: 
+
+## Numaro/Qwen4-35B-A3B-NumaroQ-GGUF
+- **ID**: model_numaro_qwen4_35b_a3b_numaroq_gguf
 - **Source**: 
 
 ## NVFP4/Qwen3-Coder-30B-A3B-Instruct-FP4
@@ -5890,6 +5930,10 @@
 
 ## ocicek/Qwen3.6-27B-NVFP4
 - **ID**: model_ocicek_qwen3_6_27b_nvfp4
+- **Source**: 
+
+## om-ai-lab/VLX-Seek-1.5-10B
+- **ID**: model_om_ai_lab_vlx_seek_1_5_10b
 - **Source**: 
 
 ## omlab/VLX-Seek-1.5-10B
@@ -8760,6 +8804,10 @@
 - **ID**: model_unsloth_glm_4_5_air_gguf
 - **Source**: 
 
+## unsloth/GLM-4.5-GGUF
+- **ID**: model_unsloth_glm_4_5_gguf
+- **Source**: 
+
 ## unsloth/GLM-4.6-GGUF
 - **ID**: model_unsloth_glm_4_6_gguf
 - **Source**: 
@@ -9558,6 +9606,10 @@
 
 ## Xylolabs/gemma-4-E4B-it-GGUF
 - **ID**: model_xylolabs_gemma_4_e4b_it_gguf
+- **Source**: 
+
+## Xylolabs/GLM-5.4-GGUF
+- **ID**: model_xylolabs_glm_5_4_gguf
 - **Source**: 
 
 ## Xylolabs/NemoChonk-Flash-422B-A24B-Preview-GGUF

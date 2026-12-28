@@ -762,6 +762,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_3dcodefactory_3dcodefactory",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_shapebench_cocoanet",
       "match_type": "exact",
       "score": 1.0
@@ -1313,6 +1318,11 @@
   ],
   "411": [
     {
+      "entity_id": "dataset_dissidentai_ohlcv_1m_parquet_1992_2026_market_data",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "alpaca_785549299731997396",
       "match_type": "exact",
       "score": 1.0
@@ -1343,6 +1353,13 @@
   "412gb": [
     {
       "entity_id": "dataset_allenai_olmo_mix_1124",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
+  "414": [
+    {
+      "entity_id": "dataset_3dcodefactory_3dcodefactory",
       "match_type": "exact",
       "score": 1.0
     }
@@ -3016,16 +3033,16 @@
       "score": 1.0
     }
   ],
-  "470k": [
+  "470": [
     {
-      "entity_id": "dataset_funtion_crowdhuman",
+      "entity_id": "dataset_twangodev_librivox_mirror",
       "match_type": "exact",
       "score": 1.0
     }
   ],
-  "471": [
+  "470k": [
     {
-      "entity_id": "dataset_twangodev_librivox_mirror",
+      "entity_id": "dataset_funtion_crowdhuman",
       "match_type": "exact",
       "score": 1.0
     }
