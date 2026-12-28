@@ -224,7 +224,8 @@
   ],
   "abliterated": [
     "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
   ],
   "abliteration": [
     "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF"
@@ -1048,6 +1049,9 @@
   "base_model:IFM/K2-Horizon-7B": [
     "hf_OsaurusAI_Diplodocus-preview-GGUF"
   ],
+  "base_model:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": [
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
+  ],
   "base_model:LiquidAI/LFM2.5-24B-A2B": [
     "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF",
     "hf_DavidAU_LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF"
@@ -1145,6 +1149,9 @@
   ],
   "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1017": [
     "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF"
+  ],
+  "base_model:ego-ai/Gemma-4-31B-Persona-Voice": [
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF"
   ],
   "base_model:empero-ai/Qwen3.8-35B-A3B-Distill": [
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF"
@@ -1249,6 +1256,9 @@
   "base_model:quantized:IFM/K2-Horizon-7B": [
     "hf_OsaurusAI_Diplodocus-preview-GGUF"
   ],
+  "base_model:quantized:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": [
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
+  ],
   "base_model:quantized:LiquidAI/LFM2.5-24B-A2B": [
     "hf_DavidAU_LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF"
   ],
@@ -1298,6 +1308,9 @@
   ],
   "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1017": [
     "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF"
+  ],
+  "base_model:quantized:ego-ai/Gemma-4-31B-Persona-Voice": [
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF"
   ],
   "base_model:quantized:empero-ai/Qwen3.8-35B-A3B-Distill": [
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF"
@@ -1436,6 +1449,9 @@
   "cc-news": [
     "hf_ds_69be6056f46b7dff732d8c53"
   ],
+  "character": [
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF"
+  ],
   "chat": [
     "hf_Qwen_Qwen2-1.5B-Instruct",
     "hf_Qwen_Qwen2.5-0.5B-Instruct",
@@ -1570,6 +1586,7 @@
     "hf_deepseek-ai_DeepSeek-V4.1-Flash",
     "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
     "hf_ds_65c1411cd4c3b8dff2e5e33c",
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
     "hf_farbodtavakkoli_OTel-2.0-LLM-31B-IT",
@@ -2160,9 +2177,11 @@
     "hf_Qwen_Qwen2.5-1.5B-Instruct",
     "hf_Qwen_Qwen2.5-3B-Instruct",
     "hf_Qwen_Qwen2.5-7B-Instruct",
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_TinyLlama_TinyLlama-1.1B-Chat-v1.0",
     "hf_antirez_deepseek-v4-gguf",
     "hf_distilbert_distilgpt2",
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
     "hf_facebook_opt-125m",
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
@@ -2241,6 +2260,7 @@
     "hf_deepseek-ai_DeepSeek-V4.1-Flash",
     "hf_distilbert_distilgpt2",
     "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
     "hf_farbodtavakkoli_OTel-2.0-LLM-31B-IT",
@@ -2646,6 +2666,7 @@
     "hf_google_gemma-3-1b-it"
   ],
   "gemma4": [
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF",
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
     "hf_farbodtavakkoli_OTel-2.0-LLM-31B-IT",
     "hf_farbodtavakkoli_OTel-LLM-E4B-IT",
@@ -2685,8 +2706,10 @@
     "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_OsaurusAI_Diplodocus-preview-GGUF",
     "hf_Qwen_Qwen3-4B-GGUF",
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_antirez_deepseek-v4-gguf",
     "hf_deepreinforce-ai_Ornith-1.0-9B-GGUF",
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
     "hf_joshuaswarren_SelfForge-35B",
@@ -2783,6 +2806,7 @@
   ],
   "gsq": [
     "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF"
   ],
   "h100": [
@@ -2844,6 +2868,9 @@
   "human-scene-interaction": [
     "hf_ds_6a68e4ea0c35d2a3ed8c033e"
   ],
+  "humanlike": [
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF"
+  ],
   "humanoid": [
     "hf_ds_6abf27cf538879d81e0ea733"
   ],
@@ -2886,6 +2913,7 @@
     "hf_DavidAU_LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF",
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
     "hf_OsaurusAI_Diplodocus-preview-GGUF",
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF",
     "hf_joshuaswarren_SelfForge-35B",
     "hf_peasantsmith_GLM-5.3-Flash-Maya-GGUF",
     "hf_turintech_Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
@@ -5530,6 +5558,7 @@
     "hf_Qwen_Qwen3-Embedding-8B",
     "hf_Qwen_Qwen3-Reranker-0.6B",
     "hf_Qwen_Qwen3-Reranker-4B",
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_TinyLlama_TinyLlama-1.1B-Chat-v1.0",
     "hf_distilbert_distilgpt2",
     "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
@@ -5571,6 +5600,7 @@
     "hf_ds_6a7609d6663f80dd30d388fc",
     "hf_ds_6ab65a7f909092518dca860f",
     "hf_ds_6ae993485240eb6b7ac68d30",
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
     "hf_farbodtavakkoli_OTel-2.0-LLM-31B-IT",
@@ -5851,6 +5881,9 @@
   "live-updated": [
     "hf_ds_69b53151d3cc52f95d53bcbb"
   ],
+  "livekit": [
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF"
+  ],
   "llama": [
     "hf_HuggingFaceTB_SmolLM2-135M",
     "hf_HuggingFaceTB_SmolLM2-135M-Instruct",
@@ -5867,6 +5900,7 @@
     "hf_meta-llama_Llama-3.2-1B-Instruct"
   ],
   "llama-cpp": [
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_prism-ml_Bonsai-27B-gguf",
     "hf_prism-ml_Ternary-Bonsai-2-27B-gguf",
     "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF"
@@ -5876,6 +5910,7 @@
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
     "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_OsaurusAI_Diplodocus-preview-GGUF",
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
     "hf_prism-ml_Bonsai-27B-gguf",
@@ -6020,9 +6055,11 @@
     "hf_mistralai_Mistral-7B-Instruct-v0.2"
   ],
   "mixed-precision": [
-    "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF"
+    "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
   ],
   "mixture-of-experts": [
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_antirez_deepseek-v4-gguf",
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
     "hf_peasantsmith_GLM-5.3-Flash-Maya-GGUF"
@@ -6347,6 +6384,7 @@
     "hf_DavidAU_LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF",
     "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
     "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_antirez_deepseek-v4-gguf",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
     "hf_joshuaswarren_SelfForge-35B",
@@ -6368,6 +6406,7 @@
   ],
   "mtp": [
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_nvidia_NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
     "hf_prism-ml_Ternary-Bonsai-2.5-27B-GGUF",
     "hf_strata-engine_Qwen4-35B-A3B-Strata"
@@ -6615,6 +6654,9 @@
   ],
   "phi3_v": [
     "hf_microsoft_Phi-3.5-vision-instruct"
+  ],
+  "phone-call": [
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF"
   ],
   "physical": [
     "hf_ds_6a622c79b2821966cdd3c17a"
@@ -6870,6 +6912,7 @@
   ],
   "qwen4": [
     "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_joshuaswarren_SelfForge-35B",
     "hf_strata-engine_Qwen4-35B-A3B-Strata"
   ],
@@ -6879,6 +6922,7 @@
   ],
   "rco": [
     "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF"
   ],
   "react": [
@@ -6972,6 +7016,7 @@
     "hf_Qwen_Qwen3-Reranker-0.6B",
     "hf_Qwen_Qwen3-Reranker-4B",
     "hf_RadixArk_Kimi-K3-DSpark",
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_TinyLlama_TinyLlama-1.1B-Chat-v1.0",
     "hf_antirez_deepseek-v4-gguf",
     "hf_deepreinforce-ai_Ornith-1.0-9B-GGUF",
@@ -7027,6 +7072,7 @@
     "hf_ds_64d670b5050438e3b95356bf",
     "hf_ds_64edb45c5c9245397fc83a26",
     "hf_ds_65036d0869558920757dd01e",
+    "hf_ds_655376c3925944a4e4be85fb",
     "hf_ds_655c982e29cdfd1284e696f5",
     "hf_ds_657d7797bc9bceccf9d6f273",
     "hf_ds_657f09ec3e3b5bea663e53c3",
@@ -7121,6 +7167,7 @@
     "hf_ds_68affd4c9e92d6d7ab470166",
     "hf_ds_68b209361fda17d2b03263e4",
     "hf_ds_68b39036631546df1cfe0cba",
+    "hf_ds_68b6ef3c4e300caaf522bf37",
     "hf_ds_68beb76057ea4f948c293200",
     "hf_ds_68c6d459d95ef41da81c9b41",
     "hf_ds_68d19889ef48faaef08b8710",
@@ -7298,6 +7345,7 @@
     "hf_ds_6b04cc4a3ab8d264f17862ae",
     "hf_ds_6b12cb77c35445edffde9b69",
     "hf_ds_6b2091e67e6b6edf8047b7ac",
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
     "hf_facebook_opt-125m",
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
@@ -7412,7 +7460,8 @@
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit"
   ],
   "roleplay": [
-    "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+    "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF"
   ],
   "routing": [
     "hf_CMSManhattan_JiRackUltra_1b"
@@ -7708,6 +7757,7 @@
     "hf_ds_66293ead0326d8c0fc899ac0",
     "hf_ds_68251f06823e816aeea2d9dc",
     "hf_ds_68b39036631546df1cfe0cba",
+    "hf_ds_698c9e10c98ef9ef0a6f27b3",
     "hf_ds_699243aa8be5bf8321adfd86",
     "hf_ds_69b0d60653fc22f5d5d3c07f",
     "hf_ds_69f638c8ebff1de2d6753093",
@@ -7752,7 +7802,6 @@
     "hf_ds_68aefe4b74c4af3424207d2d",
     "hf_ds_6954cdff0a36f347a9b323fd",
     "hf_ds_696dc1fee7a76925b95bba1d",
-    "hf_ds_698c9e10c98ef9ef0a6f27b3",
     "hf_ds_6993525c8be5bf8321bcc775",
     "hf_ds_69af8aeeec432ae4abac9fd4",
     "hf_ds_69b88a6588bd4bd1a08adb79",
@@ -7908,6 +7957,9 @@
   ],
   "speech-commands": [
     "hf_ds_6835c1a1f7b44d5d5071e8b2"
+  ],
+  "speech-to-speech": [
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF"
   ],
   "spreadsheets": [
     "hf_OsaurusAI_Diplodocus-preview-GGUF"
@@ -8310,6 +8362,9 @@
   "tensor-parallel": [
     "hf_kindlingai_glm-5.3-exlr8-k2-k3-k4"
   ],
+  "tensor-transplant": [
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
+  ],
   "tensorboard": [
     "hf_HuggingFaceTB_SmolLM2-135M-Instruct"
   ],
@@ -8384,6 +8439,7 @@
     "hf_Qwen_Qwen3-Reranker-0.6B",
     "hf_Qwen_Qwen3-Reranker-4B",
     "hf_RadixArk_Kimi-K3-DSpark",
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_TinyLlama_TinyLlama-1.1B-Chat-v1.0",
     "hf_antirez_deepseek-v4-gguf",
     "hf_deepreinforce-ai_Ornith-1.0-9B-GGUF",
@@ -8398,6 +8454,7 @@
     "hf_distilbert_distilgpt2",
     "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
     "hf_ds_64edb45c5c9245397fc83a26",
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
     "hf_facebook_opt-125m",
     "hf_farbodtavakkoli_OTel-2.0-Decision-26B-A4B-4bit",
@@ -8684,7 +8741,8 @@
     "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
     "hf_Andycurrent_Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_GGUF",
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
-    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
+    "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
   ],
   "unsloth": [
     "hf_unsloth_Ornith-1.5-122B-GGUF",
@@ -8757,10 +8815,14 @@
     "hf_openai_gpt-oss-20b"
   ],
   "voice": [
-    "hf_ds_67d6c9b5ba56e14eeb14fab6"
+    "hf_ds_67d6c9b5ba56e14eeb14fab6",
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF"
   ],
   "voice-acting": [
     "hf_ds_6a589a522b06fed92d136d43"
+  ],
+  "voice-agent": [
+    "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF"
   ],
   "voice-antispoofing": [
     "hf_ds_67d6c9b5ba56e14eeb14fab6"
@@ -8817,6 +8879,7 @@
     "hf_DavidAU_LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF",
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
     "hf_Qwen_Qwen-72B",
+    "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_nvidia_NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
     "hf_openbmb_MiniCPM5-2B",
     "hf_zai-org_GLM-4.7-Flash",

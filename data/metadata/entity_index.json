@@ -372340,6 +372340,41 @@
     "local_path": "models/redhatai/hf_RedHatAI_sarvam-30b-FP8-dynamic.json"
   },
   {
+    "id": "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+    "title": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+    "category": "text-generation",
+    "source": "Hugging Face",
+    "tags": [
+      "abliterated",
+      "base_model:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "base_model:quantized:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "en",
+      "gguf",
+      "gsq",
+      "license:apache-2.0",
+      "llama-cpp",
+      "mixed-precision",
+      "mixture-of-experts",
+      "moe",
+      "mtp",
+      "qwen4",
+      "rco",
+      "region:us",
+      "tensor-transplant",
+      "text-generation",
+      "uncensored",
+      "zh"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+    "local_path": "models/sc117/hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF.json"
+  },
+  {
     "id": "hf_Salesforce_codegen-350M-mono",
     "title": "Salesforce/codegen-350M-mono",
     "category": "text-generation",
@@ -376088,6 +376123,23 @@
     "local_path": "datasets/eleutherai/hf_ds_65036d0869558920757dd01e.json"
   },
   {
+    "id": "hf_ds_655376c3925944a4e4be85fb",
+    "title": "atom-in-the-universe/bild-deduped-4",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "region:us"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/atom-in-the-universe/bild-deduped-4",
+    "local_path": "datasets/atom-in-the-universe/hf_ds_655376c3925944a4e4be85fb.json"
+  },
+  {
     "id": "hf_ds_655c982e29cdfd1284e696f5",
     "title": "hallucinations-leaderboard/results",
     "category": "dataset",
@@ -378731,6 +378783,23 @@
     "local_path": "datasets/ryanmarten/hf_ds_68b39036631546df1cfe0cba.json"
   },
   {
+    "id": "hf_ds_68b6ef3c4e300caaf522bf37",
+    "title": "behavior-1k/zipped-datasets",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "region:us"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/behavior-1k/zipped-datasets",
+    "local_path": "datasets/behavior-1k/hf_ds_68b6ef3c4e300caaf522bf37.json"
+  },
+  {
     "id": "hf_ds_68beb76057ea4f948c293200",
     "title": "lioooox/T2I-CoReBench-Images",
     "category": "dataset",
@@ -379423,7 +379492,7 @@
       "model-evaluation",
       "multilingual",
       "region:us",
-      "size_categories:n<1K",
+      "size_categories:1K<n<10K",
       "source_datasets:original",
       "task_categories:other"
     ],
@@ -393320,6 +393389,42 @@
     "links": {},
     "source_url": "https://huggingface.co/echarlaix/tiny-random-PhiForCausalLM",
     "local_path": "models/echarlaix/hf_echarlaix_tiny-random-PhiForCausalLM.json"
+  },
+  {
+    "id": "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF",
+    "title": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+    "category": "text-generation",
+    "source": "Hugging Face",
+    "tags": [
+      "base_model:ego-ai/Gemma-4-31B-Persona-Voice",
+      "base_model:quantized:ego-ai/Gemma-4-31B-Persona-Voice",
+      "character",
+      "conversational",
+      "en",
+      "endpoints_compatible",
+      "gemma4",
+      "gguf",
+      "humanlike",
+      "imatrix",
+      "license:apache-2.0",
+      "livekit",
+      "llama.cpp",
+      "phone-call",
+      "region:us",
+      "roleplay",
+      "speech-to-speech",
+      "text-generation",
+      "voice",
+      "voice-agent"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+    "local_path": "models/ego-ai/hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF.json"
   },
   {
     "id": "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",

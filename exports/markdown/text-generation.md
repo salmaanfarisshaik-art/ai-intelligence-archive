@@ -1823,6 +1823,12 @@
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/RedHatAI/sarvam-30b-FP8-dynamic](https://huggingface.co/RedHatAI/sarvam-30b-FP8-dynamic)
 
+## SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF
+- **ID**: hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF
+- **Source**: Hugging Face
+- **URL**: [https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF)
+- **Tags**: abliterated, base_model:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF, base_model:quantized:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF, en, gguf, gsq, license:apache-2.0, llama-cpp, mixed-precision, mixture-of-experts, moe, mtp, qwen4, rco, region:us, tensor-transplant, text-generation, uncensored, zh
+
 ## Salesforce/codegen-350M-mono
 - **ID**: hf_Salesforce_codegen-350M-mono
 - **Source**: Hugging Face
@@ -2634,6 +2640,12 @@
 - **ID**: hf_echarlaix_tiny-random-PhiForCausalLM
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/echarlaix/tiny-random-PhiForCausalLM](https://huggingface.co/echarlaix/tiny-random-PhiForCausalLM)
+
+## ego-ai/Gemma-4-31B-Persona-Voice-GGUF
+- **ID**: hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF
+- **Source**: Hugging Face
+- **URL**: [https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF)
+- **Tags**: base_model:ego-ai/Gemma-4-31B-Persona-Voice, base_model:quantized:ego-ai/Gemma-4-31B-Persona-Voice, character, conversational, en, endpoints_compatible, gemma4, gguf, humanlike, imatrix, license:apache-2.0, livekit, llama.cpp, phone-call, region:us, roleplay, speech-to-speech, text-generation, voice, voice-agent
 
 ## empero-ai/Qwen3.8-35B-A3B-Distill-GGUF
 - **ID**: hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF

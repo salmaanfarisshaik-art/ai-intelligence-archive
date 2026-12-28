@@ -262,6 +262,12 @@
 - **URL**: [https://huggingface.co/datasets/EleutherAI/hendrycks_math](https://huggingface.co/datasets/EleutherAI/hendrycks_math)
 - **Tags**: format:parquet, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, modality:text, region:us, size_categories:10K<n<100K
 
+## atom-in-the-universe/bild-deduped-4
+- **ID**: hf_ds_655376c3925944a4e4be85fb
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/atom-in-the-universe/bild-deduped-4](https://huggingface.co/datasets/atom-in-the-universe/bild-deduped-4)
+- **Tags**: region:us
+
 ## hallucinations-leaderboard/results
 - **ID**: hf_ds_655c982e29cdfd1284e696f5
 - **Source**: HuggingFace Datasets
@@ -826,6 +832,12 @@
 - **URL**: [https://huggingface.co/datasets/ryanmarten/OpenThoughts-1k-sample](https://huggingface.co/datasets/ryanmarten/OpenThoughts-1k-sample)
 - **Tags**: arxiv:2506.04178, format:parquet, library:datasets, library:mlcroissant, library:pandas, library:polars, modality:text, region:us, size_categories:1K<n<10K
 
+## behavior-1k/zipped-datasets
+- **ID**: hf_ds_68b6ef3c4e300caaf522bf37
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/behavior-1k/zipped-datasets](https://huggingface.co/datasets/behavior-1k/zipped-datasets)
+- **Tags**: region:us
+
 ## lioooox/T2I-CoReBench-Images
 - **ID**: hf_ds_68beb76057ea4f948c293200
 - **Source**: HuggingFace Datasets
@@ -992,7 +1004,7 @@
 - **ID**: hf_ds_698c9e10c98ef9ef0a6f27b3
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/evaleval/EEE_datastore](https://huggingface.co/datasets/evaleval/EEE_datastore)
-- **Tags**: annotations_creators:found, annotations_creators:machine-generated, arxiv:2606.14516, benchmarks, evalevalai, evaluation, format:parquet, leaderboards, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, meta-evaluation, modality:text, model-evaluation, multilingual, region:us, size_categories:n<1K, source_datasets:original, task_categories:other
+- **Tags**: annotations_creators:found, annotations_creators:machine-generated, arxiv:2606.14516, benchmarks, evalevalai, evaluation, format:parquet, leaderboards, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, meta-evaluation, modality:text, model-evaluation, multilingual, region:us, size_categories:1K<n<10K, source_datasets:original, task_categories:other
 
 ## sjkhfuk/rdp
 - **ID**: hf_ds_6990e1d8b5d312712696ef21

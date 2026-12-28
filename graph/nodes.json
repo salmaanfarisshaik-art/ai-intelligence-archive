@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:52:00.275919+00:00",
+  "generated_at": "2026-12-28T13:55:34.105089+00:00",
   "generated_by": "AI Intelligence Archive",
   "generator_phase": "phase_5",
   "nodes": [
@@ -160360,6 +160360,11 @@
     },
     {
       "category": "text-generation",
+      "id": "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+      "label": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
+    },
+    {
+      "category": "text-generation",
       "id": "hf_Salesforce_codegen-350M-mono",
       "label": "Salesforce/codegen-350M-mono"
     },
@@ -161380,6 +161385,11 @@
     },
     {
       "category": "dataset",
+      "id": "hf_ds_655376c3925944a4e4be85fb",
+      "label": "atom-in-the-universe/bild-deduped-4"
+    },
+    {
+      "category": "dataset",
       "id": "hf_ds_655c982e29cdfd1284e696f5",
       "label": "hallucinations-leaderboard/results"
     },
@@ -161847,6 +161857,11 @@
       "category": "dataset",
       "id": "hf_ds_68b39036631546df1cfe0cba",
       "label": "ryanmarten/OpenThoughts-1k-sample"
+    },
+    {
+      "category": "dataset",
+      "id": "hf_ds_68b6ef3c4e300caaf522bf37",
+      "label": "behavior-1k/zipped-datasets"
     },
     {
       "category": "dataset",
@@ -167737,6 +167752,11 @@
       "category": "text-generation",
       "id": "hf_echarlaix_tiny-random-PhiForCausalLM",
       "label": "echarlaix/tiny-random-PhiForCausalLM"
+    },
+    {
+      "category": "text-generation",
+      "id": "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF",
+      "label": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF"
     },
     {
       "category": "text-generation",
@@ -481510,5 +481530,5 @@
     }
   ],
   "schema_version": "1.0",
-  "total_nodes": 96301
+  "total_nodes": 96305
 }

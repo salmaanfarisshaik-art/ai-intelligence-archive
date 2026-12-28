@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 96301
+**Total Entities Tracked**: 96305
 
 ## Category Distribution
 
@@ -12,9 +12,9 @@
 - **cs.CV**: 2321
 - **news**: 1542
 - **cs.AI**: 1385
-- **dataset**: 1315
+- **dataset**: 1317
 - **cs.CL**: 1310
-- **text-generation**: 1030
+- **text-generation**: 1032
 - **cs.LG**: 852
 - **cs.RO**: 361
 - **cs.CR**: 155
@@ -111,9 +111,9 @@
 - **Stanford Alpaca**: 52000
 - ****: 33078
 - **ArXiv**: 7168
-- **Hugging Face**: 2038
+- **Hugging Face**: 2040
 - **OpenAI Blog**: 1511
-- **HuggingFace Datasets**: 315
+- **HuggingFace Datasets**: 317
 - **GitHub Trending**: 60
 - **BAIR Blog**: 31
 - **Backend**: 10
@@ -153,37 +153,37 @@
 
 ## Top Tags
 
-- **region:us**: 423
+- **region:us**: 427
 - **library:datasets**: 134
 - **library:mlcroissant**: 134
 - **modality:text**: 114
-- **text-generation**: 110
+- **text-generation**: 112
 - **language:en**: 104
-- **license:apache-2.0**: 97
-- **endpoints_compatible**: 92
-- **conversational**: 89
+- **license:apache-2.0**: 99
+- **endpoints_compatible**: 93
+- **conversational**: 90
 - **library:polars**: 85
 - **safetensors**: 83
 - **transformers**: 80
 - **format:parquet**: 67
 - **license:mit**: 65
 - **modality:image**: 49
+- **en**: 43
 - **library:dask**: 43
 - **library:pandas**: 43
 - **task_categories:text-generation**: 42
-- **en**: 41
 - **text-generation-inference**: 41
 - **license:other**: 40
 - **modality:tabular**: 38
-- **size_categories:n<1K**: 37
+- **size_categories:n<1K**: 36
 - **size_categories:100K<n<1M**: 32
 - **deploy:azure**: 31
 - **deploy:sagemaker**: 31
 - **size_categories:10K<n<100K**: 31
 - **eval-results**: 30
 - **modality:video**: 30
+- **gguf**: 29
 - **license:cc-by-4.0**: 29
-- **gguf**: 27
 - **enterprise**: 25
 - **qwen3**: 23
 - **task_categories:robotics**: 23
@@ -195,7 +195,7 @@
 - **api**: 16
 - **fp8**: 16
 - **license:odc-by**: 16
-- **size_categories:1K<n<10K**: 15
+- **size_categories:1K<n<10K**: 16
 - **source_datasets:original**: 15
 - **modality:audio**: 14
 - **multilinguality:monolingual**: 14
