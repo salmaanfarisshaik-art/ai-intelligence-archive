@@ -1088,7 +1088,7 @@
 - **ID**: hf_ds_69b0d60653fc22f5d5d3c07f
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/agibot-world/AgiBotWorld2026](https://huggingface.co/datasets/agibot-world/AgiBotWorld2026)
-- **Tags**: agibot, dual-arm, embodied-ai, format:imagefolder, imitation-learning, language:en, lerobot, library:datasets, library:lerobot, library:mlcroissant, license:cc-by-nc-sa-4.0, modality:image, modality:video, real-world, region:us, size_categories:100K<n<1M, task_categories:robotics
+- **Tags**: agibot, dual-arm, embodied-ai, imitation-learning, language:en, lerobot, license:cc-by-nc-sa-4.0, real-world, region:us, size_categories:1K<n<10K, task_categories:robotics
 
 ## chuhaojie/MELD
 - **ID**: hf_ds_69b169093bb915e5a938f797

@@ -379767,19 +379767,13 @@
       "agibot",
       "dual-arm",
       "embodied-ai",
-      "format:imagefolder",
       "imitation-learning",
       "language:en",
       "lerobot",
-      "library:datasets",
-      "library:lerobot",
-      "library:mlcroissant",
       "license:cc-by-nc-sa-4.0",
-      "modality:image",
-      "modality:video",
       "real-world",
       "region:us",
-      "size_categories:100K<n<1M",
+      "size_categories:1K<n<10K",
       "task_categories:robotics"
     ],
     "links": {
@@ -407015,6 +407009,26 @@
     "links": {},
     "source_url": "",
     "local_path": "models/hletrd/model_hletrd_hy4_flash_uncensored_gguf.json"
+  },
+  {
+    "id": "model_hletrd_nemochonk_flash_422b_a24b_preview_uncensored_gguf",
+    "title": "hletrd/NemoChonk-Flash-422B-A24B-Preview-Uncensored-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/hletrd/model_hletrd_nemochonk_flash_422b_a24b_preview_uncensored_gguf.json"
+  },
+  {
+    "id": "model_hletrd_nemochonk_nano_95b_a7b_preview_uncensored_gguf",
+    "title": "hletrd/NemoChonk-Nano-95B-A7B-Preview-Uncensored-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/hletrd/model_hletrd_nemochonk_nano_95b_a7b_preview_uncensored_gguf.json"
   },
   {
     "id": "model_hmellor_ilama_3_2_1b",

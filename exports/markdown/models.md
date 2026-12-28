@@ -2852,6 +2852,14 @@
 - **ID**: model_hletrd_hy4_flash_uncensored_gguf
 - **Source**: 
 
+## hletrd/NemoChonk-Flash-422B-A24B-Preview-Uncensored-GGUF
+- **ID**: model_hletrd_nemochonk_flash_422b_a24b_preview_uncensored_gguf
+- **Source**: 
+
+## hletrd/NemoChonk-Nano-95B-A7B-Preview-Uncensored-GGUF
+- **ID**: model_hletrd_nemochonk_nano_95b_a7b_preview_uncensored_gguf
+- **Source**: 
+
 ## hmellor/Ilama-3.2-1B
 - **ID**: model_hmellor_ilama_3_2_1b
 - **Source**: 
