@@ -8715,14 +8715,38 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "license:mit",
+      "african-languages",
+      "code",
+      "language:am",
+      "language:ar",
+      "language:en",
+      "language:es",
+      "language:fr",
+      "language:ha",
+      "language:hi",
+      "language:id",
+      "language:mg",
+      "language:ms",
+      "language:pt",
+      "language:so",
+      "language:sw",
+      "language:tr",
+      "language:ur",
+      "license:other",
       "modality:tabular",
       "modality:text",
+      "multilingual",
+      "multilinguality:multilingual",
+      "pre-tokenized",
+      "pretraining",
       "region:us",
-      "size_categories:n<1K"
+      "size_categories:n<1K",
+      "task_categories:text-generation"
     ],
     "links": {
-      "related_models": [],
+      "related_models": [
+        "datasets/jinofy-corp"
+      ],
       "related_papers": [],
       "related_datasets": [],
       "related_tools": []

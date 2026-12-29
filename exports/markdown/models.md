@@ -492,6 +492,10 @@
 - **ID**: model_arnir0_tiny_llm
 - **Source**: 
 
+## ARRANCORE/DFlash2-Muse-Glimmer-1.5-30B-LowVRAM
+- **ID**: model_arrancore_dflash2_muse_glimmer_1_5_30b_lowvram
+- **Source**: 
+
 ## Asilarkness/DiffuRefill-1B
 - **ID**: model_asilarkness_diffurefill_1b
 - **Source**: 
@@ -538,6 +542,10 @@
 
 ## AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF
 - **ID**: model_atomicchat_glm_5_4_uncensored_gsq_rco_gguf
+- **Source**: 
+
+## AtomicChat/Hy4.1-flash-Uncensored-GGUF
+- **ID**: model_atomicchat_hy4_1_flash_uncensored_gguf
 - **Source**: 
 
 ## AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF
@@ -3492,6 +3500,10 @@
 - **ID**: model_jaython_qwen4_35b_a3b_fp8_uncensored
 - **Source**: 
 
+## jdziat/Inkling-2-Mini-QTIP-FLUTE-BITCOS-GGUF
+- **ID**: model_jdziat_inkling_2_mini_qtip_flute_bitcos_gguf
+- **Source**: 
+
 ## JetBrains/Mellum2-12B-A2.5B-Instruct-GGUF-Q4_K_M
 - **ID**: model_jetbrains_mellum2_12b_a2_5b_instruct_gguf_q4_k_m
 - **Source**: 
@@ -3748,12 +3760,20 @@
 - **ID**: model_kujirachan_hy4_1_flash_chips_abliterated_gguf
 - **Source**: 
 
+## Kujirachan/Hy4.1-flash-GSQ-RCO-CHiPS-Abliterated-GGUF
+- **ID**: model_kujirachan_hy4_1_flash_gsq_rco_chips_abliterated_gguf
+- **Source**: 
+
 ## Kujirachan/Inkling-2-Mini-CHiPS-Abliterated-GGUF
 - **ID**: model_kujirachan_inkling_2_mini_chips_abliterated_gguf
 - **Source**: 
 
 ## Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF
 - **ID**: model_kujirachan_muse_glimmer_1_5_30b_chips_abliterated_gguf
+- **Source**: 
+
+## Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF
+- **ID**: model_kujirachan_muse_glimmer_1_5_30b_chips_abliterated_v2_gguf
 - **Source**: 
 
 ## Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-GGUF
@@ -4434,6 +4454,10 @@
 
 ## LoyalAI/loyal-6gb
 - **ID**: model_loyalai_loyal_6gb
+- **Source**: 
+
+## LoyalAI/Loyal-Puli-1.5-30B-GGUF
+- **ID**: model_loyalai_loyal_puli_1_5_30b_gguf
 - **Source**: 
 
 ## LoyalAI/Underdog-Saluki-27B-1.0
@@ -6396,6 +6420,10 @@
 - **ID**: model_patrickbdevaney_glm_5_3_flash_reap50_gguf
 - **Source**: 
 
+## PatriotOSS/Patriot-Nemotron-Cascade-3-30B-A3B-GGUF
+- **ID**: model_patriotoss_patriot_nemotron_cascade_3_30b_a3b_gguf
+- **Source**: 
+
 ## pbatra/DeepSeek-R1-Distill-Qwen-14B-GGUF
 - **ID**: model_pbatra_deepseek_r1_distill_qwen_14b_gguf
 - **Source**: 
@@ -7464,6 +7492,10 @@
 - **ID**: model_rcorvohan_qwen3_5_122b_a10b_opus_reasoning_gguf
 - **Source**: 
 
+## reactive-security/qwen4-reactive-redteam
+- **ID**: model_reactive_security_qwen4_reactive_redteam
+- **Source**: 
+
 ## ReadyArt/Dark-Craving-26B-A4B-v3.0-GGUF
 - **ID**: model_readyart_dark_craving_26b_a4b_v3_0_gguf
 - **Source**: 
@@ -7856,6 +7888,10 @@
 - **ID**: model_sc117_agents_a1_uncensored_mtp_apex_gguf
 - **Source**: 
 
+## SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF
+- **ID**: model_sc117_minicpm5_15b_a2_5b_abliterated_fit_gguf
+- **Source**: 
+
 ## SC117/Ornith-1.0-35B-Heretic-MTP-APEX-GGUF
 - **ID**: model_sc117_ornith_1_0_35b_heretic_mtp_apex_gguf
 - **Source**: 
@@ -8172,6 +8208,10 @@
 - **ID**: model_swiss_ai_apertus_v1_5_8b
 - **Source**: 
 
+## synthetic0x/Nemotron-Labs-Cascade-3-30B-A3B-Heretic-GGUF
+- **ID**: model_synthetic0x_nemotron_labs_cascade_3_30b_a3b_heretic_gguf
+- **Source**: 
+
 ## syvai/plapre-nano
 - **ID**: model_syvai_plapre_nano
 - **Source**: 
@@ -8342,6 +8382,10 @@
 
 ## TheBloke/wizardLM-7B-HF
 - **ID**: model_thebloke_wizardlm_7b_hf
+- **Source**: 
+
+## thelamapi/next-70b-i1-GGUF
+- **ID**: model_thelamapi_next_70b_i1_gguf
 - **Source**: 
 
 ## therickcain/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
@@ -9630,6 +9674,10 @@
 
 ## Xylolabs/NemoChonk-Nano-95B-A7B-Preview-Uncensored-GGUF
 - **ID**: model_xylolabs_nemochonk_nano_95b_a7b_preview_uncensored_gguf
+- **Source**: 
+
+## Xylolabs/Nemotron-Labs-Cascade-3-30B-A3B-GGUF
+- **ID**: model_xylolabs_nemotron_labs_cascade_3_30b_a3b_gguf
 - **Source**: 
 
 ## Xylolabs/Ornith-1.5-9B-GGUF

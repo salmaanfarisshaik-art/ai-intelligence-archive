@@ -681,6 +681,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_amirtrader_yahoofinance
+- **Source**: 
+
+## 
 - **ID**: dataset_amirveyseh_acronym_identification
 - **Source**: 
 
@@ -698,6 +702,10 @@
 
 ## 
 - **ID**: dataset_amurbear_suda_400k
+- **Source**: 
+
+## 
+- **ID**: dataset_amzyst1_cad_steps
 - **Source**: 
 
 ## 
@@ -1269,6 +1277,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_autosheet_autosheetbench
+- **Source**: 
+
+## 
 - **ID**: dataset_avalab_allo_ava
 - **Source**: 
 
@@ -1486,6 +1498,10 @@
 
 ## 
 - **ID**: dataset_benediktkol_ddos
+- **Source**: 
+
+## 
+- **ID**: dataset_benjamin_paine_free_music_archive_full
 - **Source**: 
 
 ## 
@@ -1797,7 +1813,15 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_bunqi_oanda_us2000usd_us_russ_2000
+- **Source**: 
+
+## 
 - **ID**: dataset_bunqi_oanda_us30usd_us_wall_st_30
+- **Source**: 
+
+## 
+- **ID**: dataset_bunqi_oanda_usdcad_usdcad
 - **Source**: 
 
 ## 
@@ -8409,6 +8433,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_mistralai_emmi_wing
+- **Source**: 
+
+## 
 - **ID**: dataset_mito0o852_ohlcv_1m
 - **Source**: 
 
@@ -10717,6 +10745,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_rimrafadii_respin_iisc
+- **Source**: 
+
+## 
 - **ID**: dataset_ringowrw97_airzoo_real
 - **Source**: 
 
@@ -10802,6 +10834,10 @@
 
 ## 
 - **ID**: dataset_rogerdehe_klines_binance
+- **Source**: 
+
+## 
+- **ID**: dataset_rogerdehe_klines_bybit
 - **Source**: 
 
 ## 
@@ -11086,6 +11122,10 @@
 
 ## 
 - **ID**: dataset_scaleai_swe_bench_pro
+- **Source**: 
+
+## 
+- **ID**: dataset_scallions_seaice_obs
 - **Source**: 
 
 ## 
@@ -12489,6 +12529,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_ujin_song_pexels_image_1m
+- **Source**: 
+
+## 
 - **ID**: dataset_umtri_matpredict
 - **Source**: 
 
@@ -13662,6 +13706,10 @@
 
 ## 
 - **ID**: dataset_zhicao_egoforce
+- **Source**: 
+
+## 
+- **ID**: dataset_zhixuli_libero_perm
 - **Source**: 
 
 ## 

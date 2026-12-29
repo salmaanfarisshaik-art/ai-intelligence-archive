@@ -2,8 +2,8 @@
 # Repository Integrity Report
 
 **Status:** unhealthy
-**Generated:** 2026-12-29T14:44:30.014102+00:00
-**Warnings:** 7670
+**Generated:** 2026-12-29T21:45:01.448683+00:00
+**Warnings:** 7671
 **Errors:** 331
 
 ## Issues
@@ -7854,6 +7854,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/lerobot
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/spark-school
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/google
+- **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/jinofy-corp
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/Hydromancer
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/LingYu-Robotics
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/DAGroup-PKU

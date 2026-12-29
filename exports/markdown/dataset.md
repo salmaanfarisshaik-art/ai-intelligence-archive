@@ -1820,7 +1820,7 @@
 - **ID**: hf_ds_6ad48fac2b4bd6a9513925c4
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/jinofy-corp/jora_corpus2_tokenized_128k](https://huggingface.co/datasets/jinofy-corp/jora_corpus2_tokenized_128k)
-- **Tags**: license:mit, modality:tabular, modality:text, region:us, size_categories:n<1K
+- **Tags**: african-languages, code, language:am, language:ar, language:en, language:es, language:fr, language:ha, language:hi, language:id, language:mg, language:ms, language:pt, language:so, language:sw, language:tr, language:ur, license:other, modality:tabular, modality:text, multilingual, multilinguality:multilingual, pre-tokenized, pretraining, region:us, size_categories:n<1K, task_categories:text-generation
 
 ## sjkhfuk1/foffo
 - **ID**: hf_ds_6ad73b2611ffd4dabac49e74
