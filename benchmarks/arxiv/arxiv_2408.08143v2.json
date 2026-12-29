@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2408.08143v2",
+  "schema_version": "1.0",
+  "name": "Unlearnable Examples Detection via Iterative Filtering",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2408.08143v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CR",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2408.08143v2",
+    "updated": "2026-12-27T11:50:06Z",
+    "published": "2024-08-15T13:26:13Z",
+    "title": "Unlearnable Examples Detection via Iterative Filtering",
+    "summary": "Deep neural networks are proven to be vulnerable to data poisoning attacks. Recently, a specific type of data poisoning attack known as availability attacks has led to the failure of data utilization for model learning by adding imperceptible perturbations to images. Consequently, it is quite beneficial and challenging to detect poisoned samples, also known as Unlearnable Examples (UEs), from a mixed dataset. In response, we propose an Iterative Filtering approach for UEs identification. This method leverages the distinction between the inherent semantic mapping rules and shortcuts, without the need for any additional information. We verify that when training a classifier on a mixed dataset containing both UEs and clean data, the model tends to quickly adapt to the UEs compared to the clean data. Due to the accuracy gaps between training with clean/poisoned samples, we employ a model to misclassify clean samples while correctly identifying the poisoned ones. The incorporation of additional classes and iterative refinement enhances the model's ability to differentiate between clean and poisoned samples. Extensive experiments demonstrate the superiority of our method over state-of-the-art detection approaches across various attacks, datasets, and poison ratios, significantly reducing the Half Total Error Rate (HTER) compared to existing methods.",
+    "primary_category": "cs.CR"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T11:50:06Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2408.08143v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -90,3 +90,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.37656v1](http://arxiv.org/abs/2612.37656v1)
 
+## Coalitional strategic abilities and coordination in concurrent multi-player games
+- **ID**: arxiv_2612.43472v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43472v1](http://arxiv.org/abs/2612.43472v1)
+

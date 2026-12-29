@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.43540v1",
+  "schema_version": "1.0",
+  "name": "What Do Correct Answers Reveal About Multi-Hop Visual Reasoning? A Controlled Benchmark with Verifiable Intermediate States",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.43540v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.43540v1",
+    "updated": "2026-12-27T13:21:59Z",
+    "published": "2026-12-27T13:21:59Z",
+    "title": "What Do Correct Answers Reveal About Multi-Hop Visual Reasoning? A Controlled Benchmark with Verifiable Intermediate States",
+    "summary": "Two sequences of visual decisions can lead to the same answer. How often does a model answer correctly despite reporting a wrong intermediate value? We introduce a benchmark of 5,877 questions spanning photographs, Python screenshots and digital circuits. An executable graph lets us test which observations constrain the answer and verify intermediate values in a single response. For programs and circuits, we vary computational depth on a fixed image. We evaluate five models on 1,050 held-out questions. Of 4,406 responses with correct answers on the original images, 372 (8.4%) contain an explicit intermediate error. Final accuracy exceeds 90% on both Python and circuits. Requiring evidence for every specified intermediate value yields full-state accuracies of 92.8% and 79.3%, respectively. In both domains, the gap between final and full-state accuracy grows as questions about the same image become deeper.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T13:21:59Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.43540v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

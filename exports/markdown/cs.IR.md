@@ -345,3 +345,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.35420v1](http://arxiv.org/abs/2612.35420v1)
 
+## Decision Models in Web Crawling: A Case Study on Low-Resource Languages
+- **ID**: arxiv_2612.43458v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43458v1](http://arxiv.org/abs/2612.43458v1)
+

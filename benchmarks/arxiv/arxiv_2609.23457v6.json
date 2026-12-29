@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2609.23457v6",
+  "schema_version": "1.0",
+  "name": "RLVR$^{2}$: Reinforcement Learning with Verifiable Rubric-based Ranking",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2609.23457v6",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2609.23457v6",
+    "updated": "2026-12-27T12:47:38Z",
+    "published": "2026-09-20T08:34:28Z",
+    "title": "RLVR$^{2}$: Reinforcement Learning with Verifiable Rubric-based Ranking",
+    "summary": "RLVR is expanding from tasks with relatively well-defined correctness signals, such as mathematics and code, toward multifaceted quality requirements, where quality is typically specified by multi-dimensional rubrics rather than a single criterion. Since policy optimization generally consumes one scalar per rollout, rubric-based RL pipelines must map multiple criterion scores into a scalar reward. This aggregation step is often treated as score scaling, although it implicitly determines how different quality dimensions trade off during training. A prevailing practice normalizes each criterion and takes a linear aggregation, which implicitly assumes that cardinal score differences are comparable across criteria and that gains on one criterion can compensate for failures on another---assumptions that are unreliable when rubric criteria are semantically heterogeneous. We propose Reinforcement Learning with Verifiable Rubric-based Ranking (RLVR^{2}), a verifiable ranking paradigm for rubric-based RLVR. For each criterion, RLVR^{2} converts rubric scores into criterion-specific within-group ordinal outcomes and recovers a finite, zero-centered latent utility via regularized Bradley--Terry estimation over the resulting within-group comparison matrix; these utilities are then fused and paired with hierarchical quality-level gating (RLVR^{2}+) to enforce non-compensatory requirements in a single policy-optimization signal. By retaining only within-group ordering and discarding raw score magnitudes, RLVR^{2} separates criterion importance from arbitrary rubric scales while concentrating learning signal on criteria with active variance. Evaluated across three model scales and 15 benchmarks spanning six capability dimensions, RLVR^{2} and RLVR^{2}+ consistently outperform representative rubric-based RLVR baselines and achieve the best overall performance at every scale.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T12:47:38Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2609.23457v6"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.43546v1",
+  "schema_version": "1.0",
+  "name": "Quantum Heavy-Tailed Bandits: Improved Dimension Dependence and Lower Bounds",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.43546v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.43546v1",
+    "updated": "2026-12-27T13:31:50Z",
+    "published": "2026-12-27T13:31:50Z",
+    "title": "Quantum Heavy-Tailed Bandits: Improved Dimension Dependence and Lower Bounds",
+    "summary": "We study stochastic multi-armed and linear bandits with heavy-tailed rewards under quantum access. The learner chooses one action at a time and accesses a quantum procedure representing that action's reward distribution, which it can run forwards and backwards to estimate the expected reward. Assume that the reward $Y_a$ associated with each action $a$ satisfies $\\mathbb{E}|Y_a|^{1+α}\\le 1$, where $α\\in(0,1]$. For $K$ arms and a budget of $T$ oracle queries, with $T$ at least a constant multiple of $K$, we achieve regret $\\widetilde O\\!\\left(K^{2α/(1+α)}T^{(1-α)/(1+α)}\\right)$ and prove a lower bound matching up to logarithmic factors. This improves the linear dependence on $K$ in Wu et al. (2023) whenever $α<1$. For $d$-dimensional linear bandits with $T\\ge d$, we obtain the same exponent in $T$, with dimension dependence $d^{1/2+α/(1+α)}$ for finite action sets and $d^{1/2+2α/(1+α)}$ for general compact action sets. The finite-action bound depends only logarithmically on the number of actions; the compact-action result assumes access to routines for experimental design and linear optimization. These results improve the quadratic dimension dependence of Wu et al. (2023) over their established range $α\\in[1/3,1]$ and extend regret guarantees to the full range $α\\in(0,1]$. The improvements come from jointly allocating estimation queries across actions and reconstructing linear rewards from a small set of representative actions. We also establish worst-case lower bounds for linear bandits and extend the analysis to bounded central moments. Numerical simulations illustrate the theoretical trade-offs.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T13:31:50Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.43546v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

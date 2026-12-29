@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.43471v1",
+  "schema_version": "1.0",
+  "name": "LumiOmini: Spatially-Grounded Interactive Lighting Editing for Indoor Images",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.43471v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.43471v1",
+    "updated": "2026-12-27T11:43:50Z",
+    "published": "2026-12-27T11:43:50Z",
+    "title": "LumiOmini: Spatially-Grounded Interactive Lighting Editing for Indoor Images",
+    "summary": "Interactive lighting design requires direct and precise control over the spatial placement and photometric properties of light sources. However, existing image editing methods struggle to translate user-specified lighting adjustments into spatially coherent and consistent changes in scene appearance. We present LumiOmini, a unified framework for spatially grounded, interactive lighting editing from a single indoor image. At its core, LumiOmini employs Multi-Plane Light Irradiance (MPLI), a physically motivated representation that translates light position, color, and intensity into spatially structured illumination fields, providing a unified interface for continuous and compositional lighting control. To establish the correspondence between MPLI and illuminated scene appearance, we jointly train light-conditioned image generation and editing within a shared generative model. We further introduce MPLI-Aware Continuous Control Training, which incorporates consecutive lighting states, MPLI-guided noise initialization, and fixture-region supervision to improve control responsiveness and preserve fixture appearance across successive edits. To support learning and evaluation, we construct Lumi-47K, an indoor relighting dataset comprising paired lighting edits and continuous lighting trajectories, and introduce the Indoor Lighting Control Benchmark (ILCBench), covering both single-image editing and continuous control. Extensive experiments on ILCBench demonstrate the effectiveness of LumiOmini in spatially grounded lighting manipulation, achieving accurate control over light position, color, and intensity while maintaining visual fidelity and consistency across successive lighting adjustments.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T11:43:50Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.43471v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

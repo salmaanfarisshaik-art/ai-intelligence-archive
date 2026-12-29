@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2307.06260v2",
+  "schema_version": "1.0",
+  "name": "UGCANet: A Unified Global Context-Aware Transformer-based Network with Feature Alignment for Endoscopic Image Analysis",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2307.06260v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2307.06260v2",
+    "updated": "2026-12-27T11:38:58Z",
+    "published": "2023-07-12T16:01:56Z",
+    "title": "UGCANet: A Unified Global Context-Aware Transformer-based Network with Feature Alignment for Endoscopic Image Analysis",
+    "summary": "Automatic and accurate detection and segmentation of lesions in gastrointestinal (GI) endoscopy is essential for the early diagnosis of GI diseases, especially cancer. A typical workflow involves three tasks: anatomical site classification, lesion classification, and lesion segmentation. Deep learning models have achieved promising results on each of these tasks individually. However, few models perform all of them in a single system. Existing models are also limited in representing contextual features at multiple scales and in generalizing to new data. This paper presents UGCANet, a unified deep neural network based on the Transformer architecture that performs these tasks simultaneously and can also be applied to polyp segmentation in the lower GI tract. UGCANet combines three components: the powerful MiT backbone, a new global context-aware module that models relationships within and between groups of feature channels, and a feature alignment block that improves segmentation near object boundaries. We evaluate UGCANet on five public polyp datasets and one upper GI dataset. It obtains the highest mDice among the compared methods on all five polyp test sets. On the upper GI dataset, it reaches an accuracy of 98.46% in anatomical site classification and a higher Dice score than the multi-task EndoUNet baseline on all five lesion types.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T11:38:58Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2307.06260v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

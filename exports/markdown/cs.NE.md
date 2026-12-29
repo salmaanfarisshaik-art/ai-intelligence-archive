@@ -60,3 +60,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25084v1](http://arxiv.org/abs/2612.25084v1)
 
+## Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers
+- **ID**: arxiv_2612.43551v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43551v1](http://arxiv.org/abs/2612.43551v1)
+

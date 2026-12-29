@@ -590,3 +590,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.39703v1](http://arxiv.org/abs/2612.39703v1)
 
+## 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements
+- **ID**: arxiv_2612.41291v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41291v2](http://arxiv.org/abs/2612.41291v2)
+

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.43536v1",
+  "schema_version": "1.0",
+  "name": "Can Frozen Vision-Language Models Improve Their Own Image Quality Rankings?",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.43536v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.43536v1",
+    "updated": "2026-12-27T13:19:49Z",
+    "published": "2026-12-27T13:19:49Z",
+    "title": "Can Frozen Vision-Language Models Improve Their Own Image Quality Rankings?",
+    "summary": "A frozen vision-language model can assess image quality by comparing photographs with descriptions of good and poor quality, yet its scores may overlook quality differences that its visual features capture. Can the model recover this information from its own imperfect predictions? Our insight is to hold scene content constant and let the model rank versions of the same photograph separately for each distortion type. In SC^2, we take the visual feature difference between the highest- and lowest-scoring versions in each group and pool these differences across scenes to refine the scoring direction. Without training, human ratings or pristine references, SC^2 improves mean rank correlation with human judgments across five databases for all eight encoders. Providing the distortion order makes little difference on average, whereas mixing scenes removes over half the calibration gain. Code: https://github.com/xiangjieSui/SC2-IQA.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T13:19:49Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.43536v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

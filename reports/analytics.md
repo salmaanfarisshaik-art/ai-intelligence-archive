@@ -1,44 +1,44 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 96322
+**Total Entities Tracked**: 96378
 
 ## Category Distribution
 
 - **skills**: 31000
 - **prompts**: 27178
 - **instruction_tuning**: 21000
-- **datasets**: 3441
+- **datasets**: 3447
 - **models**: 2475
-- **cs.CV**: 2321
+- **cs.CV**: 2339
 - **news**: 1542
-- **cs.AI**: 1385
+- **cs.AI**: 1394
 - **dataset**: 1318
-- **cs.CL**: 1310
+- **cs.CL**: 1314
 - **text-generation**: 1032
-- **cs.LG**: 852
+- **cs.LG**: 861
 - **cs.RO**: 361
-- **cs.CR**: 155
-- **cs.SE**: 118
-- **cs.IR**: 69
-- **cs.HC**: 63
+- **cs.CR**: 157
+- **cs.SE**: 119
+- **cs.IR**: 70
+- **cs.HC**: 64
 - **tool**: 60
 - **cs.SD**: 57
 - **cs.CY**: 47
 - **cs.MA**: 35
-- **eess.IV**: 32
+- **eess.IV**: 34
 - **quant-ph**: 26
 - **stat.ML**: 22
 - **eess.AS**: 21
 - **cs.DB**: 19
-- **cs.GT**: 18
+- **cs.GT**: 19
 - **cs.GR**: 16
 - **API**: 15
 - **cs.DC**: 14
 - **cs.AR**: 13
+- **cs.NE**: 13
 - **cs.NI**: 13
 - **math.OC**: 13
 - **cs.IT**: 12
-- **cs.NE**: 12
 - **stat.ME**: 11
 - **Backend**: 10
 - **Database**: 10
@@ -85,6 +85,7 @@
 - **astro-ph.EP**: 1
 - **astro-ph.HE**: 1
 - **astro-ph.SR**: 1
+- **cond-mat.dis-nn**: 1
 - **cond-mat.soft**: 1
 - **cs.DM**: 1
 - **cs.PF**: 1
@@ -109,8 +110,8 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 33094
-- **ArXiv**: 7168
+- ****: 33100
+- **ArXiv**: 7218
 - **Hugging Face**: 2040
 - **OpenAI Blog**: 1511
 - **HuggingFace Datasets**: 318
@@ -154,29 +155,29 @@
 ## Top Tags
 
 - **region:us**: 428
-- **library:datasets**: 136
-- **library:mlcroissant**: 136
-- **modality:text**: 115
+- **library:datasets**: 134
+- **library:mlcroissant**: 134
+- **modality:text**: 114
 - **text-generation**: 112
 - **language:en**: 104
 - **license:apache-2.0**: 99
 - **endpoints_compatible**: 93
 - **conversational**: 90
-- **library:polars**: 86
+- **library:polars**: 85
 - **safetensors**: 83
 - **transformers**: 80
-- **format:parquet**: 68
+- **format:parquet**: 67
 - **license:mit**: 65
-- **modality:image**: 50
-- **library:dask**: 44
+- **modality:image**: 49
 - **en**: 43
+- **library:dask**: 43
 - **library:pandas**: 43
 - **task_categories:text-generation**: 42
 - **text-generation-inference**: 41
 - **license:other**: 40
-- **modality:tabular**: 39
-- **size_categories:n<1K**: 36
-- **size_categories:100K<n<1M**: 33
+- **modality:tabular**: 38
+- **size_categories:n<1K**: 35
+- **size_categories:100K<n<1M**: 32
 - **size_categories:10K<n<100K**: 32
 - **deploy:azure**: 31
 - **deploy:sagemaker**: 31
@@ -196,10 +197,10 @@
 - **fp8**: 16
 - **license:odc-by**: 16
 - **source_datasets:original**: 15
-- **modality:audio**: 14
 - **multilinguality:monolingual**: 14
 - **pytorch**: 14
 - **size_categories:100M<n<1B**: 14
 - **size_categories:10M<n<100M**: 14
 - **size_categories:1K<n<10K**: 14
 - **format:json**: 13
+- **modality:3d**: 13

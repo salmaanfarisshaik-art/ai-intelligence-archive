@@ -520,6 +520,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.01189v3](http://arxiv.org/abs/2605.01189v3)
 
+## EngiAgent: Fully Connected Coordination of LLM Agents for Solving Open-ended Engineering Problems with Feasible Solutions
+- **ID**: arxiv_2605.02289v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.02289v2](http://arxiv.org/abs/2605.02289v2)
+
 ## First-Order Efficiency for Probabilistic Value Estimation via A Statistical Viewpoint
 - **ID**: arxiv_2605.02827v2
 - **Source**: ArXiv
@@ -1134,6 +1139,11 @@
 - **ID**: arxiv_2607.04590v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.04590v2](http://arxiv.org/abs/2607.04590v2)
+
+## PCBWorld: A Benchmark Environment for Engine-Grounded PCB Routing Automation
+- **ID**: arxiv_2607.05915v6
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.05915v6](http://arxiv.org/abs/2607.05915v6)
 
 ## Doomed from the Start: Early Abort of LLM Agent Episodes via a Recall-Controlled Probe Cascade
 - **ID**: arxiv_2607.06503v2
@@ -3850,6 +3860,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.34241v2](http://arxiv.org/abs/2609.34241v2)
 
+## PersonaManifold: Revealing and Exploiting Curved Geometry in LLM Persona Representations
+- **ID**: arxiv_2609.34571v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.34571v2](http://arxiv.org/abs/2609.34571v2)
+
 ## From Migration to Calibration: Preserving Agent Capabilities across Models, Jurisdictions, and Scale
 - **ID**: arxiv_2609.35149v2
 - **Source**: ArXiv
@@ -5024,6 +5039,11 @@
 - **ID**: arxiv_2610.40589v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.40589v1](http://arxiv.org/abs/2610.40589v1)
+
+## Capability-Grounded Agentic Planning
+- **ID**: arxiv_2610.41040v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.41040v2](http://arxiv.org/abs/2610.41040v2)
 
 ## TradeWar: A Benchmark for Execution-Grounded Trade Negotiation with Adaptive LLM Agents
 - **ID**: arxiv_2610.42004v1
@@ -6285,6 +6305,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.12373v3](http://arxiv.org/abs/2612.12373v3)
 
+## Unlocking Global Latent Workspaces at Scale for Naturalistic Multimodal Datasets
+- **ID**: arxiv_2612.13190v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.13190v3](http://arxiv.org/abs/2612.13190v3)
+
 ## NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction
 - **ID**: arxiv_2612.13547v1
 - **Source**: ArXiv
@@ -6924,4 +6949,24 @@
 - **ID**: arxiv_2612.41435v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.41435v1](http://arxiv.org/abs/2612.41435v1)
+
+## PCBA-Bench: Can Language-Model Agents Design Circuit Boards That Work?
+- **ID**: arxiv_2612.43456v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43456v1](http://arxiv.org/abs/2612.43456v1)
+
+## RightCall: Routing Agentic Vision by Track Record, Not Tool Descriptions
+- **ID**: arxiv_2612.43463v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43463v1](http://arxiv.org/abs/2612.43463v1)
+
+## The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots
+- **ID**: arxiv_2612.43528v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43528v1](http://arxiv.org/abs/2612.43528v1)
+
+## Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization
+- **ID**: arxiv_2612.43545v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43545v1](http://arxiv.org/abs/2612.43545v1)
 

@@ -1050,6 +1050,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.29224v2](http://arxiv.org/abs/2605.29224v2)
 
+## Rethinking Stepwise Model Routing: A Cost-Efficient Table Reasoning Perspective
+- **ID**: arxiv_2605.29319v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.29319v3](http://arxiv.org/abs/2605.29319v3)
+
 ## PhoneWorld: From Real-App Trajectories to Dynamic and Verifiable Environments for Phone-Use Agents
 - **ID**: arxiv_2605.29486v4
 - **Source**: ArXiv
@@ -2834,6 +2839,11 @@
 - **ID**: arxiv_2608.25449v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.25449v2](http://arxiv.org/abs/2608.25449v2)
+
+## Unfolding Scientific Papers: Reconstructing the Writing Process of Whole Documents for Continued Pretraining
+- **ID**: arxiv_2608.25826v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.25826v3](http://arxiv.org/abs/2608.25826v3)
 
 ## Lost but not erased: Finding traces of a forgotten language in neural speech models
 - **ID**: arxiv_2608.25976v1
@@ -6549,4 +6559,14 @@
 - **ID**: arxiv_2612.41450v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.41450v1](http://arxiv.org/abs/2612.41450v1)
+
+## Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations
+- **ID**: arxiv_2612.43503v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43503v1](http://arxiv.org/abs/2612.43503v1)
+
+## CroTab: Cross-Rendering Self-Distillation for Robust Table Reasoning
+- **ID**: arxiv_2612.43552v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43552v1](http://arxiv.org/abs/2612.43552v1)
 

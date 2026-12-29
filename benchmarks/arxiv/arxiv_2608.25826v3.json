@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2608.25826v3",
+  "schema_version": "1.0",
+  "name": "Unfolding Scientific Papers: Reconstructing the Writing Process of Whole Documents for Continued Pretraining",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2608.25826v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2608.25826v3",
+    "updated": "2026-12-27T12:56:01Z",
+    "published": "2026-08-26T14:06:29Z",
+    "title": "Unfolding Scientific Papers: Reconstructing the Writing Process of Whole Documents for Continued Pretraining",
+    "summary": "Recent work augments short passages with reasoning inferred from the finished text to improve data efficiency and performance on reasoning tasks. We ask whether a similar approach helps language models learn to write from whole documents. To answer this, we unfold 1.8M arXiv papers into writing trajectories for continued pretraining (CPT). Each trajectory pairs the cleaned sections and abstract (preserved verbatim) with an inferred writing request, a global plan, and deliberations on how to present each section. Three generators (4B, 9B, and 27B) yield around 60B tokens each. We train Qwen2.5-7B on 30B tokens of trajectories or plain text from the same paper pool, plus 20B tokens of general text. Trajectories cover roughly half as many papers, but after identical supervised fine-tuning (SFT), every trajectory model outperforms the plain-paper baseline on average across four writing benchmarks under all three LLM judges. Averaged across judges, gains are largest for 4B on every benchmark, reaching 4.05 points overall versus 1.92 for 9B and 2.44 for 27B. Generating the corpus with 4B takes just 14% of 27B's GPU time. Building on the same idea, we also derive 215K SFT examples and build a benchmark of 2,940 academic writing tasks with rubrics and checklists.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T12:56:01Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2608.25826v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

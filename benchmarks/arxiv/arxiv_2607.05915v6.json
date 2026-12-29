@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2607.05915v6",
+  "schema_version": "1.0",
+  "name": "PCBWorld: A Benchmark Environment for Engine-Grounded PCB Routing Automation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2607.05915v6",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2607.05915v6",
+    "updated": "2026-12-27T12:31:27Z",
+    "published": "2026-07-07T07:09:46Z",
+    "title": "PCBWorld: A Benchmark Environment for Engine-Grounded PCB Routing Automation",
+    "summary": "PCB routing is the task of connecting the nets of a board with copper traces under strict design rules, yet learning-based methods still lag behind rule-based routers. We introduce PCBWorld, an open-source engine-grounded PCB routing environment built on KiCad, an electronic design automation (EDA) engine. As a human engineer does, agents in PCBWorld interactively route a board through the engine's native operations, guided by its Design Rule Check (DRC) feedback. The environment supports both RL and tool-using LLM agents. Alongside the environment, PCBWorld-Bench provides three board datasets in the native .kicad_pcb format, two controllable synthetic generators and 679 real open-source boards. It scores any completed board with eight engine-checked evaluation metrics, regardless of the routing method. In our experiments, PPO achieved higher routability than grid-action RL policies on fine grids, and interactive LLM agents outperformed open-loop baselines on clean pass. An RL policy trained only on synthetic boards transferred zero-shot to real boards, achieving clean pass rates comparable to Freerouting's on small boards but falling behind on larger boards.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T12:31:27Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2607.05915v6"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

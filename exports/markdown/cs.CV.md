@@ -15,6 +15,16 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2305.08810v2](http://arxiv.org/abs/2305.08810v2)
 
+## UGCANet: A Unified Global Context-Aware Transformer-based Network with Feature Alignment for Endoscopic Image Analysis
+- **ID**: arxiv_2307.06260v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2307.06260v2](http://arxiv.org/abs/2307.06260v2)
+
+## Cosine Similarity Knowledge Distillation for Individual Class Information Transfer
+- **ID**: arxiv_2311.14307v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2311.14307v2](http://arxiv.org/abs/2311.14307v2)
+
 ## DAPL: Integration of Positive and Negative Descriptions in Text-Based Person Search
 - **ID**: arxiv_2405.07459v4
 - **Source**: ArXiv
@@ -24,6 +34,11 @@
 - **ID**: arxiv_2405.09707v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2405.09707v2](http://arxiv.org/abs/2405.09707v2)
+
+## MoDGS: Dynamic Gaussian Splatting from Casually-captured Monocular Videos with Depth Priors
+- **ID**: arxiv_2406.00434v5
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2406.00434v5](http://arxiv.org/abs/2406.00434v5)
 
 ## VGGHeads: 3D Multi Head Alignment with a Large-Scale Synthetic Dataset
 - **ID**: arxiv_2407.18245v3
@@ -400,6 +415,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2510.03348v5](http://arxiv.org/abs/2510.03348v5)
 
+## MonitorVLM:A Vision Language Framework for Safety Violation Detection in Mining Operations
+- **ID**: arxiv_2510.03666v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2510.03666v4](http://arxiv.org/abs/2510.03666v4)
+
 ## Exploring Instruction Data Quality for Explainable Image Quality Assessment
 - **ID**: arxiv_2510.03880v2
 - **Source**: ArXiv
@@ -545,6 +565,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2512.00911v2](http://arxiv.org/abs/2512.00911v2)
 
+## A Large-Scale Benchmark for Source-Free Test-Time Adaptation in Medical Image Segmentation
+- **ID**: arxiv_2512.02497v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2512.02497v2](http://arxiv.org/abs/2512.02497v2)
+
 ## DM3D: Dynamic Mamba via Offset-Guided Feature Resampling for Point Cloud Understanding
 - **ID**: arxiv_2512.03424v4
 - **Source**: ArXiv
@@ -589,6 +614,11 @@
 - **ID**: arxiv_2512.06438v4
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2512.06438v4](http://arxiv.org/abs/2512.06438v4)
+
+## MultiMotion: Multi Subject Video Motion Transfer via Video Diffusion Transformer
+- **ID**: arxiv_2512.07500v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2512.07500v3](http://arxiv.org/abs/2512.07500v3)
 
 ## LiDAS: Lighting-driven Dynamic Active Sensing for Nighttime Perception
 - **ID**: arxiv_2512.08912v2
@@ -1380,6 +1410,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.22581v2](http://arxiv.org/abs/2605.22581v2)
 
+## VINS-120K: Ultra High-Resolution Image Editing with A Large-Scale Dataset
+- **ID**: arxiv_2605.23518v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.23518v2](http://arxiv.org/abs/2605.23518v2)
+
 ## Recursive Block-Diagonal Coupling for Resource-Efficient Training of Vision Models
 - **ID**: arxiv_2605.23656v2
 - **Source**: ArXiv
@@ -2004,6 +2039,11 @@
 - **ID**: arxiv_2606.25483v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.25483v2](http://arxiv.org/abs/2606.25483v2)
+
+## SSMNBench: Diagnosing Image-based Cross-View Human-Object Understanding via Single-View Sufficiency and Multi-View Necessity
+- **ID**: arxiv_2606.25634v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.25634v2](http://arxiv.org/abs/2606.25634v2)
 
 ## FracEvent: Event-Camera Simulation via Fractional-Relaxation Pixel Dynamics
 - **ID**: arxiv_2606.26636v4
@@ -3534,6 +3574,11 @@
 - **ID**: arxiv_2608.09931v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.09931v1](http://arxiv.org/abs/2608.09931v1)
+
+## 4D-WAM: 4D Consistent World Modeling for Autonomous Driving
+- **ID**: arxiv_2608.10107v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.10107v2](http://arxiv.org/abs/2608.10107v2)
 
 ## Beyond Fixed Luminance: Towards Panchromatic and Orthochromatic Image Colorization
 - **ID**: arxiv_2608.10798v2
@@ -6029,6 +6074,11 @@
 - **ID**: arxiv_2609.38123v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.38123v1](http://arxiv.org/abs/2609.38123v1)
+
+## HelixWorld: A Real-time Interactive Audio-Visual World Model
+- **ID**: arxiv_2609.38123v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.38123v2](http://arxiv.org/abs/2609.38123v2)
 
 ## CLeaR: A Unified Framework for Resolving the Leakage-Degradation Dilemma in Style Transfer
 - **ID**: arxiv_2609.38136v1
@@ -11210,6 +11260,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.32816v2](http://arxiv.org/abs/2612.32816v2)
 
+## Frontier vision-language models match specialised models on chest X-rays and locate findings better
+- **ID**: arxiv_2612.33094v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33094v2](http://arxiv.org/abs/2612.33094v2)
+
 ## ContAff: Measuring Interaction Responsiveness in Contact-Aligned 3D Affordance Grounding
 - **ID**: arxiv_2612.33503v1
 - **Source**: ArXiv
@@ -11470,6 +11525,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.38659v2](http://arxiv.org/abs/2612.38659v2)
 
+## ConWise-FT: Fine-Tuning and Blending the Image Projector for Few-Shot Biomedical VLM Adaptation
+- **ID**: arxiv_2612.39196v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39196v2](http://arxiv.org/abs/2612.39196v2)
+
 ## On the Transmission of Image Quality Cues in Vision Encoders
 - **ID**: arxiv_2612.39597v1
 - **Source**: ArXiv
@@ -11604,4 +11664,34 @@
 - **ID**: arxiv_2612.41457v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.41457v1](http://arxiv.org/abs/2612.41457v1)
+
+## LumiOmini: Spatially-Grounded Interactive Lighting Editing for Indoor Images
+- **ID**: arxiv_2612.43471v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43471v1](http://arxiv.org/abs/2612.43471v1)
+
+## PolarityVQA: A Diagnostic Benchmark and Reliability-Aware Protocol for Multi-Object Attribute Binding in Text-to-Image Evaluation
+- **ID**: arxiv_2612.43493v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43493v1](http://arxiv.org/abs/2612.43493v1)
+
+## Min-CAM: Minimal Spatially and Spectrally Sufficient Explanations Using Classifier Activation Matching
+- **ID**: arxiv_2612.43506v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43506v1](http://arxiv.org/abs/2612.43506v1)
+
+## Does Synthesized Audio Help Action Recognition Beyond Its Predicted Label?
+- **ID**: arxiv_2612.43522v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43522v1](http://arxiv.org/abs/2612.43522v1)
+
+## Can Frozen Vision-Language Models Improve Their Own Image Quality Rankings?
+- **ID**: arxiv_2612.43536v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43536v1](http://arxiv.org/abs/2612.43536v1)
+
+## What Do Correct Answers Reveal About Multi-Hop Visual Reasoning? A Controlled Benchmark with Verifiable Intermediate States
+- **ID**: arxiv_2612.43540v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43540v1](http://arxiv.org/abs/2612.43540v1)
 

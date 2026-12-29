@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.43506v1",
+  "schema_version": "1.0",
+  "name": "Min-CAM: Minimal Spatially and Spectrally Sufficient Explanations Using Classifier Activation Matching",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.43506v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.43506v1",
+    "updated": "2026-12-27T12:28:20Z",
+    "published": "2026-12-27T12:28:20Z",
+    "title": "Min-CAM: Minimal Spatially and Spectrally Sufficient Explanations Using Classifier Activation Matching",
+    "summary": "Vision models often learn multiple decision rules for a given input, and in many cases their predictions can be sustained by only a very small subset of the available evidence. In this paper, we introduce Min-CAM, a post-hoc framework that formulates explanation generation as a constrained inverse problem: given an observed image and a frozen classifier, it seeks the smallest input-supported evidence that preserves the model's decision and internal computation, while suppressing distracting information. We formulate Min-CAM in two complementary representation domains: the spatial domain, where it identifies minimal sufficient pixel subsets, and the spectral domain, where it identifies minimal sufficient Fourier components. On a balanced 2,000-image subset of ILSVRC2012, Min-CAM retains on average only 3.90% of the spatial evidence and 3.95% of the spectral evidence across the evaluated model categories. Compared with the prior state-of-the-art sufficient-explanation method DD-CAM, spatial Min-CAM reduces retained evidence by 81.5% on average and reduces Average Drop from 0.1278 to 0.0050, a 96.1% reduction. Spectral Min-CAM further reduces Average Drop to 0.0011, a 99.1% reduction, while increasing Average Drop in Deletion from 0.4424 to 0.7779, a 75.8% increase in the necessity-oriented deletion score. We further introduce a joint spectral--spatial formulation that minimizes evidence across both domains simultaneously. On shape--texture cue-conflict images, the joint explanations reveal architecture-dependent sufficient representations, with ViT-B/16 preserving its decisions using substantially less spatial and spectral evidence than ResNet-18 while maintaining comparable or better fidelity. Overall, the results show that minimal sufficient evidence is both representation- and architecture-dependent.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T12:28:20Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.43506v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

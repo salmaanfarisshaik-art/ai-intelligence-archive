@@ -5,6 +5,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2205.06947v3](http://arxiv.org/abs/2205.06947v3)
 
+## Learning Lossless Compression for High Bit-Depth Volumetric Medical Image
+- **ID**: arxiv_2410.17814v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2410.17814v2](http://arxiv.org/abs/2410.17814v2)
+
 ## SAS: Segment Anything Small for Ultrasound -- A Non-Generative Data Augmentation Technique for Robust Deep Learning in Ultrasound Imaging
 - **ID**: arxiv_2503.05916v2
 - **Source**: ArXiv
@@ -139,6 +144,11 @@
 - **ID**: arxiv_2611.21532v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.21532v1](http://arxiv.org/abs/2611.21532v1)
+
+## Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding
+- **ID**: arxiv_2612.06503v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.06503v2](http://arxiv.org/abs/2612.06503v2)
 
 ## ExtentPVT: Lesion-Size Coverage as a Correctable Determinant of Cross-Centre Generalisation in Polyp Segmentation
 - **ID**: arxiv_2612.08902v2

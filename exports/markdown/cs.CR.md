@@ -15,6 +15,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2404.02138v7](http://arxiv.org/abs/2404.02138v7)
 
+## Unlearnable Examples Detection via Iterative Filtering
+- **ID**: arxiv_2408.08143v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2408.08143v2](http://arxiv.org/abs/2408.08143v2)
+
 ## The Feasibility of Topic-Based Watermarking on Academic Peer Reviews
 - **ID**: arxiv_2505.21636v3
 - **Source**: ArXiv
@@ -774,4 +779,9 @@
 - **ID**: arxiv_2612.41397v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.41397v1](http://arxiv.org/abs/2612.41397v1)
+
+## EGAT-KAN: Edge-Aware Graph Attention Kolmogorov-Arnold Network for Intrusion Detection
+- **ID**: arxiv_2612.43469v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43469v1](http://arxiv.org/abs/2612.43469v1)
 

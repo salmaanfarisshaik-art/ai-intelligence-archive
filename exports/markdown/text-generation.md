@@ -3130,7 +3130,7 @@
 - **ID**: hf_joshuaswarren_SelfForge-35B
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/joshuaswarren/SelfForge-35B](https://huggingface.co/joshuaswarren/SelfForge-35B)
-- **Tags**: base_model:Qwen/Qwen4-35B-A3B, base_model:adapter:Qwen/Qwen4-35B-A3B, code, coding, conversational, cuda, en, endpoints_compatible, gguf, imatrix, license:apache-2.0, local-ai, lora, moe, qwen4, region:us, safetensors, self-improving, text-generation
+- **Tags**: base_model:Qwen/Qwen4-35B-A3B, base_model:adapter:Qwen/Qwen4-35B-A3B, code, coding, conversational, cuda, en, endpoints_compatible, gen8.2, gguf, imatrix, license:apache-2.0, local-ai, lora, mlx, moe, qwen4, region:us, safetensors, self-improving, selfforge, text-generation
 
 ## kaitchup/Phi-3-mini-4k-instruct-gptq-4bit
 - **ID**: hf_kaitchup_Phi-3-mini-4k-instruct-gptq-4bit

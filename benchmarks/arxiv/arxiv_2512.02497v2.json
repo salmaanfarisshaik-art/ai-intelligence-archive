@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2512.02497v2",
+  "schema_version": "1.0",
+  "name": "A Large-Scale Benchmark for Source-Free Test-Time Adaptation in Medical Image Segmentation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2512.02497v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2512.02497v2",
+    "updated": "2026-12-27T13:02:28Z",
+    "published": "2025-12-02T07:40:42Z",
+    "title": "A Large-Scale Benchmark for Source-Free Test-Time Adaptation in Medical Image Segmentation",
+    "summary": "Test-time adaptation (TTA) is a promising approach for mitigating domain shift in medical image segmentation. However, current evaluations remain limited in modality coverage, task diversity, and methodological consistency. We present MedSeg-TTA, a comprehensive benchmark that evaluates 20 representative adaptation methods across seven imaging modalities, including MRI, CT, US, PATH, DER, RFP, and CXR, under unified data preprocessing, backbone configurations, and test-time protocols. The benchmark covers four major adaptation paradigms: Input-level Transformation, Feature-level Alignment, Output-level Regularization, and Prior Estimation. This design enables a systematic cross-modality comparison of their reliability and applicability. The results show that no single paradigm performs best in all conditions. Under stronger shifts, gains in overlap generally coincide with more accurate boundaries in US, whereas in MRI they vary by tumor region. Even under mild shifts, lower boundary error can coincide with poorer overlap, particularly in gland segmentation. Under large inter-center and inter-device shifts, methods diverge sharply. The cost of a wrong choice can therefore exceed the gain from adaptation itself. MedSeg-TTA provides standardized datasets, validated implementations, and a public leaderboard for future research on clinically reliable test-time adaptation. Source code and open-source datasets are available at https://github.com/wenjing-gg/MedSeg-TTA.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T13:02:28Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2512.02497v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,8 +1,8 @@
-# Release v2026.12.28.20261228_234037
-**Generated:** 2026-12-28 23:40:37 UTC
+# Release v2026.12.29.20261229_055840
+**Generated:** 2026-12-29 05:58:40 UTC
 
 ## Data Overview
-- Total entities indexed: **96322**
+- Total entities indexed: **96378**
 
 ## Highlights
 *(Automated summaries of new additions will be populated here)*

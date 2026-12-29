@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.43522v1",
+  "schema_version": "1.0",
+  "name": "Does Synthesized Audio Help Action Recognition Beyond Its Predicted Label?",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.43522v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.43522v1",
+    "updated": "2026-12-27T13:00:37Z",
+    "published": "2026-12-27T13:00:37Z",
+    "title": "Does Synthesized Audio Help Action Recognition Beyond Its Predicted Label?",
+    "summary": "Pretrained generative models are increasingly used to support robot learning, but a downstream gain does not by itself identify which component of a generation pipeline provides the benefit. We study this attribution problem in a controlled human-action recognition setting. We synthesize audio for every clip of NTU RGB+D 60 with a quality-gated pipeline (Qwen3-VL prompting followed by MMAudio); an RGB+audio recognizer trained on it improves over a reproduced RGB-only baseline on X-Sub and loses accuracy significantly when its audio is removed (McNemar $p<10^{-7}$). However, a waveform-free control that directly provides the action label predicted by the vision-language model during synthesis achieves slightly higher accuracy (95.89% vs. 95.78% on X-Sub; 98.23% vs. 98.18% on X-View) with no statistically significant difference on either protocol ($p=0.43$ and $0.66$), and label smoothing without any audio performs comparably. We release the dataset and propose adaptations of this comparison for evaluating generative priors in robot learning, leaving their policy-level validation to future work.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T13:00:37Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.43522v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

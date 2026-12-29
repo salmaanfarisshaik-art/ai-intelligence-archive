@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2503.20285v2",
+  "schema_version": "1.0",
+  "name": "Model-Based Offline Reinforcement Learning with Adversarial Data Augmentation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2503.20285v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2503.20285v2",
+    "updated": "2026-12-27T13:22:09Z",
+    "published": "2025-03-26T07:24:34Z",
+    "title": "Model-Based Offline Reinforcement Learning with Adversarial Data Augmentation",
+    "summary": "Model-based offline Reinforcement Learning (RL) constructs environment models from offline datasets to perform conservative policy optimization. Existing approaches focus on learning state transitions through ensemble models, rollouting conservative estimation to mitigate extrapolation errors. However, the static data makes it challenging to develop a robust policy, and offline agents cannot access the environment to gather new data. To address these challenges, we introduce Model-based Offline Reinforcement learning with AdversariaL data augmentation (MORAL). In MORAL, we replace the fixed horizon rollout by employing adversaria data augmentation to execute alternating sampling with ensemble models to enrich training data. Specifically, this adversarial process dynamically selects ensemble models against policy for biased sampling, mitigating the optimistic estimation of fixed models, thus robustly expanding the training data for policy optimization. Moreover, a differential factor is integrated into the adversarial process for regularization, ensuring error minimization in extrapolations. This data-augmented optimization adapts to diverse offline tasks without rollout horizon tuning, showing remarkable applicability. Extensive experiments on D4RL benchmark demonstrate that MORAL outperforms other model-based offline RL methods in terms of policy learning and sample efficiency.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T13:22:09Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2503.20285v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

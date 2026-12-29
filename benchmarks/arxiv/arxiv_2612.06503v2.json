@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.06503v2",
+  "schema_version": "1.0",
+  "name": "Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.06503v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "eess.IV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.06503v2",
+    "updated": "2026-12-27T11:00:56Z",
+    "published": "2026-12-03T20:24:14Z",
+    "title": "Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding",
+    "summary": "Whether quantum machine learning brings a useful inductive bias to breast imaging is an open question, and the cost of loading images into circuits is rarely quantified. We compared variational quantum heads with matched classical heads on three tasks, simulating every quantum model exactly: Breast Imaging Reporting and Data System (BI-RADS) assessment on the Curated Breast Imaging Subset of the Digital Database for Screening Mammography (CBIS-DDSM; two seeds), multimodal malignancy classification on the 2023 Radiological Society of North America screening mammography dataset (RSNA-2023; 20 paired seeds), and a matched-budget replication on BreastMNIST. Amplitude-encoding circuits were transpiled to a superconducting backend model at five image sizes up to 32x32 pixels, and the fitted depth law extrapolated to clinical resolutions. Over two seeds, a hybrid quantum head differed from a classical head by +0.015 in quadratic weighted kappa and -0.016 in macro-averaged area under the receiver operating characteristic curve (AUROC), descriptive, untested means. No difference in AUROC was detected between a variational fusion head and a parameter-matched classical head (-0.0063, 95% confidence interval -0.0132 to +0.0006). In a matched-budget replication of a recently reported 57-parameter quantum convolutional network, a 50-parameter classical control led at every training size. Amplitude encoding makes every readout a quadratic form of the input, whatever circuit follows. Transpiled depth grew by about 8.3 per pixel, which places mammographic resolutions 136 to 5,655 times beyond an assumed executable depth of $10^{4}$. For amplitude-encoded models in mammography, efficient image encoding, rather than the circuit, is the key design challenge.",
+    "primary_category": "eess.IV"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T11:00:56Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.06503v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

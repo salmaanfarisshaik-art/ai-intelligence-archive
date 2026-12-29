@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2605.29319v3",
+  "schema_version": "1.0",
+  "name": "Rethinking Stepwise Model Routing: A Cost-Efficient Table Reasoning Perspective",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2605.29319v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2605.29319v3",
+    "updated": "2026-12-27T13:38:21Z",
+    "published": "2026-05-28T03:49:10Z",
+    "title": "Rethinking Stepwise Model Routing: A Cost-Efficient Table Reasoning Perspective",
+    "summary": "Large Reasoning Models (LRMs) achieve strong performance on table reasoning tasks but incur substantial inference cost due to long reasoning traces. Stepwise model routing mitigates this issue by dynamically assigning reasoning steps to smaller or larger models. However, stepwise model routing for table reasoning remains underexplored. Through empirical analysis, we find that reasoning steps involving tables contain two types of tokens with distinct uncertainty distributions: table tokens grounded in table structure, such as cell values and headers, and text tokens representing surrounding natural-language reasoning. The uncertainty of both token types is correlated with the risk that the model makes an error in the next reasoning step. However, existing methods fail to model them separately, leading to suboptimal routing decisions. To address this, we propose EcoTab, a table-aware stepwise routing framework for efficient table reasoning. At each reasoning step, EcoTab separately estimates the uncertainties of table tokens and text tokens, maps them to next-step failure risks for the small model, and combines the two risks for routing. Experiments on multiple table reasoning benchmarks show that EcoTab consistently outperforms strong baselines and achieves a better balance between accuracy and efficiency.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T13:38:21Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2605.29319v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

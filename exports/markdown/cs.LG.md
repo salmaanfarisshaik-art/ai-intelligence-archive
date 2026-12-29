@@ -90,6 +90,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2503.14549v3](http://arxiv.org/abs/2503.14549v3)
 
+## Model-Based Offline Reinforcement Learning with Adversarial Data Augmentation
+- **ID**: arxiv_2503.20285v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2503.20285v2](http://arxiv.org/abs/2503.20285v2)
+
 ## Understanding Machine Unlearning Through the Lens of Mode Connectivity
 - **ID**: arxiv_2504.06407v2
 - **Source**: ArXiv
@@ -1114,6 +1119,11 @@
 - **ID**: arxiv_2607.05381v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.05381v2](http://arxiv.org/abs/2607.05381v2)
+
+## Weak-to-Strong Generalization via Direct On-Policy Distillation
+- **ID**: arxiv_2607.05394v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.05394v3](http://arxiv.org/abs/2607.05394v3)
 
 ## The RG-Flow Transformer: Encoding Scale-Free Dynamics in Scarce EEG
 - **ID**: arxiv_2607.11950v2
@@ -2234,6 +2244,11 @@
 - **ID**: arxiv_2609.23387v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.23387v1](http://arxiv.org/abs/2609.23387v1)
+
+## RLVR$^{2}$: Reinforcement Learning with Verifiable Rubric-based Ranking
+- **ID**: arxiv_2609.23457v6
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.23457v6](http://arxiv.org/abs/2609.23457v6)
 
 ## Exactness at Inference: A Representational Criterion for Out-of-Distribution Generalization
 - **ID**: arxiv_2609.24942v1
@@ -3885,6 +3900,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.09098v3](http://arxiv.org/abs/2612.09098v3)
 
+## DeepEHR: a lightweight EHR foundation model for decision support in ICUs
+- **ID**: arxiv_2612.09222v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.09222v2](http://arxiv.org/abs/2612.09222v2)
+
 ## Local Repair and Downstream Reliability in Medical VLMs: A Controlled Study
 - **ID**: arxiv_2612.09363v2
 - **Source**: ArXiv
@@ -4175,6 +4195,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.33636v1](http://arxiv.org/abs/2612.33636v1)
 
+## Temporal Wave Intelligence: Damped Complex Resonators and Phase-Coherent Attention for Language Models Without Positional Embeddings
+- **ID**: arxiv_2612.34766v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.34766v2](http://arxiv.org/abs/2612.34766v2)
+
 ## Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks
 - **ID**: arxiv_2612.35406v1
 - **Source**: ArXiv
@@ -4220,6 +4245,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.38297v1](http://arxiv.org/abs/2612.38297v1)
 
+## FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving
+- **ID**: arxiv_2612.39343v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39343v2](http://arxiv.org/abs/2612.39343v2)
+
 ## Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning
 - **ID**: arxiv_2612.39602v1
 - **Source**: ArXiv
@@ -4259,4 +4289,19 @@
 - **ID**: arxiv_2612.41432v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.41432v1](http://arxiv.org/abs/2612.41432v1)
+
+## 0xReviewer: Invocation-Grounded Review of Claim Execution Mismatch
+- **ID**: arxiv_2612.43479v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43479v1](http://arxiv.org/abs/2612.43479v1)
+
+## Learning to Correct Attention Output for Key-Value Cache Merging
+- **ID**: arxiv_2612.43487v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43487v1](http://arxiv.org/abs/2612.43487v1)
+
+## Quantum Heavy-Tailed Bandits: Improved Dimension Dependence and Lower Bounds
+- **ID**: arxiv_2612.43546v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43546v1](http://arxiv.org/abs/2612.43546v1)
 

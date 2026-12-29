@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.39343v2",
+  "schema_version": "1.0",
+  "name": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.39343v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.39343v2",
+    "updated": "2026-12-27T13:06:32Z",
+    "published": "2026-12-23T15:26:31Z",
+    "title": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
+    "summary": "Agentic workflows, long-horizon reasoning, and concurrent sessions inflate KV caches beyond costly GPU HBM; offloading cold KV pages to NVMe SSDs scales capacity, yet same-layer (d=0) sparse selectors expose SSD read latency on the decode critical path. While continued training hides SSD reads via a 1.5-layer post-attention (2-M) lookahead and shrinks resident HBM indices to 18 B/tok/layer via a single shared key head, distilling cross-head-collapsed keys onto frozen dense GQA (Qwen3-8B) triggers a Minority Spike-Head Starvation Paradox: achieving 82.44% mean diffuse attention-mass recall while collapsing RULER-32K multi-needle retrieval to 46.0%. We propose FlashAdapter-KV, flipping compression to head-preserving cross-M-layer group-shared INT4 anchor keys with zero-init Pre-RoPE signed w=4 soft-probe pooling, Complex RRR-warmed single-layer-graph Mass-KL distillation (50M tok, zero backbone updates), and a GIL-free 4 KiB async O_DIRECT SSD engine (io_uring/KAIO). On frozen Qwen3-8B, FlashAdapter-KV matches the exact 18.0 B (M=4) and 34.0 B/tok/layer (M=2) resident index budgets while restoring 32K MK3 to 90.0% and 92.0%, leading all sparse baselines on RULER-128K (M=4: 68.77%), matching Full KV on 32K Long-CoT AIME 2024/2025 (71.66%-75.00% mean while halving 32K token-limit truncations vs. 64-token pooling), and scaling NVMe decoding (M=4) to 81.38 tok/s at 128K B=32 in 64.64 GiB peak HBM (2.40 GiB index, where 256 B Quest-dagger/Janus OOM).",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T13:06:32Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.39343v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

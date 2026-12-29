@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.43456v1",
+  "schema_version": "1.0",
+  "name": "PCBA-Bench: Can Language-Model Agents Design Circuit Boards That Work?",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.43456v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.43456v1",
+    "updated": "2026-12-27T11:16:53Z",
+    "published": "2026-12-27T11:16:53Z",
+    "title": "PCBA-Bench: Can Language-Model Agents Design Circuit Boards That Work?",
+    "summary": "Can an agent deliver a circuit board that works when a supply drops out or a load changes? PCBA-Bench tests four agents on 100 challenging board designs selected using their observed performance. Each agent attempts each task once and passes only if the delivered files meet every requirement in the executable grader. The agents pass 74, 70, 56 and 25 tasks. In 46 of 50 wrong decisions involving a circuit principle, the same run had stated or applied the principle elsewhere. In 118 of 148 failed checks with a passing self-test and a cause label, the test shared the design's mistaken assumption.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T11:16:53Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.43456v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

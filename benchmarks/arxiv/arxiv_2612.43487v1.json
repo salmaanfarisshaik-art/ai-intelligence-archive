@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.43487v1",
+  "schema_version": "1.0",
+  "name": "Learning to Correct Attention Output for Key-Value Cache Merging",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.43487v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.43487v1",
+    "updated": "2026-12-27T12:11:07Z",
+    "published": "2026-12-27T12:11:07Z",
+    "title": "Learning to Correct Attention Output for Key-Value Cache Merging",
+    "summary": "Merging multiple similar tokens of the key-value (KV) cache into a single slot reduces the memory requirements of large language models and their multimodal counterparts (MLLMs). However, a merged slot represents many tokens, and naively scoring it by its mean key and returning its mean value changes the attention output of the model. Previous work derives exact closed-form corrections of the score and the value when two tokens are merged, but these corrections degrade as more tokens are merged. Starting from these corrections, we improve prior work to better handle multi-token merges. For the score, a small network in each layer adds a learned residual to the closed form, computed from the query, low-order statistics of merged tokens, and a latent code representing the slot's keys. For the value, a slot returns the mean over merged values plus a correction term. This term is a function of the value-key covariance matrix, which is too large to store, and we propose a memory-efficient low-rank approximation of it that a slot can store and update as tokens are merged. On two MLLMs and three long-video question-answering benchmarks, our method is more accurate than every merging and eviction baseline when the cache is reduced to 10% of its size. We further show its effectiveness on LLM benchmarks. Project page: https://metacognitionai.github.io/kv-merge-correction/",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T12:11:07Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.43487v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

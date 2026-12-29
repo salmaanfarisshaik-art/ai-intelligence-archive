@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.09222v2",
+  "schema_version": "1.0",
+  "name": "DeepEHR: a lightweight EHR foundation model for decision support in ICUs",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.09222v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.09222v2",
+    "updated": "2026-12-27T12:46:32Z",
+    "published": "2026-12-05T22:37:43Z",
+    "title": "DeepEHR: a lightweight EHR foundation model for decision support in ICUs",
+    "summary": "Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, existing EHR foundation models struggle to process long event sequences and capture rapidly evolving clinical states in intensive care, while their computational demands limit deployment in resource-constrained hospitals. Here we present DeepEHR, a lightweight foundation model for intensive care pretrained through self-supervised learning on HarmoICU. This harmonised dataset comprises 420,830 intensive care stays and more than 348 million clinical events from eight publicly available databases. DeepEHR employs a dual-branch hierarchical architecture to process long sequences of clinical events. The event-type branch models individual event-type trajectories and their interactions, while the time-window branch tracks rapid changes in clinical states across successive time windows. With only 5.45 million encoder parameters, DeepEHR achieves the best overall performance among nine models across 134 clinical tasks grouped into six clinical task settings: in-hospital mortality prediction, remaining ICU length-of-stay prediction, ICU readmission prediction, disease phenotyping, procedure prediction and medication prediction. By combining a compact architecture with broad task adaptability, DeepEHR offers a promising foundation for clinical decision support in intensive care.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T12:46:32Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.09222v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

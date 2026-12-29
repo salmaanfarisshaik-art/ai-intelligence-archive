@@ -4,10 +4,10 @@
   "author": "MC7ever",
   "disabled": false,
   "gated": false,
-  "lastModified": "2026-11-18T09:42:06.000Z",
+  "lastModified": "2026-12-29T03:58:48.000Z",
   "likes": 1,
   "private": false,
-  "sha": "490dce138eb2df2dec4562d206c5972b326655d3",
+  "sha": "8cccc3cb1480e5f217c0929fd12ddafd36b98ae7",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tHF Training Corpus\n\t\n\nBulk-scraped multimodal training corpus: ~92,000 Hugging Face datasets streamed,\nnormalized and stored as per-dataset Parquet files under data/.\nEvery modality is captured: text, images (PNG bytes), audio (mono 16-bit WAV bytes),\nvideo (bytes, capped) and tabular/timeseries (serialized to text).\n\n\t\n\t\t\n\t\n\t\n\t\tPipeline\n\t\n\n\nLive crawl from a 92,458-ID corpus list (see\nhttps://github.com/shadyuwugurl/hf-datasets-trees/blob/main/datasets.txt)\nstreaming=True reads… See the full description on the dataset page: https://huggingface.co/datasets/MC7ever/hf-training-corpus.",
   "downloads": 95371,
   "tags": [

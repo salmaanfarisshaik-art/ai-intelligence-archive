@@ -315,3 +315,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.25037v1](http://arxiv.org/abs/2612.25037v1)
 
+## Editable XRL: Toward Bidirectional Human-Agent Alignment of Rational Decision-Making with Markov Tree Explanations
+- **ID**: arxiv_2612.43451v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43451v1](http://arxiv.org/abs/2612.43451v1)
+

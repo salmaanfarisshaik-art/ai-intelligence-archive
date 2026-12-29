@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2512.07500v3",
+  "schema_version": "1.0",
+  "name": "MultiMotion: Multi Subject Video Motion Transfer via Video Diffusion Transformer",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2512.07500v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2512.07500v3",
+    "updated": "2026-12-27T12:18:05Z",
+    "published": "2025-12-08T12:34:03Z",
+    "title": "MultiMotion: Multi Subject Video Motion Transfer via Video Diffusion Transformer",
+    "summary": "Multi-object video motion transfer poses significant challenges for Diffusion Transformer (DiT) architectures due to inherent motion entanglement and lack of object-level control. We present MultiMotion, a novel unified framework that overcomes these limitations. Our core innovation is Maskaware Attention Motion Flow (AMF), which utilizes SAM2 masks to explicitly disentangle and control motion features for multiple objects within the DiT pipeline. Furthermore, we introduce RectPC, a high-order predictor-corrector solver for efficient and accurate sampling, particularly beneficial for multi-entity generation. To facilitate rigorous evaluation, we construct the first benchmark dataset specifically for DiT-based multi-object motion transfer. MultiMotion demonstrably achieves precise, semantically aligned, and temporally coherent motion transfer for multiple distinct objects, maintaining DiT's high quality and scalability. The code is in the supp.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-29T05:57:34Z",
+  "last_updated": "2026-12-27T12:18:05Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2512.07500v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}
