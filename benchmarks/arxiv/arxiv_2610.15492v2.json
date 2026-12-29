@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.15492v2",
+  "schema_version": "1.0",
+  "name": "When Skills Remain But Access Fails: Factorized Skill Memory for Continual Skill Internalization",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.15492v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.15492v2",
+    "updated": "2026-12-28T17:48:56Z",
+    "published": "2026-10-11T09:46:32Z",
+    "title": "When Skills Remain But Access Fails: Factorized Skill Memory for Continual Skill Internalization",
+    "summary": "Skill internalization aims to give language models persistent access to procedures without retrieving skill descriptions at inference time. When a model fails on a previously learned task, has it lost access to the relevant procedure, or does it struggle to carry it out? We examine how supplying the correct skill identifier changes performance on earlier tasks. At a checkpoint where the model fails every request in one task family, the identifier restores exact matches on many of those requests. This observation leaves open how access and execution change during training. We introduce Factorized Skill Memory (FSM), which separates a plastic Address Memory from a stable Execution Memory. At each stage, FSM trains a new LoRA executor using only current-stage data, freezes it after acquisition, and appends it to Execution Memory; in parallel, Address Memory incrementally learns to map current requests to executors without replaying historical requests or execution trajectories. At inference time, Address Memory selects one executor from the raw request, and only that frozen executor performs a single language-model generation. On a five-stage benchmark built from 100 TaskBench skills, FSM achieves 65.95% mean exact match and 93.38% shard-routing accuracy across two task orders, improving over Progressive-LoRA by 14.3 percentage points while remaining within 1.9 points of Replay, which retains historical training examples. These results support an Address-Execution view of continual skill retention, in which stable procedural content and reliable access are distinct design problems.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T17:48:56Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.15492v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

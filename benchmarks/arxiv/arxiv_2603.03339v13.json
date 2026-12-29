@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2603.03339v13",
+  "schema_version": "1.0",
+  "name": "Arapai: Offline AI Tutoring and Study Support for Low-Connectivity Environments",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2603.03339v13",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CY",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2603.03339v13",
+    "updated": "2026-12-28T18:17:14Z",
+    "published": "2026-02-14T09:53:40Z",
+    "title": "Arapai: Offline AI Tutoring and Study Support for Low-Connectivity Environments",
+    "summary": "Students in places with weak or costly internet cannot rely on online tutors. We present two free tools that run entirely on the student's own device. Arapai Tutor has 158 short lessons for Ugandan schools in mathematics (Primary 6 to Senior 4), physics, chemistry and biology (Senior 1 to 4), each a loop of diagnosis, explanation, worked example and practice. Rules mark every lesson answer. Its Setup suggests Gemma 4 E2B, Llama 3.2 3B or no language model for the computer, and a question is answered first by the lesson that fits it. On 100 of the tutor's own science questions, Llama and Gemma answered 90 and 87 percent correctly, against 22 percent for the TinyLlama used before; adding the lesson texts brought no gain. Arapai Studies turns a folder of lecture files into a course with a daily plan, spaced reviews, quizzes and page search, and works on Windows and Android with or without a model. On 60 questions from a real engineering semester, Qwen3.5 4B answered 87 percent correctly with pages from the notes, Gemma 4 E2B 72 percent and Llama 3.2 3B 62 percent; the pages gave no gain we could be sure of. An explanation time of 3.2 s given in an earlier version did not hold up when repeated (17.2 s). We keep small models out of marking and progress, and show prepared text or the student's own pages first. Neither tool has yet been tested for its effect on learning.",
+    "primary_category": "cs.CY"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T18:17:14Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2603.03339v13"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.45343v1",
+  "schema_version": "1.0",
+  "name": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.45343v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.45343v1",
+    "updated": "2026-12-28T18:43:47Z",
+    "published": "2026-12-28T18:43:47Z",
+    "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+    "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion (the full-run baseline) can yield fewer correct answers than the no-improvement baseline. Many loops stop when progress stalls, yet stalled runs gain as much in the next round as runs that just improved. We prove that if versions, the initial one included, arrive in random order, waiting for improvements cannot beat the best fixed number of candidates (proposed rewrites). The best share of calls for improvement is set by the elasticity of accuracy (its percentage gain per 1\\% more checks). Given only a range of elasticities, no rule that sees only its own run beats one constant share in the worst case, even if it sees the exact accuracy at every step. Our \\emph{constant-share rule} stops improving once 4\\% of all calls are spent, without observing scores. With its share set on separate runs and all calls priced alike, its average number of correct answers stays within 1\\% of that of the best single share in hindsight at all six total budgets tested, and it beats the no-improvement and full-run baselines and stall-based rules, and both baselines again on new models with longer runs.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T18:43:47Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.45343v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

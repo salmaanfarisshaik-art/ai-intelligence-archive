@@ -1004,7 +1004,7 @@
 - **ID**: hf_ds_698c9e10c98ef9ef0a6f27b3
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/evaleval/EEE_datastore](https://huggingface.co/datasets/evaleval/EEE_datastore)
-- **Tags**: annotations_creators:found, annotations_creators:machine-generated, arxiv:2606.14516, benchmarks, evalevalai, evaluation, format:parquet, leaderboards, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, meta-evaluation, modality:text, model-evaluation, multilingual, region:us, size_categories:10K<n<100K, source_datasets:original, task_categories:other
+- **Tags**: annotations_creators:found, annotations_creators:machine-generated, arxiv:2606.14516, benchmarks, evalevalai, evaluation, format:parquet, leaderboards, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, meta-evaluation, modality:text, model-evaluation, multilingual, region:us, size_categories:n<1K, source_datasets:original, task_categories:other
 
 ## sjkhfuk/rdp
 - **ID**: hf_ds_6990e1d8b5d312712696ef21
@@ -1490,7 +1490,7 @@
 - **ID**: hf_ds_6a3d953ee3489523c584cddf
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv](https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv)
-- **Tags**: region:us
+- **Tags**: format:parquet, library:dask, library:datasets, library:mlcroissant, library:polars, modality:tabular, modality:text, region:us, size_categories:100K<n<1M
 
 ## ilabai/3dcodeverse
 - **ID**: hf_ds_6a409561222ffbb14f69924c
@@ -1917,6 +1917,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/andrelacerda23/cnpj-dados-receita-brasil-2026-12](https://huggingface.co/datasets/andrelacerda23/cnpj-dados-receita-brasil-2026-12)
 - **Tags**: brasil, cnpj, dados-abertos, empresas, format:parquet, language:pt, library:dask, library:datasets, library:mlcroissant, library:polars, license:other, modality:text, receita-federal, region:us, size_categories:100M<n<1B
+
+## cnpjaberto/cnpj-dados-receita-brasil-2026-12
+- **ID**: hf_ds_6b26d508b51c0c709db2131a
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/cnpjaberto/cnpj-dados-receita-brasil-2026-12](https://huggingface.co/datasets/cnpjaberto/cnpj-dados-receita-brasil-2026-12)
+- **Tags**: brasil, cnpj, dados-abertos, empresas, format:parquet, language:pt, library:dask, library:datasets, library:mlcroissant, library:polars, license:other, modality:text, parquet, receita-federal, region:us, size_categories:100M<n<1B
 
 ## ACCC1380/private-model
 - **ID**: hf_ds_ACCC1380_private-model

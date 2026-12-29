@@ -185,6 +185,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2507.21931v2](http://arxiv.org/abs/2507.21931v2)
 
+## Falcon-H1: A Family of Hybrid-Head Language Models Redefining Efficiency and Performance
+- **ID**: arxiv_2507.22448v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2507.22448v2](http://arxiv.org/abs/2507.22448v2)
+
 ## PrinciplismQA: A Philosophy-Grounded Approach to Assessing LLM-Human Clinical Medical Ethics Alignment
 - **ID**: arxiv_2508.05132v3
 - **Source**: ArXiv
@@ -1089,6 +1094,11 @@
 - **ID**: arxiv_2605.31514v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.31514v3](http://arxiv.org/abs/2605.31514v3)
+
+## Scaling Agentic Capabilities via Grounded Interaction Synthesis
+- **ID**: arxiv_2606.02001v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.02001v2](http://arxiv.org/abs/2606.02001v2)
 
 ## Not What, But How: A Framework for Auditing LLM Responses across Positioning, Generalization, Anthropomorphism, and Maxims
 - **ID**: arxiv_2606.02493v3
@@ -6569,4 +6579,44 @@
 - **ID**: arxiv_2612.43552v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.43552v1](http://arxiv.org/abs/2612.43552v1)
+
+## SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala
+- **ID**: arxiv_2612.45263v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45263v1](http://arxiv.org/abs/2612.45263v1)
+
+## Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs
+- **ID**: arxiv_2612.45291v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45291v1](http://arxiv.org/abs/2612.45291v1)
+
+## RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection
+- **ID**: arxiv_2612.45342v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45342v1](http://arxiv.org/abs/2612.45342v1)
+
+## CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis
+- **ID**: arxiv_2612.45348v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45348v1](http://arxiv.org/abs/2612.45348v1)
+
+## SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs
+- **ID**: arxiv_2612.45349v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45349v1](http://arxiv.org/abs/2612.45349v1)
+
+## DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding
+- **ID**: arxiv_2612.45354v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45354v1](http://arxiv.org/abs/2612.45354v1)
+
+## Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models
+- **ID**: arxiv_2612.45380v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45380v1](http://arxiv.org/abs/2612.45380v1)
+
+## LexA: Scaling Language Model Adaptation Beyond GPU Memory
+- **ID**: arxiv_2612.45385v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45385v1](http://arxiv.org/abs/2612.45385v1)
 

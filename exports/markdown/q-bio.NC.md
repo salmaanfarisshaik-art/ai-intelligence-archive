@@ -35,3 +35,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.17289v1](http://arxiv.org/abs/2612.17289v1)
 
+## When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies
+- **ID**: arxiv_2612.45337v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45337v1](http://arxiv.org/abs/2612.45337v1)
+

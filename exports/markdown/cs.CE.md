@@ -35,3 +35,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.24137v1](http://arxiv.org/abs/2612.24137v1)
 
+## RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction
+- **ID**: arxiv_2612.45357v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45357v1](http://arxiv.org/abs/2612.45357v1)
+

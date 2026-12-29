@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.45388v1",
+  "schema_version": "1.0",
+  "name": "Beyond Invariance: Learning Typed Multiview Representations",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.45388v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.45388v1",
+    "updated": "2026-12-28T18:59:09Z",
+    "published": "2026-12-28T18:59:09Z",
+    "title": "Beyond Invariance: Learning Typed Multiview Representations",
+    "summary": "Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across viewpoints. However, this suppresses view-dependent geometric information. In this work, we propose typed multiview representations that explicitly separate invariant and equivariant features. Building on DINOv3, we learn scalar, vector, and tensor features that transform according to different representations of $\\mathrm{SO}(3)$. Our training combines dense correspondence supervision for invariant features with Procrustes-based rotation supervision for equivariant features. We evaluate on point correspondence, semantic segmentation, surface normal prediction, and principal curvature anisotropy estimation. Experiments show that explicitly modelling geometric transformation properties improves 3D understanding while preserving multiview consistency.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T18:59:09Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.45388v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.39993v2",
+  "schema_version": "1.0",
+  "name": "Local Equilibrium Adaptation of Foundation Models for MRI Reconstruction",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.39993v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "eess.IV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.39993v2",
+    "updated": "2026-12-28T18:59:28Z",
+    "published": "2026-12-23T21:27:57Z",
+    "title": "Local Equilibrium Adaptation of Foundation Models for MRI Reconstruction",
+    "summary": "Medical foundation models (FMs) offer access to rich visual representations learned from multimodal datasets substantially larger than raw k-space datasets typically available to build MRI reconstruction models. However, their use in MRI has primarily focused on downstream image analysis, whereas recent attempts to incorporate their pretrained representations into image formation through feature-based regularization or unrolling have yielded limited gains over task-specific reconstruction methods. Here we propose LEAF-MRI, a physics-aware adaptation framework that reconciles pretrained priors with subject-specific measurements by establishing local equilibria at successive decoder stages of a frozen FM. Each local equilibrium adapter guides iterative refinement of a separate image-domain reconstruction state under a fixed decoder representation, restricting learned corrections to the nullspace of a stage-specific imaging operator. As the reconstruction state propagates across adapters at finer resolutions, adapter-matched data consistency incorporates progressively larger regions of acquired k-space. By decoupling iterative image refinement from the propagation of pretrained representations, LEAF-MRI computes multiple local equilibria with a single forward pass through the FM. Our theoretical analysis characterizes the uniqueness and convergence of local equilibria and explains how iterative refinement within each adapter reduces sensitivity to initialization, limiting the propagation of reconstruction errors across adapters. With less than 1% of the FM parameter count trainable, LEAF-MRI attains similar performance across FM backbones, and outperforms data-driven adaptation and unrolled integration of the same backbones as well as state-of-the-art task-specific and FM-based reconstruction methods in nearly all within- and cross-dataset evaluations on brain and knee MRI.",
+    "primary_category": "eess.IV"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T18:59:28Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.39993v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

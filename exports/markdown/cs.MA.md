@@ -175,3 +175,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.35473v1](http://arxiv.org/abs/2612.35473v1)
 
+## Decorum: Rule Evolution in Multi-Agent Forums
+- **ID**: arxiv_2612.45269v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45269v1](http://arxiv.org/abs/2612.45269v1)
+

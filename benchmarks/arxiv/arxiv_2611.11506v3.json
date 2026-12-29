@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.11506v3",
+  "schema_version": "1.0",
+  "name": "On the Relative Security of Prompt Injection: Mechanised Definitions, Defences and Verdicts for LLM Agents (Extended Version)",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.11506v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CR",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.11506v3",
+    "updated": "2026-12-28T18:29:50Z",
+    "published": "2026-11-08T17:20:48Z",
+    "title": "On the Relative Security of Prompt Injection: Mechanised Definitions, Defences and Verdicts for LLM Agents (Extended Version)",
+    "summary": "Prompt injection lets untrusted inputs make an LLM agent reveal private data. Blocking tool calls can prevent this, but can also prevent useful work, since injected calls are hard to distinguish from calls that a task needs. We present PlanTERS, a framework for agents that fix their plan before reading untrusted content and use a monitor to control their access to tools. We develop mechanisms that allow useful work, yet guarantee that an injection reveals nothing beyond what the task reveals. PlanTERS is mechanised in Isabelle/HOL and modular, with interchangeable agents, monitors and attackers, so one proof of a monitor serves every plan. Its criterion, relative security, compares an agent with a reference that ignores injected instructions. On 30 litmus tests and models of four reported attacks, we show which design choices decide whether an agent meets it.\n  For finite completed runs, under a premise that excludes secrets from the model's answers, we prove that a single monitor can ensure relative security for every plan if it knows where each call comes from. This origin monitor allows what the plan requests and denies what an injection adds. A fence, which permanently revokes every injectable tool at the first untrusted read, is as secure without this knowledge, but can deny planned requests. Further theorems cover agents where only the plan can call tools and, under stronger premises, infinite runs and attackers with a clock. If a monitor allows an injected call, block and stuttering simulation can prove security where known unwinding conditions fail. On 97 abstract AgentDojo workflows the origin monitor keeps every planned request. Fences with exceptions do so in 90. In the other seven, no monitor can if it does not know where calls come from and must stop a wider class of injections. On AgentDojo's tools, both monitors stop all attacks by injected calls that the fences cover.",
+    "primary_category": "cs.CR"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T18:29:50Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.11506v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

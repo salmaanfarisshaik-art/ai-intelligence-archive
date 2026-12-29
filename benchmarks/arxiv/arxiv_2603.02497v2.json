@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2603.02497v2",
+  "schema_version": "1.0",
+  "name": "Block Haar Wavelet Layers for Shot-Efficient Hybrid Quantum-Classical CNNs",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2603.02497v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2603.02497v2",
+    "updated": "2026-12-28T18:14:48Z",
+    "published": "2026-03-03T00:58:21Z",
+    "title": "Block Haar Wavelet Layers for Shot-Efficient Hybrid Quantum-Classical CNNs",
+    "summary": "Transform-domain convolutional layers replace 3x3 convolutions with an orthogonal transform, learned channel mixing with soft thresholding, and the inverse transform. The transform is unitary and can in principle be executed on a quantum processor, but measuring a global transform of an $n\\times n$ feature map requires one $2\\log_2 n$-qubit circuit, a costly amplitude encoding, and a prohibitive number of shots. We show that an $L$-level Haar transform factors into $(n/2^L)^2$ independent $2L$-qubit circuits and analyze the shot noise of reading out signed coefficients with an offset encoding. The offset inflates the error by $N_b+1$ for a block of $N_b$ coefficients; blocks reduce this overhead, and with it the shots needed, by the number of blocks (18x, 74x, 266x for 16, 64, 256 blocks in trained networks), while also making amplitude encoding exponentially cheaper. Block-Hadamard layers share this gain. Haar layers, however, admit a subband-aware offset that exploits the spatial localization of wavelet details and reduces the overhead a further 1.5-13x, which no Hadamard transform can do. Classically, block Haar layers are 0.7 points below ResNet-20 on CIFAR-10 with 27% fewer parameters and within one standard deviation of ResNet-50 on Mini-ImageNet with 12% fewer parameters. The forward transform of the first Haar layer, run on ibm_kingston, kept the classical predictions of 10 test images, and with noise fitted to the chip and mitigated, 4x4 Haar layers in every transform retain 90.2% CIFAR-10 accuracy at $10^5$ shots per feature map.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T18:14:48Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2603.02497v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

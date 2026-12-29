@@ -170,3 +170,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.35469v1](http://arxiv.org/abs/2612.35469v1)
 
+## Local Equilibrium Adaptation of Foundation Models for MRI Reconstruction
+- **ID**: arxiv_2612.39993v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.39993v2](http://arxiv.org/abs/2612.39993v2)
+

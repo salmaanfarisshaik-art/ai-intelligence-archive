@@ -249,6 +249,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "hf_ds_6b26d508b51c0c709db2131a",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "dataset_andrelacerda23_cnpj_dados_receita_brasil_2026_12",
       "match_type": "exact",
       "score": 1.0
@@ -11782,11 +11787,6 @@
       "score": 2.0
     },
     {
-      "entity_id": "dataset_stacx_lab_programmable_vla",
-      "match_type": "exact",
-      "score": 2.0
-    },
-    {
       "entity_id": "dataset_taejoon89_openpath_corpus",
       "match_type": "exact",
       "score": 2.0
@@ -17367,6 +17367,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "arxiv_2610.11370v3",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "arxiv_2610.35868v1",
       "match_type": "exact",
       "score": 2.0
@@ -19490,6 +19495,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "dataset_mistralai_emmi_wing",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_mkkimgnu_dogspeak_dataset",
       "match_type": "exact",
       "score": 1.5
@@ -20120,6 +20130,11 @@
       "score": 1.2
     },
     {
+      "entity_id": "arxiv_2612.45337v1",
+      "match_type": "exact",
+      "score": 1.2
+    },
+    {
       "entity_id": "alpaca_-7886198886413268173",
       "match_type": "exact",
       "score": 1.0
@@ -20252,6 +20267,11 @@
     },
     {
       "entity_id": "hf_ds_6b2091e67e6b6edf8047b7ac",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6b26d508b51c0c709db2131a",
       "match_type": "exact",
       "score": 1.0
     }
@@ -32468,7 +32488,17 @@
       "score": 8.0
     },
     {
+      "entity_id": "model_patriotoss_patriot_nemotron_cascade_3_30b_a3b_gguf",
+      "match_type": "exact",
+      "score": 8.0
+    },
+    {
       "entity_id": "model_redhatai_nvidia_nemotron_3_5_lightning_30b_a3b_fp8",
+      "match_type": "exact",
+      "score": 8.0
+    },
+    {
+      "entity_id": "model_synthetic0x_nemotron_labs_cascade_3_30b_a3b_heretic_gguf",
       "match_type": "exact",
       "score": 8.0
     },
@@ -32524,6 +32554,11 @@
     },
     {
       "entity_id": "model_turintech_nemotron_3_5_bolt_e4b_artemis_gguf",
+      "match_type": "exact",
+      "score": 6.5
+    },
+    {
+      "entity_id": "model_xylolabs_nemotron_labs_cascade_3_30b_a3b_gguf",
       "match_type": "exact",
       "score": 6.5
     },
@@ -35088,6 +35123,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "arxiv_2605.12827v4",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
       "entity_id": "arxiv_2606.01442v2",
       "match_type": "exact",
       "score": 2.0
@@ -37390,6 +37430,11 @@
   ],
   "neulab": [
     {
+      "entity_id": "model_thelamapi_next_70b_i1_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "dataset_neulab_agent_data_collection",
       "match_type": "exact",
       "score": 1.0
@@ -37756,6 +37801,11 @@
       "score": 3.0
     },
     {
+      "entity_id": "dataset_mistralai_emmi_wing",
+      "match_type": "exact",
+      "score": 2.5
+    },
+    {
       "entity_id": "alpaca_-1699604863952203691",
       "match_type": "exact",
       "score": 2.0
@@ -37932,6 +37982,11 @@
     },
     {
       "entity_id": "arxiv_2605.12827v3",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "arxiv_2605.12827v4",
       "match_type": "exact",
       "score": 2.0
     },
@@ -39077,7 +39132,17 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_mistralai_emmi_wing",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_transferable_samplers_many_peptides_md",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_zhixuli_libero_perm",
       "match_type": "exact",
       "score": 1.0
     },
@@ -39104,6 +39169,13 @@
       "entity_id": "hf_ds_neurips2026-ares-authors_ARES-Bench",
       "match_type": "exact",
       "score": 3.0
+    }
+  ],
+  "neurips25": [
+    {
+      "entity_id": "dataset_rimrafadii_respin_iisc",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "neuripsed": [
@@ -60332,6 +60404,13 @@
       "score": 2.0
     }
   ],
+  "newt": [
+    {
+      "entity_id": "model_jdziat_inkling_2_mini_qtip_flute_bitcos_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    }
+  ],
   "newton": [
     {
       "entity_id": "alpaca_3640297086403287103",
@@ -60528,6 +60607,11 @@
     },
     {
       "entity_id": "model_qtum_qwen3_coder_next_awq",
+      "match_type": "exact",
+      "score": 8.0
+    },
+    {
+      "entity_id": "model_thelamapi_next_70b_i1_gguf",
       "match_type": "exact",
       "score": 8.0
     },
@@ -65671,7 +65755,17 @@
   ],
   "nightly": [
     {
+      "entity_id": "dataset_hydromancer_hyperliquid_reservoir",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_swadhinbiswas_air_traffic",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6ad8325da4131568065e8d0b",
       "match_type": "exact",
       "score": 1.0
     }
@@ -66401,6 +66495,13 @@
   "nisamina": [
     {
       "entity_id": "hf_ds_6a3c7a1553592e72bcb15f7c",
+      "match_type": "exact",
+      "score": 2.0
+    }
+  ],
+  "nisq": [
+    {
+      "entity_id": "arxiv_2612.45283v1",
       "match_type": "exact",
       "score": 2.0
     }
@@ -67689,6 +67790,11 @@
     },
     {
       "entity_id": "hf_ds_yale-nlp_FOLIO",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
+      "entity_id": "model_thelamapi_next_70b_i1_gguf",
       "match_type": "exact",
       "score": 3.0
     },
@@ -69619,6 +69725,11 @@
     },
     {
       "entity_id": "dataset_wmt_wmt_t2t",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_atomicchat_hy4_1_flash_uncensored_gguf",
       "match_type": "exact",
       "score": 1.5
     },
@@ -80344,6 +80455,11 @@
     },
     {
       "entity_id": "arxiv_2612.43463v1",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "arxiv_2612.45291v1",
       "match_type": "exact",
       "score": 2.0
     },
@@ -99676,6 +99792,11 @@
       "score": 1.0
     },
     {
+      "entity_id": "dataset_stacx_lab_programmable_vla",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
       "entity_id": "dataset_superlinked_sie_task_evidence",
       "match_type": "exact",
       "score": 1.0
@@ -103770,6 +103891,11 @@
       "score": 4.5
     },
     {
+      "entity_id": "model_synthetic0x_nemotron_labs_cascade_3_30b_a3b_heretic_gguf",
+      "match_type": "exact",
+      "score": 4.5
+    },
+    {
       "entity_id": "hf_nvidia_NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
       "match_type": "exact",
       "score": 4.0
@@ -104215,6 +104341,11 @@
       "score": 3.0
     },
     {
+      "entity_id": "model_patriotoss_patriot_nemotron_cascade_3_30b_a3b_gguf",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "model_prithivmlmods_axion_1_0_35b_gguf",
       "match_type": "exact",
       "score": 3.0
@@ -104226,6 +104357,11 @@
     },
     {
       "entity_id": "model_skt_a_x_k2_nvfp4",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
+      "entity_id": "model_xylolabs_nemotron_labs_cascade_3_30b_a3b_gguf",
       "match_type": "exact",
       "score": 3.0
     },

@@ -180,6 +180,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2505.05848v3](http://arxiv.org/abs/2505.05848v3)
 
+## JSolver: Joint Spectrum Estimation and Multi-Material Decomposition from Single-Energy CT Projections
+- **ID**: arxiv_2505.08123v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2505.08123v3](http://arxiv.org/abs/2505.08123v3)
+
 ## HumaniBench: A Human-Centric Framework for Large Multimodal Models Evaluation
 - **ID**: arxiv_2505.11454v8
 - **Source**: ArXiv
@@ -904,6 +909,11 @@
 - **ID**: arxiv_2603.01433v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2603.01433v3](http://arxiv.org/abs/2603.01433v3)
+
+## Block Haar Wavelet Layers for Shot-Efficient Hybrid Quantum-Classical CNNs
+- **ID**: arxiv_2603.02497v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2603.02497v2](http://arxiv.org/abs/2603.02497v2)
 
 ## SimpliHuMoN: Simplifying Human Motion Prediction
 - **ID**: arxiv_2603.04399v2
@@ -11694,4 +11704,49 @@
 - **ID**: arxiv_2612.43540v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.43540v1](http://arxiv.org/abs/2612.43540v1)
+
+## Secondtake: 20-fold compression of calcium and voltage imaging, judged against a second recording of the same activity
+- **ID**: arxiv_2612.45252v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45252v1](http://arxiv.org/abs/2612.45252v1)
+
+## Low-Data Visual Adaptation with Strong Full Fine-Tuning and Ensembling Baselines
+- **ID**: arxiv_2612.45329v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45329v1](http://arxiv.org/abs/2612.45329v1)
+
+## Probabilistic Reasoning Over Visual Evidence for Compositional VQA
+- **ID**: arxiv_2612.45335v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45335v1](http://arxiv.org/abs/2612.45335v1)
+
+## VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos
+- **ID**: arxiv_2612.45341v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45341v1](http://arxiv.org/abs/2612.45341v1)
+
+## Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles
+- **ID**: arxiv_2612.45350v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45350v1](http://arxiv.org/abs/2612.45350v1)
+
+## Inferring Purpose from Visual Gaze
+- **ID**: arxiv_2612.45369v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45369v1](http://arxiv.org/abs/2612.45369v1)
+
+## CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images
+- **ID**: arxiv_2612.45386v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45386v1](http://arxiv.org/abs/2612.45386v1)
+
+## Beyond Invariance: Learning Typed Multiview Representations
+- **ID**: arxiv_2612.45388v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45388v1](http://arxiv.org/abs/2612.45388v1)
+
+## Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation
+- **ID**: arxiv_2612.45392v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45392v1](http://arxiv.org/abs/2612.45392v1)
 

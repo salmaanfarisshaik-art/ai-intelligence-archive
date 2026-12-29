@@ -3940,6 +3940,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.11691v1](http://arxiv.org/abs/2612.11691v1)
 
+## What Verified RL Cannot See
+- **ID**: arxiv_2612.11691v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11691v3](http://arxiv.org/abs/2612.11691v3)
+
 ## The Nature of Optimization in Deep Learning
 - **ID**: arxiv_2612.12284v5
 - **Source**: ArXiv
@@ -4044,6 +4049,11 @@
 - **ID**: arxiv_2612.18878v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.18878v1](http://arxiv.org/abs/2612.18878v1)
+
+## Same Function, Different Edits
+- **ID**: arxiv_2612.22004v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.22004v2](http://arxiv.org/abs/2612.22004v2)
 
 ## Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models
 - **ID**: arxiv_2612.22051v2
@@ -4304,4 +4314,19 @@
 - **ID**: arxiv_2612.43546v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.43546v1](http://arxiv.org/abs/2612.43546v1)
+
+## Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment
+- **ID**: arxiv_2612.45238v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45238v1](http://arxiv.org/abs/2612.45238v1)
+
+## Constant Share: Compute-Optimal Recursive Self-Improvement
+- **ID**: arxiv_2612.45343v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45343v1](http://arxiv.org/abs/2612.45343v1)
+
+## Trading Off Autonomy and Learning with Adaptive LLM Cascades
+- **ID**: arxiv_2612.45373v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45373v1](http://arxiv.org/abs/2612.45373v1)
 

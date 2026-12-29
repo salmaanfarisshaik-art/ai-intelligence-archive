@@ -4295,6 +4295,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.10515v1](http://arxiv.org/abs/2610.10515v1)
 
+## RIT-RAG: Navigating Document Corpora with Retrieval-Induced Trees
+- **ID**: arxiv_2610.11370v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.11370v3](http://arxiv.org/abs/2610.11370v3)
+
 ## OnTrack: Real-Time Monitoring and Intervention in LLM Agent Trajectories via Streaming Structure-Aware Optimal Transport
 - **ID**: arxiv_2610.12375v1
 - **Source**: ArXiv
@@ -4364,6 +4369,11 @@
 - **ID**: arxiv_2610.13948v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.13948v1](http://arxiv.org/abs/2610.13948v1)
+
+## When Skills Remain But Access Fails: Factorized Skill Memory for Continual Skill Internalization
+- **ID**: arxiv_2610.15492v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.15492v2](http://arxiv.org/abs/2610.15492v2)
 
 ## From Stages to States: Unified Iterative Reasoning for MLLMs
 - **ID**: arxiv_2610.15620v2
@@ -6840,6 +6850,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.35479v1](http://arxiv.org/abs/2612.35479v1)
 
+## Large Decision Model and JEV as Recommender System: A Diagnostic Perspective
+- **ID**: arxiv_2612.36042v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.36042v3](http://arxiv.org/abs/2612.36042v3)
+
 ## AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference
 - **ID**: arxiv_2612.37607v1
 - **Source**: ArXiv
@@ -6969,4 +6984,24 @@
 - **ID**: arxiv_2612.43545v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.43545v1](http://arxiv.org/abs/2612.43545v1)
+
+## EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences
+- **ID**: arxiv_2612.45258v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45258v1](http://arxiv.org/abs/2612.45258v1)
+
+## The Cost of Autonomy for AI Agents with Hidden Errors
+- **ID**: arxiv_2612.45280v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45280v1](http://arxiv.org/abs/2612.45280v1)
+
+## Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models
+- **ID**: arxiv_2612.45303v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45303v1](http://arxiv.org/abs/2612.45303v1)
+
+## Reelvolve: Recursively Self-Evolving Code-Video Agents
+- **ID**: arxiv_2612.45391v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45391v1](http://arxiv.org/abs/2612.45391v1)
 

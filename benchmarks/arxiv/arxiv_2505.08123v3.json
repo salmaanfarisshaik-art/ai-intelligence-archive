@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2505.08123v3",
+  "schema_version": "1.0",
+  "name": "JSolver: Joint Spectrum Estimation and Multi-Material Decomposition from Single-Energy CT Projections",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2505.08123v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2505.08123v3",
+    "updated": "2026-12-28T18:04:43Z",
+    "published": "2025-05-12T23:32:21Z",
+    "title": "JSolver: Joint Spectrum Estimation and Multi-Material Decomposition from Single-Energy CT Projections",
+    "summary": "Multi-material decomposition (MMD) enables quantitative reconstruction of tissue compositions in the human body, supporting a wide range of clinical applications. However, traditional MMD typically requires spectral CT scanners and pre-measured X-ray energy spectra, significantly limiting clinical applicability. To this end, various methods have been developed to perform MMD using conventional (i.e., single-energy, SE) CT systems, commonly referred to as SEMMD. Despite promising progress, most SEMMD methods follow a two-step image decomposition pipeline, which first reconstructs monochromatic CT images using algorithms such as FBP, and then performs decomposition on these images. The initial reconstruction step, however, neglects the energy-dependent attenuation of human tissues, introducing severe nonlinear beam hardening artifacts and noise into the subsequent decomposition. This paper presents JSolver, a one-step projection-domain SEMMD framework that jointly estimates the X-ray spectrum and reconstructs material volume fractions directly from SECT projections. The framework combines physics-informed spectral priors with an implicit neural representation (INR) of material fraction maps. Although SEMMD is inherently non-unique, JSolver effectively constrains the solution space through predefined basis materials, the sum-to-one constraint, the spectrum library, and the INR prior, thereby improving decomposition performance. Extensive experiments on simulated and real-world CT phantoms demonstrate that JSolver outperforms state-of-the-art SEMMD methods in accuracy and computational efficiency. Ablation studies also show the benefit of joint spectrum estimation and the effectiveness of INR as a solver compared with conventional discrete representations.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T18:04:43Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2505.08123v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

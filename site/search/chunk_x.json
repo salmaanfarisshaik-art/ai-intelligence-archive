@@ -26,6 +26,11 @@
       "score": 2.0
     },
     {
+      "entity_id": "model_thelamapi_next_70b_i1_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "alpaca_3970546998951244864",
       "match_type": "exact",
       "score": 1.0
@@ -404,6 +409,11 @@
       "entity_id": "dataset_fhrozen_fsd50k",
       "match_type": "exact",
       "score": 3.0
+    },
+    {
+      "entity_id": "dataset_benjamin_paine_free_music_archive_full",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "xbench": [
@@ -1516,6 +1526,11 @@
       "entity_id": "model_openai_community_gpt2_xl",
       "match_type": "exact",
       "score": 2.0
+    },
+    {
+      "entity_id": "model_jdziat_inkling_2_mini_qtip_flute_bitcos_gguf",
+      "match_type": "exact",
+      "score": 1.5
     },
     {
       "entity_id": "alpaca_-3221599685346250425",
@@ -2723,6 +2738,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_jdziat_inkling_2_mini_qtip_flute_bitcos_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_ljingjing_deepseek_v4_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -2793,6 +2813,11 @@
       "entity_id": "model_xylolabs_nemochonk_nano_95b_a7b_preview_uncensored_gguf",
       "match_type": "exact",
       "score": 5.0
+    },
+    {
+      "entity_id": "model_xylolabs_nemotron_labs_cascade_3_30b_a3b_gguf",
+      "match_type": "exact",
+      "score": 3.5
     },
     {
       "entity_id": "model_xylolabs_aion_1_0_instruct_2_3b_gguf",
@@ -2945,6 +2970,16 @@
     },
     {
       "entity_id": "alpaca_7128371847960206497",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "dataset_hydromancer_hyperliquid_reservoir",
+      "match_type": "exact",
+      "score": 1.0
+    },
+    {
+      "entity_id": "hf_ds_6ad8325da4131568065e8d0b",
       "match_type": "exact",
       "score": 1.0
     }

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.35581v5",
+  "schema_version": "1.0",
+  "name": "Integrate the Reward, Don't Sample It: Window Likelihood for Interruptions and Backchannels in Full-Duplex Speech Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.35581v5",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "eess.AS",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.35581v5",
+    "updated": "2026-12-28T18:44:49Z",
+    "published": "2026-10-26T15:14:03Z",
+    "title": "Integrate the Reward, Don't Sample It: Window Likelihood for Interruptions and Backchannels in Full-Duplex Speech Models",
+    "summary": "A full-duplex spoken dialogue model must decide, while the user talks over it, whether to stop (an interruption) or keep talking (a backchannel). Post-training four open models, we find two problems with GRPO. First, it trades one error for the other: no configuration lowers both errors on more than one model. Second, a side effect that transcript-based evaluation misses: after whole-rollout GRPO, one model goes from rarely to always talking into silence, as does one released GRPO checkpoint. The first stems partly from the reward estimate, the second from crediting that reward to every decision in the rollout. The probability of stopping within a 2-s window is a closed-form function of its stop probabilities, yet GRPO samples it: unanimous groups give no gradient, and the threshold is pushed hardest where the model is unsure, whichever answer is right. We propose window likelihood (WL): sample the words but integrate over the stop decisions, giving the correct outcome's probability in closed form and maximising its log-likelihood. In closed-loop, judge-free evaluation on HumDial-FDBench, WL raises F1 by 21-62 points over four base models with three kinds of stop decision, lowers both errors on every model, and never talks into silence.",
+    "primary_category": "eess.AS"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T18:44:49Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.35581v5"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

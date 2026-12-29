@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.22004v2",
+  "schema_version": "1.0",
+  "name": "Same Function, Different Edits",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.22004v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.22004v2",
+    "updated": "2026-12-28T17:57:34Z",
+    "published": "2026-12-14T11:14:50Z",
+    "title": "Same Function, Different Edits",
+    "summary": "SmoothQuant and AWQ rescale the channels of a language model to reduce quantization error, changing its weights while preserving the function it computes in exact arithmetic. We find that even when the knowledge editor and the editing requests are held fixed, such rescaling can change both the overall success rate and which requests succeed. By analyzing projected ridge regression in a common coordinate system, we show that rescaling can alter the directions in which an editor may update the weights as well as the cost of moving along those directions. We further show that these two effects can offset each other, such that restoring the original update directions alone can make previously successful edits fail. Motivated by this interaction, we propose a method that incorporates normalization gains into the balancing of the up and down projections in SwiGLU blocks, aligning both the update directions and their costs without requiring knowledge of the original scaling factors. Across three language models, adding our rule to the batch-reset and sequential variants of AlphaEdit increased the fraction of CounterFact requests that succeeded on the original model and both rescaled copies by 1.1-10.9 percentage points.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T17:57:34Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.22004v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -45,6 +45,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2510.12915v3](http://arxiv.org/abs/2510.12915v3)
 
+## Arapai: Offline AI Tutoring and Study Support for Low-Connectivity Environments
+- **ID**: arxiv_2603.03339v13
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2603.03339v13](http://arxiv.org/abs/2603.03339v13)
+
 ## Exploring Student Perception on Gen AI Adoption in Higher Education: A Descriptive Study
 - **ID**: arxiv_2603.27777v4
 - **Source**: ArXiv

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.14417v3",
+  "schema_version": "1.0",
+  "name": "Large Language Models Can Edit Robot Policies in Weight Space",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.14417v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.RO",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.14417v3",
+    "updated": "2026-12-28T18:57:18Z",
+    "published": "2026-12-09T06:15:41Z",
+    "title": "Large Language Models Can Edit Robot Policies in Weight Space",
+    "summary": "Adapting pretrained robot control policies after deployment remains challenging. Conventional adaptation methods often require additional training and extensive interaction with the environment. Recent studies have shown that large language models (LLMs) can directly edit neural network weights without backpropagation. However, it remains unclear whether LLMs can reason about robot dynamics and translate this reasoning into effective policy weight edits. In this study, we propose EDIT (Editing Deployed Policies at Inference Time), a framework for post-deployment policy adaptation without additional training. EDIT enables an LLM to directly modify a low-level control policy by jointly analyzing its weights and closed-loop interaction data. Simulation results show that EDIT outperforms conventional adaptation methods in fault recovery. Surprisingly, EDIT can also generate behaviors that the policy was never trained to perform. We further demonstrate both capabilities on a real quadruped robot. Our project website is available at https://edit-policy.github.io/",
+    "primary_category": "cs.RO"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T18:57:18Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.14417v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

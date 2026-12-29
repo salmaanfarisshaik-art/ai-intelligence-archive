@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.11691v3",
+  "schema_version": "1.0",
+  "name": "What Verified RL Cannot See",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.11691v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.11691v3",
+    "updated": "2026-12-28T18:52:49Z",
+    "published": "2026-12-07T18:54:29Z",
+    "title": "What Verified RL Cannot See",
+    "summary": "Reasoning models imitate a stronger teacher and then learn by reinforcement learning (RL) from verified rewards. Rising accuracy is taken to show that RL repairs the teacher's mistakes and readies a checkpoint for further training. We show that verified RL raises accuracy at one attempt while it spends reach, the share of problems solved within many attempts. An answer made too rare to sample by wrong imitation or earlier RL never meets the verifier, and replays at fading weights return it only slowly. We split a teacher's wrong solutions at random between two otherwise identical students, in math, code and two model families, and follow students into a second round. The share solved within k attempts before RL predicts, with nothing fitted, how many problems RL rewards. On MATH and in code a wrong demonstration costs 8 to 16 points of reach after RL. Of two equally accurate checkpoints in code, the one that kept its reach ends the next round four points ahead. Zero-Group Base Recall (ZBR) replays a verified answer of the starting model at a fixed weight whenever all attempts fail, with no teacher and no second model in memory. On unseen math rewrites it matches plain RL at one attempt and lifts reach from 40.7% to 49.5%. In code it keeps more reach than plain RL trained four times as long. Preserving reach keeps RL from spending what its next round needs.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T18:52:49Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.11691v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.11370v3",
+  "schema_version": "1.0",
+  "name": "RIT-RAG: Navigating Document Corpora with Retrieval-Induced Trees",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.11370v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.11370v3",
+    "updated": "2026-12-28T17:52:18Z",
+    "published": "2026-10-08T07:03:17Z",
+    "title": "RIT-RAG: Navigating Document Corpora with Retrieval-Induced Trees",
+    "summary": "Retrieval-augmented generation (RAG) grounds language models in external corpora. Agentic RAG enables iterative search, yet exposes the model to isolated chunks without document structure, making it difficult to distinguish relevant evidence from chunks that merely resemble the query. Structure-aware methods such as PageIndex instead exploit document structure to guide retrieval. However, since the structure of a large corpus may not fit within the model's context window, they typically retrieve and navigate one document at a time, potentially overlooking relevant evidence in other documents.\n  We propose RIT-RAG (Retrieval-Induced Tree RAG), which combines content retrieval with structural navigation. Offline, RIT-RAG builds a tree for each document from its table of contents or sitemap. At query time, it retrieves a broad set of chunks and uses their positions to induce manageable sub-trees, potentially across multiple documents. An LLM agent navigates these sub-trees, selectively reads promising nodes, and reformulates queries when needed. Thus, retrieval proposes where to look, while the agent decides what to read. Across financial, scientific, and customer-support benchmarks, RIT-RAG achieves the highest answer accuracy among vanilla, graph-based, and agentic baselines. On EntQABench, our new benchmark of 2.84 million technical-documentation webpages, it improves accuracy up to 4.7 points over the strongest baseline across three LLMs.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T17:52:18Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.11370v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

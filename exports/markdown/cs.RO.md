@@ -1595,6 +1595,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.13611v1](http://arxiv.org/abs/2612.13611v1)
 
+## Large Language Models Can Edit Robot Policies in Weight Space
+- **ID**: arxiv_2612.14417v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.14417v3](http://arxiv.org/abs/2612.14417v3)
+
 ## Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics
 - **ID**: arxiv_2612.15420v1
 - **Source**: ArXiv
@@ -1804,4 +1809,24 @@
 - **ID**: arxiv_2612.41454v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.41454v1](http://arxiv.org/abs/2612.41454v1)
+
+## OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents
+- **ID**: arxiv_2612.45239v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45239v1](http://arxiv.org/abs/2612.45239v1)
+
+## LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming
+- **ID**: arxiv_2612.45266v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45266v1](http://arxiv.org/abs/2612.45266v1)
+
+## Comparative Performance Analysis of Classical and AI-Based Launch Adapter Ring Detection for Robotic On-Orbit Servicing
+- **ID**: arxiv_2612.45295v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45295v1](http://arxiv.org/abs/2612.45295v1)
+
+## Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation
+- **ID**: arxiv_2612.45387v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45387v1](http://arxiv.org/abs/2612.45387v1)
 

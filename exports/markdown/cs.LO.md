@@ -50,3 +50,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.41391v1](http://arxiv.org/abs/2612.41391v1)
 
+## An $H$-space structure on $S^7$ in homotopy type theory
+- **ID**: arxiv_2612.45268v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45268v1](http://arxiv.org/abs/2612.45268v1)
+

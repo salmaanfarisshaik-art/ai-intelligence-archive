@@ -130,3 +130,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.18880v1](http://arxiv.org/abs/2612.18880v1)
 
+## MonSobel: Quantum-Assisted Sobel Edge Detection on NISQ Hardware
+- **ID**: arxiv_2612.45283v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45283v1](http://arxiv.org/abs/2612.45283v1)
+

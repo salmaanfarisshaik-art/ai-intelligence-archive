@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.45329v1",
+  "schema_version": "1.0",
+  "name": "Low-Data Visual Adaptation with Strong Full Fine-Tuning and Ensembling Baselines",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.45329v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.45329v1",
+    "updated": "2026-12-28T18:34:11Z",
+    "published": "2026-12-28T18:34:11Z",
+    "title": "Low-Data Visual Adaptation with Strong Full Fine-Tuning and Ensembling Baselines",
+    "summary": "Vision foundation models adapted using parameter-efficient fine-tuning (PEFT) have been reported to outperform conventional full fine-tuning (FFT) baselines on low-data benchmarks such as VTAB-1K. This has been attributed to overfitting caused by tuning all parameters of a model on limited data, a problem thought to be avoided by PEFT's restriction on trainable parameters acting as an implicit regularizer. We revise the VTAB-1K FFT baselines of four published pipelines. Without restricting trainable parameters, our revisions overturn the method rankings in two pipelines and reduce PEFT's advantage from as much as 8.6 points to at most 1.3 points in the other two. Using our revised FFT baselines, we revisit ensembling and report ensembles spanning a range of inference budgets. By ensembling a single revised FFT baseline with small task-specific networks trained from scratch, we achieve a state-of-the-art mean accuracy with at most 2.8{\\%} additional inference FLOPs per task. We recommend that future VTAB-1K comparisons use these revised FFT baselines in place of the originals, and offer our ensemble results as a reference point for methods aiming to improve complementarity or reduce inference and training cost.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T18:34:11Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.45329v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

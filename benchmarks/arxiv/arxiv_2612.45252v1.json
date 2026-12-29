@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.45252v1",
+  "schema_version": "1.0",
+  "name": "Secondtake: 20-fold compression of calcium and voltage imaging, judged against a second recording of the same activity",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.45252v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.45252v1",
+    "updated": "2026-12-28T17:53:13Z",
+    "published": "2026-12-28T17:53:13Z",
+    "title": "Secondtake: 20-fold compression of calcium and voltage imaging, judged against a second recording of the same activity",
+    "summary": "Calcium and voltage imaging recordings are costly to store, and lossy files can be much smaller but may change which cells an analysis finds. Here we present a benchmark of 48 public recordings from 12 labs and a fair rule, which accepts a decoded movie when Suite2p and CaImAn find it no further from the original than a simulated second recording of the same activity. A lossy store that keeps every pixel value with a coarse step met all ten conditions on 40 held-out recordings at 20 times smaller than raw. The Anscombe codec used in the field met the nine conditions on the analysis at 4.5 times, and the video codec x265 failed five of them at 20 times. A store that keeps only the cells and redraws the noise was 75 times smaller but failed on the cells CaImAn found again. Our lossless codec matched the size of JPEG XL, the best of 8 compressors, and wrote faster than its fastest setting. The result holds for the median recording, not for each one, and most held-out recordings hold few cells.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T17:53:13Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.45252v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

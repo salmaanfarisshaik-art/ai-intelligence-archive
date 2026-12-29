@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.36042v3",
+  "schema_version": "1.0",
+  "name": "Large Decision Model and JEV as Recommender System: A Diagnostic Perspective",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.36042v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.36042v3",
+    "updated": "2026-12-28T18:26:14Z",
+    "published": "2026-12-22T00:16:42Z",
+    "title": "Large Decision Model and JEV as Recommender System: A Diagnostic Perspective",
+    "summary": "Large Decision Models such as Jev have drawn wide attention for making choices: given a situation and a question, they return a probability for every allowed answer. This makes them natural rankers for recommender systems, but in practical recommendation pipelines, the choice of decision interface and input context can affect both ranking reliability and inference efficiency. We diagnose three Large Decision Models as zero-shot recommenders in sequential, conversational, and generative recommendation, comparing three ways of asking them against trained recommenders, text retrievers, and LLM prompting. Diagnostic experiments then vary item popularity, candidate order, context, item titles, and stated dislikes. On all three dialogue datasets, all three models outperform baselines, and they are fast because they read answer probabilities instead of generating text. They also break in clear ways: they rely on titles they already know, listwise choice favors the first candidate, and stated dislikes are recognized but only partly obeyed. Large Decision Models can already recommend and we show where to trust them and where not to.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-29T14:44:11Z",
+  "last_updated": "2026-12-28T18:26:14Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.36042v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

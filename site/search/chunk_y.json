@@ -130,12 +130,17 @@
     {
       "entity_id": "dataset_defeatbeta_yahoo_finance_data",
       "match_type": "exact",
-      "score": 4.5
+      "score": 3.5
     },
     {
       "entity_id": "hf_ds_defeatbeta_yahoo-finance-data",
       "match_type": "exact",
       "score": 3.0
+    },
+    {
+      "entity_id": "dataset_amirtrader_yahoofinance",
+      "match_type": "exact",
+      "score": 2.5
     },
     {
       "entity_id": "dataset_flori83_troveledger",
@@ -1019,6 +1024,13 @@
   "ycb": [
     {
       "entity_id": "dataset_mickeykang_event6d",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
+  "ycharts": [
+    {
+      "entity_id": "dataset_defeatbeta_yahoo_finance_data",
       "match_type": "exact",
       "score": 1.0
     }
@@ -7268,6 +7280,11 @@
       "entity_id": "dataset_octavius0612_troveledger",
       "match_type": "exact",
       "score": 1.5
+    },
+    {
+      "entity_id": "dataset_amirtrader_yahoofinance",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "yfojul": [
@@ -19357,11 +19374,6 @@
     },
     {
       "entity_id": "dataset_deepguess_wrf_250m_severe_weather",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
-      "entity_id": "dataset_defeatbeta_yahoo_finance_data",
       "match_type": "exact",
       "score": 1.0
     },

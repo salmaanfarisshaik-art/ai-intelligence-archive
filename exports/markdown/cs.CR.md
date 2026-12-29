@@ -130,6 +130,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.12827v3](http://arxiv.org/abs/2605.12827v3)
 
+## GraphIP-Bench: How Hard Is It to Extract a Graph Neural Network, and Can We Stop It?
+- **ID**: arxiv_2605.12827v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.12827v4](http://arxiv.org/abs/2605.12827v4)
+
 ## Identifying AI Web Scrapers Using Canary Tokens
 - **ID**: arxiv_2605.13706v2
 - **Source**: ArXiv
@@ -595,6 +600,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.08383v1](http://arxiv.org/abs/2611.08383v1)
 
+## On the Relative Security of Prompt Injection: Mechanised Definitions, Defences and Verdicts for LLM Agents (Extended Version)
+- **ID**: arxiv_2611.11506v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.11506v3](http://arxiv.org/abs/2611.11506v3)
+
 ## DeepChronos: Temporal Neuro-Symbolic Reasoning for Multi-Step Attack Detection
 - **ID**: arxiv_2611.12760v1
 - **Source**: ArXiv
@@ -784,4 +794,9 @@
 - **ID**: arxiv_2612.43469v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.43469v1](http://arxiv.org/abs/2612.43469v1)
+
+## Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions
+- **ID**: arxiv_2612.45306v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45306v1](http://arxiv.org/abs/2612.45306v1)
 

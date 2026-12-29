@@ -95,6 +95,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.27867v1](http://arxiv.org/abs/2610.27867v1)
 
+## Integrate the Reward, Don't Sample It: Window Likelihood for Interruptions and Backchannels in Full-Duplex Speech Models
+- **ID**: arxiv_2610.35581v5
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.35581v5](http://arxiv.org/abs/2610.35581v5)
+
 ## Discovering Interpretable Acoustic Features in Autoregressive Voice-Cloning TTS Models
 - **ID**: arxiv_2610.40505v1
 - **Source**: ArXiv
