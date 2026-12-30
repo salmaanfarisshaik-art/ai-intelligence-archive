@@ -145,6 +145,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.28498v1](http://arxiv.org/abs/2607.28498v1)
 
+## Is Serving-Time Language-Model Inference Necessary for Recommendation? Evidence from Generative and Agentic Settings
+- **ID**: arxiv_2608.01260v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.01260v3](http://arxiv.org/abs/2608.01260v3)
+
 ## UniDot: A Unified Network for Sequence Modeling and Feature Interaction in Large-scale Recommendation
 - **ID**: arxiv_2608.16797v1
 - **Source**: ArXiv
@@ -349,4 +354,9 @@
 - **ID**: arxiv_2612.43458v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.43458v1](http://arxiv.org/abs/2612.43458v1)
+
+## The Closed-World Fallacy in User Simulation: What Chat-Only Evaluation Misses
+- **ID**: arxiv_2612.45938v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45938v1](http://arxiv.org/abs/2612.45938v1)
 

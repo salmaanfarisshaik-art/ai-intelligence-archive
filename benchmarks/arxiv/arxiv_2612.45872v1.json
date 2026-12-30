@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.45872v1",
+  "schema_version": "1.0",
+  "name": "CoEMA: A Self-Evolving Online Data Agent for Continuous Model Adaptation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.45872v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.45872v1",
+    "updated": "2026-12-29T03:47:59Z",
+    "published": "2026-12-29T03:47:59Z",
+    "title": "CoEMA: A Self-Evolving Online Data Agent for Continuous Model Adaptation",
+    "summary": "Data agents have shown promise in automating model development, yet maintaining model effectiveness under evolving data distributions requires continuous monitoring and adaptive model updates. Extending data agents to online adaptation is challenging due to delayed and sparse feedback that obscures the contribution of individual updates, and limited drift environments that hinder the learning of transferable adaptation strategies. To address these challenges, we propose CoEMA, an online data agent that jointly evolves adaptation skills and learning environments through a bidirectional loop. Specifically, CoEMA employs counterfactual attribution and replay-based validation to extract reliable learning signals from delayed feedback, while combining realism-calibrated and feedback-driven environment generation to expand limited real-world drift scenarios and expose unresolved adaptation challenges. Experiments show that CoEMA achieves the best average accuracy and learns transferable adaptation skills that generalize beyond the drift patterns encountered during training.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-30T02:26:34Z",
+  "last_updated": "2026-12-29T03:47:59Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.45872v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

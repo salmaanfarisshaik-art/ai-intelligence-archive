@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.03306v3",
+  "schema_version": "1.0",
+  "name": "Training-Loss Guarantees for Muon with Finite-Step Newton--Schulz Orthogonalization",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.03306v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.03306v3",
+    "updated": "2026-12-29T03:51:04Z",
+    "published": "2026-10-02T13:45:57Z",
+    "title": "Training-Loss Guarantees for Muon with Finite-Step Newton--Schulz Orthogonalization",
+    "summary": "Existing convergence analyses of Muon either assume exact orthogonalization or analyze classical Newton--Schulz polynomials, and guarantee only stationarity, so it is unresolved what Muon's five tuned Newton--Schulz steps preserve and whether that suffices to reach a prescribed neural-network training loss. We establish a finite-time training guarantee that accounts for both momentum accumulation before orthogonalization and the tuned finite-step update. For full-batch training of a sufficiently wide two-layer ReLU network with fixed random output weights and a positive-definite limiting neural tangent kernel, we prove that Muon reaches any target empirical squared loss $\\varepsilon>0$ with high probability over initialization. For every momentum parameter $μ\\in[0,1)$, a target-dependent constant learning rate proportional to $(1-μ)\\sqrt{\\varepsilon}$ yields a hitting-time bound of $O((1-μ)^{-1}\\varepsilon^{-1/2})$, with other problem parameters fixed. The sufficient width is independent of both target accuracy and momentum. The analysis shows that the tuned Newton--Schulz map preserves alignment with the momentum buffer while bounding the update's spectral norm. Control of gradient variation near initialization transfers this alignment to the current gradient, ensuring descent until the target is reached without requiring exact orthogonalization. Numerical experiments support these mechanisms at widths below the sufficient theoretical threshold: gradient-update alignment remains above the analytical reference, and all 30 runs across six widths and five student initializations on a fixed teacher-student dataset reach the target loss while maintaining kernel positivity.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-30T02:26:34Z",
+  "last_updated": "2026-12-29T03:51:04Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.03306v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

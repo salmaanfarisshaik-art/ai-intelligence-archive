@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.42206v2",
+  "schema_version": "1.0",
+  "name": "Soccer4D: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.42206v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.42206v2",
+    "updated": "2026-12-29T03:56:36Z",
+    "published": "2026-12-25T15:03:09Z",
+    "title": "Soccer4D: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning",
+    "summary": "We present Soccer4D, a system for 4D reconstruction of soccer matches from a single broadcast view. It recovers the ball's 3D trajectory and each player's position and body pose throughout a play. A reconstruction that closely matches the broadcast can reveal large errors in depth and pose from another angle. Distant players occupy few pixels, making their orientation and limb movements difficult to estimate. Even a small error in ball height can shift the reconstructed trajectory by several meters on the pitch. We calibrate the camera using pitch markings. Our perception module tracks players and the ball, estimates 3D body poses, and predicts ball height. We also fit physical models to the ball's 2D track during free flight and rolling. Each fit provides a local estimate of the ball's 3D trajectory. A vision-language model (VLM) identifies these intervals of passive motion by detecting when a player touches the ball or the ball bounces. The VLM then integrates the visual observations and physics-based trajectory estimates with its understanding of the play to assess their reliability and infer interactions between players and the ball. These judgments guide the reconstruction of the ball's 3D trajectory and each player's position and pose in a common coordinate system on the pitch. Finally, the VLM compares renderings of the reconstructed play with the original broadcast. The discrepancies it identifies guide joint refinement of the ball trajectory and player poses for synchronized replay from new viewpoints. Project page: https://soccer4d.github.io/.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-30T02:26:34Z",
+  "last_updated": "2026-12-29T03:56:36Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.42206v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

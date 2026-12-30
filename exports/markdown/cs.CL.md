@@ -45,6 +45,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2410.06458v2](http://arxiv.org/abs/2410.06458v2)
 
+## LLM-Based Multi-Agent Systems are Scalable Graph Generative Models
+- **ID**: arxiv_2410.09824v7
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2410.09824v7](http://arxiv.org/abs/2410.09824v7)
+
 ## HierSentNet: Hierarchical Sentiment Analysis Framework for Hate Speech Detection Using Binary and Multiclass Classification
 - **ID**: arxiv_2411.05819v3
 - **Source**: ArXiv
@@ -1020,6 +1025,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.24930v2](http://arxiv.org/abs/2605.24930v2)
 
+## Harmony in Diversity: Multi-domain Contrastive Policy Optimization for Large Reasoning Models
+- **ID**: arxiv_2605.25443v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.25443v4](http://arxiv.org/abs/2605.25443v4)
+
 ## RICE-PO: Turning Retrieval Interactions into Credit Signals for Reasoning Agents
 - **ID**: arxiv_2605.26352v4
 - **Source**: ArXiv
@@ -1465,6 +1475,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.21359v2](http://arxiv.org/abs/2606.21359v2)
 
+## Beyond WMT: Building Compact Open-Source Models for Real-World Japanese-English Translation
+- **ID**: arxiv_2606.21413v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.21413v2](http://arxiv.org/abs/2606.21413v2)
+
 ## LangMAP: A Language-Adaptive Approach to Tokenization
 - **ID**: arxiv_2606.23566v3
 - **Source**: ArXiv
@@ -1484,6 +1499,11 @@
 - **ID**: arxiv_2606.24820v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.24820v2](http://arxiv.org/abs/2606.24820v2)
+
+## How Reliable Is Your Jailbreak Judge? Calibration and Adversarial Robustness of Automated ASR Scoring
+- **ID**: arxiv_2606.25487v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.25487v3](http://arxiv.org/abs/2606.25487v3)
 
 ## Staying In Character: Role-Playing Agents with Perspective-Bounded Memory
 - **ID**: arxiv_2606.25632v2
@@ -1744,6 +1764,11 @@
 - **ID**: arxiv_2607.16131v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.16131v1](http://arxiv.org/abs/2607.16131v1)
+
+## JOR-Bench: A Japanese-English Operations Research Benchmark Revealing Language-Conditioned Failure Modes in LLMs
+- **ID**: arxiv_2607.16777v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.16777v2](http://arxiv.org/abs/2607.16777v2)
 
 ## VDAR-Router: Adaptive LLMs Routing via Verbalized Query Difficulty Analysis Retrieval
 - **ID**: arxiv_2607.18098v1
@@ -2159,6 +2184,11 @@
 - **ID**: arxiv_2608.02602v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.02602v1](http://arxiv.org/abs/2608.02602v1)
+
+## DUD: Decoupled Update Dynamics for Reliable Uncertainty Quantification in Large Language Models
+- **ID**: arxiv_2608.03411v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.03411v2](http://arxiv.org/abs/2608.03411v2)
 
 ## Logic Before Language: Pre-pretraining on Formal Derivations Fosters Skill Acquisition and Compressibility
 - **ID**: arxiv_2608.03930v1
@@ -6619,4 +6649,29 @@
 - **ID**: arxiv_2612.45385v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.45385v1](http://arxiv.org/abs/2612.45385v1)
+
+## PanGlyph: Expanding VLMs to the long tail of writing systems
+- **ID**: arxiv_2612.45915v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45915v1](http://arxiv.org/abs/2612.45915v1)
+
+## PREVENT: Preventing Premature Handoff in Service Agents
+- **ID**: arxiv_2612.45922v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45922v1](http://arxiv.org/abs/2612.45922v1)
+
+## Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?
+- **ID**: arxiv_2612.45939v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45939v1](http://arxiv.org/abs/2612.45939v1)
+
+## MemGist: Towards Autonomous Hybrid Memory for Large Language Models
+- **ID**: arxiv_2612.45943v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45943v1](http://arxiv.org/abs/2612.45943v1)
+
+## Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates
+- **ID**: arxiv_2612.45945v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45945v1](http://arxiv.org/abs/2612.45945v1)
 

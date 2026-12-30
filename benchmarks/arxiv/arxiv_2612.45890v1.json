@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.45890v1",
+  "schema_version": "1.0",
+  "name": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.45890v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.45890v1",
+    "updated": "2026-12-29T04:08:45Z",
+    "published": "2026-12-29T04:08:45Z",
+    "title": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
+    "summary": "Molecular recognition is governed by electrostatics, yet deep generative models of 3D molecular structure rarely exploit them. Here we present SQUID, a generative model of protein-bound ligands conditioned on quantum-mechanical electrostatic potential (ESP) fields computed at the GFN2-xTB level on surface point clouds. SQUID uses three ESP channels: ligand, pocket, and the interaction residual from their combination. Each can be supplied or withheld, letting one model perform ligand- and structure-based scaffold hopping and de novo design. We train atomistic (SQUID-A) and fragment-wise (SQUID-F) variants on GEOM-drugs and CrossDocked2020. Generating 100 molecules across 81 held-out binding sites, SQUID-A recovers the reference interaction field while changing the scaffold in 30.8% of valid generations, at 87.7% of sites. Recovery does not require chemical similarity to the reference: fingerprint similarity explains under 10% of the variance in field similarity, making the field a complementary axis for generation. Conditioning on the pocket field also improves de novo validity.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-30T02:26:34Z",
+  "last_updated": "2026-12-29T04:08:45Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.45890v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

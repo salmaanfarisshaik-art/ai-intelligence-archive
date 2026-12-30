@@ -195,6 +195,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2601.05500v6](http://arxiv.org/abs/2601.05500v6)
 
+## A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5
+- **ID**: arxiv_2601.10527v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2601.10527v3](http://arxiv.org/abs/2601.10527v3)
+
 ## Symbolic Maximal Multi-Property LTLf Synthesis
 - **ID**: arxiv_2601.10651v2
 - **Source**: ArXiv
@@ -6965,6 +6970,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.41435v1](http://arxiv.org/abs/2612.41435v1)
 
+## Soccer4D: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning
+- **ID**: arxiv_2612.42206v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.42206v2](http://arxiv.org/abs/2612.42206v2)
+
 ## PCBA-Bench: Can Language-Model Agents Design Circuit Boards That Work?
 - **ID**: arxiv_2612.43456v1
 - **Source**: ArXiv
@@ -7004,4 +7014,59 @@
 - **ID**: arxiv_2612.45391v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.45391v1](http://arxiv.org/abs/2612.45391v1)
+
+## TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft
+- **ID**: arxiv_2612.45869v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45869v1](http://arxiv.org/abs/2612.45869v1)
+
+## CoEMA: A Self-Evolving Online Data Agent for Continuous Model Adaptation
+- **ID**: arxiv_2612.45872v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45872v1](http://arxiv.org/abs/2612.45872v1)
+
+## SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer
+- **ID**: arxiv_2612.45890v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45890v1](http://arxiv.org/abs/2612.45890v1)
+
+## ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation
+- **ID**: arxiv_2612.45895v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45895v1](http://arxiv.org/abs/2612.45895v1)
+
+## CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation
+- **ID**: arxiv_2612.45905v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45905v1](http://arxiv.org/abs/2612.45905v1)
+
+## HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents
+- **ID**: arxiv_2612.45906v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45906v1](http://arxiv.org/abs/2612.45906v1)
+
+## Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents
+- **ID**: arxiv_2612.45911v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45911v1](http://arxiv.org/abs/2612.45911v1)
+
+## Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging
+- **ID**: arxiv_2612.45919v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45919v1](http://arxiv.org/abs/2612.45919v1)
+
+## Evaluating Fluency and Knowledge Transfer in LLM Weight Editing
+- **ID**: arxiv_2612.45923v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45923v1](http://arxiv.org/abs/2612.45923v1)
+
+## Self-Editing of Small Open-Weight Language Models with Trial Forward Passes
+- **ID**: arxiv_2612.45929v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45929v1](http://arxiv.org/abs/2612.45929v1)
+
+## Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors
+- **ID**: arxiv_2612.45942v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45942v1](http://arxiv.org/abs/2612.45942v1)
 

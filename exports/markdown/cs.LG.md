@@ -10,6 +10,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2201.12191v7](http://arxiv.org/abs/2201.12191v7)
 
+## The Expressive Power of Low-Rank Adaptation
+- **ID**: arxiv_2310.17513v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2310.17513v4](http://arxiv.org/abs/2310.17513v4)
+
 ## Fast, Interpretable, and Deterministic Time Series Classification With a Bag-of-Receptive-Fields
 - **ID**: arxiv_2311.18029v2
 - **Source**: ArXiv
@@ -154,6 +159,11 @@
 - **ID**: arxiv_2507.22832v7
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2507.22832v7](http://arxiv.org/abs/2507.22832v7)
+
+## Masked Training for Robust Arrhythmia Detection from Digitalized Multiple Layout ECG Images
+- **ID**: arxiv_2508.09165v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2508.09165v4](http://arxiv.org/abs/2508.09165v4)
 
 ## Label-Noise Resistant Learning via Optimal Brain Damage Masking
 - **ID**: arxiv_2508.09697v4
@@ -2275,6 +2285,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.25645v3](http://arxiv.org/abs/2609.25645v3)
 
+## CompKV: Compensation-Aware KV Selection for Long-Context LLM Inference
+- **ID**: arxiv_2609.26300v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.26300v2](http://arxiv.org/abs/2609.26300v2)
+
 ## A Spectral Theory of Grokking: Weight Decay induces Feature Learning
 - **ID**: arxiv_2609.26679v1
 - **Source**: ArXiv
@@ -2569,6 +2584,11 @@
 - **ID**: arxiv_2610.03265v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.03265v1](http://arxiv.org/abs/2610.03265v1)
+
+## Training-Loss Guarantees for Muon with Finite-Step Newton--Schulz Orthogonalization
+- **ID**: arxiv_2610.03306v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.03306v3](http://arxiv.org/abs/2610.03306v3)
 
 ## Pivot-SD: Efficient Self-Distillation for Masked Diffusion Language Models
 - **ID**: arxiv_2610.03665v1
@@ -4144,6 +4164,11 @@
 - **ID**: arxiv_2612.27328v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.27328v2](http://arxiv.org/abs/2612.27328v2)
+
+## How Many Labels Does Concept Erasure Need? A Lower Bound for Prior-Free Erasers and the Price of a Dictionary Prior
+- **ID**: arxiv_2612.27328v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.27328v3](http://arxiv.org/abs/2612.27328v3)
 
 ## To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges
 - **ID**: arxiv_2612.29341v1

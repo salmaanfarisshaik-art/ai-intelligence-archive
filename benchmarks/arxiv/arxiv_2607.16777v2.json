@@ -1,0 +1,31 @@
+{
+  "unique_id": "arxiv_2607.16777v2",
+  "schema_version": "1.0",
+  "name": "JOR-Bench: A Japanese-English Operations Research Benchmark Revealing Language-Conditioned Failure Modes in LLMs",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2607.16777v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2607.16777v2",
+    "updated": "2026-12-29T04:27:56Z",
+    "published": "2026-07-18T11:24:10Z",
+    "title": "JOR-Bench: A Japanese-English Operations Research Benchmark Revealing Language-Conditioned Failure Modes in LLMs",
+    "summary": "We present JOR-Bench, a paired Japanese--English benchmark for evaluating the ability of large language models (LLMs) to formulate and solve operations research (OR) problems. It translates five existing English benchmarks (IndustryOR, MAMO Complex LP, NL4OPT, OptiBench, and OptMATH) comprising 1,319 problems across linear, mixed-integer, nonlinear, and combinatorial optimization. We verify translation equivalence with deterministic structural checks and a rubric-based audit by three LLM judges. We evaluate multiple multilingual reasoning models on English and Japanese problem statements, using executable Python and OR-Tools for the main evaluation. Aggregate accuracy is similar across the two languages, but error analyses identify distinct language-conditioned execution and answer-target error modes, which indicate the importance of evaluating LLMs on non-English tasks to understand their behavior in different languages and contexts. The dataset is publicly available at https://huggingface.co/datasets/cyberagent/JOR-Bench.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-30T02:26:34Z",
+  "last_updated": "2026-12-29T04:27:56Z",
+  "links": {
+    "related_models": [
+      "datasets/cyberagent"
+    ],
+    "related_papers": [
+      "2607.16777v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

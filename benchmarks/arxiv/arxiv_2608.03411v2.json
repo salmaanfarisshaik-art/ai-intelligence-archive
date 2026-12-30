@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2608.03411v2",
+  "schema_version": "1.0",
+  "name": "DUD: Decoupled Update Dynamics for Reliable Uncertainty Quantification in Large Language Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2608.03411v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2608.03411v2",
+    "updated": "2026-12-29T03:59:40Z",
+    "published": "2026-08-04T10:04:33Z",
+    "title": "DUD: Decoupled Update Dynamics for Reliable Uncertainty Quantification in Large Language Models",
+    "summary": "Accurate Uncertainty Quantification (UQ) is critical for reliable deployment of Large Language Models (LLMs), yet traditional probability-based metrics often fail to capture the model's true epistemic state. While recent mechanistic approaches leverage hidden state dynamics, they typically aggregate residual stream updates, conflating the distinct roles of parametric memory (Feed-Forward Networks) and contextual processing (Attention). We argue that this aggregation obscures fine-grained mechanistic conflicts, such as memory-context misalignment, that are fundamental indicators of uncertainty. To address this, we introduce \\textbf{D}ecoupled \\textbf{U}pdate \\textbf{D}ynamics \\textbf{(DUD)}, a framework that explicitly decouples FFN and Attention contributions via noise-induced causal interventions. By quantifying the independent restoration capabilities of each module, we construct a dual-stream dynamic profile that captures the model's internal fragility. Extensive experiments demonstrate that DUD significantly outperforms state-of-the-art baselines in both uncertainty estimation and calibration, while exhibiting superior cross-dataset generalization, validating decoupled dynamics as a robust proxy for model faithfulness.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-30T02:26:34Z",
+  "last_updated": "2026-12-29T03:59:40Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2608.03411v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

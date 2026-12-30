@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.11122v2",
+  "schema_version": "1.0",
+  "name": "AcePlayer: A Generalist 3D Game Player via Action-Conditioned Embedding Prediction of Scene Dynamics",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.11122v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.11122v2",
+    "updated": "2026-12-29T03:52:05Z",
+    "published": "2026-11-30T06:00:15Z",
+    "title": "AcePlayer: A Generalist 3D Game Player via Action-Conditioned Embedding Prediction of Scene Dynamics",
+    "summary": "Instruction-conditioned control in 3D games requires agents to continuously adapt their actions as viewpoints and target distances change, even when task goals remain unchanged. However, existing methods rely largely on behavioral imitation and semantic alignment, leaving action-induced scene dynamics inadequately represented and limiting precise closed-loop control. We develop AcePlayer, a lightweight generalist agent that combines a learned spatial encoder with a 2B-parameter language backbone for instruction-conditioned, closed-loop keyboard-and-mouse control. To learn this spatial encoder, we propose AceTrack, a geometric representation learning framework that couples action-conditioned future feature prediction with joint point trajectory and depth reconstruction. By decoding these geometric quantities from predicted future features, AceTrack supervises the shared visual encoder to explicitly capture action-induced spatial evolution. We also propose AceAction, a cross-game dataset comprising 5,979 hours of gameplay and 340.34M actions across 41 games, with verified, temporally aligned hierarchical instructions to support representation learning and policy training. In closed-loop evaluations, AcePlayer achieves state-of-the-art average success rates among the evaluated methods: 57.2% on the full MCU benchmark, 38.13% across three in-domain games (Peacekeeper Elite, Counter-Strike, and GTA5), and 31.53% across three unseen games (Black Myth: Wukong, Genshin Impact, and Rust). Representation analysis further shows that AceTrack reduces cross-frame target correspondence error from 18.58 to 7.71 pixels compared with V-JEPA 2.1. We will publicly release the AceAction dataset and the AcePlayer model.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-30T02:26:34Z",
+  "last_updated": "2026-12-29T03:52:05Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.11122v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

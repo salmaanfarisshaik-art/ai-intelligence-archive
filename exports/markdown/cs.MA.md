@@ -15,6 +15,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2601.17454v3](http://arxiv.org/abs/2601.17454v3)
 
+## ST-EVO: Towards Generative Spatio-Temporal Evolution of Multi-Agent Communication Topologies
+- **ID**: arxiv_2602.14681v7
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2602.14681v7](http://arxiv.org/abs/2602.14681v7)
+
 ## Coordination Matters: Process-Aware Evaluation of Cooperative Multi-Agent Reinforcement Learning
 - **ID**: arxiv_2605.06557v2
 - **Source**: ArXiv

@@ -7275,15 +7275,7 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "format:parquet",
-      "library:dask",
-      "library:datasets",
-      "library:mlcroissant",
-      "library:polars",
-      "modality:tabular",
-      "modality:text",
-      "region:us",
-      "size_categories:100K<n<1M"
+      "region:us"
     ],
     "links": {
       "related_models": [],
@@ -8153,7 +8145,13 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "region:us"
+      "library:datasets",
+      "library:mlcroissant",
+      "modality:audio",
+      "modality:document",
+      "modality:image",
+      "region:us",
+      "size_categories:n<1K"
     ],
     "links": {
       "related_models": [],

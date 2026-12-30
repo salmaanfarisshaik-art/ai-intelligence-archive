@@ -60,6 +60,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2410.00713v5](http://arxiv.org/abs/2410.00713v5)
 
+## ActiView: Evaluating Active Perception Ability for Multimodal Large Language Models
+- **ID**: arxiv_2410.04659v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2410.04659v3](http://arxiv.org/abs/2410.04659v3)
+
 ## SAMReg: SAM-enabled Image Registration with ROI-based Correspondence
 - **ID**: arxiv_2410.14083v2
 - **Source**: ArXiv
@@ -1269,6 +1274,11 @@
 - **ID**: arxiv_2605.01234v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.01234v3](http://arxiv.org/abs/2605.01234v3)
+
+## SpectraDINO: Modality-Conditioned Adaptation of RGB Vision Foundation Models Across Infrared Bands
+- **ID**: arxiv_2605.02258v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.02258v3](http://arxiv.org/abs/2605.02258v3)
 
 ## Graph-Augmented Topological Internalization with Dual-Stream Classifiers for Medical Report Generation
 - **ID**: arxiv_2605.02376v2
@@ -6675,6 +6685,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.11019v2](http://arxiv.org/abs/2610.11019v2)
 
+## Breaking the Group Size Barrier: Parameter-Efficient Group Dance Generation with Chain-of-Dancers
+- **ID**: arxiv_2610.11237v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.11237v2](http://arxiv.org/abs/2610.11237v2)
+
 ## Stride Independent Patching for Deep Learning
 - **ID**: arxiv_2610.12216v2
 - **Source**: ArXiv
@@ -8415,6 +8430,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.07658v2](http://arxiv.org/abs/2611.07658v2)
 
+## FreeOcc: Decoupling Ego-Motion for Efficient 4D Occupancy Forecasting via Continuous Flow Matching
+- **ID**: arxiv_2611.08128v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.08128v3](http://arxiv.org/abs/2611.08128v3)
+
 ## 4D Point Splatting for mmWave Radar Micro-Doppler Differentiable Rendering
 - **ID**: arxiv_2611.08342v1
 - **Source**: ArXiv
@@ -10105,6 +10125,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.04359v1](http://arxiv.org/abs/2612.04359v1)
 
+## JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models
+- **ID**: arxiv_2612.05108v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.05108v2](http://arxiv.org/abs/2612.05108v2)
+
 ## RealRecon: Learning 3D Reconstruction on Real-World Data
 - **ID**: arxiv_2612.06201v1
 - **Source**: ArXiv
@@ -10329,6 +10354,11 @@
 - **ID**: arxiv_2612.08438v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.08438v2](http://arxiv.org/abs/2612.08438v2)
+
+## AcePlayer: A Generalist 3D Game Player via Action-Conditioned Embedding Prediction of Scene Dynamics
+- **ID**: arxiv_2612.11122v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.11122v2](http://arxiv.org/abs/2612.11122v2)
 
 ## Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA
 - **ID**: arxiv_2612.11642v1
@@ -11275,6 +11305,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.33094v2](http://arxiv.org/abs/2612.33094v2)
 
+## AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3
+- **ID**: arxiv_2612.33114v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.33114v2](http://arxiv.org/abs/2612.33114v2)
+
 ## ContAff: Measuring Interaction Responsiveness in Contact-Aligned 3D Affordance Grounding
 - **ID**: arxiv_2612.33503v1
 - **Source**: ArXiv
@@ -11749,4 +11784,29 @@
 - **ID**: arxiv_2612.45392v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.45392v1](http://arxiv.org/abs/2612.45392v1)
+
+## RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents
+- **ID**: arxiv_2612.45889v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45889v1](http://arxiv.org/abs/2612.45889v1)
+
+## Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction
+- **ID**: arxiv_2612.45903v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45903v1](http://arxiv.org/abs/2612.45903v1)
+
+## Adversarial-Only Super-Resolution Can Be Faithful to the Input
+- **ID**: arxiv_2612.45904v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45904v1](http://arxiv.org/abs/2612.45904v1)
+
+## MedRule: Rethinking rule-based medical image analysis in the era of large language models
+- **ID**: arxiv_2612.45907v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45907v1](http://arxiv.org/abs/2612.45907v1)
+
+## ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation
+- **ID**: arxiv_2612.45908v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45908v1](http://arxiv.org/abs/2612.45908v1)
 

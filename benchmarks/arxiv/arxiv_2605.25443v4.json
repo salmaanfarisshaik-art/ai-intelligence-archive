@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2605.25443v4",
+  "schema_version": "1.0",
+  "name": "Harmony in Diversity: Multi-domain Contrastive Policy Optimization for Large Reasoning Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2605.25443v4",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2605.25443v4",
+    "updated": "2026-12-29T04:53:37Z",
+    "published": "2026-05-25T05:42:57Z",
+    "title": "Harmony in Diversity: Multi-domain Contrastive Policy Optimization for Large Reasoning Models",
+    "summary": "Multi-domain reinforcement learning (RL) aims to jointly post-train a single Large Reasoning Model (LRM) across heterogeneous domains. Since inevitable cross-domain interactions often induce performance compromises, various methods have been proposed to improve multi-domain reasoning by mitigating harmful interactions. However, our empirical observation reveals that these interactions couple positive and negative effects, whereby indiscriminate interference mitigation can undermine the sharing of supportive reasoning. To address this challenge, we propose Multi-domain Contrastive Policy Optimization (MCPO), a novel multi-domain RL method built upon a contrastive view of cross-domain interactions. Specifically, MCPO captures crucial reasoning trajectories as interaction units to discover their inherent positive and negative interactions, forming contrastive examples. These contrastive examples drive dual hypersphere contrastive objectives that align supportive segments and separate competing ones in a harmonious representation space. Experiments across five domains confirm that MCPO constructs a harmony-in-diversity mechanism for multi-domain reasoning. Specifically, MCPO outperforms the state-of-the-art methods that aim to mitigate interference by 3.18% in average accuracy, and even surpasses single-domain specialist training by 1.03% overall.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-30T02:26:34Z",
+  "last_updated": "2026-12-29T04:53:37Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2605.25443v4"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

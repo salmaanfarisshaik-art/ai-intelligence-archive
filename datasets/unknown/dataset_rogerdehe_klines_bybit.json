@@ -4,10 +4,10 @@
   "author": "rogerdehe",
   "disabled": false,
   "gated": false,
-  "lastModified": "2026-12-29T21:28:10.000Z",
+  "lastModified": "2026-12-30T02:18:30.000Z",
   "likes": 2,
   "private": false,
-  "sha": "03fa5dffd3ebdaa8031b593e8482df8fadfaafa4",
+  "sha": "d270b5c7688a8ec5929e4f91961f64c39f26d047",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tBybit USDT Perpetual OHLCV Klines\n\t\n\nHistorical OHLCV candlestick (kline) data for Bybit USDT-margined perpetual\nfutures, stored as zstd-compressed Parquet. Includes delisted symbols, so it\nis usable for point-in-time / survivorship-bias-free backtests.\n\n⚠️ Under construction. This dataset is being actively built. Coarser\ntimeframes (15m · 1h · 4h · 1d) and 5m/3m are being uploaded first; 1m is\nstill downloading and will be added. Pair and timeframe coverage will grow.\nA per-file… See the full description on the dataset page: https://huggingface.co/datasets/rogerdehe/klines-bybit.",
   "downloads": 74070,
   "tags": [

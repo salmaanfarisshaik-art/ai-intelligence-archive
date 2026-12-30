@@ -40,6 +40,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2512.00939v3](http://arxiv.org/abs/2512.00939v3)
 
+## AlignDrive: Aligned Lateral-Longitudinal Planning for End-to-End Autonomous Driving
+- **ID**: arxiv_2601.01762v6
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2601.01762v6](http://arxiv.org/abs/2601.01762v6)
+
 ## OpenNavMap: Multi-Session Appearance-Based Topometric Mapping for Scalable Visual Navigation
 - **ID**: arxiv_2601.12291v2
 - **Source**: ArXiv
@@ -1829,4 +1834,14 @@
 - **ID**: arxiv_2612.45387v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.45387v1](http://arxiv.org/abs/2612.45387v1)
+
+## SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents
+- **ID**: arxiv_2612.45878v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45878v1](http://arxiv.org/abs/2612.45878v1)
+
+## 3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery
+- **ID**: arxiv_2612.45884v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45884v1](http://arxiv.org/abs/2612.45884v1)
 

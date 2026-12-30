@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.45942v1",
+  "schema_version": "1.0",
+  "name": "Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.45942v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.45942v1",
+    "updated": "2026-12-29T04:55:10Z",
+    "published": "2026-12-29T04:55:10Z",
+    "title": "Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors",
+    "summary": "An LLM-based safety guardrail can recognize risk in its intermediate layers yet make the wrong final decision. We call this late-layer decision instability and distinguish two forms. Later layers may overturn a correct judgment and sustain that reversal through the final layer, or they may amplify an existing error. We observe sustained reversal in all ten guardrails we test and error amplification in seven. Further analysis shows that correcting a label does not necessarily restore the original decision process. We propose Late-layer Residual Repair (LRR), which learns stable indicators of risk from pairs of original and rewritten texts. At inference time, LRR uses only the current input to correct the final decision in a single forward pass. The guardrail's parameters remain frozen. Across ten guardrails and ten data sources, we test 9,950 pairs in which only the perturbed text is misclassified. LRR classifies both texts correctly in 91.75% of pairs at a zero threshold and 63.87% after calibration to limit false positives. The strongest baselines reach 32.28% and 31.02%, respectively. LRR adds 1.42 ms per decision on average. Guardrail stability depends both on recognizing risk and on how effectively later layers use that information. Code is available at https://github.com/Yummy416/LRR.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-30T02:26:34Z",
+  "last_updated": "2026-12-29T04:55:10Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.45942v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.45922v1",
+  "schema_version": "1.0",
+  "name": "PREVENT: Preventing Premature Handoff in Service Agents",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.45922v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.45922v1",
+    "updated": "2026-12-29T04:37:30Z",
+    "published": "2026-12-29T04:37:30Z",
+    "title": "PREVENT: Preventing Premature Handoff in Service Agents",
+    "summary": "Large language model (LLM) agents increasingly handle customer service requests, but they often hand off to a human without checking whether the user's request (plan A) can be revised to plan B, a possible alternative that the agent may discover by asking the user or checking records, to be resolved without human intervention. Existing benchmarks by requiring users to volunteer information that reveals Plan B, whether agents can avoid handoffs by discovering plan B is not evaluated. In about one third of the airline and retail tasks in $τ^2$-bench, premature handoffs cannot be evaluated. PREVENT-Bench repurposes $τ^2$-bench to require agents to obtain necessary information for plan B. Under this evaluation, the resolved requests of Qwen3.5-9B fall from 84% on $τ^2$-bench to 22%. In addition, our proposed evaluation can also be a training objective, successful trajectories are scarce, and dialogue-level rewards do not identify the turn responsible for premature handoffs. We therefore propose PREVENT-Hint, which branches failed dialogues at the premature decision turn with a hint to gather information first, and learns from the reward difference and hint-guided self-distillation. PREVENT-Hint improves avg pass^k from 0.8 to 41.8, compared with 27.2 for GRPO, while reducing premature handoffs and preserving performance on the original $τ^2$-bench. It also achieves higher scores than the baselines on two out-of-domain benchmarks.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-30T02:26:34Z",
+  "last_updated": "2026-12-29T04:37:30Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.45922v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

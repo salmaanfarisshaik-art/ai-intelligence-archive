@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.27328v3",
+  "schema_version": "1.0",
+  "name": "How Many Labels Does Concept Erasure Need? A Lower Bound for Prior-Free Erasers and the Price of a Dictionary Prior",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.27328v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.27328v3",
+    "updated": "2026-12-29T04:41:13Z",
+    "published": "2026-12-16T18:18:34Z",
+    "title": "How Many Labels Does Concept Erasure Need? A Lower Bound for Prior-Free Erasers and the Price of a Dictionary Prior",
+    "summary": "Linear concept erasure removes the linearly decodable part of an attribute from a model's representations, and leakage, the accuracy of a fresh probe on the edited data, says whether it worked. We study how leakage depends on the number $n$ of labelled examples used to fit the eraser. Fitting the eraser on the probe's own data gives leakage below chance (0.33 to 0.40 in five settings), an artefact we explain. On held-out data, a rank-one eraser such as LEACE leaves an expected fraction $r_1(n)$ of the attribute's separation, close to $1/(1 + nD^2/4d)$, where $d$ is the dimension and $D^2$ the separation before editing. The law predicts LEACE's residual with mean absolute error 0.018 in our five main settings and 0.008 in 18 further ones, which include Gemma-2-2B. We prove that, for Gaussian classes, every eraser fitted on the labelled sample alone that removes $k$ dimensions leaves at least $r_1(n)(d-k)/(d-1)$ of the separation for some attribute direction, and for every direction if it is affine-equivariant; with known covariance this is the minimax risk. Unlabelled data can beat the bound, but not for every attribute. With 50 labels, the span of 200 sparse autoencoder atoms beats it for gender in every repetition on Pythia-70M and Gemma-2-2B, and never for profession. Classical dictionaries do as well on two of three datasets, and random directions drawn from the high-variance subspace often leave less of the attribute, usually at a higher cost to the task. Inside the model the atom span adds 1.0 to 3.9 nats per token to next-token loss, against at most 0.17 for LEACE. All guarantees concern linear probes: after LEACE an MLP can still recover the attribute almost fully. We end with a reporting protocol for erasure claims.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-30T02:26:34Z",
+  "last_updated": "2026-12-29T04:41:13Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.27328v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

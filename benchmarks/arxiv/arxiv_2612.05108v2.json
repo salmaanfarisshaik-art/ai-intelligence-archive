@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.05108v2",
+  "schema_version": "1.0",
+  "name": "JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.05108v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.05108v2",
+    "updated": "2026-12-29T03:48:55Z",
+    "published": "2026-12-03T06:56:23Z",
+    "title": "JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models",
+    "summary": "Visual pruning in vision-language-action (VLA) models faces a trade-off: pruning patches before the visual encoder (VE) reduces encoding cost but causes information loss, whereas pruning tokens before the large language model (LLM) better preserves task performance but leaves VE computation unchanged. To balance these trade-offs, we propose JPT-Pruner, a training-free framework that jointly prunes patches before the VE and tokens before the LLM using independent retention budgets, without modifying the VLA architecture. Specifically, we use the LLM attention maps from the previous observation to predict the patch and token importance maps of the current observation through inter-observation visual matching. The predicted importance maps guide both patch and token pruning without extra full-token inference passes. On four LIBERO suites with $π_{0.5}$, JPT-Pruner (token-only) saves 51.73% of average per-episode FLOPs with a success rate (SR) drop of only 0.02 percentage points; JPT-Pruner (patch-only) achieves the lowest VE cost; and JPT-Pruner (joint) nearly halves the unpruned model's VE cost with an SR drop of 0.40 percentage points. Latency measurements confirm full-pipeline speedups. Further evaluations on OpenVLA-OFT and a real robotic platform support the applicability of our method across models and in real-world settings. Code will be publicly released.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-30T02:26:34Z",
+  "last_updated": "2026-12-29T03:48:55Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.05108v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

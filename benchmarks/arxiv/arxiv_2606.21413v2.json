@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2606.21413v2",
+  "schema_version": "1.0",
+  "name": "Beyond WMT: Building Compact Open-Source Models for Real-World Japanese-English Translation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2606.21413v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2606.21413v2",
+    "updated": "2026-12-29T03:42:44Z",
+    "published": "2026-06-19T13:28:59Z",
+    "title": "Beyond WMT: Building Compact Open-Source Models for Real-World Japanese-English Translation",
+    "summary": "A company needs to translate legal contracts or medical records between Japanese and English at scale, under privacy constraints, with limited GPU budget. What are their options? Strong WMT performance alone does not identify the best system under these scenarios, while higher-scoring alternatives may require hosted inference, larger models, or restrictive licenses. We develop CAT-Translate, a family of open-source Japanese--English bidirectional translation models with 0.8B to 7B parameters trained with curated synthetic parallel data, two-stage supervised fine-tuning, and Multi-Objective GRPO, and release the models (MIT) and filtered training data (ODC-BY 1.0). Across 28 systems on business, legal, medical, financial, and patent benchmarks, CAT-Translate-7B achieves the highest macro-average BLEU among evaluated downloadable models up to 7B parameters, while M-Prometheus ranks other systems higher and larger or hosted systems score higher by BLEU. CPU measurements show that quantized 0.8B and 1.4B models run locally on an entry-level phone and a desktop CPU, with distinct quality--speed trade-offs. This engineering case study documents one practical training recipe and provides empirical evidence for application-specific model selection under deployment constraints.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-30T02:26:34Z",
+  "last_updated": "2026-12-29T03:42:44Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2606.21413v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

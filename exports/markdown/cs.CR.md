@@ -135,6 +135,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.12827v4](http://arxiv.org/abs/2605.12827v4)
 
+## No Attack Required: Semantic Fuzzing for Specification Violations in Agent Skills
+- **ID**: arxiv_2605.13044v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.13044v2](http://arxiv.org/abs/2605.13044v2)
+
 ## Identifying AI Web Scrapers Using Canary Tokens
 - **ID**: arxiv_2605.13706v2
 - **Source**: ArXiv
@@ -799,4 +804,9 @@
 - **ID**: arxiv_2612.45306v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.45306v1](http://arxiv.org/abs/2612.45306v1)
+
+## Domain-Specific Attacks are Necessary for Measuring Agent Robustness
+- **ID**: arxiv_2612.45896v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45896v1](http://arxiv.org/abs/2612.45896v1)
 

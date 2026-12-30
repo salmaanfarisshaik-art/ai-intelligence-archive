@@ -1490,7 +1490,7 @@
 - **ID**: hf_ds_6a3d953ee3489523c584cddf
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv](https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv)
-- **Tags**: format:parquet, library:dask, library:datasets, library:mlcroissant, library:polars, modality:tabular, modality:text, region:us, size_categories:100K<n<1M
+- **Tags**: region:us
 
 ## ilabai/3dcodeverse
 - **ID**: hf_ds_6a409561222ffbb14f69924c
@@ -1682,7 +1682,7 @@
 - **ID**: hf_ds_6a79b653bbedf556ad7b0f1d
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/actiquest-dev/tarakanov-notes](https://huggingface.co/datasets/actiquest-dev/tarakanov-notes)
-- **Tags**: region:us
+- **Tags**: library:datasets, library:mlcroissant, modality:audio, modality:document, modality:image, region:us, size_categories:n<1K
 
 ## ahnaftaz/locus-commit-pool-v1
 - **ID**: hf_ds_6a80b0577ce7785d1c42af57

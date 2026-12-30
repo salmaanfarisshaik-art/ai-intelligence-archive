@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2310.17513v4",
+  "schema_version": "1.0",
+  "name": "The Expressive Power of Low-Rank Adaptation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2310.17513v4",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2310.17513v4",
+    "updated": "2026-12-29T04:51:52Z",
+    "published": "2023-10-26T16:08:33Z",
+    "title": "The Expressive Power of Low-Rank Adaptation",
+    "summary": "Low-Rank Adaptation (LoRA), a parameter-efficient fine-tuning method that leverages low-rank adaptation of weight matrices, has emerged as a prevalent technique for fine-tuning pre-trained models such as large language models and diffusion models. Despite its huge success in practice, the theoretical underpinnings of LoRA have largely remained unexplored. This paper takes the first step to bridge this gap by theoretically analyzing the expressive power of LoRA. We prove that, for fully connected neural networks, LoRA can adapt any model $f$ to accurately represent any smaller target model $\\overline{f}$ if LoRA-rank $\\geq(\\text{width of }f) \\times \\frac{\\text{depth of }\\overline{f}}{\\text{depth of }f}$. We also quantify the approximation error when LoRA-rank is lower than the threshold. For Transformer networks, we show any model can be adapted to a target model of the same size with rank-$(\\frac{\\text{embedding size}}{2})$ LoRA adapters.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-30T02:26:34Z",
+  "last_updated": "2026-12-29T04:51:52Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2310.17513v4"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}
