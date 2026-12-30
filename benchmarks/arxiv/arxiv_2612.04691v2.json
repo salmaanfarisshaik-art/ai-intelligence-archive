@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.04691v2",
+  "schema_version": "1.0",
+  "name": "DataSmith: Synthesizing Multilingual Instruction-Tuning Data with the Help of External Tools",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.04691v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.04691v2",
+    "updated": "2026-12-29T18:00:19Z",
+    "published": "2026-12-02T22:20:24Z",
+    "title": "DataSmith: Synthesizing Multilingual Instruction-Tuning Data with the Help of External Tools",
+    "summary": "Synthetic data is becoming increasingly important for post-training multilingual language models (LMs), especially for languages where human-annotated data is scarce. However, the benefits of synthetic data are uneven across languages, as data quality depends on the knowledge of the generator LM (the teacher), which is often sparse or unreliable for less-resourced languages. In this work, we demonstrate that by equipping the teacher with resources long used in multilingual dataset creation and leveraging its reasoning and tool-calling capabilities, we can improve the quality of synthetic supervised finetuning (SFT) data. We introduce DataSmith, a framework that treats multilingual data generation as tool-augmented research: given a seed prompt, we instruct a teacher LM to research with tools, and then generate SFT data. These resources include web access, linguistic knowledge bases, and expert systems. Our findings suggest that DataSmith improves the quality of SFT data across 11 languages (6 high-resource, 5 low- to mid-resource). Extrinsically, LMs trained on DataSmith's output outperform a classic synthetic data pipeline on downstream cultural knowledge, commonsense reasoning, and knowledge-based tasks, with the largest gains in low- to mid-resource languages. Intrinsically, native speakers prefer DataSmith-generated data, rating it higher on instruction following and coherence. Finally, we validate and analyze the tool-use trajectories of DataSmith, showing that the output SFT examples are grounded and revealing that the teacher invokes more tool calls and leans more on linguistic resources for less-resourced languages.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-30T10:18:53Z",
+  "last_updated": "2026-12-29T18:00:19Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.04691v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

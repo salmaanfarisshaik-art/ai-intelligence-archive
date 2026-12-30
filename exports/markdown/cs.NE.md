@@ -65,3 +65,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.43551v1](http://arxiv.org/abs/2612.43551v1)
 
+## ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090
+- **ID**: arxiv_2612.47041v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47041v1](http://arxiv.org/abs/2612.47041v1)
+

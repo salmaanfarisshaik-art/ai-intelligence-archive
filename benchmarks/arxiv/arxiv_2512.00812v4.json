@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2512.00812v4",
+  "schema_version": "1.0",
+  "name": "Causal Invariance and Counterfactual Learning Driven Cooperative Game for Multi-Label Classification",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2512.00812v4",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2512.00812v4",
+    "updated": "2026-12-29T18:09:48Z",
+    "published": "2025-11-30T09:39:43Z",
+    "title": "Causal Invariance and Counterfactual Learning Driven Cooperative Game for Multi-Label Classification",
+    "summary": "Multi-label classification (MLC) faces persistent challenges from label imbalance and spurious label correlations, which are most harmful for rare labels. We propose the Causal Cooperative Game (CCG) framework, which models MLC as a cooperative game between label players that share a text encoder and a learned causal graph over the labels. CCG integrates explicit causal discovery via Neural Structural Equation Models, a counterfactual curiosity reward that keeps each player stable under edits of low-saliency tokens, and a causal invariance loss across augmented views of each document, along with targeted rare-label enhancement. On four text classification benchmarks (20 Newsgroups, a long-tailed DBpedia subset, Ohsumed, and RCV1-v2), CCG achieves the best rare-label F1 in 7 of 8 settings, with gains of up to 5.4 points over the strongest baseline. Ablations show that every component contributes to rare-label F1, and the learned causal graph exposes interpretable dependencies between labels. Our work highlights the promise of combining causal inference and cooperative game theory for interpretable multi-label learning.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-30T10:18:53Z",
+  "last_updated": "2026-12-29T18:09:48Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2512.00812v4"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

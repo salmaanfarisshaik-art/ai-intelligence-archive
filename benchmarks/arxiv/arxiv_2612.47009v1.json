@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.47009v1",
+  "schema_version": "1.0",
+  "name": "Russian and Brazilian draughts are solved",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.47009v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.47009v1",
+    "updated": "2026-12-29T17:37:50Z",
+    "published": "2026-12-29T17:37:50Z",
+    "title": "Russian and Brazilian draughts are solved",
+    "summary": "We prove that both Russian and Brazilian draughts, two relatives of checkers, are draws: From the starting position, neither player can force a win. For each game, a computer search linked the starting position to tables of solved endgames with more than 600 billion positions. We generated certificates with over a billion small claims, each checkable by looking one move ahead. Several verifying programs checked all certificates and endgame tables. One of them, written in Lean, has a formally verified proof that it can accept only if the game is a draw. Anyone can repeat these checks without repeating the search.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-30T10:18:53Z",
+  "last_updated": "2026-12-29T17:37:50Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.47009v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

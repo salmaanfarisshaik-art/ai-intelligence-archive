@@ -95,6 +95,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2507.04348v3](http://arxiv.org/abs/2507.04348v3)
 
+## Churn-Aware Recommendation Planning under Aggregated Preferences
+- **ID**: arxiv_2507.04513v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2507.04513v2](http://arxiv.org/abs/2507.04513v2)
+
 ## How Far Are LLMs from Symbolic Planners? An NLP-Based Perspective
 - **ID**: arxiv_2508.01300v2
 - **Source**: ArXiv
@@ -619,6 +624,11 @@
 - **ID**: arxiv_2605.18661v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.18661v2](http://arxiv.org/abs/2605.18661v2)
+
+## Learn-by-Wire Training Control: A Framework for Supervising and Verifying Optimizer Updates
+- **ID**: arxiv_2605.19008v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.19008v2](http://arxiv.org/abs/2605.19008v2)
 
 ## MOCHA: Multi-Objective Chebyshev Annealing for Agent Skill Optimization
 - **ID**: arxiv_2605.19330v2
@@ -7069,4 +7079,19 @@
 - **ID**: arxiv_2612.45942v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.45942v1](http://arxiv.org/abs/2612.45942v1)
+
+## MemResidue: Measuring Risk Propagation in Evolving Agent Memory
+- **ID**: arxiv_2612.47006v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47006v1](http://arxiv.org/abs/2612.47006v1)
+
+## Russian and Brazilian draughts are solved
+- **ID**: arxiv_2612.47009v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47009v1](http://arxiv.org/abs/2612.47009v1)
+
+## PixelWorld: Physically Consistent Video Generation with Pixel Programming
+- **ID**: arxiv_2612.47147v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47147v1](http://arxiv.org/abs/2612.47147v1)
 

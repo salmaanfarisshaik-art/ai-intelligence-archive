@@ -5247,7 +5247,7 @@
       "model-evaluation",
       "multilingual",
       "region:us",
-      "size_categories:n<1K",
+      "size_categories:1K<n<10K",
       "source_datasets:original",
       "task_categories:other"
     ],
@@ -7275,7 +7275,15 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "region:us"
+      "format:parquet",
+      "library:dask",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:polars",
+      "modality:tabular",
+      "modality:text",
+      "region:us",
+      "size_categories:100K<n<1M"
     ],
     "links": {
       "related_models": [],
@@ -8145,13 +8153,10 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "library:datasets",
-      "library:mlcroissant",
       "modality:audio",
       "modality:document",
       "modality:image",
-      "region:us",
-      "size_categories:n<1K"
+      "region:us"
     ],
     "links": {
       "related_models": [],

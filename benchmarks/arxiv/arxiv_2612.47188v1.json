@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.47188v1",
+  "schema_version": "1.0",
+  "name": "Imagine a World with an Evolving Panoramic Memory",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.47188v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.47188v1",
+    "updated": "2026-12-29T18:59:44Z",
+    "published": "2026-12-29T18:59:44Z",
+    "title": "Imagine a World with an Evolving Panoramic Memory",
+    "summary": "We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, parallax, and complementary visibility. Given unposed perspective photographs, a feed-forward model reconstructs an initial scene, whose renderings guide a diffusion model to jointly generate the panoramas. As exploration proceeds, the diffusion model jointly revises relevant panoramas and generates additional ones, allowing existing and new content to be coordinated. New input images, whether captured or edited, guide revisions to the relevant scene memory, while the retained memory provides appearance context. The same reconstruction model converts the panoramic memory into an explorable 3D Gaussian scene in a feed-forward pass. Experiments demonstrate improved novel-view quality and scene coverage, and correction of generated content when new observations arrive.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-30T10:18:53Z",
+  "last_updated": "2026-12-29T18:59:44Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.47188v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

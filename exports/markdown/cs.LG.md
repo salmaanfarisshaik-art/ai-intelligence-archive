@@ -290,6 +290,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2512.00812v3](http://arxiv.org/abs/2512.00812v3)
 
+## Causal Invariance and Counterfactual Learning Driven Cooperative Game for Multi-Label Classification
+- **ID**: arxiv_2512.00812v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2512.00812v4](http://arxiv.org/abs/2512.00812v4)
+
 ## Language as a Wave Phenomenon: Semantic Phase Locking and Interference in Neural Networks
 - **ID**: arxiv_2512.01208v5
 - **Source**: ArXiv
@@ -519,6 +524,11 @@
 - **ID**: arxiv_2604.01476v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.01476v3](http://arxiv.org/abs/2604.01476v3)
+
+## Cluster Attention for Graph Machine Learning
+- **ID**: arxiv_2604.07492v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.07492v3](http://arxiv.org/abs/2604.07492v3)
 
 ## Joint Interference Detection and Identification via Adversarial Multi-task Learning
 - **ID**: arxiv_2604.08607v2
@@ -4354,4 +4364,59 @@
 - **ID**: arxiv_2612.45373v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.45373v1](http://arxiv.org/abs/2612.45373v1)
+
+## Orbit: State Tracking with Orthogonal and Triangular State-Space Models
+- **ID**: arxiv_2612.47027v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47027v1](http://arxiv.org/abs/2612.47027v1)
+
+## Towards Efficient Consistency Models via Variance-Reduced Distillation
+- **ID**: arxiv_2612.47028v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47028v1](http://arxiv.org/abs/2612.47028v1)
+
+## On JEPA Isotropy
+- **ID**: arxiv_2612.47036v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47036v1](http://arxiv.org/abs/2612.47036v1)
+
+## When Is Branching Structure Learnable? Detection and Assignment Thresholds from Sparse Longitudinal Data
+- **ID**: arxiv_2612.47037v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47037v1](http://arxiv.org/abs/2612.47037v1)
+
+## Discovering Efficient Formulas from Code World Models
+- **ID**: arxiv_2612.47064v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47064v1](http://arxiv.org/abs/2612.47064v1)
+
+## False Witnesses: When Irrelevant Facts Change Transformer Answers
+- **ID**: arxiv_2612.47085v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47085v1](http://arxiv.org/abs/2612.47085v1)
+
+## Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture
+- **ID**: arxiv_2612.47086v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47086v1](http://arxiv.org/abs/2612.47086v1)
+
+## Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models
+- **ID**: arxiv_2612.47121v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47121v1](http://arxiv.org/abs/2612.47121v1)
+
+## Trojan Workers in Decentralized LLM Inference
+- **ID**: arxiv_2612.47153v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47153v1](http://arxiv.org/abs/2612.47153v1)
+
+## Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med
+- **ID**: arxiv_2612.47157v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47157v1](http://arxiv.org/abs/2612.47157v1)
+
+## Bridging Perceptual and Analytic Dynamics via Function Alignment
+- **ID**: arxiv_2612.47187v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47187v1](http://arxiv.org/abs/2612.47187v1)
 

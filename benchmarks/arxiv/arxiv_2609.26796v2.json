@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2609.26796v2",
+  "schema_version": "1.0",
+  "name": "Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2609.26796v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2609.26796v2",
+    "updated": "2026-12-29T18:59:54Z",
+    "published": "2026-09-22T17:59:57Z",
+    "title": "Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs",
+    "summary": "Diffusion large language models (dLLMs) have emerged as a promising alternative to autoregressive LLMs by enabling non-autoregressive text generation. However, inefficient inference limits their practical deployment. Existing methods typically study key-value (KV) caching and parallel decoding in isolation, overlooking the I/O bottlenecks that arise when cache reuse and parallel token verification are combined. We introduce Flash-dLLM, a training-free framework for fast, memory-efficient dLLM inference. We identify GPU memory I/O as a bottleneck in KV caching and address it with a fused, I/O-aware KV-cache kernel that reduces redundant data movement. Building on this cache, we develop a parallel draft-and-verify strategy that uses the dLLM as both drafter and verifier without an auxiliary model. This unified design maintains competitive accuracy while scaling to longer sequences and larger batches. We evaluate Flash-dLLM on mathematical reasoning and code generation. On LLaDA-1.5 with a 512-token generation limit, Flash-dLLM delivers 5.1x and 11.0x the throughput of Elastic-Cache on GSM8K and HumanEval, respectively. Without hyperparameter retuning, Flash-dLLM is fastest in all eight settings on Dream-v0-Base-7B, achieving a 4.0x-16.7x speedup per sample over Fast-dLLM.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-30T10:18:53Z",
+  "last_updated": "2026-12-29T18:59:54Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2609.26796v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

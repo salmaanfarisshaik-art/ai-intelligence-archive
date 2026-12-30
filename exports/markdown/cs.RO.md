@@ -1845,3 +1845,13 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.45884v1](http://arxiv.org/abs/2612.45884v1)
 
+## WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
+- **ID**: arxiv_2612.47164v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47164v1](http://arxiv.org/abs/2612.47164v1)
+
+## Selection Regret: Validating Automatic Evaluators for Robot Policies
+- **ID**: arxiv_2612.47170v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47170v1](http://arxiv.org/abs/2612.47170v1)
+

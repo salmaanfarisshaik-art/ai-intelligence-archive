@@ -110,6 +110,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.29793v1](http://arxiv.org/abs/2611.29793v1)
 
+## Quantum learning survives any memory loss short of total
+- **ID**: arxiv_2611.34474v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.34474v4](http://arxiv.org/abs/2611.34474v4)
+
 ## Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations
 - **ID**: arxiv_2612.02353v1
 - **Source**: ArXiv

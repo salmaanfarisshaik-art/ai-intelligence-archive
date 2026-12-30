@@ -70,3 +70,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.04294v1](http://arxiv.org/abs/2612.04294v1)
 
+## Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems
+- **ID**: arxiv_2612.47113v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47113v1](http://arxiv.org/abs/2612.47113v1)
+

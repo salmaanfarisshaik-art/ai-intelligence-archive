@@ -10,3 +10,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.03598v1](http://arxiv.org/abs/2610.03598v1)
 
+## TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting
+- **ID**: arxiv_2612.47039v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47039v1](http://arxiv.org/abs/2612.47039v1)
+

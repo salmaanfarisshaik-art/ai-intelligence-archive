@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.47103v1",
+  "schema_version": "1.0",
+  "name": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.47103v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.47103v1",
+    "updated": "2026-12-29T18:18:09Z",
+    "published": "2026-12-29T18:18:09Z",
+    "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+    "summary": "Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide model training through embedding space mapping. The second uses GPT to augment the training data and thereby distill knowledge from a large language model (LLM). Extensive experiments on the 2018 n2c2 dataset demonstrate that both approaches improve ADE detection while maintaining or improving model efficiency. Our findings suggest that integrating external knowledge and using LLMs for data augmentation can significantly improve both the accuracy and the memory efficiency of ADE extraction.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-30T10:18:53Z",
+  "last_updated": "2026-12-29T18:18:09Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.47103v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -3935,6 +3935,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.26796v1](http://arxiv.org/abs/2609.26796v1)
 
+## Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs
+- **ID**: arxiv_2609.26796v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.26796v2](http://arxiv.org/abs/2609.26796v2)
+
 ## Brain-to-Language Decoding: Tasks, Signals, Methods, Evaluation, Practical Use and Beyond
 - **ID**: arxiv_2609.27650v1
 - **Source**: ArXiv
@@ -6145,6 +6150,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.04322v1](http://arxiv.org/abs/2612.04322v1)
 
+## DataSmith: Synthesizing Multilingual Instruction-Tuning Data with the Help of External Tools
+- **ID**: arxiv_2612.04691v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.04691v2](http://arxiv.org/abs/2612.04691v2)
+
 ## On the use and limitations of large language models in historical scholarship
 - **ID**: arxiv_2612.06215v1
 - **Source**: ArXiv
@@ -6674,4 +6684,34 @@
 - **ID**: arxiv_2612.45945v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.45945v1](http://arxiv.org/abs/2612.45945v1)
+
+## DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker
+- **ID**: arxiv_2612.47046v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47046v1](http://arxiv.org/abs/2612.47046v1)
+
+## Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding
+- **ID**: arxiv_2612.47059v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47059v1](http://arxiv.org/abs/2612.47059v1)
+
+## Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation
+- **ID**: arxiv_2612.47078v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47078v1](http://arxiv.org/abs/2612.47078v1)
+
+## Rethinking Evaluation Awareness in LLMs: What are we Measuring?
+- **ID**: arxiv_2612.47083v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47083v1](http://arxiv.org/abs/2612.47083v1)
+
+## Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models
+- **ID**: arxiv_2612.47103v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47103v1](http://arxiv.org/abs/2612.47103v1)
+
+## EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots
+- **ID**: arxiv_2612.47105v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47105v1](http://arxiv.org/abs/2612.47105v1)
 

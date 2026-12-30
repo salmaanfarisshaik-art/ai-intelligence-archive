@@ -40,6 +40,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2406.00434v5](http://arxiv.org/abs/2406.00434v5)
 
+## StableNormal: Reducing Diffusion Variance for Stable and Sharp Normal
+- **ID**: arxiv_2406.16864v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2406.16864v2](http://arxiv.org/abs/2406.16864v2)
+
 ## VGGHeads: 3D Multi Head Alignment with a Large-Scale Synthetic Dataset
 - **ID**: arxiv_2407.18245v3
 - **Source**: ArXiv
@@ -8290,6 +8295,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.05377v1](http://arxiv.org/abs/2611.05377v1)
 
+## USI-Brain: Enhancing Underwater Spatial Intelligence via Spatial Data-Driven Vision-Language Modeling
+- **ID**: arxiv_2611.06040v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.06040v2](http://arxiv.org/abs/2611.06040v2)
+
 ## Prism: Bidirectional Self-Teaching for Unified Multimodal Models
 - **ID**: arxiv_2611.06343v1
 - **Source**: ArXiv
@@ -11740,6 +11750,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.43540v1](http://arxiv.org/abs/2612.43540v1)
 
+## HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services
+- **ID**: arxiv_2612.43893v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43893v2](http://arxiv.org/abs/2612.43893v2)
+
 ## Secondtake: 20-fold compression of calcium and voltage imaging, judged against a second recording of the same activity
 - **ID**: arxiv_2612.45252v1
 - **Source**: ArXiv
@@ -11809,4 +11824,64 @@
 - **ID**: arxiv_2612.45908v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.45908v1](http://arxiv.org/abs/2612.45908v1)
+
+## Frame-of-Reference Collapse: FoR-Aware Text-to-Image Generation via Frame-Decoupled Contrastive Caption Optimization
+- **ID**: arxiv_2612.47005v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47005v1](http://arxiv.org/abs/2612.47005v1)
+
+## Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution
+- **ID**: arxiv_2612.47016v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47016v1](http://arxiv.org/abs/2612.47016v1)
+
+## SnapBack: Sharp Object Boundaries without Retraining the Depth Model
+- **ID**: arxiv_2612.47022v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47022v1](http://arxiv.org/abs/2612.47022v1)
+
+## ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection
+- **ID**: arxiv_2612.47029v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47029v1](http://arxiv.org/abs/2612.47029v1)
+
+## 4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics
+- **ID**: arxiv_2612.47094v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47094v1](http://arxiv.org/abs/2612.47094v1)
+
+## Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution
+- **ID**: arxiv_2612.47095v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47095v1](http://arxiv.org/abs/2612.47095v1)
+
+## PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State
+- **ID**: arxiv_2612.47118v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47118v1](http://arxiv.org/abs/2612.47118v1)
+
+## Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels
+- **ID**: arxiv_2612.47123v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47123v1](http://arxiv.org/abs/2612.47123v1)
+
+## Grounding Video Understanding in 4D Motion Evidence
+- **ID**: arxiv_2612.47136v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47136v1](http://arxiv.org/abs/2612.47136v1)
+
+## WorldBind: Surfel-Anchored Memory for Persistent World Generation
+- **ID**: arxiv_2612.47186v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47186v1](http://arxiv.org/abs/2612.47186v1)
+
+## Imagine a World with an Evolving Panoramic Memory
+- **ID**: arxiv_2612.47188v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47188v1](http://arxiv.org/abs/2612.47188v1)
+
+## PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models
+- **ID**: arxiv_2612.47191v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47191v1](http://arxiv.org/abs/2612.47191v1)
 

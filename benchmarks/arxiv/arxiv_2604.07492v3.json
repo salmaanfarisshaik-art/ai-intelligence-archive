@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2604.07492v3",
+  "schema_version": "1.0",
+  "name": "Cluster Attention for Graph Machine Learning",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2604.07492v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2604.07492v3",
+    "updated": "2026-12-29T17:31:54Z",
+    "published": "2026-04-08T18:33:29Z",
+    "title": "Cluster Attention for Graph Machine Learning",
+    "summary": "Message Passing Neural Networks have recently become the most popular approach to Graph Machine Learning tasks; however, their receptive field is limited by the number of message passing layers. To increase the receptive field, Graph Transformers with global attention have been proposed; however, global attention does not take into account the graph topology and thus lacks graph-structure-based inductive biases, which are typically very important for Graph Machine Learning tasks. In this work, we propose an alternative approach: Cluster Attention (CLATT). We divide graph nodes into clusters with off-the-shelf graph community detection algorithms and let each node attend to all other nodes in each cluster. CLATT provides large receptive fields while still having strong graph-structure-based inductive biases. We show that augmenting Message Passing Neural Networks or Graph Transformers with CLATT significantly improves their performance on a wide range of graph datasets including datasets from the recently introduced GraphLand benchmark representing real-world applications of Graph Machine Learning.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-30T10:18:53Z",
+  "last_updated": "2026-12-29T17:31:54Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2604.07492v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

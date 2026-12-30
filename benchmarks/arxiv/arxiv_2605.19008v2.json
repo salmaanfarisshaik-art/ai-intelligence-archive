@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2605.19008v2",
+  "schema_version": "1.0",
+  "name": "Learn-by-Wire Training Control: A Framework for Supervising and Verifying Optimizer Updates",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2605.19008v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2605.19008v2",
+    "updated": "2026-12-29T17:53:18Z",
+    "published": "2026-05-18T18:32:25Z",
+    "title": "Learn-by-Wire Training Control: A Framework for Supervising and Verifying Optimizer Updates",
+    "summary": "When a training controller asks an optimizer to take a smaller step, loss may still rise. A learning-rate log alone cannot tell us whether the optimizer followed the instruction or how the model responded.\n  Learn-by-Wire is a framework for supervising optimizer updates. It links the optimizer's proposal, the controller's decision and the change the training system applies. We independently calculate the expected weights and optimizer state, then measure loss on the same examples before and after the update.\n  Our evaluation covers 34,000 synthetic cases and 90 fine-tuning runs on language models, including 50 reference runs and 40 case-study runs. Comparing weight changes detected every tested reversal. Checking AdamW's internal state also detected every counter error and 80% of attempted changes to each gradient moment. With verification enabled at full scale, all 2,000 paired training losses and all 100 recorded checkpoint pairs matched standard AdamW.\n  Panel loss rose after 2,219 of 8,000 verified updates. Only 36 increases exceeded 0.005 loss units. In short trials on two models with low-rank adapters, verification alone added 4.01% and 5.41% to median step time. Including panel evaluation raised the overhead to about 48% on both models.\n  Training teams can therefore check execution separately from measuring its immediate outcome. The proprietary LBW-Guard case study shows why matching intervention counts and final scales can conceal different outcomes.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-30T10:18:53Z",
+  "last_updated": "2026-12-29T17:53:18Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2605.19008v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

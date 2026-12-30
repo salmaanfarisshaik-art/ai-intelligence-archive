@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.47028v1",
+  "schema_version": "1.0",
+  "name": "Towards Efficient Consistency Models via Variance-Reduced Distillation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.47028v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.47028v1",
+    "updated": "2026-12-29T17:45:22Z",
+    "published": "2026-12-29T17:45:22Z",
+    "title": "Towards Efficient Consistency Models via Variance-Reduced Distillation",
+    "summary": "Diffusion models have demonstrated remarkable performance across a wide range of generative tasks; however, their high sampling cost remains a critical bottleneck. To address this, Consistency Distillation was proposed, offering a reduction in sampling cost by distilling a pretrained diffusion model. However, achieving generative quality comparable to diffusion models requires extensive training for distillation process, posing a substantial computational challenge. In this paper, we introduce Variance-Reduced Consistency Learning (vrCL), a novel distillation technique that enables stable and efficient training of consistency models without relying on teacher model evaluations. By leveraging student-guided sample pair, vrCL ensures training stability while significantly reducing computational costs. This design eliminates the need for repeated teacher model evaluations during training, resulting in high computational efficiency and significantly reduced training time. Empirical results demonstrate that vrCL achieves competitive generative performance with high training efficiency, reaching strong results within just 100k training iterations.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-30T10:18:53Z",
+  "last_updated": "2026-12-29T17:45:22Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.47028v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

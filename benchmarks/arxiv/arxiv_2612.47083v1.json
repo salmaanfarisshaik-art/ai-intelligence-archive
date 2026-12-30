@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.47083v1",
+  "schema_version": "1.0",
+  "name": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.47083v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.47083v1",
+    "updated": "2026-12-29T18:08:07Z",
+    "published": "2026-12-29T18:08:07Z",
+    "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+    "summary": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks capture a representation that is disentangled from input confounds such as prompt register, concentrated for easy control, shared across benchmarks to generalise to unfamiliar environments, and causally used by the model. We test this against register controls, which mimic the benchmarks' surface contrasts without evaluation vocabulary. Across two reasoning-model families, the controls rival the benchmarks in monitoring, geometry and, partly, steering, and benchmarks align more with them than with each other. Current EA benchmarks might thus measure their own contrasts rather than a shared phenomenon.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-30T10:18:53Z",
+  "last_updated": "2026-12-29T18:08:07Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.47083v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

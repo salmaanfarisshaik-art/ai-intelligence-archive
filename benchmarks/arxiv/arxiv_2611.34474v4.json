@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.34474v4",
+  "schema_version": "1.0",
+  "name": "Quantum learning survives any memory loss short of total",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.34474v4",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "quant-ph",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.34474v4",
+    "updated": "2026-12-29T17:37:09Z",
+    "published": "2026-11-25T14:40:44Z",
+    "title": "Quantum learning survives any memory loss short of total",
+    "summary": "A quantum memory can exponentially reduce the number of experiments needed to learn a physical process. How much memory loss can this advantage survive? Storage ends when half of the memory qubits are lost, because the lost and the kept half cannot both hold the state. Here we prove that learning has no such limit: at any loss below one, an exponential advantage remains. Stabilizer codes lose it at a loss of two thirds. A single excitation shared among many memory qubits does not, because it exposes many stored qubits to one risk instead of many. For probes that use the system in blocks we find the exact end points. No quantum data are kept between uses. On a superconducting processor, the advantage of 16 Bell pairs still grows with system size when half of the memory is lost, and stops where a parameter-free model predicts.",
+    "primary_category": "quant-ph"
+  },
+  "retrieval_timestamp": "2026-12-30T10:18:53Z",
+  "last_updated": "2026-12-29T17:37:09Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.34474v4"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}
