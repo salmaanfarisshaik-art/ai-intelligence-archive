@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 96555
+**Total Entities Tracked**: 96560
 
 ## Category Distribution
 
@@ -8,12 +8,12 @@
 - **prompts**: 27178
 - **instruction_tuning**: 21000
 - **datasets**: 3461
-- **models**: 2487
+- **models**: 2489
 - **cs.CV**: 2377
 - **news**: 1542
 - **cs.AI**: 1419
 - **cs.CL**: 1343
-- **dataset**: 1319
+- **dataset**: 1322
 - **text-generation**: 1032
 - **cs.LG**: 884
 - **cs.RO**: 371
@@ -111,11 +111,11 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 33126
+- ****: 33128
 - **ArXiv**: 7368
 - **Hugging Face**: 2040
 - **OpenAI Blog**: 1511
-- **HuggingFace Datasets**: 319
+- **HuggingFace Datasets**: 322
 - **GitHub Trending**: 60
 - **BAIR Blog**: 31
 - **Backend**: 10
@@ -155,34 +155,34 @@
 
 ## Top Tags
 
-- **region:us**: 430
-- **library:datasets**: 136
-- **library:mlcroissant**: 136
-- **modality:text**: 116
+- **region:us**: 433
+- **library:datasets**: 137
+- **library:mlcroissant**: 137
+- **modality:text**: 117
 - **text-generation**: 113
-- **language:en**: 105
+- **language:en**: 107
 - **license:apache-2.0**: 100
 - **endpoints_compatible**: 94
 - **conversational**: 91
-- **library:polars**: 87
+- **library:polars**: 88
 - **safetensors**: 83
 - **transformers**: 80
-- **format:parquet**: 69
-- **license:mit**: 64
-- **modality:image**: 50
-- **library:dask**: 45
+- **format:parquet**: 70
+- **license:mit**: 65
+- **modality:image**: 49
+- **library:dask**: 46
+- **task_categories:text-generation**: 44
 - **en**: 43
 - **library:pandas**: 43
-- **task_categories:text-generation**: 43
-- **license:other**: 42
+- **license:other**: 43
 - **text-generation-inference**: 41
-- **modality:tabular**: 39
+- **modality:tabular**: 40
 - **size_categories:n<1K**: 35
 - **size_categories:100K<n<1M**: 33
+- **size_categories:10K<n<100K**: 32
 - **deploy:azure**: 31
 - **deploy:sagemaker**: 31
 - **modality:video**: 31
-- **size_categories:10K<n<100K**: 31
 - **eval-results**: 30
 - **gguf**: 30
 - **license:cc-by-4.0**: 30
@@ -200,8 +200,8 @@
 - **size_categories:100M<n<1B**: 15
 - **size_categories:1K<n<10K**: 15
 - **source_datasets:original**: 15
-- **modality:audio**: 14
 - **multilinguality:monolingual**: 14
 - **pytorch**: 14
 - **size_categories:10M<n<100M**: 14
 - **format:json**: 13
+- **modality:3d**: 13

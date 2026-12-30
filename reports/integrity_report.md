@@ -2,8 +2,8 @@
 # Repository Integrity Report
 
 **Status:** unhealthy
-**Generated:** 2026-12-30T10:19:11.713959+00:00
-**Warnings:** 7772
+**Generated:** 2026-12-30T18:17:18.813984+00:00
+**Warnings:** 7775
 **Errors:** 331
 
 ## Issues
@@ -7875,6 +7875,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/CERN
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/builddotai
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/tz1002
+- **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/Abraxasccs
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/permutans
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/harborframework
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/genrobot2025
@@ -7891,6 +7892,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/agibot-world
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/Jiaxuannn
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/open-index
+- **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/open-index
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/aisa-group
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/PresentBench
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/ksolovev
@@ -7900,6 +7902,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/lmarena-ai
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/Williamsanderson
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/willi19
+- **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/amzyst1
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/PsiBotAI
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/jeyasuryaur
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/jasperai

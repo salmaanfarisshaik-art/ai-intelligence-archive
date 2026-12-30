@@ -940,6 +940,12 @@
 - **URL**: [https://huggingface.co/datasets/Chelsea707/arxiv-cs-2020-2025-pdfs](https://huggingface.co/datasets/Chelsea707/arxiv-cs-2020-2025-pdfs)
 - **Tags**: region:us
 
+## Abraxasccs/kraken-market-data
+- **ID**: hf_ds_6942e7e6f047018755cb9a9b
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/Abraxasccs/kraken-market-data](https://huggingface.co/datasets/Abraxasccs/kraken-market-data)
+- **Tags**: bitcoin, cryptocurrency, finance, gold, kraken, language:en, license:mit, market-data, parquet, paxg, region:us, size_categories:10K<n<100K, task_categories:time-series-forecasting, trading
+
 ## permutans/arxiv-papers-by-subject
 - **ID**: hf_ds_6947232e01886522f0154ff9
 - **Source**: HuggingFace Datasets
@@ -1132,6 +1138,12 @@
 - **URL**: [https://huggingface.co/datasets/open-index/hacker-news](https://huggingface.co/datasets/open-index/hacker-news)
 - **Tags**: comments, community, forum, hacker-news, language:en, license:odc-by, live-updated, modality:text, parquet, region:us, size_categories:10M<n<100M, task_categories:feature-extraction, task_categories:question-answering, task_categories:text-classification, task_categories:text-generation, tech, text
 
+## open-index/arctic
+- **ID**: hf_ds_69b5b28820c733dbf26f8a8c
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/open-index/arctic](https://huggingface.co/datasets/open-index/arctic)
+- **Tags**: arctic-shift, comments, community, format:parquet, language:en, library:dask, library:datasets, library:mlcroissant, library:polars, license:other, modality:tabular, modality:text, parquet, pushshift, reddit, region:us, size_categories:1B<n<10B, social-media, submissions, task_categories:feature-extraction, task_categories:text-classification, task_categories:text-generation
+
 ## ccoffee20/flatpak
 - **ID**: hf_ds_69b6276dd5de8ef6a41f39e6
 - **Source**: HuggingFace Datasets
@@ -1232,6 +1244,12 @@
 - **ID**: hf_ds_69deab64237ca5f065c4486c
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/superkaiba1/explore-persona-space-data](https://huggingface.co/datasets/superkaiba1/explore-persona-space-data)
+- **Tags**: region:us
+
+## amzyst1/cad-steps
+- **ID**: hf_ds_69deda9b8e87fdd2157449fc
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/amzyst1/cad-steps](https://huggingface.co/datasets/amzyst1/cad-steps)
 - **Tags**: region:us
 
 ## gyung/LFM2-Terminal-SFT-Processed
@@ -1682,7 +1700,7 @@
 - **ID**: hf_ds_6a79b653bbedf556ad7b0f1d
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/actiquest-dev/tarakanov-notes](https://huggingface.co/datasets/actiquest-dev/tarakanov-notes)
-- **Tags**: modality:audio, modality:document, modality:image, region:us
+- **Tags**: region:us
 
 ## ahnaftaz/locus-commit-pool-v1
 - **ID**: hf_ds_6a80b0577ce7785d1c42af57

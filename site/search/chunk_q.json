@@ -1428,6 +1428,13 @@
       "score": 4.5
     }
   ],
+  "qleap": [
+    {
+      "entity_id": "dataset_expected_value_dukascopy_ticks",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
   "qlib": [
     {
       "entity_id": "dataset_openfinmind_stock_dataset",
@@ -6997,6 +7004,11 @@
       "score": 3.0
     },
     {
+      "entity_id": "model_dawncr0w_deepseek_v4_1_flash_1214_uncensored_tc7s8_1280_acqh58f_basalt",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "model_decart_ai_kimi_k2_7_code_nvfp4",
       "match_type": "exact",
       "score": 3.0
@@ -9287,6 +9299,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_dan517_mistral_small_22b_arliai_rpmax_v1_1_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_dark_side_of_the_code_qwen3_coder_30b_a3b_instruct_awq",
       "match_type": "exact",
       "score": 1.5
@@ -10997,6 +11014,11 @@
       "score": 1.5
     },
     {
+      "entity_id": "model_os_software_muse_glimmer_1_5_30b_uncensored_heretic_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
       "entity_id": "model_os_software_qwen4_35b_a3b_ja_clean_uncensored_heretic_gguf",
       "match_type": "exact",
       "score": 1.5
@@ -12078,6 +12100,11 @@
     },
     {
       "entity_id": "model_t8star_openuncensored_deepseek_v4_1_flash_1214_native_gguf",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_t_tech_t_lite_it_2_1_gguf",
       "match_type": "exact",
       "score": 1.5
     },

@@ -9,7 +9,7 @@
   "private": false,
   "sha": "3efd5f4760fed203da92d94056fd06359d3bf1e9",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tTNP-Offline 资源包（TNP 0.1.6）\n\t\n\nWar Thunder Offline（TNP）的游戏资源包，按游戏目录结构存放。与「启动器整包」配合使用：\n启动器包提供程序、脚本和界面，本仓库提供模型、贴图、音效、关卡、视频等资源。\n\n资源版本：TNP 0.1.6（客户端 2.61.0.11）\n文件数：10,338\n解压后大小：87.86 GB\n文件清单：_resource-manifest.json（路径 + 字节数，下载脚本用它断点续传和校验）\n\n\n\t\n\t\t\n\t\n\t\n\t\t怎么用\n\t\n\n\n下载并解压「TNP-Offline 0.1.6 启动器整包」到任意目录。\n在启动器包根目录运行 下载资源包.cmd（或\npowershell -NoProfile -ExecutionPolicy Bypass -File .\\工具\\下载资源包.ps1）。\n脚本会从本仓库下载全部文件到游戏目录，支持断点续传，重复运行会跳过已完成文件。\n国内网络可加 -Endpoint https://hf-mirror.com 使用镜像。\n\n\n\t\n\t\t\n\t\n\t\n\t\t手动下载… See the full description on the dataset page: https://huggingface.co/datasets/TNP-update/game-resources.",
-  "downloads": 80745,
+  "downloads": 81824,
   "tags": [
     "region:us"
   ],

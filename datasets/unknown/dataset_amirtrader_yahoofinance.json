@@ -9,7 +9,7 @@
   "private": false,
   "sha": "04b65cbce67845fbde879385477cb1b8c5f09317",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tUS Stock Market Daily OHLCV Dataset (Yahoo Finance)\n\t\n\nDaily historical OHLCV data for US equities (retrieved via yfinance), stored in individual Parquet files per ticker.\n\n\t\n\t\t\n\t\n\t\n\t\tData Layout\n\t\n\n\ndata/daily/{TICKER}.parquet: Historical daily bars with columns [date, open, high, low, close, adj_close, volume].\ndata/state/ingestion_state.parquet: Pipeline metadata and tracking per ticker.\n\n\n\t\n\t\t\n\t\n\t\n\t\tLast Updated\n\t\n\n2026-12-30 07:34 UTC\n",
-  "downloads": 82862,
+  "downloads": 98927,
   "tags": [
     "license:mit",
     "size_categories:1M<n<10M",

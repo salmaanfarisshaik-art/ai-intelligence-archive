@@ -1,0 +1,33 @@
+{
+  "_id": "6b118b39abd2e337811e82b1",
+  "id": "Phips/BODY-video-sr-compressed",
+  "author": "Phips",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-12-10T22:23:27.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "43a004063c8247a5d3e5f353044b2c02befa9128",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tBODY-video-sr-compressed\n\t\n\nA paired-frame temporal video super-resolution training dataset: 241,964\nLR/HR frame pairs across 1,347 natural scenes (483,928 JPG frames), heavy\nweb degradation baked at build time. The training diet of our released\nT-NERVE and T-HEART models. Built for the PairedVideoDataset loader of the official\ntraiNNer-redux\ntraining framework (the loader is upstream — no fork needed).\nLicense: Apache-2.0. Source footage: the Apache-2.0 FlashVSR catalog\n(682×360… See the full description on the dataset page: https://huggingface.co/datasets/Phips/BODY-video-sr-compressed.",
+  "downloads": 96957,
+  "tags": [
+    "task_categories:image-to-image",
+    "license:apache-2.0",
+    "size_categories:100K<n<1M",
+    "format:imagefolder",
+    "modality:image",
+    "modality:video",
+    "library:datasets",
+    "library:mlcroissant",
+    "region:us",
+    "super-resolution",
+    "video-super-resolution",
+    "temporal",
+    "video",
+    "paired-frames"
+  ],
+  "createdAt": "2026-12-03T15:31:05.000Z",
+  "key": "",
+  "unique_id": "dataset_phips_body_video_sr_compressed",
+  "schema_version": "1.0"
+}

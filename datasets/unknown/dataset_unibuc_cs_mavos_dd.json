@@ -1,0 +1,32 @@
+{
+  "_id": "681c6ca0efa736632ff30773",
+  "id": "unibuc-cs/MAVOS-DD",
+  "author": "unibuc-cs",
+  "disabled": false,
+  "gated": "auto",
+  "lastModified": "2026-12-02T13:48:51.000Z",
+  "likes": 14,
+  "private": false,
+  "sha": "2886ce49df7ce3502ff8f48112e5eaf5fb30de29",
+  "description": "LICENSE: This dataset is released under the CC BY-NC-SA 4.0 license.\nThis repository contains MAVOS-DD an open-set benchmark for multilingual audio-video deepfake detection.\nBelow, you can find the code to obtain the subsets described in the paper: train, validation, open-set model, open-set language and open-set full:\nfrom datasets import Dataset, concatenate_datasets\nmetadata = Dataset.load_from_disk('MAVOS-DD')\nmetadata_indomain = metadata.filter(lambda sample: sample['split']=='test' and… See the full description on the dataset page: https://huggingface.co/datasets/unibuc-cs/MAVOS-DD.",
+  "downloads": 132787,
+  "tags": [
+    "task_categories:video-classification",
+    "language:ar",
+    "language:ro",
+    "language:en",
+    "language:de",
+    "language:hi",
+    "language:es",
+    "language:ru",
+    "size_categories:10K<n<100K",
+    "modality:video",
+    "library:datasets",
+    "library:mlcroissant",
+    "region:us"
+  ],
+  "createdAt": "2025-05-08T08:34:40.000Z",
+  "key": "",
+  "unique_id": "dataset_unibuc_cs_mavos_dd",
+  "schema_version": "1.0"
+}

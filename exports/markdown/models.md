@@ -8168,6 +8168,10 @@
 - **ID**: model_strata_engine_qwen4_35b_a3b_strata
 - **Source**: 
 
+## StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf
+- **ID**: model_studioyebisu_ship_it_edama_petit_0_1_31b_a3b_roleplay_ja_gguf
+- **Source**: 
+
 ## sudoingx/Ternary-Bonsai-2-27B-PTQ1_0-MTP-GGUF
 - **ID**: model_sudoingx_ternary_bonsai_2_27b_ptq1_0_mtp_gguf
 - **Source**: 
@@ -8942,6 +8946,10 @@
 
 ## unsloth/Llama-3.1-8B-Instruct-bnb-4bit
 - **ID**: model_unsloth_llama_3_1_8b_instruct_bnb_4bit
+- **Source**: 
+
+## unsloth/Llama-3.1-8B-Instruct-GGUF
+- **ID**: model_unsloth_llama_3_1_8b_instruct_gguf
 - **Source**: 
 
 ## unsloth/Llama-3.2-1B

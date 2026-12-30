@@ -1,0 +1,26 @@
+{
+  "_id": "6af7daa979ad1d0684a848d0",
+  "id": "Yoshi-Dai/financial-lakehouse-v2",
+  "author": "Yoshi-Dai",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-12-30T17:32:00.000Z",
+  "likes": 1,
+  "private": false,
+  "sha": "25781f71433bdf7b2277b5e92086384ea2c9b605",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tfinancial-lakehouse-v2\n\t\n\nEDINET（金融庁の電子開示システム）に提出された開示書類から構築した、財務データ基盤のデータセットです。\n生書類（Bronze）、型つきの財務事実（Silver）、会社×年度の指標（Gold）の3層を収録します。\n\n\t\n\t\t\n\t\n\t\n\t\t出典と利用条件\n\t\n\n\nデータの出典は EDINET（金融庁） です。本データセットは EDINET の開示書類を自動取得し、機械的に変換したものです。\nデータの利用は、EDINET の利用規約（公共データ利用規約（PDL1.0）に準拠）に従ってください。出典の明記が必要です。\n開示書類の内容には提出者その他の第三者の権利が含まれる場合があり、その部分は PDL1.0 の適用対象外です。\n変換プログラムは GitHub の Yoshi-Dai-1/edinet-pipeline にあります（All Rights Reserved）。\n本データセットの内容の正確性は保証されません。投資判断等への利用は自己責任で行ってください。\n\n\n\t\n\t\t\n\t\n\t\n\t\t構成… See the full description on the dataset page: https://huggingface.co/datasets/Yoshi-Dai/financial-lakehouse-v2.",
+  "downloads": 79903,
+  "tags": [
+    "language:ja",
+    "license:other",
+    "region:us",
+    "finance",
+    "edinet",
+    "xbrl",
+    "japan"
+  ],
+  "createdAt": "2026-11-14T03:51:05.000Z",
+  "key": "",
+  "unique_id": "dataset_yoshi_dai_financial_lakehouse_v2",
+  "schema_version": "1.0"
+}

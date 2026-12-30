@@ -1,0 +1,27 @@
+{
+  "_id": "6a3d53196b3b06c79b308232",
+  "id": "periphanes/droid_filter_lerobot",
+  "author": "periphanes",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-06-26T04:56:40.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "f13a141433f62ada5d06217a1380ea792d4c145b",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tDROID (filtered) — LeRobot v2.1\n\t\n\nA filtered subset of the DROID robot manipulation\ndataset, converted to the LeRobot v2.1 format.\n\n\t\n\t\t\n\t\n\t\n\t\tSummary\n\t\n\n\n\t\n\t\t\nField\nValue\n\n\n\t\t\nCodebase version\nv2.1\n\n\nRobot\nFranka (7-DoF, EEF-delta control)\n\n\nFPS\n15\n\n\nEpisodes\n91,070\n\n\nFrames\n24,442,634\n\n\nTasks\n31,308\n\n\nVideos\n273,210 (3 camera views per episode)\n\n\nChunks\n92 (chunk size 1000)\n\n\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tFeatures\n\t\n\n\nCameras (3× 160×256×3, h264): observation.images.primary (exterior)… See the full description on the dataset page: https://huggingface.co/datasets/periphanes/droid_filter_lerobot.",
+  "downloads": 79222,
+  "tags": [
+    "task_categories:robotics",
+    "license:mit",
+    "region:us",
+    "LeRobot",
+    "droid",
+    "franka",
+    "robotics",
+    "manipulation"
+  ],
+  "createdAt": "2026-06-25T16:11:05.000Z",
+  "key": "",
+  "unique_id": "dataset_periphanes_droid_filter_lerobot",
+  "schema_version": "1.0"
+}

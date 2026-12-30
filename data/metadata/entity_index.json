@@ -382867,6 +382867,38 @@
     "local_path": "datasets/chelsea707/hf_ds_69417bb991171752887f7213.json"
   },
   {
+    "id": "hf_ds_6942e7e6f047018755cb9a9b",
+    "title": "Abraxasccs/kraken-market-data",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "bitcoin",
+      "cryptocurrency",
+      "finance",
+      "gold",
+      "kraken",
+      "language:en",
+      "license:mit",
+      "market-data",
+      "parquet",
+      "paxg",
+      "region:us",
+      "size_categories:10K<n<100K",
+      "task_categories:time-series-forecasting",
+      "trading"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/Abraxasccs"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/Abraxasccs/kraken-market-data",
+    "local_path": "datasets/abraxasccs/hf_ds_6942e7e6f047018755cb9a9b.json"
+  },
+  {
     "id": "hf_ds_6947232e01886522f0154ff9",
     "title": "permutans/arxiv-papers-by-subject",
     "category": "dataset",
@@ -383617,6 +383649,46 @@
     "local_path": "datasets/open-index/hf_ds_69b53151d3cc52f95d53bcbb.json"
   },
   {
+    "id": "hf_ds_69b5b28820c733dbf26f8a8c",
+    "title": "open-index/arctic",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "arctic-shift",
+      "comments",
+      "community",
+      "format:parquet",
+      "language:en",
+      "library:dask",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:polars",
+      "license:other",
+      "modality:tabular",
+      "modality:text",
+      "parquet",
+      "pushshift",
+      "reddit",
+      "region:us",
+      "size_categories:1B<n<10B",
+      "social-media",
+      "submissions",
+      "task_categories:feature-extraction",
+      "task_categories:text-classification",
+      "task_categories:text-generation"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/open-index"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/open-index/arctic",
+    "local_path": "datasets/open-index/hf_ds_69b5b28820c733dbf26f8a8c.json"
+  },
+  {
     "id": "hf_ds_69b6276dd5de8ef6a41f39e6",
     "title": "ccoffee20/flatpak",
     "category": "dataset",
@@ -384125,6 +384197,25 @@
     },
     "source_url": "https://huggingface.co/datasets/superkaiba1/explore-persona-space-data",
     "local_path": "datasets/superkaiba1/hf_ds_69deab64237ca5f065c4486c.json"
+  },
+  {
+    "id": "hf_ds_69deda9b8e87fdd2157449fc",
+    "title": "amzyst1/cad-steps",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "region:us"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/amzyst1"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/amzyst1/cad-steps",
+    "local_path": "datasets/amzyst1/hf_ds_69deda9b8e87fdd2157449fc.json"
   },
   {
     "id": "hf_ds_69e2200384095e8257fe5be2",
@@ -386046,9 +386137,6 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "modality:audio",
-      "modality:document",
-      "modality:image",
       "region:us"
     ],
     "links": {
@@ -424158,6 +424246,16 @@
     "local_path": "models/strata-engine/model_strata_engine_qwen4_35b_a3b_strata.json"
   },
   {
+    "id": "model_studioyebisu_ship_it_edama_petit_0_1_31b_a3b_roleplay_ja_gguf",
+    "title": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/studioyebisu-ship-it/model_studioyebisu_ship_it_edama_petit_0_1_31b_a3b_roleplay_ja_gguf.json"
+  },
+  {
     "id": "model_sudoingx_ternary_bonsai_2_27b_ptq1_0_mtp_gguf",
     "title": "sudoingx/Ternary-Bonsai-2-27B-PTQ1_0-MTP-GGUF",
     "category": "models",
@@ -426096,6 +426194,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/unsloth/model_unsloth_llama_3_1_8b_instruct_bnb_4bit.json"
+  },
+  {
+    "id": "model_unsloth_llama_3_1_8b_instruct_gguf",
+    "title": "unsloth/Llama-3.1-8B-Instruct-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/unsloth/model_unsloth_llama_3_1_8b_instruct_gguf.json"
   },
   {
     "id": "model_unsloth_llama_3_2_1b",

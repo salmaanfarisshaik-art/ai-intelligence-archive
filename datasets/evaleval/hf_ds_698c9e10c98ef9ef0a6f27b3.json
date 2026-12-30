@@ -3,7 +3,7 @@
   "schema_version": "1.0",
   "name": "evaleval/EEE_datastore",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tEvery Eval Ever Datastore\n\t\n\nA community database of AI evaluation results in one schema. Scores scraped from\nleaderboards, read out of papers, and produced by local evaluation runs all land in the same\nrecord format, so a number can be reused with its provenance attached instead of re-scraped.\nThis repository is the data itself: one JSON record per model per evaluation run, each\ncarrying one or more scored results, with optional per-sample companion files.\nGitHub ·\npaper ·… See the full description on the dataset page: https://huggingface.co/datasets/evaleval/EEE_datastore.",
-  "size": "685555",
+  "size": "716723",
   "source_url": "https://huggingface.co/datasets/evaleval/EEE_datastore",
   "source_name": "HuggingFace Datasets",
   "source_type": "api",
@@ -14,12 +14,12 @@
     "author": "evaleval",
     "disabled": false,
     "gated": false,
-    "lastModified": "2026-12-30T07:56:15.000Z",
+    "lastModified": "2026-12-30T10:51:21.000Z",
     "likes": 64,
     "private": false,
-    "sha": "1b91d4d5db991043a4e826b9cce125e13623c46e",
+    "sha": "b347638175649249b6ce29de5e1fbb5fb6ba1164",
     "description": "\n\t\n\t\t\n\t\n\t\n\t\tEvery Eval Ever Datastore\n\t\n\nA community database of AI evaluation results in one schema. Scores scraped from\nleaderboards, read out of papers, and produced by local evaluation runs all land in the same\nrecord format, so a number can be reused with its provenance attached instead of re-scraped.\nThis repository is the data itself: one JSON record per model per evaluation run, each\ncarrying one or more scored results, with optional per-sample companion files.\nGitHub ·\npaper ·… See the full description on the dataset page: https://huggingface.co/datasets/evaleval/EEE_datastore.",
-    "downloads": 685555,
+    "downloads": 716723,
     "tags": [
       "task_categories:other",
       "annotations_creators:found",
@@ -46,8 +46,8 @@
     "createdAt": "2026-02-11T15:19:44.000Z",
     "key": ""
   },
-  "retrieval_timestamp": "2026-12-30T10:18:59.318310+00:00",
-  "last_updated": "2026-12-30T07:56:15.000Z",
+  "retrieval_timestamp": "2026-12-30T18:17:04.814302+00:00",
+  "last_updated": "2026-12-30T10:51:21.000Z",
   "links": {
     "related_models": [
       "datasets/evaleval"
