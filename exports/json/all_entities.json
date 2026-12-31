@@ -341671,6 +341671,16 @@
     "local_path": "datasets/unknown/dataset_chitoyuuri_polymarket_l2_v3_1_archive.json"
   },
   {
+    "id": "dataset_chitoyuuri_zaif_jpy_spot_archive",
+    "title": "",
+    "category": "datasets",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "datasets/unknown/dataset_chitoyuuri_zaif_jpy_spot_archive.json"
+  },
+  {
     "id": "dataset_chongyanchen_vqaonline",
     "title": "",
     "category": "datasets",
@@ -374611,6 +374621,37 @@
     "local_path": "models/openpipe/hf_OpenPipe_Qwen3-14B-Instruct.json"
   },
   {
+    "id": "hf_OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF",
+    "title": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+    "category": "text-generation",
+    "source": "Hugging Face",
+    "tags": [
+      "abliterated",
+      "base_model:OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "base_model:quantized:OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "conversational",
+      "en",
+      "endpoints_compatible",
+      "gguf",
+      "imatrix",
+      "license:apache-2.0",
+      "llama.cpp",
+      "moe",
+      "qwen4",
+      "region:us",
+      "text-generation",
+      "uncensored"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+    "local_path": "models/openuncensored/hf_OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF.json"
+  },
+  {
     "id": "hf_Orenguteng_Llama-3.1-8B-Lexi-Uncensored-V2",
     "title": "Orenguteng/Llama-3.1-8B-Lexi-Uncensored-V2",
     "category": "text-generation",
@@ -379937,6 +379978,37 @@
     },
     "source_url": "https://huggingface.co/datasets/openai/gsm8k",
     "local_path": "datasets/openai/hf_ds_625552d2b339bb03abe3432d.json"
+  },
+  {
+    "id": "hf_ds_6274e1ac7e09960425805ee2",
+    "title": "Fhrozen/FSD50k",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "annotations_creators:unknown",
+      "arxiv:2010.00475",
+      "audio-slot-filling",
+      "format:audiofolder",
+      "language_creators:unknown",
+      "library:datasets",
+      "library:mlcroissant",
+      "license:cc-by-4.0",
+      "modality:audio",
+      "region:us",
+      "size_categories:10K<n<100K",
+      "source_datasets:unknown",
+      "task_categories:audio-classification"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/Fhrozen"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+    "local_path": "datasets/fhrozen/hf_ds_6274e1ac7e09960425805ee2.json"
   },
   {
     "id": "hf_ds_629661ec4f4c1e9d06ef0503",
@@ -386268,7 +386340,15 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "region:us"
+      "format:parquet",
+      "library:dask",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:polars",
+      "modality:tabular",
+      "modality:text",
+      "region:us",
+      "size_categories:100K<n<1M"
     ],
     "links": {
       "related_models": [],
@@ -407101,6 +407181,16 @@
     "local_path": "models/bartowski/model_bartowski_laguna_s_2_1_gguf.json"
   },
   {
+    "id": "model_bartowski_lars1234_mistral_small_24b_instruct_2501_writer_gguf",
+    "title": "bartowski/lars1234_Mistral-Small-24B-Instruct-2501-writer-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/bartowski/model_bartowski_lars1234_mistral_small_24b_instruct_2501_writer_gguf.json"
+  },
+  {
     "id": "model_bartowski_ling_3_0_tiny_gguf",
     "title": "bartowski/Ling-3.0-tiny-GGUF",
     "category": "models",
@@ -407419,6 +407509,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/bartowski/model_bartowski_nvidia_nemotron_cascade_2_30b_a3b_gguf.json"
+  },
+  {
+    "id": "model_bartowski_openai_gpt_oss_120b_gguf",
+    "title": "bartowski/openai_gpt-oss-120b-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/bartowski/model_bartowski_openai_gpt_oss_120b_gguf.json"
   },
   {
     "id": "model_bartowski_phi_3_5_mini_instruct_gguf",
@@ -423579,6 +423679,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/rapid-mlx/model_rapid_mlx_ling_3_0_tiny_mlx_4bit.json"
+  },
+  {
+    "id": "model_rapidraid_nemochonk_nano_95b_a7b_mxfp4_basalt",
+    "title": "rapidraid/NemoChonk-Nano-95B-A7B-MXFP4-Basalt",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/rapidraid/model_rapidraid_nemochonk_nano_95b_a7b_mxfp4_basalt.json"
   },
   {
     "id": "model_ravichandranj_dolphin3_cyber_8b_gguf",

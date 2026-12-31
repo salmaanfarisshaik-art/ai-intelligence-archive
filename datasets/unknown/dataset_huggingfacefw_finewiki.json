@@ -1,0 +1,31 @@
+{
+  "_id": "68ecef0690953f41938af806",
+  "id": "HuggingFaceFW/finewiki",
+  "author": "HuggingFaceFW",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2025-10-22T11:02:22.000Z",
+  "likes": 348,
+  "private": false,
+  "sha": "8bd13e72e6a002407649b3e898535f42ceb1aeb9",
+  "description": "\nThis is an updated and better extracted version of the wikimedia/Wikipedia dataset originally released in 2023. We carefully parsed Wikipedia HTML dumps from August of 2025 covering 325 languages. \nThis dataset:\n\nfully renders templates as it was extracted from HTML and not markdown dumps\nremoves redirects, disambiguation, and other non main article pages\nincludes detailed metadata such as page ID, title, last modified date, wikidate ID, version and markdown version of the text\npreserves… See the full description on the dataset page: https://huggingface.co/datasets/HuggingFaceFW/finewiki.",
+  "downloads": 83701,
+  "tags": [
+    "task_categories:text-generation",
+    "license:cc-by-sa-4.0",
+    "license:gfdl",
+    "size_categories:10M<n<100M",
+    "format:parquet",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us"
+  ],
+  "createdAt": "2025-10-13T12:22:30.000Z",
+  "key": "",
+  "unique_id": "dataset_huggingfacefw_finewiki",
+  "schema_version": "1.0"
+}

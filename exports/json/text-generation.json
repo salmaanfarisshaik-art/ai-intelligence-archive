@@ -2173,6 +2173,37 @@
     "local_path": "models/openpipe/hf_OpenPipe_Qwen3-14B-Instruct.json"
   },
   {
+    "id": "hf_OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF",
+    "title": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+    "category": "text-generation",
+    "source": "Hugging Face",
+    "tags": [
+      "abliterated",
+      "base_model:OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "base_model:quantized:OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "conversational",
+      "en",
+      "endpoints_compatible",
+      "gguf",
+      "imatrix",
+      "license:apache-2.0",
+      "llama.cpp",
+      "moe",
+      "qwen4",
+      "region:us",
+      "text-generation",
+      "uncensored"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+    "local_path": "models/openuncensored/hf_OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF.json"
+  },
+  {
     "id": "hf_Orenguteng_Llama-3.1-8B-Lexi-Uncensored-V2",
     "title": "Orenguteng/Llama-3.1-8B-Lexi-Uncensored-V2",
     "category": "text-generation",

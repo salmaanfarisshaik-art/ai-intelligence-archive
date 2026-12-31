@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:59:42.611530+00:00",
+  "generated_at": "2026-12-31T21:48:22.314858+00:00",
   "generated_by": "AI Intelligence Archive",
   "generator_phase": "phase_5",
   "nodes": [
@@ -144795,6 +144795,11 @@
     },
     {
       "category": "datasets",
+      "id": "dataset_chitoyuuri_zaif_jpy_spot_archive",
+      "label": ""
+    },
+    {
+      "category": "datasets",
       "id": "dataset_chongyanchen_vqaonline",
       "label": ""
     },
@@ -160915,6 +160920,11 @@
     },
     {
       "category": "text-generation",
+      "id": "hf_OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF",
+      "label": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF"
+    },
+    {
+      "category": "text-generation",
       "id": "hf_Orenguteng_Llama-3.1-8B-Lexi-Uncensored-V2",
       "label": "Orenguteng/Llama-3.1-8B-Lexi-Uncensored-V2"
     },
@@ -162707,6 +162717,11 @@
       "category": "dataset",
       "id": "hf_ds_625552d2b339bb03abe3432d",
       "label": "openai/gsm8k"
+    },
+    {
+      "category": "dataset",
+      "id": "hf_ds_6274e1ac7e09960425805ee2",
+      "label": "Fhrozen/FSD50k"
     },
     {
       "category": "dataset",
@@ -173000,6 +173015,11 @@
     },
     {
       "category": "models",
+      "id": "model_bartowski_lars1234_mistral_small_24b_instruct_2501_writer_gguf",
+      "label": "bartowski/lars1234_Mistral-Small-24B-Instruct-2501-writer-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_bartowski_ling_3_0_tiny_gguf",
       "label": "bartowski/Ling-3.0-tiny-GGUF"
     },
@@ -173157,6 +173177,11 @@
       "category": "models",
       "id": "model_bartowski_nvidia_nemotron_cascade_2_30b_a3b_gguf",
       "label": "bartowski/nvidia_Nemotron-Cascade-2-30B-A3B-GGUF"
+    },
+    {
+      "category": "models",
+      "id": "model_bartowski_openai_gpt_oss_120b_gguf",
+      "label": "bartowski/openai_gpt-oss-120b-GGUF"
     },
     {
       "category": "models",
@@ -181237,6 +181262,11 @@
       "category": "models",
       "id": "model_rapid_mlx_ling_3_0_tiny_mlx_4bit",
       "label": "rapid-mlx/Ling-3.0-tiny-MLX-4bit"
+    },
+    {
+      "category": "models",
+      "id": "model_rapidraid_nemochonk_nano_95b_a7b_mxfp4_basalt",
+      "label": "rapidraid/NemoChonk-Nano-95B-A7B-MXFP4-Basalt"
     },
     {
       "category": "models",
@@ -483175,5 +483205,5 @@
     }
   ],
   "schema_version": "1.0",
-  "total_nodes": 96634
+  "total_nodes": 96640
 }

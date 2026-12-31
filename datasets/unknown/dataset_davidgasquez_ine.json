@@ -1,0 +1,30 @@
+{
+  "_id": "6858a6532bbe260ce4ee2e94",
+  "id": "davidgasquez/ine",
+  "author": "davidgasquez",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-03-23T17:44:51.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "abebeac630c7187d35bd8492e2c725346feef73b",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tINE\n\t\n\nEste repositorio contiene todas las tablas¹ del Instituto Nacional de Estadística exportadas a ficheros Parquet.\nPuedes encontrar cualquiera de las tablas o sus metadatos en la carpeta tablas.\nCada tabla está identificado un una ID. Puedes encontrar la ID de la tabla tanto en el INE (es el número que aparece en la URL) or en el archivo tablas.jsonl de este repositorio que puedes explorar en el Data Viewer.\nPor ejemplo, la tabla de Índices nacionales de clases se corresponde… See the full description on the dataset page: https://huggingface.co/datasets/davidgasquez/ine.",
+  "downloads": 88331,
+  "tags": [
+    "language:es",
+    "license:mit",
+    "size_categories:1K<n<10K",
+    "format:json",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us"
+  ],
+  "createdAt": "2025-06-23T00:56:51.000Z",
+  "key": "",
+  "unique_id": "dataset_davidgasquez_ine",
+  "schema_version": "1.0"
+}

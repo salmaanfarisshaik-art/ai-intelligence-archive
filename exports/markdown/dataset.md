@@ -118,6 +118,12 @@
 - **URL**: [https://huggingface.co/datasets/openai/gsm8k](https://huggingface.co/datasets/openai/gsm8k)
 - **Tags**: annotations_creators:crowdsourced, arxiv:2110.14168, benchmark:eval-yaml, benchmark:official, format:parquet, language:en, language_creators:crowdsourced, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, math-word-problems, modality:text, multilinguality:monolingual, region:us, size_categories:10K<n<100K, source_datasets:original, task_categories:text-generation
 
+## Fhrozen/FSD50k
+- **ID**: hf_ds_6274e1ac7e09960425805ee2
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/Fhrozen/FSD50k](https://huggingface.co/datasets/Fhrozen/FSD50k)
+- **Tags**: annotations_creators:unknown, arxiv:2010.00475, audio-slot-filling, format:audiofolder, language_creators:unknown, library:datasets, library:mlcroissant, license:cc-by-4.0, modality:audio, region:us, size_categories:10K<n<100K, source_datasets:unknown, task_categories:audio-classification
+
 ## angie-chen55/python-github-code
 - **ID**: hf_ds_629661ec4f4c1e9d06ef0503
 - **Source**: HuggingFace Datasets
@@ -1508,7 +1514,7 @@
 - **ID**: hf_ds_6a3d953ee3489523c584cddf
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv](https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv)
-- **Tags**: region:us
+- **Tags**: format:parquet, library:dask, library:datasets, library:mlcroissant, library:polars, modality:tabular, modality:text, region:us, size_categories:100K<n<1M
 
 ## 3dcodeverse/3dcodeverse-2m
 - **ID**: hf_ds_6a409561222ffbb14f69924c

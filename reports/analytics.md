@@ -1,20 +1,20 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 96634
+**Total Entities Tracked**: 96640
 
 ## Category Distribution
 
 - **skills**: 31000
 - **prompts**: 27178
 - **instruction_tuning**: 21000
-- **datasets**: 3477
-- **models**: 2497
+- **datasets**: 3478
+- **models**: 2500
 - **cs.CV**: 2391
 - **news**: 1542
 - **cs.AI**: 1429
 - **cs.CL**: 1353
-- **dataset**: 1322
-- **text-generation**: 1032
+- **dataset**: 1323
+- **text-generation**: 1033
 - **cs.LG**: 891
 - **cs.RO**: 373
 - **cs.CR**: 162
@@ -111,11 +111,11 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 33152
+- ****: 33156
 - **ArXiv**: 7418
-- **Hugging Face**: 2040
+- **Hugging Face**: 2041
 - **OpenAI Blog**: 1511
-- **HuggingFace Datasets**: 322
+- **HuggingFace Datasets**: 323
 - **GitHub Trending**: 60
 - **BAIR Blog**: 31
 - **Backend**: 10
@@ -155,37 +155,37 @@
 
 ## Top Tags
 
-- **region:us**: 433
-- **library:datasets**: 137
-- **library:mlcroissant**: 137
-- **modality:text**: 116
-- **text-generation**: 113
+- **region:us**: 435
+- **library:datasets**: 139
+- **library:mlcroissant**: 139
+- **modality:text**: 117
+- **text-generation**: 114
 - **language:en**: 107
-- **license:apache-2.0**: 100
-- **endpoints_compatible**: 94
-- **conversational**: 91
-- **library:polars**: 87
+- **license:apache-2.0**: 101
+- **endpoints_compatible**: 95
+- **conversational**: 92
+- **library:polars**: 88
 - **safetensors**: 83
 - **transformers**: 80
-- **format:parquet**: 69
+- **format:parquet**: 70
 - **license:mit**: 65
 - **modality:image**: 50
-- **library:dask**: 45
+- **library:dask**: 46
+- **en**: 44
 - **task_categories:text-generation**: 44
-- **en**: 43
 - **library:pandas**: 43
 - **license:other**: 43
 - **text-generation-inference**: 41
-- **modality:tabular**: 39
+- **modality:tabular**: 40
 - **size_categories:n<1K**: 36
-- **size_categories:10K<n<100K**: 33
-- **size_categories:100K<n<1M**: 32
+- **size_categories:10K<n<100K**: 34
+- **size_categories:100K<n<1M**: 33
 - **deploy:sagemaker**: 31
+- **gguf**: 31
+- **license:cc-by-4.0**: 31
 - **modality:video**: 31
 - **deploy:azure**: 30
 - **eval-results**: 30
-- **gguf**: 30
-- **license:cc-by-4.0**: 30
 - **enterprise**: 25
 - **qwen3**: 23
 - **task_categories:robotics**: 23
@@ -197,9 +197,9 @@
 - **api**: 16
 - **fp8**: 16
 - **license:odc-by**: 16
+- **modality:audio**: 15
 - **size_categories:100M<n<1B**: 15
 - **source_datasets:original**: 15
-- **modality:audio**: 14
 - **multilinguality:monolingual**: 14
 - **pytorch**: 14
 - **size_categories:10M<n<100M**: 14

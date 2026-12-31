@@ -9,7 +9,7 @@
   "private": false,
   "sha": "883f11a05a0ce9ab7957e295cbd4a03f66d49f06",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tEmmi-Wing Dataset\n\t\n\nThis repository contains the dataset proposed in Going with the Speed of Sound: Pushing Neural Surrogates into Highly-turbulent Transonic Regimes, presented at the Workshop on ML for the Physical Sciences at NeurIPS 2025.\nOur dataset follows widely-used industrial standards:\n\nOpenFOAM-v2506 used for simulations and mesh generation\nSteady-state compressible solver (rhoSimpleFoam)\nBody-fitted mesh using snappyHexMesh, y^+ values in the range [50 − 200]… See the full description on the dataset page: https://huggingface.co/datasets/mistralai/Emmi-Wing.",
-  "downloads": 91424,
+  "downloads": 92968,
   "tags": [
     "task_categories:other",
     "license:cc-by-nc-4.0",

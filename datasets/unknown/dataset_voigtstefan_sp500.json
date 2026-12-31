@@ -1,0 +1,29 @@
+{
+  "_id": "695bd325f7fa80c597b6e24c",
+  "id": "voigtstefan/sp500",
+  "author": "voigtstefan",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-11-26T11:13:26.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "adcef3e4913fd548d79952967512383bb53c95dd",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for SPY ETF High-frequency data\n\t\n\nThis dataset was created by aggregating message-level observations for the ETF SPY which tracks the S&P 500 index. We retrieved and evaluate the entire available\norder book message history for the first 50 levels from 27 June 2007 to 23 November 2026. We restrict our analysis to order book activity during regular trading hours.\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Details\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Description\n\t\n\nWe aggregate the\norder book messages into… See the full description on the dataset page: https://huggingface.co/datasets/voigtstefan/sp500.",
+  "downloads": 81217,
+  "tags": [
+    "license:mit",
+    "size_categories:10M<n<100M",
+    "format:parquet",
+    "modality:tabular",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us",
+    "finance"
+  ],
+  "createdAt": "2026-01-05T15:05:09.000Z",
+  "key": "",
+  "unique_id": "dataset_voigtstefan_sp500",
+  "schema_version": "1.0"
+}

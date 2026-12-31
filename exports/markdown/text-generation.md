@@ -933,6 +933,12 @@
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/OpenPipe/Qwen3-14B-Instruct](https://huggingface.co/OpenPipe/Qwen3-14B-Instruct)
 
+## OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF
+- **ID**: hf_OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF
+- **Source**: Hugging Face
+- **URL**: [https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF)
+- **Tags**: abliterated, base_model:OpenUncensored/Qwen4-35B-A3B-Uncensored, base_model:quantized:OpenUncensored/Qwen4-35B-A3B-Uncensored, conversational, en, endpoints_compatible, gguf, imatrix, license:apache-2.0, llama.cpp, moe, qwen4, region:us, text-generation, uncensored
+
 ## Orenguteng/Llama-3.1-8B-Lexi-Uncensored-V2
 - **ID**: hf_Orenguteng_Llama-3.1-8B-Lexi-Uncensored-V2
 - **Source**: Hugging Face

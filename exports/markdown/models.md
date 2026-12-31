@@ -912,6 +912,10 @@
 - **ID**: model_bartowski_laguna_s_2_1_gguf
 - **Source**: 
 
+## bartowski/lars1234_Mistral-Small-24B-Instruct-2501-writer-GGUF
+- **ID**: model_bartowski_lars1234_mistral_small_24b_instruct_2501_writer_gguf
+- **Source**: 
+
 ## bartowski/Ling-3.0-tiny-GGUF
 - **ID**: model_bartowski_ling_3_0_tiny_gguf
 - **Source**: 
@@ -1038,6 +1042,10 @@
 
 ## bartowski/nvidia_Nemotron-Cascade-2-30B-A3B-GGUF
 - **ID**: model_bartowski_nvidia_nemotron_cascade_2_30b_a3b_gguf
+- **Source**: 
+
+## bartowski/openai_gpt-oss-120b-GGUF
+- **ID**: model_bartowski_openai_gpt_oss_120b_gguf
 - **Source**: 
 
 ## bartowski/Phi-3.5-mini-instruct-GGUF
@@ -7502,6 +7510,10 @@
 
 ## rapid-mlx/Ling-3.0-tiny-MLX-4bit
 - **ID**: model_rapid_mlx_ling_3_0_tiny_mlx_4bit
+- **Source**: 
+
+## rapidraid/NemoChonk-Nano-95B-A7B-MXFP4-Basalt
+- **ID**: model_rapidraid_nemochonk_nano_95b_a7b_mxfp4_basalt
 - **Source**: 
 
 ## RavichandranJ/Dolphin3-Cyber-8B-GGUF

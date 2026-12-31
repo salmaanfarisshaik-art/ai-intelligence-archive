@@ -187,6 +187,11 @@
       "score": 3.5
     },
     {
+      "entity_id": "dataset_ifm_k2datasets",
+      "match_type": "exact",
+      "score": 3.0
+    },
+    {
       "entity_id": "hf_kindlingai_glm-5.3-exlr8-k2-k3-k4",
       "match_type": "exact",
       "score": 2.0
@@ -297,6 +302,13 @@
       "entity_id": "model_nvidia_kimi_k2_7_code_nvfp4",
       "match_type": "exact",
       "score": 1.5
+    }
+  ],
+  "k2datasets": [
+    {
+      "entity_id": "dataset_ifm_k2datasets",
+      "match_type": "exact",
+      "score": 1.0
     }
   ],
   "k2v": [
@@ -12383,6 +12395,11 @@
     },
     {
       "entity_id": "model_kindlingai_amazon_ergo_exlr8_k2_k3_k4",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "model_kindlingai_deepseek_v4_1_flash_1214_exlr8",
       "match_type": "exact",
       "score": 2.0
     },
@@ -25649,6 +25666,11 @@
     },
     {
       "entity_id": "model_kujirachan_muse_glimmer_1_5_30b_gsq_rco_chips_abliterated_gguf",
+      "match_type": "exact",
+      "score": 2.0
+    },
+    {
+      "entity_id": "model_kujirachan_muse_glimmer_1_5_30b_gsq_rco_chips_abliterated_v2_gguf",
       "match_type": "exact",
       "score": 2.0
     },

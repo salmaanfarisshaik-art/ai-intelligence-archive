@@ -1037,6 +1037,37 @@
     "local_path": "datasets/openai/hf_ds_625552d2b339bb03abe3432d.json"
   },
   {
+    "id": "hf_ds_6274e1ac7e09960425805ee2",
+    "title": "Fhrozen/FSD50k",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "annotations_creators:unknown",
+      "arxiv:2010.00475",
+      "audio-slot-filling",
+      "format:audiofolder",
+      "language_creators:unknown",
+      "library:datasets",
+      "library:mlcroissant",
+      "license:cc-by-4.0",
+      "modality:audio",
+      "region:us",
+      "size_categories:10K<n<100K",
+      "source_datasets:unknown",
+      "task_categories:audio-classification"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/Fhrozen"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+    "local_path": "datasets/fhrozen/hf_ds_6274e1ac7e09960425805ee2.json"
+  },
+  {
     "id": "hf_ds_629661ec4f4c1e9d06ef0503",
     "title": "angie-chen55/python-github-code",
     "category": "dataset",
@@ -7366,7 +7397,15 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "region:us"
+      "format:parquet",
+      "library:dask",
+      "library:datasets",
+      "library:mlcroissant",
+      "library:polars",
+      "modality:tabular",
+      "modality:text",
+      "region:us",
+      "size_categories:100K<n<1M"
     ],
     "links": {
       "related_models": [],
