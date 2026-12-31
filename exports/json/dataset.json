@@ -5279,7 +5279,7 @@
       "model-evaluation",
       "multilingual",
       "region:us",
-      "size_categories:1K<n<10K",
+      "size_categories:10K<n<100K",
       "source_datasets:original",
       "task_categories:other"
     ],
@@ -7366,15 +7366,7 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "format:parquet",
-      "library:dask",
-      "library:datasets",
-      "library:mlcroissant",
-      "library:polars",
-      "modality:tabular",
-      "modality:text",
-      "region:us",
-      "size_categories:100K<n<1M"
+      "region:us"
     ],
     "links": {
       "related_models": [],
@@ -7384,39 +7376,6 @@
     },
     "source_url": "https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv",
     "local_path": "datasets/falcon79epok/hf_ds_6a3d953ee3489523c584cddf.json"
-  },
-  {
-    "id": "hf_ds_6a409561222ffbb14f69924c",
-    "title": "ilabai/3dcodeverse",
-    "category": "dataset",
-    "source": "HuggingFace Datasets",
-    "tags": [
-      "3d",
-      "arxiv:2610.22341",
-      "benchmark",
-      "blender",
-      "code-generation",
-      "language:en",
-      "license:cc-by-nc-sa-4.0",
-      "modality:3d",
-      "modality:image",
-      "modality:text",
-      "procedural-3d",
-      "region:us",
-      "size_categories:1M<n<10M",
-      "task_categories:image-to-3d",
-      "task_categories:text-to-3d"
-    ],
-    "links": {
-      "related_models": [
-        "datasets/ilabai"
-      ],
-      "related_papers": [],
-      "related_datasets": [],
-      "related_tools": []
-    },
-    "source_url": "https://huggingface.co/datasets/ilabai/3dcodeverse",
-    "local_path": "datasets/ilabai/hf_ds_6a409561222ffbb14f69924c.json"
   },
   {
     "id": "hf_ds_6a409561222ffbb14f69924c",
@@ -7461,6 +7420,39 @@
     },
     "source_url": "https://huggingface.co/datasets/3dcodeverse/3dcodeverse-2m",
     "local_path": "datasets/3dcodeverse/hf_ds_6a409561222ffbb14f69924c.json"
+  },
+  {
+    "id": "hf_ds_6a409561222ffbb14f69924c",
+    "title": "ilabai/3dcodeverse",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "3d",
+      "arxiv:2610.22341",
+      "benchmark",
+      "blender",
+      "code-generation",
+      "language:en",
+      "license:cc-by-nc-sa-4.0",
+      "modality:3d",
+      "modality:image",
+      "modality:text",
+      "procedural-3d",
+      "region:us",
+      "size_categories:1M<n<10M",
+      "task_categories:image-to-3d",
+      "task_categories:text-to-3d"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/ilabai"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/ilabai/3dcodeverse",
+    "local_path": "datasets/ilabai/hf_ds_6a409561222ffbb14f69924c.json"
   },
   {
     "id": "hf_ds_6a429172c50c64cfb0a54dfb",
@@ -8244,7 +8236,13 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "region:us"
+      "library:datasets",
+      "library:mlcroissant",
+      "modality:audio",
+      "modality:document",
+      "modality:image",
+      "region:us",
+      "size_categories:n<1K"
     ],
     "links": {
       "related_models": [],
@@ -9192,20 +9190,11 @@
   },
   {
     "id": "hf_ds_6b04cc4a3ab8d264f17862ae",
-    "title": "chitoyuuri/binance-onchain-tick-archive",
+    "title": "chitoyuuri/zaif-jpy-spot-archive",
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "binance",
-      "crypto",
-      "license:cc-by-nc-4.0",
-      "market-microstructure",
-      "modality:timeseries",
-      "onchain",
-      "orderbook",
-      "parquet",
-      "region:us",
-      "timeseries"
+      "region:us"
     ],
     "links": {
       "related_models": [],
@@ -9213,7 +9202,7 @@
       "related_datasets": [],
       "related_tools": []
     },
-    "source_url": "https://huggingface.co/datasets/chitoyuuri/binance-onchain-tick-archive",
+    "source_url": "https://huggingface.co/datasets/chitoyuuri/zaif-jpy-spot-archive",
     "local_path": "datasets/chitoyuuri/hf_ds_6b04cc4a3ab8d264f17862ae.json"
   },
   {

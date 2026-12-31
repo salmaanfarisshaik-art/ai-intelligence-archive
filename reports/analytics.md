@@ -1,13 +1,13 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 96633
+**Total Entities Tracked**: 96634
 
 ## Category Distribution
 
 - **skills**: 31000
 - **prompts**: 27178
 - **instruction_tuning**: 21000
-- **datasets**: 3476
+- **datasets**: 3477
 - **models**: 2497
 - **cs.CV**: 2391
 - **news**: 1542
@@ -111,7 +111,7 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 33151
+- ****: 33152
 - **ArXiv**: 7418
 - **Hugging Face**: 2040
 - **OpenAI Blog**: 1511
@@ -158,31 +158,31 @@
 - **region:us**: 433
 - **library:datasets**: 137
 - **library:mlcroissant**: 137
-- **modality:text**: 117
+- **modality:text**: 116
 - **text-generation**: 113
 - **language:en**: 107
 - **license:apache-2.0**: 100
 - **endpoints_compatible**: 94
 - **conversational**: 91
-- **library:polars**: 88
+- **library:polars**: 87
 - **safetensors**: 83
 - **transformers**: 80
-- **format:parquet**: 70
+- **format:parquet**: 69
 - **license:mit**: 65
-- **modality:image**: 49
-- **library:dask**: 46
+- **modality:image**: 50
+- **library:dask**: 45
 - **task_categories:text-generation**: 44
 - **en**: 43
 - **library:pandas**: 43
 - **license:other**: 43
 - **text-generation-inference**: 41
-- **modality:tabular**: 40
-- **size_categories:n<1K**: 35
-- **size_categories:100K<n<1M**: 33
-- **size_categories:10K<n<100K**: 32
-- **deploy:azure**: 31
+- **modality:tabular**: 39
+- **size_categories:n<1K**: 36
+- **size_categories:10K<n<100K**: 33
+- **size_categories:100K<n<1M**: 32
 - **deploy:sagemaker**: 31
 - **modality:video**: 31
+- **deploy:azure**: 30
 - **eval-results**: 30
 - **gguf**: 30
 - **license:cc-by-4.0**: 30
@@ -198,10 +198,10 @@
 - **fp8**: 16
 - **license:odc-by**: 16
 - **size_categories:100M<n<1B**: 15
-- **size_categories:1K<n<10K**: 15
 - **source_datasets:original**: 15
+- **modality:audio**: 14
 - **multilinguality:monolingual**: 14
 - **pytorch**: 14
 - **size_categories:10M<n<100M**: 14
+- **size_categories:1K<n<10K**: 14
 - **format:json**: 13
-- **modality:3d**: 13

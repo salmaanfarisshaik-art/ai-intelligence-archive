@@ -93898,11 +93898,6 @@
       "score": 1.0
     },
     {
-      "entity_id": "hf_ds_6b04cc4a3ab8d264f17862ae",
-      "match_type": "exact",
-      "score": 1.0
-    },
-    {
       "entity_id": "rss_http://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
       "match_type": "exact",
       "score": 1.0
@@ -122200,11 +122195,6 @@
       "score": 2.0
     },
     {
-      "entity_id": "hf_ds_6b04cc4a3ab8d264f17862ae",
-      "match_type": "exact",
-      "score": 2.0
-    },
-    {
       "entity_id": "hf_humarin_chatgpt_paraphraser_on_T5_base",
       "match_type": "exact",
       "score": 2.0
@@ -146787,11 +146777,6 @@
   ],
   "onchain": [
     {
-      "entity_id": "hf_ds_6b04cc4a3ab8d264f17862ae",
-      "match_type": "exact",
-      "score": 2.0
-    },
-    {
       "entity_id": "dataset_chitoyuuri_binance_onchain_tick_archive",
       "match_type": "exact",
       "score": 1.5
@@ -170169,6 +170154,11 @@
       "entity_id": "model_openai_community_openai_gpt",
       "match_type": "exact",
       "score": 5.5
+    },
+    {
+      "entity_id": "model_bartowski_openai_gpt_oss_120b_gguf",
+      "match_type": "exact",
+      "score": 5.0
     },
     {
       "entity_id": "model_openai_gpt_oss_safeguard_20b",
@@ -212043,11 +212033,6 @@
       "entity_id": "dataset_timeseventeen_polymarket_l2",
       "match_type": "exact",
       "score": 1.0
-    },
-    {
-      "entity_id": "hf_ds_6b04cc4a3ab8d264f17862ae",
-      "match_type": "exact",
-      "score": 1.0
     }
   ],
   "ordered": [
@@ -223011,6 +222996,11 @@
       "score": 5.0
     },
     {
+      "entity_id": "model_bartowski_openai_gpt_oss_120b_gguf",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
       "entity_id": "model_ggml_org_gpt_oss_120b_gguf",
       "match_type": "exact",
       "score": 5.0
@@ -228088,6 +228078,11 @@
     },
     {
       "entity_id": "model_radixark_qwen3_8_27b_dspark",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_rapidraid_nemochonk_nano_95b_a7b_mxfp4_basalt",
       "match_type": "exact",
       "score": 1.5
     },

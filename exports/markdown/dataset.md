@@ -1010,7 +1010,7 @@
 - **ID**: hf_ds_698c9e10c98ef9ef0a6f27b3
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/evaleval/EEE_datastore](https://huggingface.co/datasets/evaleval/EEE_datastore)
-- **Tags**: annotations_creators:found, annotations_creators:machine-generated, arxiv:2606.14516, benchmarks, evalevalai, evaluation, format:parquet, leaderboards, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, meta-evaluation, modality:text, model-evaluation, multilingual, region:us, size_categories:1K<n<10K, source_datasets:original, task_categories:other
+- **Tags**: annotations_creators:found, annotations_creators:machine-generated, arxiv:2606.14516, benchmarks, evalevalai, evaluation, format:parquet, leaderboards, library:datasets, library:mlcroissant, library:pandas, library:polars, license:mit, meta-evaluation, modality:text, model-evaluation, multilingual, region:us, size_categories:10K<n<100K, source_datasets:original, task_categories:other
 
 ## sjkhfuk/rdp
 - **ID**: hf_ds_6990e1d8b5d312712696ef21
@@ -1508,19 +1508,19 @@
 - **ID**: hf_ds_6a3d953ee3489523c584cddf
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv](https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv)
-- **Tags**: format:parquet, library:dask, library:datasets, library:mlcroissant, library:polars, modality:tabular, modality:text, region:us, size_categories:100K<n<1M
-
-## ilabai/3dcodeverse
-- **ID**: hf_ds_6a409561222ffbb14f69924c
-- **Source**: HuggingFace Datasets
-- **URL**: [https://huggingface.co/datasets/ilabai/3dcodeverse](https://huggingface.co/datasets/ilabai/3dcodeverse)
-- **Tags**: 3d, arxiv:2610.22341, benchmark, blender, code-generation, language:en, license:cc-by-nc-sa-4.0, modality:3d, modality:image, modality:text, procedural-3d, region:us, size_categories:1M<n<10M, task_categories:image-to-3d, task_categories:text-to-3d
+- **Tags**: region:us
 
 ## 3dcodeverse/3dcodeverse-2m
 - **ID**: hf_ds_6a409561222ffbb14f69924c
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/3dcodeverse/3dcodeverse-2m](https://huggingface.co/datasets/3dcodeverse/3dcodeverse-2m)
 - **Tags**: 3d, arxiv:2610.22341, blender, cadquery, code-generation, format:parquet, glsl, language:en, library:dask, library:datasets, library:mlcroissant, library:polars, license:cc-by-nc-sa-4.0, modality:3d, modality:image, modality:tabular, modality:text, openscad, procedural-3d, region:us, size_categories:1M<n<10M, task_categories:image-to-3d, task_categories:text-generation, task_categories:text-to-3d, threejs, urdf
+
+## ilabai/3dcodeverse
+- **ID**: hf_ds_6a409561222ffbb14f69924c
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/ilabai/3dcodeverse](https://huggingface.co/datasets/ilabai/3dcodeverse)
+- **Tags**: 3d, arxiv:2610.22341, benchmark, blender, code-generation, language:en, license:cc-by-nc-sa-4.0, modality:3d, modality:image, modality:text, procedural-3d, region:us, size_categories:1M<n<10M, task_categories:image-to-3d, task_categories:text-to-3d
 
 ## nvidia/simready-assets
 - **ID**: hf_ds_6a429172c50c64cfb0a54dfb
@@ -1700,7 +1700,7 @@
 - **ID**: hf_ds_6a79b653bbedf556ad7b0f1d
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/actiquest-dev/tarakanov-notes](https://huggingface.co/datasets/actiquest-dev/tarakanov-notes)
-- **Tags**: region:us
+- **Tags**: library:datasets, library:mlcroissant, modality:audio, modality:document, modality:image, region:us, size_categories:n<1K
 
 ## ahnaftaz/locus-commit-pool-v1
 - **ID**: hf_ds_6a80b0577ce7785d1c42af57
@@ -1918,11 +1918,11 @@
 - **URL**: [https://huggingface.co/datasets/HubLabs/HubEgo-100K](https://huggingface.co/datasets/HubLabs/HubEgo-100K)
 - **Tags**: LeRobot, arxiv:2611.21938, datasets, dexterous-manipulation, egocentric, egocentric-video, embodied-ai, first-person, format:parquet, hand-object-interaction, human-demonstrations, imitation-learning, imu, language:en, lerobot, library:dask, library:datasets, library:lerobot, library:mlcroissant, library:polars, license:cc-by-4.0, manipulation, manual-work, modality:tabular, modality:text, modality:timeseries, modality:video, physical-ai, region:eu, robot-learning, robotics, size_categories:1B<n<10B, skilled-work, source_datasets:original, task_categories:robotics, task_categories:video-classification, task_categories:video-text-to-text, video, vla, world-model
 
-## chitoyuuri/binance-onchain-tick-archive
+## chitoyuuri/zaif-jpy-spot-archive
 - **ID**: hf_ds_6b04cc4a3ab8d264f17862ae
 - **Source**: HuggingFace Datasets
-- **URL**: [https://huggingface.co/datasets/chitoyuuri/binance-onchain-tick-archive](https://huggingface.co/datasets/chitoyuuri/binance-onchain-tick-archive)
-- **Tags**: binance, crypto, license:cc-by-nc-4.0, market-microstructure, modality:timeseries, onchain, orderbook, parquet, region:us, timeseries
+- **URL**: [https://huggingface.co/datasets/chitoyuuri/zaif-jpy-spot-archive](https://huggingface.co/datasets/chitoyuuri/zaif-jpy-spot-archive)
+- **Tags**: region:us
 
 ## arvedo/librememo-v2-synth-factory
 - **ID**: hf_ds_6b12cb77c35445edffde9b69
