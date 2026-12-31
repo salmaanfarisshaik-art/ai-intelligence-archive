@@ -1720,6 +1720,10 @@
 - **ID**: model_cyphertroopers_cph_community_7b
 - **Source**: 
 
+## dan517/Mistral-Small-22B-ArliAI-RPMax-v1.1-GGUF
+- **ID**: model_dan517_mistral_small_22b_arliai_rpmax_v1_1_gguf
+- **Source**: 
+
 ## dark-side-of-the-code/Qwen3-Coder-30B-A3B-Instruct-AWQ
 - **ID**: model_dark_side_of_the_code_qwen3_coder_30b_a3b_instruct_awq
 - **Source**: 
@@ -1762,6 +1766,10 @@
 
 ## DavidAU/Qwen3-8B-64k-Context-2X-Josiefied-Uncensored
 - **ID**: model_davidau_qwen3_8b_64k_context_2x_josiefied_uncensored
+- **Source**: 
+
+## dawncr0w/DeepSeek-V4.1-Flash-1214-Uncensored-TC7S8-1280-ACQH58F-Basalt
+- **ID**: model_dawncr0w_deepseek_v4_1_flash_1214_uncensored_tc7s8_1280_acqh58f_basalt
 - **Source**: 
 
 ## dcostenco/smollm2-360m-aac-watch
@@ -2518,6 +2526,10 @@
 
 ## FastFlowLM/GPT-OSS-20B-NPU2
 - **ID**: model_fastflowlm_gpt_oss_20b_npu2
+- **Source**: 
+
+## Fastiraz/Ornith-1.5-397B-GGUF
+- **ID**: model_fastiraz_ornith_1_5_397b_gguf
 - **Source**: 
 
 ## fdtn-ai/Foundation-Sec-1.1-8B-Instruct
@@ -6040,6 +6052,10 @@
 - **ID**: model_openbmb_minicpm5_15b_a2_5b_gguf
 - **Source**: 
 
+## openbmb/MiniCPM5-15B-A2.5B-MLX
+- **ID**: model_openbmb_minicpm5_15b_a2_5b_mlx
+- **Source**: 
+
 ## openbmb/MiniCPM5-1B
 - **ID**: model_openbmb_minicpm5_1b
 - **Source**: 
@@ -6342,6 +6358,10 @@
 
 ## ornith-ai/Ornith-1.5-9B-NVFP4
 - **ID**: model_ornith_ai_ornith_1_5_9b_nvfp4
+- **Source**: 
+
+## OS-Software/Muse-Glimmer-1.5-30B-Uncensored-Heretic-GGUF
+- **ID**: model_os_software_muse_glimmer_1_5_30b_uncensored_heretic_gguf
 - **Source**: 
 
 ## OS-Software/Qwen4-35B-A3B-ja-clean-Uncensored-Heretic-GGUF
@@ -7804,6 +7824,10 @@
 - **ID**: model_sahilchachra_kat_coder_v2_5_dev_w4a16
 - **Source**: 
 
+## saidutta69/LFM3-1.7B-Claude-Fable5.1
+- **ID**: model_saidutta69_lfm3_1_7b_claude_fable5_1
+- **Source**: 
+
 ## sakamakismile/Huihui-Qwen3.6-27B-abliterated-NVFP4-MTP
 - **ID**: model_sakamakismile_huihui_qwen3_6_27b_abliterated_nvfp4_mtp
 - **Source**: 
@@ -8226,6 +8250,10 @@
 
 ## t-tech/T-lite-it-2.1
 - **ID**: model_t_tech_t_lite_it_2_1
+- **Source**: 
+
+## t-tech/T-lite-it-2.1-GGUF
+- **ID**: model_t_tech_t_lite_it_2_1_gguf
 - **Source**: 
 
 ## tablinum/Moon-Beam-2-8B-A1B-GGUF-Research
@@ -9606,6 +9634,10 @@
 
 ## XiaomiMiMo/MiMo-V2.6-Flash-RL
 - **ID**: model_xiaomimimo_mimo_v2_6_flash_rl
+- **Source**: 
+
+## XiaomiMiMo/MiMo-V2.6-Pro-MOPD
+- **ID**: model_xiaomimimo_mimo_v2_6_pro_mopd
 - **Source**: 
 
 ## XiaomiMiMo/MiMo-V2.6-Pro-RL

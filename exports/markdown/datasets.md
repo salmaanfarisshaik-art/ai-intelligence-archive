@@ -1813,6 +1813,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_bunqi_oanda_uk100gbp_uk_100
+- **Source**: 
+
+## 
 - **ID**: dataset_bunqi_oanda_us2000usd_us_russ_2000
 - **Source**: 
 
@@ -1822,6 +1826,10 @@
 
 ## 
 - **ID**: dataset_bunqi_oanda_usdcad_usdcad
+- **Source**: 
+
+## 
+- **ID**: dataset_bunqi_oanda_usdchf_usdchf
 - **Source**: 
 
 ## 
@@ -3045,6 +3053,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_electronichug_short_video_ocr_dataset
+- **Source**: 
+
+## 
 - **ID**: dataset_elefantai_p2p_full_data
 - **Source**: 
 
@@ -3222,6 +3234,10 @@
 
 ## 
 - **ID**: dataset_evergreentree_eyepcr
+- **Source**: 
+
+## 
+- **ID**: dataset_expected_value_dukascopy_ticks
 - **Source**: 
 
 ## 
@@ -3497,6 +3513,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_flreey_sfxmint_cc0_sound_effects
+- **Source**: 
+
+## 
 - **ID**: dataset_flw_tu_dortmund_mr6d
 - **Source**: 
 
@@ -3582,6 +3602,10 @@
 
 ## 
 - **ID**: dataset_fred24_multicamwarp
+- **Source**: 
+
+## 
+- **ID**: dataset_freedomintelligence_blenderlore
 - **Source**: 
 
 ## 
@@ -4582,6 +4606,10 @@
 
 ## 
 - **ID**: dataset_hrz2001_maritime_visual_tracking_dataset_mvtd
+- **Source**: 
+
+## 
+- **ID**: dataset_hse_prs_folklore_corpus
 - **Source**: 
 
 ## 
@@ -7401,6 +7429,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_leodriesch_open_hdri_1k
+- **Source**: 
+
+## 
 - **ID**: dataset_leofan01_robobench
 - **Source**: 
 
@@ -7482,6 +7514,10 @@
 
 ## 
 - **ID**: dataset_lezexop_goo
+- **Source**: 
+
+## 
+- **ID**: dataset_lfqian_sec_edgar_feed
 - **Source**: 
 
 ## 
@@ -9205,6 +9241,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_numly_engageai_regression_results
+- **Source**: 
+
+## 
 - **ID**: dataset_nuprl_multipl_e
 - **Source**: 
 
@@ -10049,6 +10089,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_periphanes_droid_filter_lerobot
+- **Source**: 
+
+## 
 - **ID**: dataset_permutans_arxiv_papers_by_subject
 - **Source**: 
 
@@ -10142,6 +10186,10 @@
 
 ## 
 - **ID**: dataset_phillyweatherguy_baroclinic_rrfs_data
+- **Source**: 
+
+## 
+- **ID**: dataset_phips_body_video_sr_compressed
 - **Source**: 
 
 ## 
@@ -10786,6 +10834,10 @@
 
 ## 
 - **ID**: dataset_rl_research_dsqa
+- **Source**: 
+
+## 
+- **ID**: dataset_rlinf_ruabench
 - **Source**: 
 
 ## 
@@ -12549,6 +12601,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_unibuc_cs_mavos_dd
+- **Source**: 
+
+## 
 - **ID**: dataset_unilabsim_unilab_robots
 - **Source**: 
 
@@ -13414,6 +13470,10 @@
 
 ## 
 - **ID**: dataset_yoshi_dai_financial_lakehouse_test
+- **Source**: 
+
+## 
+- **ID**: dataset_yoshi_dai_financial_lakehouse_v2
 - **Source**: 
 
 ## 
