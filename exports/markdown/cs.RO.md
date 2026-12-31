@@ -255,6 +255,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.27163v3](http://arxiv.org/abs/2606.27163v3)
 
+## FAR: Failure-Aware Retry for Test-Time Recovery and Continual Policy Improvement
+- **ID**: arxiv_2607.01111v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.01111v3](http://arxiv.org/abs/2607.01111v3)
+
 ## FurnitureVLA: Learning Long-Horizon Bimanual Furniture Assembly with Vision-Language-Action Model
 - **ID**: arxiv_2607.01212v2
 - **Source**: ArXiv
@@ -1854,4 +1859,9 @@
 - **ID**: arxiv_2612.47170v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.47170v1](http://arxiv.org/abs/2612.47170v1)
+
+## AnthroVLA: Towards Human-Like Whole-Body Intelligence
+- **ID**: arxiv_2612.49157v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49157v1](http://arxiv.org/abs/2612.49157v1)
 

@@ -325,3 +325,13 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.43451v1](http://arxiv.org/abs/2612.43451v1)
 
+## Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions
+- **ID**: arxiv_2612.49032v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49032v1](http://arxiv.org/abs/2612.49032v1)
+
+## Threat Protection Configuration for AI-Assisted Programming
+- **ID**: arxiv_2612.49152v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49152v1](http://arxiv.org/abs/2612.49152v1)
+

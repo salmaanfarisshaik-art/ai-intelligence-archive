@@ -195,6 +195,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2507.22448v2](http://arxiv.org/abs/2507.22448v2)
 
+## ROVER: Recursive Reasoning Over Videos with Vision-Language Models for Embodied Tasks
+- **ID**: arxiv_2508.01943v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2508.01943v3](http://arxiv.org/abs/2508.01943v3)
+
 ## PrinciplismQA: A Philosophy-Grounded Approach to Assessing LLM-Human Clinical Medical Ethics Alignment
 - **ID**: arxiv_2508.05132v3
 - **Source**: ArXiv
@@ -374,6 +379,11 @@
 - **ID**: arxiv_2512.17351v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2512.17351v2](http://arxiv.org/abs/2512.17351v2)
+
+## REAP: Towards Effective Training-Free Chemical Reasoning with Explicit Atomic Priors
+- **ID**: arxiv_2512.19240v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2512.19240v2](http://arxiv.org/abs/2512.19240v2)
 
 ## Large Emotional World Model
 - **ID**: arxiv_2512.24149v2
@@ -6055,6 +6065,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.35712v2](http://arxiv.org/abs/2611.35712v2)
 
+## Same Edit, Different Decision: When LLM Judges Approve Stronger Claims
+- **ID**: arxiv_2611.37726v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.37726v2](http://arxiv.org/abs/2611.37726v2)
+
 ## Rectifying Latent Dynamics inside Looped Transformers
 - **ID**: arxiv_2611.37814v1
 - **Source**: ArXiv
@@ -6714,4 +6729,39 @@
 - **ID**: arxiv_2612.47105v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.47105v1](http://arxiv.org/abs/2612.47105v1)
+
+## Reprise: Adapting Post-Trained Reasoning Language Models for Looping
+- **ID**: arxiv_2612.48999v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.48999v1](http://arxiv.org/abs/2612.48999v1)
+
+## Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions
+- **ID**: arxiv_2612.49036v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49036v1](http://arxiv.org/abs/2612.49036v1)
+
+## Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions
+- **ID**: arxiv_2612.49042v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49042v1](http://arxiv.org/abs/2612.49042v1)
+
+## How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration
+- **ID**: arxiv_2612.49050v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49050v1](http://arxiv.org/abs/2612.49050v1)
+
+## Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation
+- **ID**: arxiv_2612.49062v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49062v1](http://arxiv.org/abs/2612.49062v1)
+
+## CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models
+- **ID**: arxiv_2612.49068v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49068v1](http://arxiv.org/abs/2612.49068v1)
+
+## Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results
+- **ID**: arxiv_2612.49090v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49090v1](http://arxiv.org/abs/2612.49090v1)
 

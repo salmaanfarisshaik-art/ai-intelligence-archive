@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.01056v2",
+  "schema_version": "1.0",
+  "name": "Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.01056v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.SE",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.01056v2",
+    "updated": "2026-12-30T18:51:38Z",
+    "published": "2026-12-01T06:07:26Z",
+    "title": "Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code",
+    "summary": "When coding agents explain options and let the user choose, users answer with reasons that are beliefs about the code. If a belief is false, the agent should say so before acting, which conversation analysts call third-position repair. To test whether claim truth changes what agents do, TPR-Bench pairs 125 GitHub-issue scenarios in 64 Python repositories with mirrors where the same words are true. Clear user replies state false beliefs; ambiguous ones only leave room for them. With clear replies, Codex CLI with three GPT models and DeepSeek Harness act on 96-100% of false claims and nearly all true ones. They proceed after seeing: the marked refuting line was in their own tool output before their first edit in 85-100% of false-claim items. In 27-30% of false-claim items, they edit the repository until the false claim holds. Claude Code and Antigravity CLI repair more, but with ambiguous replies no system repairs over 68.3%. Told to check the user's message against the repository, every system repairs 96-100% with clear replies, but with ambiguous ones acts on only 74-90% of mirror items. Coding agents should treat a user's reason as a claim to verify before acting.",
+    "primary_category": "cs.SE"
+  },
+  "retrieval_timestamp": "2026-12-31T07:42:08Z",
+  "last_updated": "2026-12-30T18:51:38Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.01056v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

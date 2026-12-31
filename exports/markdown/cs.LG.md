@@ -835,6 +835,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.26013v2](http://arxiv.org/abs/2605.26013v2)
 
+## Class Coverage Drives Low-Budget Label-Free Context Selection for Tabular Foundation Models
+- **ID**: arxiv_2605.27254v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.27254v2](http://arxiv.org/abs/2605.27254v2)
+
 ## LongDS-Bench: On the Failure of Long-Horizon Agentic Data Analysis
 - **ID**: arxiv_2605.30434v2
 - **Source**: ArXiv
@@ -3700,6 +3705,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.29764v1](http://arxiv.org/abs/2611.29764v1)
 
+## Lowering the Bar for Everyone: Hidden Validation-Seeking Goals in Empathetic RL
+- **ID**: arxiv_2611.30702v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.30702v3](http://arxiv.org/abs/2611.30702v3)
+
 ## Attention Temperature Confounds Zero-Shot Context Extension
 - **ID**: arxiv_2611.31113v1
 - **Source**: ArXiv
@@ -3974,6 +3984,11 @@
 - **ID**: arxiv_2612.11691v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.11691v3](http://arxiv.org/abs/2612.11691v3)
+
+## SURE-CP: Support-Driven Calibration Sharing for Grouped Conformal Prediction with Extremely Data-Scarce Classes
+- **ID**: arxiv_2612.12149v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.12149v4](http://arxiv.org/abs/2612.12149v4)
 
 ## The Nature of Optimization in Deep Learning
 - **ID**: arxiv_2612.12284v5
@@ -4400,6 +4415,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.47086v1](http://arxiv.org/abs/2612.47086v1)
 
+## Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture
+- **ID**: arxiv_2612.47086v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.47086v2](http://arxiv.org/abs/2612.47086v2)
+
 ## Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models
 - **ID**: arxiv_2612.47121v1
 - **Source**: ArXiv
@@ -4419,4 +4439,19 @@
 - **ID**: arxiv_2612.47187v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.47187v1](http://arxiv.org/abs/2612.47187v1)
+
+## Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation
+- **ID**: arxiv_2612.49083v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49083v1](http://arxiv.org/abs/2612.49083v1)
+
+## Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models
+- **ID**: arxiv_2612.49111v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49111v1](http://arxiv.org/abs/2612.49111v1)
+
+## Steering and certified editing with nearest prototypes
+- **ID**: arxiv_2612.49148v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49148v1](http://arxiv.org/abs/2612.49148v1)
 

@@ -1918,11 +1918,11 @@
 - **URL**: [https://huggingface.co/datasets/HubLabs/HubEgo-100K](https://huggingface.co/datasets/HubLabs/HubEgo-100K)
 - **Tags**: LeRobot, arxiv:2611.21938, datasets, dexterous-manipulation, egocentric, egocentric-video, embodied-ai, first-person, format:parquet, hand-object-interaction, human-demonstrations, imitation-learning, imu, language:en, lerobot, library:dask, library:datasets, library:lerobot, library:mlcroissant, library:polars, license:cc-by-4.0, manipulation, manual-work, modality:tabular, modality:text, modality:timeseries, modality:video, physical-ai, region:eu, robot-learning, robotics, size_categories:1B<n<10B, skilled-work, source_datasets:original, task_categories:robotics, task_categories:video-classification, task_categories:video-text-to-text, video, vla, world-model
 
-## chitoyuuri/polymarket-l2-v3-1-archive
+## chitoyuuri/binance-onchain-tick-archive
 - **ID**: hf_ds_6b04cc4a3ab8d264f17862ae
 - **Source**: HuggingFace Datasets
-- **URL**: [https://huggingface.co/datasets/chitoyuuri/polymarket-l2-v3-1-archive](https://huggingface.co/datasets/chitoyuuri/polymarket-l2-v3-1-archive)
-- **Tags**: clob, license:cc-by-nc-4.0, market-microstructure, modality:timeseries, order-book, parquet, polymarket, polymarket-l2, prediction-markets, region:us, timeseries
+- **URL**: [https://huggingface.co/datasets/chitoyuuri/binance-onchain-tick-archive](https://huggingface.co/datasets/chitoyuuri/binance-onchain-tick-archive)
+- **Tags**: binance, crypto, license:cc-by-nc-4.0, market-microstructure, modality:timeseries, onchain, orderbook, parquet, region:us, timeseries
 
 ## arvedo/librememo-v2-synth-factory
 - **ID**: hf_ds_6b12cb77c35445edffde9b69

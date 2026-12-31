@@ -25,3 +25,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.29729v1](http://arxiv.org/abs/2611.29729v1)
 
+## A test suite for reconciling quantum theory and gravity
+- **ID**: arxiv_2612.45221v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45221v2](http://arxiv.org/abs/2612.45221v2)
+

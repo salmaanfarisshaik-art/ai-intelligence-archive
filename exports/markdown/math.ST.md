@@ -10,3 +10,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.27143v1](http://arxiv.org/abs/2612.27143v1)
 
+## Optimizing Differentially Private Inference for Heterogeneous Data Partitions
+- **ID**: arxiv_2612.49124v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49124v1](http://arxiv.org/abs/2612.49124v1)
+

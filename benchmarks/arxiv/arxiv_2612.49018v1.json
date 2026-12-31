@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.49018v1",
+  "schema_version": "1.0",
+  "name": "StreamSearch:What to Search and When to Answer in Streaming Video",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.49018v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.49018v1",
+    "updated": "2026-12-30T18:11:20Z",
+    "published": "2026-12-30T18:11:20Z",
+    "title": "StreamSearch:What to Search and When to Answer in Streaming Video",
+    "summary": "From mobile camera assistance to wearable companions, users interacting over live audiovisual streams often ask about in-stream entities while seeking open-world facts absent from the video itself. Because the visual or spoken cue identifying the target may lie in past history, appear at query time, or emerge only in future frames, an assistant must jointly decide what to search and when to answer. Yet existing streaming systems and benchmarks assume answers are contained in the video, while video search benchmarks operate offline on complete videos without online timing constraints. We present StreamSearch, spanning 821 open-ended questions across Backward, Instant, and Future regimes over 495 videos, built via a four-stage QA generation and tool-replay verification pipeline and evaluated in a causal stream-inspection and web-search environment under strict response windows. Across 12 general-purpose and streaming-specialized MLLMs (21 Direct Answer and Zero-shot Agentic runs), enabling tools and their instructions improves models by 15.56 Overall points on average across nine paired comparisons, yet the strongest system reaches only 60.63/100, exposing family-asymmetric gains under tool-enabled prompting and a persistent decoupling between online response timing and grounded multi-step retrieval. Code and data will be released at https://fawnliu.github.io/project/streamsearch.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-31T07:42:08Z",
+  "last_updated": "2026-12-30T18:11:20Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.49018v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

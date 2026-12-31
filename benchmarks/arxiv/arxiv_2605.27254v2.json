@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2605.27254v2",
+  "schema_version": "1.0",
+  "name": "Class Coverage Drives Low-Budget Label-Free Context Selection for Tabular Foundation Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2605.27254v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2605.27254v2",
+    "updated": "2026-12-30T18:53:11Z",
+    "published": "2026-05-26T16:31:39Z",
+    "title": "Class Coverage Drives Low-Budget Label-Free Context Selection for Tabular Foundation Models",
+    "summary": "A Tabular Foundation Model (TFM) uses labeled examples as context to make predictions. When the labeling budget is small, the choice of examples can strongly affect performance. In the cold-start setting this choice must be made before any label exists, and tabular instance selection usually relies on distances between raw features, which heterogeneous types and mixed scales make unreliable. We hypothesize that, at such budgets, a label-free selector beats random selection mainly because its contexts contain more of the classes. We test this hypothesis with LUCoS (Latent Unsupervised Context Selection), which applies greedy K-Center in the latent space of an unsupervised Prior-Fitted Network. We compare LUCoS with five label-free selectors (K-Medoids, K-Center, MaxHerding, RDSS and ZCore), each applied in both the original and the latent space, on the 38 classification datasets of TabArena. Only LUCoS significantly outperforms random selection at all three budgets (equivalent to one, two or four labeled instances per class). It improves the area under the ROC curve (AUC) by about 0.03 with TabPFN-3, TabICL and TabFM as downstream models. With TabPFN-3, selecting instances in latent space significantly improves AUC for two methods that favor widely separated instances. Higher class coverage accounts for most of LUCoS's gain over random selection and its entire gain over K-Medoids in the same latent space. These findings suggest that, when labeling budgets are small, the main challenge in label-free context selection for TFMs is to select examples from as many classes as possible.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2026-12-31T07:42:08Z",
+  "last_updated": "2026-12-30T18:53:11Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2605.27254v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

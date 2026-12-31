@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2512.19240v2",
+  "schema_version": "1.0",
+  "name": "REAP: Towards Effective Training-Free Chemical Reasoning with Explicit Atomic Priors",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2512.19240v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2512.19240v2",
+    "updated": "2026-12-30T18:15:16Z",
+    "published": "2025-12-22T10:21:40Z",
+    "title": "REAP: Towards Effective Training-Free Chemical Reasoning with Explicit Atomic Priors",
+    "summary": "Large Language Models (LLMs) exhibit strong general reasoning but struggle in molecular science due to the lack of explicit priors required for precise chemical reasoning. Current solutions inject priors into parameters, but this static coupling hinders rapid knowledge updates and often compromises the model's general capabilities. To address this, we introduce \\textbf{REAP}, a training-free framework that equips LLMs with an external knowledge base, enabling them to reason over retrieved chemical priors dynamically. REAP implements a structured reasoning pipeline that autonomously selects relevant priors from our constructed atom-level knowledge base, retrieves analogue exemplars, and synthesizes these information to guide the LLM's decision-making. This architecture ensures interpretability and adaptability while preserving the LLM's intrinsic general intelligence. Experiments show that REAP outperforms current reasoning methods and rivals state-of-the-art training-based models, demonstrating the effectiveness of our framework.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-31T07:42:08Z",
+  "last_updated": "2026-12-30T18:15:16Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2512.19240v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2609.00658v5",
+  "schema_version": "1.0",
+  "name": "Teaching Vision-Language Models to Use the Scale They Are Given: Label-Free Equivariance Training for Metric Physical Reasoning",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2609.00658v5",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2609.00658v5",
+    "updated": "2026-12-30T18:13:00Z",
+    "published": "2026-09-01T03:36:33Z",
+    "title": "Teaching Vision-Language Models to Use the Scale They Are Given: Label-Free Equivariance Training for Metric Physical Reasoning",
+    "summary": "Estimating physical quantities from monocular video often requires a metric reference, such as the diameter of a moving ball: if the stated diameter doubles, the estimated speed should double as well. We test whether vision-language models (VLMs) satisfy this relation by jointly rescaling the reference and any camera distances given in the question. Across eight VLMs, the median response slope, which is one for proportional predictions, ranges from 0.69 to 0.94, and fine-tuning on ground-truth answers to the original questions can raise accuracy while reducing this slope further. We introduce Equivariance Self-Distillation (EquiSD), which queries a model once per question and multiplies its prediction by the factor applied to the reference, so that no ground-truth answers are needed. Training on unlabelled questions from the QuantiPhy test split raises mean relative accuracy across five scales on the validation split by 14 points for a 3B model and by 20 points for an 8B model. Combining EquiSD with supervision on the original questions gives the highest average accuracy on this split, and applying it to two published spatial models improves their average accuracy by 16 and 19 points.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2026-12-31T07:42:08Z",
+  "last_updated": "2026-12-30T18:13:00Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2609.00658v5"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.37726v2",
+  "schema_version": "1.0",
+  "name": "Same Edit, Different Decision: When LLM Judges Approve Stronger Claims",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.37726v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.37726v2",
+    "updated": "2026-12-30T18:25:19Z",
+    "published": "2026-11-27T16:41:34Z",
+    "title": "Same Edit, Different Decision: When LLM Judges Approve Stronger Claims",
+    "summary": "Language models are widely used to polish grammar and style in scientific writing, but rewriting can introduce subtle semantic errors. We introduce Semantic Audit, a paired test and remediation methodology using meaning-preservation checks to determine when a judge model gives the same verdict on a single semantic edit after the surrounding prose is rewritten. Across judges, 111 of 293 complete judge--topic pairs switched from rejection to approval. Qwen accounted for 26 switches in 76 pairs, a 34.2 percentage points increase in false approvals. Adding a checklist to the judge's instructions while holding the rewrites fixed reduced false approvals by 34.2 percentage points for Qwen and 54.5 for Gemma. The Qwen rewriting comparison and these two checklist comparisons met our coverage and control criteria. Our audit exposes a gap between preserving a passage's overall message and preserving its commitments.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2026-12-31T07:42:08Z",
+  "last_updated": "2026-12-30T18:25:19Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.37726v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

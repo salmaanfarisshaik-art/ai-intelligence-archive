@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 96583
+**Total Entities Tracked**: 96633
 
 ## Category Distribution
 
@@ -9,18 +9,18 @@
 - **instruction_tuning**: 21000
 - **datasets**: 3476
 - **models**: 2497
-- **cs.CV**: 2377
+- **cs.CV**: 2391
 - **news**: 1542
-- **cs.AI**: 1419
-- **cs.CL**: 1343
+- **cs.AI**: 1429
+- **cs.CL**: 1353
 - **dataset**: 1322
 - **text-generation**: 1032
-- **cs.LG**: 884
-- **cs.RO**: 371
+- **cs.LG**: 891
+- **cs.RO**: 373
 - **cs.CR**: 162
-- **cs.SE**: 119
+- **cs.SE**: 122
 - **cs.IR**: 72
-- **cs.HC**: 65
+- **cs.HC**: 67
 - **tool**: 60
 - **cs.SD**: 57
 - **cs.CY**: 48
@@ -58,8 +58,8 @@
 - **cs.PL**: 6
 - **econ.GN**: 6
 - **physics.ao-ph**: 6
+- **physics.soc-ph**: 6
 - **Benchmark**: 5
-- **physics.soc-ph**: 5
 - **AI News**: 4
 - **cs.DL**: 4
 - **econ.TH**: 4
@@ -68,6 +68,7 @@
 - **feature-extraction**: 3
 - **hep-th**: 3
 - **image-text-to-text**: 3
+- **math.ST**: 3
 - **physics.flu-dyn**: 3
 - **physics.med-ph**: 3
 - **physics.optics**: 3
@@ -77,7 +78,6 @@
 - **cs.CC**: 2
 - **cs.DS**: 2
 - **cs.OS**: 2
-- **math.ST**: 2
 - **physics.geo-ph**: 2
 - **q-bio.BM**: 2
 - **q-fin.GN**: 2
@@ -112,7 +112,7 @@
 
 - **Stanford Alpaca**: 52000
 - ****: 33151
-- **ArXiv**: 7368
+- **ArXiv**: 7418
 - **Hugging Face**: 2040
 - **OpenAI Blog**: 1511
 - **HuggingFace Datasets**: 322

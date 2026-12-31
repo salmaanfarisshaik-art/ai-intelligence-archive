@@ -4390,6 +4390,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.15492v2](http://arxiv.org/abs/2610.15492v2)
 
+## When Tool Knowledge Remains but Access Fails: Factorized Tool Memory for Continual Tool Learning
+- **ID**: arxiv_2610.15492v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.15492v3](http://arxiv.org/abs/2610.15492v3)
+
 ## From Stages to States: Unified Iterative Reasoning for MLLMs
 - **ID**: arxiv_2610.15620v2
 - **Source**: ArXiv
@@ -7065,6 +7070,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.45919v1](http://arxiv.org/abs/2612.45919v1)
 
+## Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging
+- **ID**: arxiv_2612.45919v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.45919v2](http://arxiv.org/abs/2612.45919v2)
+
 ## Evaluating Fluency and Knowledge Transfer in LLM Weight Editing
 - **ID**: arxiv_2612.45923v1
 - **Source**: ArXiv
@@ -7094,4 +7104,44 @@
 - **ID**: arxiv_2612.47147v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.47147v1](http://arxiv.org/abs/2612.47147v1)
+
+## Hierarchical Sorting under Parameter Uncertainty: An ELECTRE TRI-B and Stochastic Acceptability Analysis of the Freedom and Prosperity Indexes
+- **ID**: arxiv_2612.48968v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.48968v1](http://arxiv.org/abs/2612.48968v1)
+
+## Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks
+- **ID**: arxiv_2612.48971v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.48971v1](http://arxiv.org/abs/2612.48971v1)
+
+## Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections
+- **ID**: arxiv_2612.48986v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.48986v1](http://arxiv.org/abs/2612.48986v1)
+
+## Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget
+- **ID**: arxiv_2612.49041v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49041v1](http://arxiv.org/abs/2612.49041v1)
+
+## Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench
+- **ID**: arxiv_2612.49047v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49047v1](http://arxiv.org/abs/2612.49047v1)
+
+## Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion
+- **ID**: arxiv_2612.49087v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49087v1](http://arxiv.org/abs/2612.49087v1)
+
+## Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs
+- **ID**: arxiv_2612.49102v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49102v1](http://arxiv.org/abs/2612.49102v1)
+
+## Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks
+- **ID**: arxiv_2612.49141v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49141v1](http://arxiv.org/abs/2612.49141v1)
 

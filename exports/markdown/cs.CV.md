@@ -4655,6 +4655,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2608.31159v1](http://arxiv.org/abs/2608.31159v1)
 
+## Teaching Vision-Language Models to Use the Scale They Are Given: Label-Free Equivariance Training for Metric Physical Reasoning
+- **ID**: arxiv_2609.00658v5
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.00658v5](http://arxiv.org/abs/2609.00658v5)
+
 ## Revisiting Cross-View Completion: Self-Supervised Pre-Training via Reconstruction Error Comparison
 - **ID**: arxiv_2609.01530v1
 - **Source**: ArXiv
@@ -11884,4 +11889,69 @@
 - **ID**: arxiv_2612.47191v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.47191v1](http://arxiv.org/abs/2612.47191v1)
+
+## Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View
+- **ID**: arxiv_2612.48975v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.48975v1](http://arxiv.org/abs/2612.48975v1)
+
+## Omni Agents' Last Exam
+- **ID**: arxiv_2612.48994v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.48994v1](http://arxiv.org/abs/2612.48994v1)
+
+## Typed Streaming Decisions for Proactive Video Interaction
+- **ID**: arxiv_2612.49003v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49003v1](http://arxiv.org/abs/2612.49003v1)
+
+## The Plankton Imaging Format (PIF): A Common Format, Library and Toolkit for Harmonizing Image Data across Instruments and Deployments
+- **ID**: arxiv_2612.49013v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49013v1](http://arxiv.org/abs/2612.49013v1)
+
+## StreamSearch:What to Search and When to Answer in Streaming Video
+- **ID**: arxiv_2612.49018v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49018v1](http://arxiv.org/abs/2612.49018v1)
+
+## Judge the Image, Not the Words: Label-Free Self-Distillation against Text Bias in VLM Quality Judges
+- **ID**: arxiv_2612.49023v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49023v1](http://arxiv.org/abs/2612.49023v1)
+
+## Video-as-Code: Compressing Videos into Executable Scene Programs
+- **ID**: arxiv_2612.49045v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49045v1](http://arxiv.org/abs/2612.49045v1)
+
+## Image Generation Is Not Pixel Reconstruction
+- **ID**: arxiv_2612.49053v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49053v1](http://arxiv.org/abs/2612.49053v1)
+
+## A Unified 3D Generation Model for the Agent Era
+- **ID**: arxiv_2612.49085v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49085v1](http://arxiv.org/abs/2612.49085v1)
+
+## RestoreJev: Learning Agentic Image Restoration with System One Decisions
+- **ID**: arxiv_2612.49100v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49100v1](http://arxiv.org/abs/2612.49100v1)
+
+## Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception
+- **ID**: arxiv_2612.49116v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49116v1](http://arxiv.org/abs/2612.49116v1)
+
+## Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching
+- **ID**: arxiv_2612.49134v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49134v1](http://arxiv.org/abs/2612.49134v1)
+
+## Weight-Space 3D Object Localization on Real-World NeRFs
+- **ID**: arxiv_2612.49149v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49149v1](http://arxiv.org/abs/2612.49149v1)
 

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.15492v3",
+  "schema_version": "1.0",
+  "name": "When Tool Knowledge Remains but Access Fails: Factorized Tool Memory for Continual Tool Learning",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.15492v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.15492v3",
+    "updated": "2026-12-30T18:17:28Z",
+    "published": "2026-10-11T09:46:32Z",
+    "title": "When Tool Knowledge Remains but Access Fails: Factorized Tool Memory for Continual Tool Learning",
+    "summary": "We study continual tool learning in a closed-book setting, where a language model must plan calls to previously learned tools from the user request alone. A decline in performance on earlier requests may reflect errors in tool selection, argument generation, or dependency prediction. To evaluate planning conditional on tool selection, we supply the target tool identifiers at a fixed checkpoint. On 408 language and speech requests, graph exact match increases from 0 to 69.85% with the correct identifiers, compared with 6.86% with an incorrect identifier from the same family. We present Factorized Tool Memory (FTM), which separates family selection from within-family planning. At each stage, FTM updates a request classifier and trains a new LoRA planner on current-stage data alone. Each planner is frozen after training. At inference, the classifier selects a single planner from the raw request. On a five-stage benchmark constructed from 100 TaskBench tools, FTM achieves 65.95% mean graph exact match across two training orders, 14.31 percentage points above Progressive-LoRA and 1.92 points below experience replay.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2026-12-31T07:42:08Z",
+  "last_updated": "2026-12-30T18:17:28Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.15492v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}
