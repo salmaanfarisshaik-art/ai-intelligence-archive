@@ -285,3 +285,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.39660v1](http://arxiv.org/abs/2612.39660v1)
 
+## LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex
+- **ID**: arxiv_2612.44721v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.44721v4](http://arxiv.org/abs/2612.44721v4)
+

@@ -9,7 +9,7 @@
   "private": false,
   "sha": "4a3308867936e6ee3b8ab7f92999906dbabc84b4",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tA股历史行情与财务数据\n\t\n\n本数据集包含中国 A 股的日线、估值、5 分钟线、1 分钟线、季度财务、分红公告、后复权因子、交易日历、股票池、行业与题材快照、龙虎榜，以及收盘涨停，格式为 Parquet（zstd 压缩）。\n\n\t\n\t\t\n\t\n\t\n\t\t字段约定\n\t\n\n\nstock_code：6 位数字代码，不带交易所前缀（例如 000001）。\n价格：人民币元，不复权。\nvolume：股。\namount：人民币元。\nturn：换手率，单位为百分比（0.60 表示 0.60%）。\ncirc_mv：流通市值，单位为人民币元。\n2026-12-28 的 5 分钟线中，创业板 16 只、沪市主板 1,614 只、科创板 618 只共 2,248 只使用腾讯原生 5 分钟行情。成交额按该根收盘价 × 股数估算，其中 753 只最高价、799 只最低价与日线不同，最大相对偏差分别为 2.75% 和 3.26%。\n5 分钟线 datetime 为 K 线结束时刻（09:35 至 15:00，已剔除零成交 K 线）。\n1 分钟线 datetime 为源数据的 K… See the full description on the dataset page: https://huggingface.co/datasets/CryUshio/ashare-market-base.",
-  "downloads": 116109,
+  "downloads": 132489,
   "tags": [
     "license:other",
     "size_categories:1B<n<10B",

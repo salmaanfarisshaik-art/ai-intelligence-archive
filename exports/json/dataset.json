@@ -7405,7 +7405,7 @@
       "modality:tabular",
       "modality:text",
       "region:us",
-      "size_categories:100K<n<1M"
+      "size_categories:1M<n<10M"
     ],
     "links": {
       "related_models": [],
@@ -9243,6 +9243,40 @@
     },
     "source_url": "https://huggingface.co/datasets/chitoyuuri/zaif-jpy-spot-archive",
     "local_path": "datasets/chitoyuuri/hf_ds_6b04cc4a3ab8d264f17862ae.json"
+  },
+  {
+    "id": "hf_ds_6b06b463538c7c8488184fe4",
+    "title": "GensPI/Motubrain-Astribot-S1",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "astribot-s1",
+      "embodied-ai",
+      "imitation-learning",
+      "language:en",
+      "lerobot",
+      "library:datasets",
+      "library:lerobot",
+      "library:mlcroissant",
+      "license:cc-by-nc-sa-4.0",
+      "mbdf",
+      "modality:video",
+      "region:us",
+      "robot-manipulation",
+      "robotics",
+      "size_categories:1K<n<10K",
+      "video"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/GensPI"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/GensPI/Motubrain-Astribot-S1",
+    "local_path": "datasets/genspi/hf_ds_6b06b463538c7c8488184fe4.json"
   },
   {
     "id": "hf_ds_6b12cb77c35445edffde9b69",

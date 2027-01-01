@@ -1820,6 +1820,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.41454v1](http://arxiv.org/abs/2612.41454v1)
 
+## XMan-VLA: Training and Execution Recipes for Everyday Humanoid Manipulation
+- **ID**: arxiv_2612.44350v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.44350v2](http://arxiv.org/abs/2612.44350v2)
+
 ## OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents
 - **ID**: arxiv_2612.45239v1
 - **Source**: ArXiv

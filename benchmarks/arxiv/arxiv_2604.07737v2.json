@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2604.07737v2",
+  "schema_version": "1.0",
+  "name": "SepSeq: A Training-Free Framework for Long Numerical Sequence Processing in LLMs",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2604.07737v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2604.07737v2",
+    "updated": "2026-12-31T03:38:10Z",
+    "published": "2026-04-09T02:40:34Z",
+    "title": "SepSeq: A Training-Free Framework for Long Numerical Sequence Processing in LLMs",
+    "summary": "While transformer-based Large Language Models (LLMs) theoretically support massive context windows, they suffer from severe performance degradation when processing long numerical sequences. We attribute this failure to the attention dispersion in the Softmax mechanism, which prevents the model from concentrating attention. To overcome this, we propose Separate Sequence (SepSeq), a training-free, plug-and-play framework to mitigate dispersion by strategically inserting separator tokens. Mechanistically, we demonstrate that separator tokens act as an attention sink, recalibrating attention to focus on local segments while preserving global context. Extensive evaluations on 9 widely-adopted LLMs confirm the effectiveness of our approach: SepSeq yields an average relative accuracy improvement of 35.6% across diverse domains while reducing total inference token consumption by 16.4% on average.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T03:38:10Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2604.07737v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

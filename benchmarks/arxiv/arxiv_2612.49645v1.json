@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.49645v1",
+  "schema_version": "1.0",
+  "name": "Values Drift, Stories Converge: Value Reconstruction and Convergence in Recursive LLM Story Adaptation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.49645v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.49645v1",
+    "updated": "2026-12-31T02:56:44Z",
+    "published": "2026-12-31T02:56:44Z",
+    "title": "Values Drift, Stories Converge: Value Reconstruction and Convergence in Recursive LLM Story Adaptation",
+    "summary": "Can large language models faithfully transmit the values embedded in traditional stories when adapting them repeatedly for different audiences? We address this question by proposing Multi-round, Audience-conditioned Recursive Story Adaptation (MARS), which combines three cultural relationships with five audience needs to define 15 contexts. We conduct six rounds of adaptation on 100 traditional stories and evaluate changes in themes, key events, and value structures using CARVE. Results show that LLMs retain major narrative events while progressively reshaping value priorities. Consequently, stories with initially distinct value orientations become more similar. These findings reveal two risks for LLM-mediated cultural transmission: weakened value transmission and reduced narrative diversity.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T02:56:44Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.49645v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

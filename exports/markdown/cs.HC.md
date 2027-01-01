@@ -25,6 +25,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2508.07617v2](http://arxiv.org/abs/2508.07617v2)
 
+## AutiHero: Engaging Parents in Creating Personalized, Multi-path Social Narratives for Autistic Children
+- **ID**: arxiv_2509.17608v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2509.17608v4](http://arxiv.org/abs/2509.17608v4)
+
 ## What Do We Mean by Trust in GenAI? Revisiting the Conceptual Boundaries of Human-GenAI Trust
 - **ID**: arxiv_2510.10199v2
 - **Source**: ArXiv

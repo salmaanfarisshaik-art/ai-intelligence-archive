@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2606.06825v2",
+  "schema_version": "1.0",
+  "name": "Progress-SQL: Improving Reinforcement Learning for Text-to-SQL via Progressive Rewards",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2606.06825v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2606.06825v2",
+    "updated": "2026-12-31T02:33:17Z",
+    "published": "2026-06-05T01:59:03Z",
+    "title": "Progress-SQL: Improving Reinforcement Learning for Text-to-SQL via Progressive Rewards",
+    "summary": "Reinforcement learning has recently shown promise in improving large language models for Text-to-SQL generation, yet existing methods typically optimize one-shot rewards defined over a single SQL state. Such rewards provide limited guidance for iterative SQL correction and are insufficient to capture the improvement of multi-turn SQL refinement. In this paper, we propose Progress-SQL, a multi-turn reinforcement learning framework with progressive rewards for Text-to-SQL. Our approach introduces an Oracle-guided Diagnostic Tree (ODT), which abstracts SQL queries into clause-level structural profiles and produces diagnostic feedback for next-turn refinement. To provide dense and robust reward signals, we combine ODT-based structural alignment with lexical alignment and define a progressive reward that measures the improvement from the initial SQL to the final SQL. We further incorporate a progression latency reward that favors earlier correctness and an execution status reward that encourages recovery from the invalid SQL. Experiments on BIRD, Spider, and Spider robustness variants demonstrate that our method consistently improves Text-to-SQL performance across both primary and robustness evaluations.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T02:33:17Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2606.06825v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

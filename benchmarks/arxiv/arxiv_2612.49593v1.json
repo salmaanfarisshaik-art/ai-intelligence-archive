@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.49593v1",
+  "schema_version": "1.0",
+  "name": "Spatio-Temporal Long-range Attention Neural Network",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.49593v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.49593v1",
+    "updated": "2026-12-31T02:19:04Z",
+    "published": "2026-12-31T02:19:04Z",
+    "title": "Spatio-Temporal Long-range Attention Neural Network",
+    "summary": "Spatio-temporal neural networks (ST-Nets) are adopted to learn spatial and temporal patterns from structured sequential data for downstream tasks, such as skeleton-based action recognition. Recent ST-Nets have obtained remarkable success based on graph convolutional networks and recurrent neural networks. However, existing methods may have limited capability in capturing complex long-range spatial and temporal correlations. For example, correlations between spatially distant joints and dependencies between temporally distant frames in skeleton sequences. To address this limitation, we propose a Spatio-Temporal Long-range Attention Neural Network (STL-AttNet) with two-fold ideas: a) a spatio-temporal long-range dependency modeling framework is proposed; b) a context-aware attention mechanism is developed to model the importance of different temporal patterns. Experimental results on two real skeleton action datasets demonstrate that the proposed STL-AttNet obtains a significant accuracy gain over several existing methods on the action recognition task.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T02:19:04Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.49593v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

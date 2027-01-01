@@ -25,6 +25,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2401.04846v12](http://arxiv.org/abs/2401.04846v12)
 
+## JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization
+- **ID**: arxiv_2405.18642v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2405.18642v2](http://arxiv.org/abs/2405.18642v2)
+
 ## Procedural Content Generation via Generative Artificial Intelligence
 - **ID**: arxiv_2407.09013v3
 - **Source**: ArXiv
@@ -5675,6 +5680,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.19215v1](http://arxiv.org/abs/2611.19215v1)
 
+## Adding Tasks to Distilled LLM Workflows
+- **ID**: arxiv_2611.19299v5
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.19299v5](http://arxiv.org/abs/2611.19299v5)
+
 ## Regularizing Treatment Leakage for LLM-based Uplift Estimation
 - **ID**: arxiv_2611.20794v4
 - **Source**: ArXiv
@@ -6960,6 +6970,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.40277v1](http://arxiv.org/abs/2612.40277v1)
 
+## Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations
+- **ID**: arxiv_2612.40894v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.40894v2](http://arxiv.org/abs/2612.40894v2)
+
 ## RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents
 - **ID**: arxiv_2612.41368v1
 - **Source**: ArXiv
@@ -7144,4 +7159,24 @@
 - **ID**: arxiv_2612.49141v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.49141v1](http://arxiv.org/abs/2612.49141v1)
+
+## ReCast: Compressing Recurrent Checkpoints with Three Inputs
+- **ID**: arxiv_2612.49620v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49620v1](http://arxiv.org/abs/2612.49620v1)
+
+## BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models
+- **ID**: arxiv_2612.49633v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49633v1](http://arxiv.org/abs/2612.49633v1)
+
+## The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents
+- **ID**: arxiv_2612.49639v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49639v1](http://arxiv.org/abs/2612.49639v1)
+
+## Progress-Aware Action Generation and Selection for Web Agents
+- **ID**: arxiv_2612.49652v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49652v1](http://arxiv.org/abs/2612.49652v1)
 

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2303.12079v3",
+  "schema_version": "1.0",
+  "name": "OmniTracker: Unifying Object Tracking by Tracking-with-Detection",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2303.12079v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2303.12079v3",
+    "updated": "2026-12-31T03:11:13Z",
+    "published": "2023-03-21T17:59:57Z",
+    "title": "OmniTracker: Unifying Object Tracking by Tracking-with-Detection",
+    "summary": "Visual Object Tracking (VOT) aims to estimate the positions of target objects in a video sequence, which is an important vision task with various real-world applications. Depending on whether the initial states of target objects are specified by provided annotations in the first frame or the categories, VOT could be classified as instance tracking (e.g., SOT and VOS) and category tracking (e.g., MOT, MOTS, and VIS) tasks. Different definitions have led to divergent solutions for these two types of tasks, resulting in redundant training expenses and parameter overhead. In this paper, combing the advantages of the best practices developed in both communities, we propose a novel tracking-with-detection paradigm, where tracking supplements appearance priors for detection and detection provides tracking with candidate bounding boxes for the association. Equipped with such a design, a unified tracking model, OmniTracker, is further presented to resolve all the tracking tasks with a fully shared network architecture, model weights, and inference pipeline, eliminating the need for task-specific architectures and reducing redundancy in model parameters. We conduct extensive experimentation on seven prominent tracking datasets of different tracking tasks, including LaSOT, TrackingNet, DAVIS16-17, MOT17, MOTS20, and YTVIS19, and demonstrate that OmniTracker achieves on-par or even better results than both task-specific and unified tracking models.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T03:11:13Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2303.12079v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

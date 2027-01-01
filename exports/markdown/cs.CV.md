@@ -5,10 +5,20 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/1804.08328v2](http://arxiv.org/abs/1804.08328v2)
 
+## M2TR: Multi-modal Multi-scale Transformers for Deepfake Detection
+- **ID**: arxiv_2104.09770v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2104.09770v4](http://arxiv.org/abs/2104.09770v4)
+
 ## 
 - **ID**: arxiv_2301.01201v7
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2301.01201v7](http://arxiv.org/abs/2301.01201v7)
+
+## OmniTracker: Unifying Object Tracking by Tracking-with-Detection
+- **ID**: arxiv_2303.12079v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2303.12079v3](http://arxiv.org/abs/2303.12079v3)
 
 ## AutoRecon: Automated 3D Object Discovery and Reconstruction
 - **ID**: arxiv_2305.08810v2
@@ -320,6 +330,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2506.20756v4](http://arxiv.org/abs/2506.20756v4)
 
+## COCA: Cross-Model Collaboration for Test-Time Adaptation via Corrective Complementarity
+- **ID**: arxiv_2506.23724v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2506.23724v3](http://arxiv.org/abs/2506.23724v3)
+
 ## evMLP: An Efficient Event-Driven MLP Architecture for Vision
 - **ID**: arxiv_2507.01927v3
 - **Source**: ArXiv
@@ -474,6 +489,11 @@
 - **ID**: arxiv_2510.14462v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2510.14462v3](http://arxiv.org/abs/2510.14462v3)
+
+## Deep Learning Based Domain Adaptation for Remote Sensing Image Interpretation: A Comprehensive Survey
+- **ID**: arxiv_2510.15615v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2510.15615v2](http://arxiv.org/abs/2510.15615v2)
 
 ## Skyfall-GS: Synthesizing Immersive 3D Urban Scenes from Satellite Imagery
 - **ID**: arxiv_2510.15869v4
@@ -1030,6 +1050,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2603.21809v2](http://arxiv.org/abs/2603.21809v2)
 
+## Typography-Based Monocular Distance Estimation Framework for Vehicle Safety Systems
+- **ID**: arxiv_2603.22781v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2603.22781v2](http://arxiv.org/abs/2603.22781v2)
+
 ## One View Is Enough: In-the-Wild Monocular Pretraining for Novel View Generation
 - **ID**: arxiv_2603.23488v3
 - **Source**: ArXiv
@@ -1174,6 +1199,11 @@
 - **ID**: arxiv_2604.11685v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.11685v2](http://arxiv.org/abs/2604.11685v2)
+
+## Physics-Grounded Monocular Vehicle Distance Estimation Using Standardized License Plate Typography
+- **ID**: arxiv_2604.12239v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.12239v4](http://arxiv.org/abs/2604.12239v4)
 
 ## AffectAgent: Collaborative Multi-Agent Reasoning for Retrieval-Augmented Multimodal Emotion Recognition
 - **ID**: arxiv_2604.12735v3
@@ -1589,6 +1619,11 @@
 - **ID**: arxiv_2606.09109v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.09109v3](http://arxiv.org/abs/2606.09109v3)
+
+## OmniGen-AR: AutoRegressive Any-to-Image Generation
+- **ID**: arxiv_2606.09156v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.09156v2](http://arxiv.org/abs/2606.09156v2)
 
 ## End-to-End Optimization of Incoherent Imaging for Classification Under Detector-Limited Readout
 - **ID**: arxiv_2606.09792v2
@@ -3034,6 +3069,11 @@
 - **ID**: arxiv_2607.28627v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.28627v1](http://arxiv.org/abs/2607.28627v1)
+
+## Evaluation-Verification Reward for Consistent Multi-Reference Image Editing
+- **ID**: arxiv_2607.29025v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.29025v3](http://arxiv.org/abs/2607.29025v3)
 
 ## The K-Space Signature: Frequency-Domain Representation Learning for Medical Deepfake Detection
 - **ID**: arxiv_2607.29541v1
@@ -9850,6 +9890,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.38008v2](http://arxiv.org/abs/2611.38008v2)
 
+## Spatial Gene Expression Prediction With Limited Paired Data: Micro-Scale Searching for Consistency-Guided Histology Augmentation
+- **ID**: arxiv_2611.39556v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.39556v3](http://arxiv.org/abs/2611.39556v3)
+
 ## GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction
 - **ID**: arxiv_2611.41536v2
 - **Source**: ArXiv
@@ -11470,6 +11515,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.35528v1](http://arxiv.org/abs/2612.35528v1)
 
+## DSCE-Net: Dual Spatial Contrast Encoding for Camera-LiDAR Off-Road Segmentation
+- **ID**: arxiv_2612.36250v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.36250v2](http://arxiv.org/abs/2612.36250v2)
+
 ## 
 - **ID**: arxiv_2612.36696v2
 - **Source**: ArXiv
@@ -11730,6 +11780,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.43471v1](http://arxiv.org/abs/2612.43471v1)
 
+## LumiOmini: Spatially-Grounded Interactive Lighting Editing for Indoor Images
+- **ID**: arxiv_2612.43471v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.43471v2](http://arxiv.org/abs/2612.43471v2)
+
 ## PolarityVQA: A Diagnostic Benchmark and Reliability-Aware Protocol for Multi-Object Attribute Binding in Text-to-Image Evaluation
 - **ID**: arxiv_2612.43493v1
 - **Source**: ArXiv
@@ -11954,4 +12009,49 @@
 - **ID**: arxiv_2612.49149v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.49149v1](http://arxiv.org/abs/2612.49149v1)
+
+## Video PageIndex: Deciding Where to Look in Video Understandin
+- **ID**: arxiv_2612.49580v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49580v1](http://arxiv.org/abs/2612.49580v1)
+
+## Towards Accessible Embodied Presence: A Fog Computing Pipeline for Full Body Avatar Tracking in Virtual Reality
+- **ID**: arxiv_2612.49587v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49587v1](http://arxiv.org/abs/2612.49587v1)
+
+## Spatio-Temporal Long-range Attention Neural Network
+- **ID**: arxiv_2612.49593v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49593v1](http://arxiv.org/abs/2612.49593v1)
+
+## Source-Supervised Reranking for EEG-to-Image Retrieval in Unseen Subjects
+- **ID**: arxiv_2612.49600v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49600v1](http://arxiv.org/abs/2612.49600v1)
+
+## Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping
+- **ID**: arxiv_2612.49609v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49609v1](http://arxiv.org/abs/2612.49609v1)
+
+## When Identity-Discriminative Features Hurt Vehicle Retrieval:Subspace Calibration Without Target Labels
+- **ID**: arxiv_2612.49642v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49642v1](http://arxiv.org/abs/2612.49642v1)
+
+## Improving Neural Rendering in Distractor-Corrupted Scenes via Uncertainty-Guided Diffusion
+- **ID**: arxiv_2612.49648v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49648v1](http://arxiv.org/abs/2612.49648v1)
+
+## Keypoint Matching on Multispectral Images with Rotation Equivariant Feature Representation
+- **ID**: arxiv_2612.49667v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49667v1](http://arxiv.org/abs/2612.49667v1)
+
+## PoseCue: Beyond the Snapshot with Intent-Grounded Human Pose Editing
+- **ID**: arxiv_2612.49669v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49669v1](http://arxiv.org/abs/2612.49669v1)
 

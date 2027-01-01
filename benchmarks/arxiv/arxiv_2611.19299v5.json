@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.19299v5",
+  "schema_version": "1.0",
+  "name": "Adding Tasks to Distilled LLM Workflows",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.19299v5",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.19299v5",
+    "updated": "2026-12-31T02:53:27Z",
+    "published": "2026-11-14T09:55:44Z",
+    "title": "Adding Tasks to Distilled LLM Workflows",
+    "summary": "Natural language gives large language model (LLM) workflows a useful form of flexibility. A message written for one purpose can convey distinctions that later become important for entirely different tasks. Distilling a workflow to reproduce its current decisions may sacrifice this flexibility, even when those decisions are reproduced exactly. Can we distill the ability to reuse intermediate messages? We train student modules to communicate through a shared semantic representation of the messages they replace. New modules can then learn independently from existing labeled text and operate directly on the frozen workflow. In a multilingual voice assistant, readers trained on a separate English corpus recover semantic distinctions across five other languages, including distinctions encoded in directions unused by the original classifiers. We also find that two workflows with identical routing scores can differ substantially in their ability to support a new task. Our results suggest that preserving the semantics of intermediate communication can help distilled workflows remain useful beyond the tasks for which they were trained.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T02:53:27Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.19299v5"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

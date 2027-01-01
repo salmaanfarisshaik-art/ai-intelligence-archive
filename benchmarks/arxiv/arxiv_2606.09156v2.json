@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2606.09156v2",
+  "schema_version": "1.0",
+  "name": "OmniGen-AR: AutoRegressive Any-to-Image Generation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2606.09156v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2606.09156v2",
+    "updated": "2026-12-31T03:28:52Z",
+    "published": "2026-06-08T07:47:53Z",
+    "title": "OmniGen-AR: AutoRegressive Any-to-Image Generation",
+    "summary": "Autoregressive (AR) models have demonstrated strong potential in visual generation, offering superior performance with simple architectures and optimization objectives. However, existing methods are typically limited to single-modality conditions, e.g., text, restricting their applicability in real-world scenarios that demand image synthesis from diverse controls. In this work, we present OmniGen-AR, a unified autoregressive framework for Any-to-Image generation. By discretizing various visual conditions through a shared visual tokenizer and text prompts with a text tokenizer, OmniGen-AR supports a broad spectrum of conditional inputs within a single model, including text (text-to-image generation), spatial signals (segmentation-to-image and depth-to-image), and visual context (image editing, frame prediction, and text-to-video generation). To mitigate the risk of information leakage from condition tokens to content tokens, we introduce Disentangled Causal Attention (DCA), which separates the full-sequence causal mask into condition causal attention and content causal attention. It serves as a training-time regularizer without affecting the standard next-token prediction during inference. With this design, OmniGen-AR achieves new state-of-the-art or at least competitive results across a range of benchmark, e.g., 0.63 on GenEval and 80.82 on VBench, demonstrating its effectiveness in flexible and high-fidelity visual generation.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T03:28:52Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2606.09156v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

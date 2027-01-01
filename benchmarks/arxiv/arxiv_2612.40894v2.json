@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.40894v2",
+  "schema_version": "1.0",
+  "name": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.40894v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.40894v2",
+    "updated": "2026-12-31T03:23:29Z",
+    "published": "2026-12-22T15:03:10Z",
+    "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+    "summary": "Many AI approaches to force-law discovery begin with prepared trajectory data, leaving the preceding observations outside the task. Digital Tycho tests whether AI can gather evidence for force-law inference through active telescope observations. From a rotating planet, an investigator controls a virtual telescope in a Solar System-like planetary system whose force law may differ from Newtonian gravity. Each exposure returns an image, not a trajectory. Measurements can combine image and context: for a centered target, the image confirms identity while pointing supplies direction. The task is to infer the planet's axial tilt, relative masses, and the law of attraction. Across 19 agent setups using different LLMs and effort settings on randomized assignments, only three earned credit for identifying the form of the force law. A separate study on fixed systems illustrates three lessons about scientific discovery. A good fit need not identify a law: different conditions can test it, and a longer baseline can reveal weak differences at fixed parameters. An unknown absolute mass scale, by contrast, can leave different force normalizations indistinguishable for every observation. These cases motivate seeking observable combinations that cancel shared unknowns or remain invariant under a degeneracy, as well as independent constraints. The benchmark lets us ask which measurements an agent seeks when several laws fit and what the resulting evidence can establish.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T03:23:29Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.40894v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

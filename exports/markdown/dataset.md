@@ -1514,7 +1514,7 @@
 - **ID**: hf_ds_6a3d953ee3489523c584cddf
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv](https://huggingface.co/datasets/Falcon79epok/symbion-multi-ohlcv)
-- **Tags**: format:parquet, library:dask, library:datasets, library:mlcroissant, library:polars, modality:tabular, modality:text, region:us, size_categories:100K<n<1M
+- **Tags**: format:parquet, library:dask, library:datasets, library:mlcroissant, library:polars, modality:tabular, modality:text, region:us, size_categories:1M<n<10M
 
 ## 3dcodeverse/3dcodeverse-2m
 - **ID**: hf_ds_6a409561222ffbb14f69924c
@@ -1929,6 +1929,12 @@
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/chitoyuuri/zaif-jpy-spot-archive](https://huggingface.co/datasets/chitoyuuri/zaif-jpy-spot-archive)
 - **Tags**: region:us
+
+## GensPI/Motubrain-Astribot-S1
+- **ID**: hf_ds_6b06b463538c7c8488184fe4
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/GensPI/Motubrain-Astribot-S1](https://huggingface.co/datasets/GensPI/Motubrain-Astribot-S1)
+- **Tags**: astribot-s1, embodied-ai, imitation-learning, language:en, lerobot, library:datasets, library:lerobot, library:mlcroissant, license:cc-by-nc-sa-4.0, mbdf, modality:video, region:us, robot-manipulation, robotics, size_categories:1K<n<10K, video
 
 ## arvedo/librememo-v2-synth-factory
 - **ID**: hf_ds_6b12cb77c35445edffde9b69

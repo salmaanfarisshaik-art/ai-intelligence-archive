@@ -2425,6 +2425,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_cryptospartan_stocks_bars_1m
+- **Source**: 
+
+## 
 - **ID**: dataset_cryushio_ashare_market_base
 - **Source**: 
 
@@ -2597,6 +2601,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_datania_aemet
+- **Source**: 
+
+## 
 - **ID**: dataset_datania_boe
 - **Source**: 
 
@@ -2614,6 +2622,10 @@
 
 ## 
 - **ID**: dataset_datbui32979_datbui32979
+- **Source**: 
+
+## 
+- **ID**: dataset_davidgasquez_ine
 - **Source**: 
 
 ## 
@@ -3374,6 +3386,10 @@
 
 ## 
 - **ID**: dataset_fatunc6969_lexi_borderland_data
+- **Source**: 
+
+## 
+- **ID**: dataset_fayehongfeizhang_ardata
 - **Source**: 
 
 ## 
@@ -4742,6 +4758,10 @@
 
 ## 
 - **ID**: dataset_huggingfacefw_fineweb_edu_score_2
+- **Source**: 
+
+## 
+- **ID**: dataset_huggingfacefw_finewiki
 - **Source**: 
 
 ## 
@@ -6373,6 +6393,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_ifm_k2datasets
+- **Source**: 
+
+## 
 - **ID**: dataset_ifm_math_reasoning
 - **Source**: 
 
@@ -6998,6 +7022,10 @@
 
 ## 
 - **ID**: dataset_junma_cvpr_biomedsegfm
+- **Source**: 
+
+## 
+- **ID**: dataset_jupea_contents
 - **Source**: 
 
 ## 
@@ -8370,6 +8398,10 @@
 
 ## 
 - **ID**: dataset_meteolibre_dev_global_sat_metar
+- **Source**: 
+
+## 
+- **ID**: dataset_metmuseum_openaccess
 - **Source**: 
 
 ## 
@@ -12838,6 +12870,10 @@
 
 ## 
 - **ID**: dataset_voiceofml_vomebook
+- **Source**: 
+
+## 
+- **ID**: dataset_voigtstefan_sp500
 - **Source**: 
 
 ## 

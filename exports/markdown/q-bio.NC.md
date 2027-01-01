@@ -40,3 +40,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.45337v1](http://arxiv.org/abs/2612.45337v1)
 
+## Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images
+- **ID**: arxiv_2612.49638v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49638v1](http://arxiv.org/abs/2612.49638v1)
+

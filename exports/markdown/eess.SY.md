@@ -45,3 +45,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.18882v1](http://arxiv.org/abs/2612.18882v1)
 
+## Automated Space Mission Design via Agentic Loops
+- **ID**: arxiv_2612.25639v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.25639v2](http://arxiv.org/abs/2612.25639v2)
+

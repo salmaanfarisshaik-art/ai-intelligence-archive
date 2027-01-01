@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.49652v1",
+  "schema_version": "1.0",
+  "name": "Progress-Aware Action Generation and Selection for Web Agents",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.49652v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.49652v1",
+    "updated": "2026-12-31T03:03:02Z",
+    "published": "2026-12-31T03:03:02Z",
+    "title": "Progress-Aware Action Generation and Selection for Web Agents",
+    "summary": "Despite recent advances in large language models, state-of-the-art web agents still suffer from high failure rates and lag behind human performance in diverse web environments. We attribute this limitation to greedy reasoning without explicit awareness of task progress, i.e., which essential steps have been completed and which remain. This often leads agents to skip key steps or produce incoherent and oscillatory trajectories. To address this, we propose MAPLE, a simple yet effective add-on method with MetA-PLan guided action generation and sElection. MAPLE enables web agents to track progress and select actions aligned with the remaining subtasks. Experiments across diverse web benchmarks show that MAPLE substantially outperforms previous state-of-the-art web agent frameworks by mitigating common failures caused by the lack of progress awareness. Code is available at https://github.com/naver-ai/MAPLE.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T03:03:02Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.49652v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

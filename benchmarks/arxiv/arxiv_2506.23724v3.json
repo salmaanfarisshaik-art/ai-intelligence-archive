@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2506.23724v3",
+  "schema_version": "1.0",
+  "name": "COCA: Cross-Model Collaboration for Test-Time Adaptation via Corrective Complementarity",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2506.23724v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2506.23724v3",
+    "updated": "2026-12-31T02:43:11Z",
+    "published": "2025-06-30T10:54:50Z",
+    "title": "COCA: Cross-Model Collaboration for Test-Time Adaptation via Corrective Complementarity",
+    "summary": "Test-time adaptation (TTA) adapts a given model to testing domain data with potential domain shifts through online unsupervised learning, yielding impressive results. However, existing methods primarily focus on single-model adaptation, restricting their capacity to overcome model-specific constraints. In this work, we investigate an intriguing question: how does cross-model knowledge influence the TTA process? Our findings reveal that, in TTA's online unsupervised setting, each model can provide complementary knowledge to the others, even when there are substantial differences in model sizes. For instance, a smaller model like Mobile-ViT (10.6M parameters) can effectively cooperate with a larger model like ViT-Base (86.6M parameters). In light of this, we propose COCA, a widely applicable cross-model collaboration framework for TTA, which mainly consists of two key strategies. 1) Co-adaptation adaptively integrates corrective complementary knowledge from other models throughout the TTA process, reducing individual model biases. 2) Self-adaptation enhances each model's unique strengths via unsupervised learning, enabling diverse adaptation to the target domain. More importantly, we establish a theoretical framework showing that evidence aggregation naturally gives rise to corrective margin complementarity, thereby transforming prediction-level complementarity into reliable collaborative supervision during TTA. Extensive experiments demonstrate that COCA, which can also serve as a plug-and-play module, significantly advances state-of-the-art TTA performance across diverse architectures (e.g., ResNets, ViTs, and Mobile-ViTs). Notably, leveraging Mobile-ViT's complementarity, COCA boosts ViT-Base's average adaptation accuracy on ImageNet-C from 52.6% to 63.9%. The code is publicly available at https://github.com/ycarobot/COCA.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T02:43:11Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2506.23724v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

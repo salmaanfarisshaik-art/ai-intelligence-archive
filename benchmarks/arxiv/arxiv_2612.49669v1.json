@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.49669v1",
+  "schema_version": "1.0",
+  "name": "PoseCue: Beyond the Snapshot with Intent-Grounded Human Pose Editing",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.49669v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.49669v1",
+    "updated": "2026-12-31T03:18:24Z",
+    "published": "2026-12-31T03:18:24Z",
+    "title": "PoseCue: Beyond the Snapshot with Intent-Grounded Human Pose Editing",
+    "summary": "Portrait photographs may capture incomplete or awkward poses that do not fully express the intended action, yet existing methods offer limited support for autonomously identifying and correcting such deficiencies. We introduce Autonomous Pose Improvement (API) to enhance pose expressiveness after capture while preserving the intended action, subject identity, and scene content. By automating pose analysis and refinement, API allows users to improve a single photograph without providing editing instructions, region annotations, or target poses. Specifically, we propose PoseCue, which decouples autonomous pose planning from image editing through explicit skeleton conditioning. Its coarse-to-fine planner coordinates global posture and local joint adjustments. To mitigate the ambiguity caused by missing temporal context, PoseCue distills spatiotemporal pose-evolution priors from real-world action sequences into a single-image predictor and then integrates the predicted priors into the planner through stage-wise injection. We further establish the API benchmark from real-world videos by forming temporally ordered refinement groups that pair frames requiring refinement with peak frames depicting more complete and natural poses of the same intended action, supporting the learning of pose evolution. Extensive experiments demonstrate that PoseCue outperforms state-of-the-art methods in pose improvement and intent preservation. The code, benchmark, and pretrained models will be publicly released.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T03:18:24Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.49669v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

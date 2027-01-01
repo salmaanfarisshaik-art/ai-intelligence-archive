@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2603.22781v2",
+  "schema_version": "1.0",
+  "name": "Typography-Based Monocular Distance Estimation Framework for Vehicle Safety Systems",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2603.22781v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2603.22781v2",
+    "updated": "2026-12-31T03:45:27Z",
+    "published": "2026-03-24T04:18:19Z",
+    "title": "Typography-Based Monocular Distance Estimation Framework for Vehicle Safety Systems",
+    "summary": "T-MDE is a monocular distance estimation framework that exploits standardized license plate typography as passive fiducial markers. Plate regions are located via adaptive thresholding and morphological operations; individual characters are segmented through multi-method thresholding with outlier rejection; and metric distance is recovered from character height using the pinhole camera model. Complementary modules handle camera pose compensation, MiDaS depth fusion, Kalman filtering, and multi-feature fusion. Indoor validation across four distances (30 - 125 mm) yielded a coefficient of variation of 2.3% and MAE of 2.3 mm, with the system running at 14 - 16 fps without GPU acceleration. Character-based ranging reduced standard deviation by 36% over a plate-width baseline. Outdoor validation at realistic driving distances remains the primary direction for future work.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T03:45:27Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2603.22781v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

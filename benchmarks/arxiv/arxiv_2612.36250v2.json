@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.36250v2",
+  "schema_version": "1.0",
+  "name": "DSCE-Net: Dual Spatial Contrast Encoding for Camera-LiDAR Off-Road Segmentation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.36250v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.36250v2",
+    "updated": "2026-12-31T03:01:02Z",
+    "published": "2026-12-22T04:21:31Z",
+    "title": "DSCE-Net: Dual Spatial Contrast Encoding for Camera-LiDAR Off-Road Segmentation",
+    "summary": "In off-road segmentation, different spatial patterns in camera and LiDAR predictions can produce similar local contrast after fusion, obscuring boundary cues. Our Dual Spatial Contrast Encoding Network (DSCE-Net) measures both fused contrast and modality contrast, the local contrast in the signed difference between branch responses. A paired projection preserves fused contrast in the sum of two components and a learned fraction of modality contrast in their difference. Separate normalization makes their relative scales sensitive to how the two contrasts align spatially. Across five seeds, mean road and boundary intersection over union (IoU) reached 88.363% and 29.157% on held-out ORAD-3D days. Retrospective transfer to Finnish winter roads yielded 83.245% and 24.932%. Boundary IoU averaged 32.930% on A2D2, 18.878% on KITTI Road and 32.935% on a KITTI semantic subset. We found that local changes in the response difference can mark road boundaries. DSCE-Net retains this cue even when fused contrast is weak.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T03:01:02Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.36250v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

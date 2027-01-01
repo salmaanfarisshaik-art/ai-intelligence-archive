@@ -65,3 +65,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.18527v1](http://arxiv.org/abs/2611.18527v1)
 
+## PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving
+- **ID**: arxiv_2612.49614v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49614v1](http://arxiv.org/abs/2612.49614v1)
+

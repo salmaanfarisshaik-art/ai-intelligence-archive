@@ -3,7 +3,7 @@
   "schema_version": "1.0",
   "name": "openalphalab/gdelt-news",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tGDELT News Reconstructions\n\t\n\n\nContent: multilingual news text reconstructed from GDELT Web News NGrams 3.0, including Type 1 and Type 2.\nFormat: Zstandard-compressed Parquet only, with small manifests and a coverage checkpoint.\nColumns: date, language, source_url, text, observation_id, type, metadata.\nMetadata: source-file timestamp, source checksum and reconstruction diagnostics. Observation IDs are stable for the same source group. No country, publisher, author or external… See the full description on the dataset page: https://huggingface.co/datasets/openalphalab/gdelt-news.",
-  "size": "1399280",
+  "size": "1706418",
   "source_url": "https://huggingface.co/datasets/openalphalab/gdelt-news",
   "source_name": "HuggingFace Datasets",
   "source_type": "api",
@@ -14,12 +14,12 @@
     "author": "openalphalab",
     "disabled": false,
     "gated": false,
-    "lastModified": "2026-12-31T21:48:04.000Z",
+    "lastModified": "2027-01-01T02:27:04.000Z",
     "likes": 9,
     "private": false,
-    "sha": "04f017ed98eb818bcc648db4cd359e6878f5a9e7",
+    "sha": "1b0427fc283218cd1d3e6198675c66a861c1b2bf",
     "description": "\n\t\n\t\t\n\t\n\t\n\t\tGDELT News Reconstructions\n\t\n\n\nContent: multilingual news text reconstructed from GDELT Web News NGrams 3.0, including Type 1 and Type 2.\nFormat: Zstandard-compressed Parquet only, with small manifests and a coverage checkpoint.\nColumns: date, language, source_url, text, observation_id, type, metadata.\nMetadata: source-file timestamp, source checksum and reconstruction diagnostics. Observation IDs are stable for the same source group. No country, publisher, author or external… See the full description on the dataset page: https://huggingface.co/datasets/openalphalab/gdelt-news.",
-    "downloads": 1399280,
+    "downloads": 1706418,
     "tags": [
       "task_categories:text-retrieval",
       "task_categories:text-generation",
@@ -34,8 +34,8 @@
     "createdAt": "2026-09-21T22:52:44.000Z",
     "key": ""
   },
-  "retrieval_timestamp": "2026-12-31T21:48:11.195756+00:00",
-  "last_updated": "2026-12-31T21:48:04.000Z",
+  "retrieval_timestamp": "2027-01-01T02:27:18.326627+00:00",
+  "last_updated": "2027-01-01T02:27:04.000Z",
   "links": {
     "related_models": [
       "datasets/openalphalab"

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2611.39556v3",
+  "schema_version": "1.0",
+  "name": "Spatial Gene Expression Prediction With Limited Paired Data: Micro-Scale Searching for Consistency-Guided Histology Augmentation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2611.39556v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2611.39556v3",
+    "updated": "2026-12-31T03:00:50Z",
+    "published": "2026-11-29T11:18:18Z",
+    "title": "Spatial Gene Expression Prediction With Limited Paired Data: Micro-Scale Searching for Consistency-Guided Histology Augmentation",
+    "summary": "Predicting spatial gene expression from routine histology images can help characterize the tumor microenvironment. When paired data are scarce, data augmentation can generate multiple views of a tissue patch. These views share the expression profile measured at the corresponding spot. However, a higher mean gene-wise correlation can mask discrepancies in spatial expression patterns and correlations between genes. Moreover, the overall performance of an augmentation strategy offers little guidance on which of its operations to reuse. To guide operation selection, we propose Micro-Scale Searching for Consistency-Guided Histology Augmentation (MSCAug). In each trial, cooperating agents assess predictive gain and image quality. They check whether predictions reproduce the observed spatial autocorrelation and gene--gene correlations. For each operation, the algorithm agent summarizes the predictive gains of strategies that included it. The agent updates the operation's priority using these gains and the proportion of those strategies that passed all three checks. These priorities guide local edits to the current strategy under a limited training budget. MSCAug achieved higher mean gene-wise correlations than 12 other prediction pipelines on each of three datasets. In ablations on all three datasets, mean gene-wise test correlation was higher when past check outcomes guided operation selection than when the checks were used solely to screen candidates. These findings suggest that spatial transcriptomic measurements can serve as training targets and guide the automatic selection and combination of augmentation operations for histology images.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T03:00:50Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2611.39556v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

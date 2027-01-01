@@ -35,6 +35,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2507.07871v5](http://arxiv.org/abs/2507.07871v5)
 
+## Environmental Injection Attacks against GUI Agents in Realistic Dynamic Environments
+- **ID**: arxiv_2509.11250v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2509.11250v4](http://arxiv.org/abs/2509.11250v4)
+
 ## WAInjectBench: Benchmarking Prompt Injection Detections for Web Agents
 - **ID**: arxiv_2510.01354v2
 - **Source**: ArXiv
@@ -184,6 +189,11 @@
 - **ID**: arxiv_2606.11425v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.11425v2](http://arxiv.org/abs/2606.11425v2)
+
+## Grammar-Constrained Decoding Can Jailbreak LLMs into Generating Malicious Code
+- **ID**: arxiv_2606.11817v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.11817v4](http://arxiv.org/abs/2606.11817v4)
 
 ## When Good Verifiers Go Bad: Self-Improving VLMs Can Regress on New Tasks
 - **ID**: arxiv_2606.14629v1

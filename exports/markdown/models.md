@@ -728,6 +728,10 @@
 - **ID**: model_baidu_ernie_4_5_21b_a3b_thinking
 - **Source**: 
 
+## bakon3/DeepSeek-V4.1-Flash-1214-Uncensored-Radiance
+- **ID**: model_bakon3_deepseek_v4_1_flash_1214_uncensored_radiance
+- **Source**: 
+
 ## banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF
 - **ID**: model_banyohavlusu23_qwen4_35b_a3b_fable_5_coding_distilled_gguf
 - **Source**: 
@@ -1600,6 +1604,10 @@
 - **ID**: model_conwayresearch_underdog_saluki_27b_1_0
 - **Source**: 
 
+## CoRover/BharatGPT-Instruct
+- **ID**: model_corover_bharatgpt_instruct
+- **Source**: 
+
 ## CrashOverrideX/Quillan-Ronin
 - **ID**: model_crashoverridex_quillan_ronin
 - **Source**: 
@@ -1798,6 +1806,10 @@
 
 ## dealignai/Bonsai-2.5-27B-UNCENSORED-GGUF
 - **ID**: model_dealignai_bonsai_2_5_27b_uncensored_gguf
+- **Source**: 
+
+## dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED
+- **ID**: model_dealignai_deepseek_v4_1_flash_1214_uncensored
 - **Source**: 
 
 ## dealignai/DeepSeek-V4.1-Flash-UNCENSORED-FP8
@@ -2182,6 +2194,10 @@
 
 ## drowzeys/keys-DeepSeekV4-Flash-GA-0731-Dspark-Abliterated-Anchored-Tensors
 - **ID**: model_drowzeys_keys_deepseekv4_flash_ga_0731_dspark_abliterated_anchored_tensors
+- **Source**: 
+
+## dschauhan08/Nanbeige4.3-3B-ACOER-GGUF
+- **ID**: model_dschauhan08_nanbeige4_3_3b_acoer_gguf
 - **Source**: 
 
 ## DuoNeural/Gemma4-12B-IT-Abliterated-GGUF
@@ -3708,6 +3724,10 @@
 - **ID**: model_kindlingai_amazon_ergo_exlr8_k2_k3_k4
 - **Source**: 
 
+## kindlingai/deepseek-v4.1-flash-1214-exlr8
+- **ID**: model_kindlingai_deepseek_v4_1_flash_1214_exlr8
+- **Source**: 
+
 ## kindlingai/glm-5.3-exlr8-k2-k3-k4
 - **ID**: model_kindlingai_glm_5_3_exlr8_k2_k3_k4
 - **Source**: 
@@ -3798,6 +3818,10 @@
 
 ## Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-GGUF
 - **ID**: model_kujirachan_muse_glimmer_1_5_30b_gsq_rco_chips_abliterated_gguf
+- **Source**: 
+
+## Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF
+- **ID**: model_kujirachan_muse_glimmer_1_5_30b_gsq_rco_chips_abliterated_v2_gguf
 - **Source**: 
 
 ## Kujirachan/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-GGUF
@@ -4538,6 +4562,10 @@
 
 ## Ma7ee7/Qwen3.8_4B_Distilled_GGUF
 - **ID**: model_ma7ee7_qwen3_8_4b_distilled_gguf
+- **Source**: 
+
+## MABA-Studios-AI/Affan-AI-Engine-4
+- **ID**: model_maba_studios_ai_affan_ai_engine_4
 - **Source**: 
 
 ## maidacundo/open-mythos-140m
@@ -5326,6 +5354,10 @@
 
 ## MouseWurX/Qwen4-35B-A3B-Uncensored-GGUF
 - **ID**: model_mousewurx_qwen4_35b_a3b_uncensored_gguf
+- **Source**: 
+
+## MouseWurX/Wicked-Muse-Glimmer-1.5-30B-GGUF
+- **ID**: model_mousewurx_wicked_muse_glimmer_1_5_30b_gguf
 - **Source**: 
 
 ## MouseWurX/Wicked-NemoChonk-95B-A7B-Mistral-5-Nano-GGUF
@@ -6142,6 +6174,10 @@
 
 ## openthaigpt/openthaigpt1.5-7b-instruct
 - **ID**: model_openthaigpt_openthaigpt1_5_7b_instruct
+- **Source**: 
+
+## OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF
+- **ID**: model_openuncensored_qwen4_35b_a3b_uncensored_gguf
 - **Source**: 
 
 ## OpenVINO/Qwen2.5-Coder-7B-Instruct-int8-ov

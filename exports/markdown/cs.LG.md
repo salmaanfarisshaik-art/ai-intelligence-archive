@@ -10,6 +10,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2201.12191v7](http://arxiv.org/abs/2201.12191v7)
 
+## The Re-Label Method for Data-Centric Machine Learning
+- **ID**: arxiv_2302.04391v13
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2302.04391v13](http://arxiv.org/abs/2302.04391v13)
+
 ## The Expressive Power of Low-Rank Adaptation
 - **ID**: arxiv_2310.17513v4
 - **Source**: ArXiv
@@ -44,6 +49,11 @@
 - **ID**: arxiv_2405.16440v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2405.16440v2](http://arxiv.org/abs/2405.16440v2)
+
+## LOLAMEME: Logic, Language, Memory, Mechanistic Framework
+- **ID**: arxiv_2406.02592v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2406.02592v2](http://arxiv.org/abs/2406.02592v2)
 
 ## Keep Everyone Happy: Online Fair Division of Numerous Items with Few Copies
 - **ID**: arxiv_2408.12845v3

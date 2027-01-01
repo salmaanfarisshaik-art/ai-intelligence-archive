@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.41211v3",
+  "schema_version": "1.0",
+  "name": "Who Promised What? Role Binding in Three-Bit Messages",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.41211v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.41211v3",
+    "updated": "2026-12-31T02:53:27Z",
+    "published": "2026-12-24T16:25:28Z",
+    "title": "Who Promised What? Role Binding in Three-Bit Messages",
+    "summary": "Binding roles and attributes to entities is central to language understanding. A natural way to test whether a representation preserves these relations is to ask who did what. But does success on such questions imply that the representation also tracks changes in the underlying role structure? We study this question in a controlled communication task where a sender compresses three replies into a three-bit message. Readers reliably answer questions about roles with a single holder, yet the message reveals nothing about whether another role has disappeared. The sender can detect when two participants share a role, but it spontaneously learns a one-to-one assignment that conceals this change under uniform random ordering. We derive tight bounds on the trade-off between preserving existing answers and signaling such changes, and show how the text helps the sender decide which answers to protect. Readers can thus recover individual role bindings from a message that gives no indication that the role structure has changed.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T02:53:27Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.41211v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

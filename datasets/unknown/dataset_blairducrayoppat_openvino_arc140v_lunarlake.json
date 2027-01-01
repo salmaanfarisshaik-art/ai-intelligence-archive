@@ -9,7 +9,7 @@
   "private": false,
   "sha": "355e73daac3f816ef6fdd193b379359ac3d66ca4",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tOpenVINO local-inference on an Intel Arc 140V (Lunar Lake) iGPU\n\t\n\nReference performance data for running local models on a single Intel Core Ultra 7 258V\n(Lunar Lake) laptop with the integrated Intel Arc 140V (Xe2) GPU, via OpenVINO. All\ninference runs on the iGPU; the NPU stays idle throughout, confirmed by the telemetry here.\nThis is reference characterization shared by a non-expert contributor — careful measurements\non one machine, offered so others can compare and correct, not… See the full description on the dataset page: https://huggingface.co/datasets/blairducrayoppat/openvino-arc140v-lunarlake.",
-  "downloads": 97992,
+  "downloads": 104674,
   "tags": [
     "task_categories:text-generation",
     "annotations_creators:other",

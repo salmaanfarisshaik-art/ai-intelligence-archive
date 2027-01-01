@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2604.12239v4",
+  "schema_version": "1.0",
+  "name": "Physics-Grounded Monocular Vehicle Distance Estimation Using Standardized License Plate Typography",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2604.12239v4",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2604.12239v4",
+    "updated": "2026-12-31T03:37:03Z",
+    "published": "2026-04-14T03:27:44Z",
+    "title": "Physics-Grounded Monocular Vehicle Distance Estimation Using Standardized License Plate Typography",
+    "summary": "Accurate inter-vehicle distance estimation is a cornerstone of Advanced Driver Assistance Systems (ADAS) and autonomous driving. While LiDAR and radar provide high precision, their high cost prohibits widespread adoption in mass-market vehicles. Monocular camera-based estimation offers a low-cost alternative but suffers from fundamental scale ambiguity. Recent deep learning methods for monocular depth achieve impressive results yet require expensive supervised training, suffer from domain shift, and produce predictions that are difficult to certify for safety-critical deployment. This paper presents a framework that exploits the standardized typography of United States license plates as passive fiducial markers for metric ranging, resolving scale ambiguity through explicit geometric priors without any training data or active illumination. First, a four-method parallel plate detector achieves robust plate reading across the full automotive lighting range. Second, a three-stage state identification engine fusing optical character recognition text matching, multi-design color scoring, and a lightweight neural network classifier provides robust identification across all ambient conditions. Third, hybrid depth fusion with inverse-variance weighting and online scale alignment, combined with a one-dimensional constant-velocity Kalman filter, delivers smoothed distance, relative velocity, and time-to-collision for collision warning. Controlled outdoor experiments over 3,263 frames confirm a mean absolute error of 2.3% at 10 m, continuous distance output during brief plate occlusions, and 94.7% state identification accuracy, outperforming deep learning baselines by a factor of five in relative error.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2027-01-01T02:27:13Z",
+  "last_updated": "2026-12-31T03:37:03Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2604.12239v4"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

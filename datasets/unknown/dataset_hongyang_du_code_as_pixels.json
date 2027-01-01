@@ -1,0 +1,29 @@
+{
+  "_id": "6b102704b5b3f88fbb6e3add",
+  "id": "Hongyang-Du/code-as-pixels",
+  "author": "Hongyang-Du",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-12-13T00:38:49.000Z",
+  "likes": 34,
+  "private": false,
+  "sha": "44794dd8261aeb4bfffe4cb252366b9db9fb3b13",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tCode as Pixels: Benchmark Outputs, Trajectories & Evaluation Results\n\t\n\nOfficial image generation (T2I), instruction-guided image editing (TI2I), multi-session editing outputs, agentic code-editing trajectories, and judge logs for Code as Pixels: Language Model Programs for Better Image Diffusion (arXiv:2612.17346), organized by <dataset>/<model>/.\n\n\t\n\t\t\n\t\n\t\n\t\tDirectory Structure\n\t\n\n<dataset>/\n  <model>/\n    ... (official benchmark output PNGs)\ntrajectories/… See the full description on the dataset page: https://huggingface.co/datasets/Hongyang-Du/code-as-pixels.",
+  "downloads": 321487,
+  "tags": [
+    "task_categories:image-to-image",
+    "task_categories:text-to-image",
+    "license:mit",
+    "size_categories:1K<n<10K",
+    "format:imagefolder",
+    "modality:image",
+    "library:datasets",
+    "library:mlcroissant",
+    "arxiv:2612.17346",
+    "region:us"
+  ],
+  "createdAt": "2026-12-02T14:11:16.000Z",
+  "key": "",
+  "unique_id": "dataset_hongyang_du_code_as_pixels",
+  "schema_version": "1.0"
+}

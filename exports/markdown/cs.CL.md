@@ -150,6 +150,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2505.24539v4](http://arxiv.org/abs/2505.24539v4)
 
+## Robust Preference Optimization via Dynamic Target Margins
+- **ID**: arxiv_2506.03690v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2506.03690v3](http://arxiv.org/abs/2506.03690v3)
+
 ## Breaking the Block: Preserving Data Continuity to Train Superior SAEs for Instruct Models
 - **ID**: arxiv_2506.07691v2
 - **Source**: ArXiv
@@ -735,6 +740,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.07269v2](http://arxiv.org/abs/2604.07269v2)
 
+## SepSeq: A Training-Free Framework for Long Numerical Sequence Processing in LLMs
+- **ID**: arxiv_2604.07737v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.07737v2](http://arxiv.org/abs/2604.07737v2)
+
 ## TEMPER: Testing Emotional Perturbation in Quantitative Reasoning
 - **ID**: arxiv_2604.07801v2
 - **Source**: ArXiv
@@ -939,6 +949,11 @@
 - **ID**: arxiv_2605.07507v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2605.07507v2](http://arxiv.org/abs/2605.07507v2)
+
+## SimCT: Recovering Lost Supervision for Cross-Tokenizer On-Policy Distillation
+- **ID**: arxiv_2605.07711v7
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2605.07711v7](http://arxiv.org/abs/2605.07711v7)
 
 ## Memory-Efficient Looped Transformer: Decoupling Compute from Memory in Looped Language Models
 - **ID**: arxiv_2605.07721v3
@@ -1159,6 +1174,11 @@
 - **ID**: arxiv_2606.05134v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.05134v2](http://arxiv.org/abs/2606.05134v2)
+
+## Progress-SQL: Improving Reinforcement Learning for Text-to-SQL via Progressive Rewards
+- **ID**: arxiv_2606.06825v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.06825v2](http://arxiv.org/abs/2606.06825v2)
 
 ## How reliable are LLMs when it comes to playing dice?
 - **ID**: arxiv_2606.07515v2
@@ -6605,6 +6625,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.39766v1](http://arxiv.org/abs/2612.39766v1)
 
+## Who Promised What? Role Binding in Three-Bit Messages
+- **ID**: arxiv_2612.41211v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41211v3](http://arxiv.org/abs/2612.41211v3)
+
 ## DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support
 - **ID**: arxiv_2612.41344v1
 - **Source**: ArXiv
@@ -6700,6 +6725,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.45945v1](http://arxiv.org/abs/2612.45945v1)
 
+## Keepace.ai 1.5: Better Workout Design by Internalizing Domain Expertise
+- **ID**: arxiv_2612.46160v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.46160v2](http://arxiv.org/abs/2612.46160v2)
+
 ## DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker
 - **ID**: arxiv_2612.47046v1
 - **Source**: ArXiv
@@ -6764,4 +6794,34 @@
 - **ID**: arxiv_2612.49090v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.49090v1](http://arxiv.org/abs/2612.49090v1)
+
+## AIDA: Unifying Multimodal Depression Assessment and Intervention through Closed-Loop Planning
+- **ID**: arxiv_2612.49588v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49588v1](http://arxiv.org/abs/2612.49588v1)
+
+## Evaluating Direct Weight Editing for On-Device Dialogue Generation
+- **ID**: arxiv_2612.49590v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49590v1](http://arxiv.org/abs/2612.49590v1)
+
+## Values Drift, Stories Converge: Value Reconstruction and Convergence in Recursive LLM Story Adaptation
+- **ID**: arxiv_2612.49645v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49645v1](http://arxiv.org/abs/2612.49645v1)
+
+## Models Need Degrees: Teaching a Small Medical Language Model a Job's Skills Before the Job
+- **ID**: arxiv_2612.49664v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49664v1](http://arxiv.org/abs/2612.49664v1)
+
+## Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery
+- **ID**: arxiv_2612.49677v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49677v1](http://arxiv.org/abs/2612.49677v1)
+
+## Matched-Yield Comparisons of Small Language Models and Copy Scripts for Checkable Telemetry Anomaly Explanations
+- **ID**: arxiv_2612.49682v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.49682v1](http://arxiv.org/abs/2612.49682v1)
 

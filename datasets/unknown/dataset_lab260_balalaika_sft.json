@@ -9,7 +9,7 @@
   "private": false,
   "sha": "2a20ef4c08afe162b56b969a4ecf3ec6e51d43c2",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tBalalaika-SFT\n\t\n\nBalalaika-SFT pairs Russian speech with automatically generated transcripts for fine-tuning text-to-speech (TTS) and automatic speech recognition (ASR) models. The default configuration contains 18,645 hours of audio across 8.65 million recordings, including podcasts, webinars and audiobooks.\nEach recording comes with a JSON file. Use restored_punctuation for the final transcript. Seven speech recognizers transcribe the audio independently. ROVER7 combines their… See the full description on the dataset page: https://huggingface.co/datasets/lab260/Balalaika-SFT.",
-  "downloads": 257618,
+  "downloads": 311078,
   "tags": [
     "task_categories:automatic-speech-recognition",
     "task_categories:text-to-speech",
