@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:44:02Z",
+  "generated_at": "2027-01-01T18:45:09Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -1627,6 +1627,16 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_banyohavlusu23_qwen4_35b_a3b_deepseek_v4_1_flash_coding_distilled_gguf",
+      "target_id": "hf_Jackrong_DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_banyohavlusu23_qwen4_35b_a3b_deepseek_v4_1_flash_coding_distilled_gguf",
+      "target_id": "hf_Qwen_Qwen4-35B-A3B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_banyohavlusu23_qwen4_35b_a3b_fable_5_coding_distilled_gguf",
       "target_id": "hf_DSFFGFG456_fable-5-coding-and-debugging-traces",
       "type": "trained_on"
@@ -2769,6 +2779,11 @@
     {
       "source_id": "model_brutalai_ergo_1_1t_uncensored_r1_gguf",
       "target_id": "hf_Amazon-FMR_Ergo",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_brutalai_qwen3_235b_a22b_abliterated_p5_gguf",
+      "target_id": "hf_brutalai_qwen3-235b-a22b-abliterated-p5",
       "type": "derived_from"
     },
     {
@@ -7434,6 +7449,11 @@
     {
       "source_id": "model_mmangkad_qwen3_6_35b_a3b_nvfp4",
       "target_id": "hf_Qwen_Qwen3.6-35B-A3B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_mmprotest_qwen4_35b_a3b_humanlike_chat_gguf",
+      "target_id": "hf_OpenUncensored_Qwen4-35B-A3B-Uncensored",
       "type": "derived_from"
     },
     {
@@ -13777,13 +13797,18 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_xylolabs_hy4_flash_uncensored_gguf",
+      "target_id": "hf_tencent_Hy4-flash",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_xylolabs_nemochonk_flash_422b_a24b_preview_gguf",
       "target_id": "hf_mistralai_NemoChonk-Flash-422B-A24B-Preview",
       "type": "derived_from"
     },
     {
       "source_id": "model_xylolabs_nemochonk_flash_422b_a24b_preview_uncensored_gguf",
-      "target_id": "hf_Xylolabs_NemoChonk-Flash-422B-A24B-Preview-Uncensored",
+      "target_id": "hf_mistralai_NemoChonk-Flash-422B-A24B-Preview",
       "type": "derived_from"
     },
     {
@@ -13798,7 +13823,7 @@
     },
     {
       "source_id": "model_xylolabs_nemochonk_nano_95b_a7b_preview_uncensored_gguf",
-      "target_id": "hf_Xylolabs_NemoChonk-Nano-95B-A7B-Preview-Uncensored",
+      "target_id": "hf_mistralai_NemoChonk-Nano-95B-A7B-Preview",
       "type": "derived_from"
     },
     {
@@ -13809,6 +13834,11 @@
     {
       "source_id": "model_xylolabs_ornith_1_5_9b_gguf",
       "target_id": "hf_ornith-ai_Ornith-1.5-9B",
+      "type": "derived_from"
+    },
+    {
+      "source_id": "model_xylolabs_phi_4_mini_reasoning_gguf",
+      "target_id": "hf_microsoft_Phi-4-mini-reasoning",
       "type": "derived_from"
     },
     {

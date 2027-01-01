@@ -9,7 +9,7 @@
   "private": false,
   "sha": "484f99d2cbc7a02ebe928c98eeb66821e863f926",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\t1-Minute OHLCV — U.S. Stock Market\n\t\n\n\n\nThis dataset contains one-minute open, high, low, close, and volume (OHLCV) bars for securities traded on the U.S. stock market. It covers January 1992 through March 2026 and contains 411 monthly Parquet files named ohlcv_YYYY-MM.parquet.\n\n\t\n\t\t\n\t\n\t\n\t\tData source and usage rights\n\t\n\nThe 411 monthly Parquet files come from mito0o852/OHLCV-1m, whose dataset card credits Finnhub as the original data provider. Please review Finnhub's Terms of… See the full description on the dataset page: https://huggingface.co/datasets/DissidentAI/OHLCV-1m-PARQUET_1992_2026_MARKET_DATA.",
-  "downloads": 274566,
+  "downloads": 305406,
   "tags": [
     "size_categories:1B<n<10B",
     "format:parquet",

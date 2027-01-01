@@ -5408,6 +5408,10 @@
 - **ID**: model_mudler_qwen3_5_35b_a3b_apex_gguf
 - **Source**: 
 
+## Mungert/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF
+- **ID**: model_mungert_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic_gguf
+- **Source**: 
+
 ## Mungert/DMind-3-GGUF
 - **ID**: model_mungert_dmind_3_gguf
 - **Source**: 
@@ -6094,6 +6098,10 @@
 
 ## openbmb/MiniCPM5-15B-A2.5B-MLX
 - **ID**: model_openbmb_minicpm5_15b_a2_5b_mlx
+- **Source**: 
+
+## openbmb/MiniCPM5-15B-A2.5B-Q3_gud-LCO-GGUF
+- **ID**: model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf
 - **Source**: 
 
 ## openbmb/MiniCPM5-1B

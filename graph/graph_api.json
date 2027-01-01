@@ -39631,7 +39631,7 @@
       "target": "2610.27621"
     }
   ],
-  "generated_at": "2027-01-01T10:42:52.343259+00:00",
+  "generated_at": "2027-01-01T18:44:20.379283+00:00",
   "generated_by": "AI Intelligence Archive",
   "generator_phase": "phase_5",
   "nodes": [
@@ -218837,6 +218837,11 @@
     },
     {
       "category": "models",
+      "id": "model_mungert_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic_gguf",
+      "label": "Mungert/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF"
+    },
+    {
+      "category": "models",
       "id": "model_mungert_dmind_3_gguf",
       "label": "Mungert/DMind-3-GGUF"
     },
@@ -219694,6 +219699,11 @@
       "category": "models",
       "id": "model_openbmb_minicpm5_15b_a2_5b_mlx",
       "label": "openbmb/MiniCPM5-15B-A2.5B-MLX"
+    },
+    {
+      "category": "models",
+      "id": "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
+      "label": "openbmb/MiniCPM5-15B-A2.5B-Q3_gud-LCO-GGUF"
     },
     {
       "category": "models",
@@ -523453,5 +523463,5 @@
   ],
   "schema_version": "1.0",
   "total_edges": 7926,
-  "total_nodes": 96763
+  "total_nodes": 96765
 }

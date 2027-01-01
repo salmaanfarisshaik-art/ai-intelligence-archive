@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 96763
+**Total Entities Tracked**: 96765
 
 ## Category Distribution
 
@@ -8,7 +8,7 @@
 - **prompts**: 27178
 - **instruction_tuning**: 21000
 - **datasets**: 3491
-- **models**: 2509
+- **models**: 2511
 - **cs.CV**: 2423
 - **news**: 1542
 - **cs.AI**: 1445
@@ -112,7 +112,7 @@
 ## Source Distribution
 
 - **Stanford Alpaca**: 52000
-- ****: 33178
+- ****: 33180
 - **ArXiv**: 7518
 - **Hugging Face**: 2041
 - **OpenAI Blog**: 1511
@@ -157,8 +157,8 @@
 ## Top Tags
 
 - **region:us**: 436
-- **library:datasets**: 138
-- **library:mlcroissant**: 138
+- **library:datasets**: 139
+- **library:mlcroissant**: 139
 - **modality:text**: 116
 - **text-generation**: 114
 - **language:en**: 108
@@ -170,7 +170,7 @@
 - **transformers**: 80
 - **format:parquet**: 69
 - **license:mit**: 65
-- **modality:image**: 49
+- **modality:image**: 50
 - **library:dask**: 45
 - **en**: 44
 - **task_categories:text-generation**: 44
@@ -178,7 +178,7 @@
 - **license:other**: 43
 - **text-generation-inference**: 41
 - **modality:tabular**: 39
-- **size_categories:n<1K**: 35
+- **size_categories:n<1K**: 36
 - **size_categories:10K<n<100K**: 33
 - **modality:video**: 32
 - **size_categories:100K<n<1M**: 32
@@ -199,9 +199,9 @@
 - **fp8**: 16
 - **license:odc-by**: 16
 - **size_categories:1K<n<10K**: 16
+- **modality:audio**: 15
 - **size_categories:100M<n<1B**: 15
 - **source_datasets:original**: 15
-- **modality:audio**: 14
 - **multilinguality:monolingual**: 14
 - **pytorch**: 14
 - **size_categories:10M<n<100M**: 14

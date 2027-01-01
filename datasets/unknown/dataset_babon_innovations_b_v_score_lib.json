@@ -1,0 +1,26 @@
+{
+  "_id": "6afefd26831d3264d5c78ad9",
+  "id": "Babon-Innovations-b-v/score-lib",
+  "author": "Babon-Innovations-b-v",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-12-03T17:29:40.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "b3f7fc8249d9ee2c5b5ca9e974130bc62e31d461",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tscore_lib: the blob store\n\t\n\nThe bytes of score_lib, a library of locked, reusable parts of SCORE worlds (models, surfaces, effects, lights,\nsounds, characters, kits, algorithms, layers and places, in OpenUSD). Each file is stored once under its own sha256,\nat blobs/<sha[:2]>/<sha>; this repository holds 25863 of them, 41.64 GiB.\nThe records, which say which entry holds which file under which name and where each came from, are in git at… See the full description on the dataset page: https://huggingface.co/datasets/Babon-Innovations-b-v/score-lib.",
+  "downloads": 97056,
+  "tags": [
+    "license:mit",
+    "modality:3d",
+    "region:us",
+    "openusd",
+    "3d",
+    "procedural",
+    "simulation"
+  ],
+  "createdAt": "2026-11-19T13:44:06.000Z",
+  "key": "",
+  "unique_id": "dataset_babon_innovations_b_v_score_lib",
+  "schema_version": "1.0"
+}

@@ -912,6 +912,11 @@
       "score": 5.5
     },
     {
+      "entity_id": "dataset_neurodeskorg_nextbrain_omezarr",
+      "match_type": "exact",
+      "score": 5.0
+    },
+    {
       "entity_id": "hf_ds_677ff7222275f6f6a02bd0e9",
       "match_type": "exact",
       "score": 4.0
@@ -920,6 +925,11 @@
       "entity_id": "dataset_nakas_nbm_conus_analysis",
       "match_type": "exact",
       "score": 3.5
+    },
+    {
+      "entity_id": "dataset_chrimerss_inunda_portfolio",
+      "match_type": "exact",
+      "score": 2.5
     },
     {
       "entity_id": "dataset_e4drr_gik_ecmwf_par",
@@ -3901,6 +3911,11 @@
     },
     {
       "entity_id": "model_facebook_xglm_564m",
+      "match_type": "exact",
+      "score": 1.5
+    },
+    {
+      "entity_id": "model_feng_ai_1022_qwen4_35b_a3b_uncensored_abliterated_nsfw_novel",
       "match_type": "exact",
       "score": 1.5
     },
@@ -6917,6 +6932,13 @@
     },
     {
       "entity_id": "alpaca_8835836133780038048",
+      "match_type": "exact",
+      "score": 1.0
+    }
+  ],
+  "zoology": [
+    {
+      "entity_id": "dataset_umeshtharukamalaviarachchi_bio_datasets_1m",
       "match_type": "exact",
       "score": 1.0
     }

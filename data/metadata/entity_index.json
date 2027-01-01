@@ -389040,7 +389040,13 @@
     "category": "dataset",
     "source": "HuggingFace Datasets",
     "tags": [
-      "region:us"
+      "library:datasets",
+      "library:mlcroissant",
+      "modality:audio",
+      "modality:document",
+      "modality:image",
+      "region:us",
+      "size_categories:n<1K"
     ],
     "links": {
       "related_models": [],
@@ -420271,6 +420277,16 @@
     "local_path": "models/mudler/model_mudler_qwen3_5_35b_a3b_apex_gguf.json"
   },
   {
+    "id": "model_mungert_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic_gguf",
+    "title": "Mungert/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/mungert/model_mungert_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic_gguf.json"
+  },
+  {
     "id": "model_mungert_dmind_3_gguf",
     "title": "Mungert/DMind-3-GGUF",
     "category": "models",
@@ -421989,6 +422005,16 @@
     "links": {},
     "source_url": "",
     "local_path": "models/openbmb/model_openbmb_minicpm5_15b_a2_5b_mlx.json"
+  },
+  {
+    "id": "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
+    "title": "openbmb/MiniCPM5-15B-A2.5B-Q3_gud-LCO-GGUF",
+    "category": "models",
+    "source": "",
+    "tags": [],
+    "links": {},
+    "source_url": "",
+    "local_path": "models/openbmb/model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf.json"
   },
   {
     "id": "model_openbmb_minicpm5_1b",

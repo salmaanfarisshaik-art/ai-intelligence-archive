@@ -1,0 +1,28 @@
+{
+  "_id": "6b0661bed002bae15fca4e0f",
+  "id": "pointcept-bot/weatherbench2-1.0s",
+  "author": "pointcept-bot",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-11-25T04:55:21.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "45df919cf18e969ed01cbcdb59bc5c91b8ed8572",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tweatherbench2-1.0s\n\t\n\nERA5 reanalysis states every 6 hours from 1979-01-01T00:00:00 to 2021-01-10T18:00:00 UTC (61404\nstates) on the 1 degree equiangular grid with poles (360 x 181 = 65,160 points). The values are point values: every\n4th latitude and longitude of WeatherBench 2's 0.25 degree ERA5 store, not the conservative 1 degree regridding\nWeatherBench 2 also offers. One file per state, plus one file of constants, in the safetensors format.\nThis is a derived copy prepared for… See the full description on the dataset page: https://huggingface.co/datasets/pointcept-bot/weatherbench2-1.0s.",
+  "downloads": 113770,
+  "tags": [
+    "license:other",
+    "size_categories:10K<n<100K",
+    "arxiv:2308.15560",
+    "region:us",
+    "weather",
+    "climate",
+    "era5",
+    "reanalysis",
+    "safetensors"
+  ],
+  "createdAt": "2026-11-25T04:19:10.000Z",
+  "key": "",
+  "unique_id": "dataset_pointcept_bot_weatherbench2_1_0s",
+  "schema_version": "1.0"
+}
