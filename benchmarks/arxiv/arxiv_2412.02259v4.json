@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2412.02259v4",
+  "schema_version": "1.0",
+  "name": "VideoGen-of-Thought: Step-by-step generating multi-shot video with minimal manual intervention",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2412.02259v4",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2412.02259v4",
+    "updated": "2026-12-31T18:30:43Z",
+    "published": "2024-12-03T08:33:50Z",
+    "title": "VideoGen-of-Thought: Step-by-step generating multi-shot video with minimal manual intervention",
+    "summary": "Current video generation models excel at short clips but fail to produce cohesive multi-shot narratives due to disjointed visual dynamics and fractured storylines. Existing solutions either rely on extensive manual scripting/editing or prioritize single-shot fidelity over cross-scene continuity, limiting their practicality for movie-like content. We introduce VideoGen-of-Thought (VGoT), a step-by-step framework that automates multi-shot video synthesis from a single sentence by systematically addressing three core challenges: (1) Narrative fragmentation: Existing methods lack structured storytelling. We propose dynamic storyline modeling, which turns the user prompt into concise shot drafts and then expands them into detailed specifications across five domains (character dynamics, background continuity, relationship evolution, camera movements, and HDR lighting) with self-validation to ensure logical progress. (2) Visual inconsistency: previous approaches struggle to maintain consistent appearance across shots. Our identity-aware cross-shot propagation builds identity-preserving portrait (IPP) tokens that keep character identity while allowing controlled trait changes (expressions, aging) required by the story. (3) Transition artifacts: Abrupt shot changes disrupt immersion. Our adjacent latent transition mechanisms implement boundary-aware reset strategies that process adjacent shots' features at transition points, enabling seamless visual flow while preserving narrative continuity. Combined in a training-free pipeline, VGoT surpasses strong baselines by 20.4\\% in within-shot face consistency and 17.4\\% in style consistency, while requiring 10x fewer manual adjustments. VGoT bridges the gap between raw visual synthesis and director-level storytelling for automated multi-shot video generation.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2027-01-01T10:42:35Z",
+  "last_updated": "2026-12-31T18:30:43Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2412.02259v4"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

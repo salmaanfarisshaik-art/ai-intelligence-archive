@@ -75,6 +75,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2412.05641v2](http://arxiv.org/abs/2412.05641v2)
 
+## Why Are Positional Encodings Nonessential for Deep Autoregressive Transformers? Revisiting a Petroglyph
+- **ID**: arxiv_2501.00659v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2501.00659v3](http://arxiv.org/abs/2501.00659v3)
+
 ## Cueless EEG imagined speech for subject identification: dataset and benchmarks
 - **ID**: arxiv_2501.09700v2
 - **Source**: ArXiv
@@ -605,6 +610,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.17121v5](http://arxiv.org/abs/2604.17121v5)
 
+## Nodes That Share Their Early Random-Walk Return Probabilities
+- **ID**: arxiv_2604.17324v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.17324v3](http://arxiv.org/abs/2604.17324v3)
+
 ## Reward Score Matching: Unifying Reward-based Fine-tuning for Flow and Diffusion Models
 - **ID**: arxiv_2604.17415v4
 - **Source**: ArXiv
@@ -979,6 +989,11 @@
 - **ID**: arxiv_2606.15912v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2606.15912v2](http://arxiv.org/abs/2606.15912v2)
+
+## On-Policy Distillation with Curriculum Turn-level Guidance for Multi-turn Agents
+- **ID**: arxiv_2606.15912v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2606.15912v4](http://arxiv.org/abs/2606.15912v4)
 
 ## Demystifying Variance in Circuit Discovery of LLMs
 - **ID**: arxiv_2606.16920v1
@@ -3255,10 +3270,20 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.37656v1](http://arxiv.org/abs/2610.37656v1)
 
+## Attention as Lattice Gauge Theory: Relations Interact Only Through Wilson Loops
+- **ID**: arxiv_2610.37656v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.37656v2](http://arxiv.org/abs/2610.37656v2)
+
 ## Heads of Security: Learned Attention Gates Improve Prompt Injection Robustness
 - **ID**: arxiv_2610.37657v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2610.37657v1](http://arxiv.org/abs/2610.37657v1)
+
+## Learning Without Clocks: Tie-Invariant Networks with Minimal State for Event Order
+- **ID**: arxiv_2610.37823v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2610.37823v3](http://arxiv.org/abs/2610.37823v3)
 
 ## The Role of Quantization in Loss Spikes
 - **ID**: arxiv_2610.38277v2
@@ -4360,6 +4385,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.41432v1](http://arxiv.org/abs/2612.41432v1)
 
+## Auxiliary Tasks Determine the Retention of Learned Rules under Shortcut Learning
+- **ID**: arxiv_2612.42114v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.42114v2](http://arxiv.org/abs/2612.42114v2)
+
 ## 0xReviewer: Invocation-Grounded Review of Claim Execution Mismatch
 - **ID**: arxiv_2612.43479v1
 - **Source**: ArXiv
@@ -4464,4 +4494,29 @@
 - **ID**: arxiv_2612.49148v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.49148v1](http://arxiv.org/abs/2612.49148v1)
+
+## Understanding the Principles and Techniques of Efficient LLM Inference
+- **ID**: arxiv_2612.51084v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51084v1](http://arxiv.org/abs/2612.51084v1)
+
+## Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory
+- **ID**: arxiv_2612.51103v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51103v1](http://arxiv.org/abs/2612.51103v1)
+
+## Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading
+- **ID**: arxiv_2612.51113v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51113v1](http://arxiv.org/abs/2612.51113v1)
+
+## Modeling Longitudinal Patient States with an EHR World Model
+- **ID**: arxiv_2612.51114v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51114v1](http://arxiv.org/abs/2612.51114v1)
+
+## Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning
+- **ID**: arxiv_2612.51130v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51130v1](http://arxiv.org/abs/2612.51130v1)
 

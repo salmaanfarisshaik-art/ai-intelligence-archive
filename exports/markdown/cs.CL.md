@@ -840,6 +840,16 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.22678v2](http://arxiv.org/abs/2604.22678v2)
 
+## The Worst-Case Expected Cost of Asking Language Models in Sequence
+- **ID**: arxiv_2604.23577v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.23577v2](http://arxiv.org/abs/2604.23577v2)
+
+## Exceptions to Exceptions: How Deep Must a Rule Be Read?
+- **ID**: arxiv_2604.23585v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.23585v2](http://arxiv.org/abs/2604.23585v2)
+
 ## Multimodal QUD: Inquisitive Questions from Scientific Figures
 - **ID**: arxiv_2604.23733v2
 - **Source**: ArXiv
@@ -1639,6 +1649,11 @@
 - **ID**: arxiv_2607.05364v4
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.05364v4](http://arxiv.org/abs/2607.05364v4)
+
+## Where to cut, how deep: BPE and Unigram-LM on chemistry SMILES
+- **ID**: arxiv_2607.05691v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2607.05691v2](http://arxiv.org/abs/2607.05691v2)
 
 ## DynaKRAG: A Unified Framework for Learnable Evidence Control in Multi-Hop Retrieval-Augmented Generation
 - **ID**: arxiv_2607.06507v4
@@ -6500,6 +6515,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.30247v2](http://arxiv.org/abs/2612.30247v2)
 
+## Can large language models assess how well behaviour change techniques are delivered? Proof-of-concept study of exercise coaching transcripts
+- **ID**: arxiv_2612.30902v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.30902v2](http://arxiv.org/abs/2612.30902v2)
+
 ## Villanova-2B: European Open Multilingual and Multimodal Language Models
 - **ID**: arxiv_2612.31152v1
 - **Source**: ArXiv
@@ -6624,6 +6644,11 @@
 - **ID**: arxiv_2612.39766v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.39766v1](http://arxiv.org/abs/2612.39766v1)
+
+## Deslopper
+- **ID**: arxiv_2612.41139v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.41139v2](http://arxiv.org/abs/2612.41139v2)
 
 ## Who Promised What? Role Binding in Three-Bit Messages
 - **ID**: arxiv_2612.41211v3
@@ -6760,6 +6785,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.47105v1](http://arxiv.org/abs/2612.47105v1)
 
+## What Survives Learned Censorship? Recovering Prior Associations After Refusal and Factual Replacement
+- **ID**: arxiv_2612.48449v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.48449v2](http://arxiv.org/abs/2612.48449v2)
+
 ## Reprise: Adapting Post-Trained Reasoning Language Models for Looping
 - **ID**: arxiv_2612.48999v1
 - **Source**: ArXiv
@@ -6824,4 +6854,24 @@
 - **ID**: arxiv_2612.49682v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.49682v1](http://arxiv.org/abs/2612.49682v1)
+
+## PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments
+- **ID**: arxiv_2612.51073v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51073v1](http://arxiv.org/abs/2612.51073v1)
+
+## When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas
+- **ID**: arxiv_2612.51079v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51079v1](http://arxiv.org/abs/2612.51079v1)
+
+## Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer
+- **ID**: arxiv_2612.51096v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51096v1](http://arxiv.org/abs/2612.51096v1)
+
+## Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning
+- **ID**: arxiv_2612.51117v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51117v1](http://arxiv.org/abs/2612.51117v1)
 

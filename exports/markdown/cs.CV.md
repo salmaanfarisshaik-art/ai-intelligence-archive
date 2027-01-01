@@ -95,6 +95,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2411.19537v4](http://arxiv.org/abs/2411.19537v4)
 
+## VideoGen-of-Thought: Step-by-step generating multi-shot video with minimal manual intervention
+- **ID**: arxiv_2412.02259v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2412.02259v4](http://arxiv.org/abs/2412.02259v4)
+
 ## Copy-Move Forgery Detection and Question Answering for Remote Sensing Image
 - **ID**: arxiv_2412.02575v3
 - **Source**: ArXiv
@@ -294,6 +299,11 @@
 - **ID**: arxiv_2506.10226v3
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2506.10226v3](http://arxiv.org/abs/2506.10226v3)
+
+## Uncertainty-Masked Bernoulli Diffusion for Camouflaged Object Detection Refinement
+- **ID**: arxiv_2506.10712v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2506.10712v3](http://arxiv.org/abs/2506.10712v3)
 
 ## CreatiPoster: Towards Editable and Controllable Multi-Layer Graphic Design Generation
 - **ID**: arxiv_2506.10890v2
@@ -5074,6 +5084,11 @@
 - **ID**: arxiv_2609.08345v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.08345v2](http://arxiv.org/abs/2609.08345v2)
+
+## Confident but Narrow: Viewpoint Bias in Pseudo-Label Selection for Overhead CCTV Crosswalk Segmentation
+- **ID**: arxiv_2609.08914v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.08914v3](http://arxiv.org/abs/2609.08914v3)
 
 ## "World Knowledge" in the Weights: Reading Concept Circuits of Vision Transformers
 - **ID**: arxiv_2609.09055v1
@@ -11335,6 +11350,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.31303v1](http://arxiv.org/abs/2612.31303v1)
 
+## FennecLens: Open Estimation of Age, Sex, Height and Weight from CT
+- **ID**: arxiv_2612.31303v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.31303v2](http://arxiv.org/abs/2612.31303v2)
+
 ## FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires
 - **ID**: arxiv_2612.31316v1
 - **Source**: ArXiv
@@ -11945,6 +11965,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.47191v1](http://arxiv.org/abs/2612.47191v1)
 
+## Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery
+- **ID**: arxiv_2612.48949v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.48949v2](http://arxiv.org/abs/2612.48949v2)
+
 ## Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View
 - **ID**: arxiv_2612.48975v1
 - **Source**: ArXiv
@@ -12054,4 +12079,39 @@
 - **ID**: arxiv_2612.49669v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.49669v1](http://arxiv.org/abs/2612.49669v1)
+
+## ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality
+- **ID**: arxiv_2612.51029v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51029v1](http://arxiv.org/abs/2612.51029v1)
+
+## Post-Training Compression of Triangle Splatting with Geometry-Guided Appearance Coding
+- **ID**: arxiv_2612.51081v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51081v1](http://arxiv.org/abs/2612.51081v1)
+
+## LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models
+- **ID**: arxiv_2612.51122v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51122v1](http://arxiv.org/abs/2612.51122v1)
+
+## LEGO SAM: Segment Any LEGO Model through Chain of Disassembly
+- **ID**: arxiv_2612.51139v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51139v1](http://arxiv.org/abs/2612.51139v1)
+
+## Clio: Long Video Generation with Memory Caching
+- **ID**: arxiv_2612.51179v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51179v1](http://arxiv.org/abs/2612.51179v1)
+
+## WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene
+- **ID**: arxiv_2612.51197v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51197v1](http://arxiv.org/abs/2612.51197v1)
+
+## FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins
+- **ID**: arxiv_2612.51199v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51199v1](http://arxiv.org/abs/2612.51199v1)
 

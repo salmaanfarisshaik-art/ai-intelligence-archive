@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.51081v1",
+  "schema_version": "1.0",
+  "name": "Post-Training Compression of Triangle Splatting with Geometry-Guided Appearance Coding",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.51081v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.51081v1",
+    "updated": "2026-12-31T18:27:18Z",
+    "published": "2026-12-31T18:27:18Z",
+    "title": "Post-Training Compression of Triangle Splatting with Geometry-Guided Appearance Coding",
+    "summary": "Triangle Splatting represents a scene with millions of triangles, and one trained model takes hundreds of megabytes. This paper proposes a codec that compresses a trained model without training images, cameras, or retraining. The geometry is coded first. The encoder and the decoder then build the same octree from the decoded triangles, and the appearance is transformed on this octree, which is never stored. On 13 scenes with one fixed setting, the files are on average 21.2 times smaller than the trained models, at a mean PSNR drop of 0.28 dB. At matched PSNR, the interpolated file sizes are on average 47.7% below those of our image-based JPEG XL baseline. Compared with GoDe, which removes triangles and needs the training images, our files are smaller on 4 scenes, those of GoDe are smaller on 4, and GoDe does not reach the target PSNR on 5. On average, a simpler hierarchical transform that pairs the triangles in Morton order retains 92% of the appearance saving of the octree, and its complete files are only 2.1% larger.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2027-01-01T10:42:35Z",
+  "last_updated": "2026-12-31T18:27:18Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.51081v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

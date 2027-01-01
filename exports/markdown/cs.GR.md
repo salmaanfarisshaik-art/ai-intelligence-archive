@@ -80,3 +80,13 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.27192v1](http://arxiv.org/abs/2612.27192v1)
 
+## PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting
+- **ID**: arxiv_2612.51054v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51054v1](http://arxiv.org/abs/2612.51054v1)
+
+## CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting
+- **ID**: arxiv_2612.51075v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51075v1](http://arxiv.org/abs/2612.51075v1)
+

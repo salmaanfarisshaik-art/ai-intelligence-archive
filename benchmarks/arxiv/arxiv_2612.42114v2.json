@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.42114v2",
+  "schema_version": "1.0",
+  "name": "Auxiliary Tasks Determine the Retention of Learned Rules under Shortcut Learning",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.42114v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.42114v2",
+    "updated": "2026-12-31T18:59:55Z",
+    "published": "2026-12-25T12:58:43Z",
+    "title": "Auxiliary Tasks Determine the Retention of Learned Rules under Shortcut Learning",
+    "summary": "A model can score perfectly on a task, pass a test of each part of the rule it learned for that task, and still lose the rule. Whether the rule survives depends on what the model's other tasks ask of it. We train small networks on a two-step rule, then let a shortcut predict every answer. Training on the task continues, with eight auxiliary questions added at each step. When four questions practice the first step and four practice the second step separately, both steps end above 90% and the rule falls to 41% in Transformers and 35% in feed-forward networks, where chance is 25%. When the inputs stay identical and the last four questions ask for the second step applied to the result of the first, the rule holds at 84% and 93%. Task accuracy ends at 100% in both conditions. Even without weight decay, an unrelated auxiliary task destroys the rule, practicing its first step delays the loss, and practicing both steps together keeps it at 78% and 93%. Pretrained language models follow the same pattern. Qwen3-0.6B and SmolLM2-360M learn to route reviews by praise or complaint, and then the store name gives the desk away while the models also learn to classify news. Routing accuracy reaches 100%. With an auxiliary task about something else, the rule falls to 53% and 58%, where chance is 50%. With one that only asks whether a review is praise or a complaint, it stays at 67% and 73%, while the models still judge nine reviews in ten correctly. When the rule is about food instead, the question that protects it changes too: asking about food now keeps more of the rule than asking whether the reviewer is happy, and for the praise rule the order is the reverse. Tests of the parts overstate what is left of the whole.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2027-01-01T10:42:35Z",
+  "last_updated": "2026-12-31T18:59:55Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.42114v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

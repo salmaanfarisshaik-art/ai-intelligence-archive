@@ -1340,6 +1340,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.16728v3](http://arxiv.org/abs/2611.16728v3)
 
+## EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming
+- **ID**: arxiv_2611.16728v4
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2611.16728v4](http://arxiv.org/abs/2611.16728v4)
+
 ## ProtoVis-Nav: Prototypical Visual Imagination for Visual-Spatial Aligned UAV Navigation
 - **ID**: arxiv_2611.17330v1
 - **Source**: ArXiv
@@ -1855,6 +1860,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.45884v1](http://arxiv.org/abs/2612.45884v1)
 
+## DuoRUA: Full-Duplex Human-Robot Interaction While Acting
+- **ID**: arxiv_2612.46803v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.46803v2](http://arxiv.org/abs/2612.46803v2)
+
 ## WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
 - **ID**: arxiv_2612.47164v1
 - **Source**: ArXiv
@@ -1869,4 +1879,14 @@
 - **ID**: arxiv_2612.49157v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.49157v1](http://arxiv.org/abs/2612.49157v1)
+
+## CFG-DAgger: Learning from Corrections, Steering Away from Mistakes
+- **ID**: arxiv_2612.51021v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51021v1](http://arxiv.org/abs/2612.51021v1)
+
+## Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents
+- **ID**: arxiv_2612.51095v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51095v1](http://arxiv.org/abs/2612.51095v1)
 

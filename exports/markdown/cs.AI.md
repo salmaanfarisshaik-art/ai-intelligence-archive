@@ -135,6 +135,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2509.22818v4](http://arxiv.org/abs/2509.22818v4)
 
+## PSG-Agent: Personalized Safety Guardrails for LLM-based Agents
+- **ID**: arxiv_2509.23614v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2509.23614v2](http://arxiv.org/abs/2509.23614v2)
+
 ## On The Statistical Limits of Self-Improving Agents
 - **ID**: arxiv_2510.04399v3
 - **Source**: ArXiv
@@ -504,6 +509,11 @@
 - **ID**: arxiv_2604.20779v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2604.20779v2](http://arxiv.org/abs/2604.20779v2)
+
+## Locating Errors in Tables Whose Entries and Totals May Both Be Wrong
+- **ID**: arxiv_2604.23588v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2604.23588v2](http://arxiv.org/abs/2604.23588v2)
 
 ## FAIR_XAI: Improving Multimodal Foundation Model Fairness via Explainability for Wellbeing Assessment
 - **ID**: arxiv_2604.23786v2
@@ -1759,6 +1769,11 @@
 - **ID**: arxiv_2607.29677v2
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2607.29677v2](http://arxiv.org/abs/2607.29677v2)
+
+## Toward Fine-Grained Forgetting:Attribute Unlearning for Multimodal Large Language Models
+- **ID**: arxiv_2608.01008v3
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2608.01008v3](http://arxiv.org/abs/2608.01008v3)
 
 ## MemSIF: From Structured Interactions to Dual-Track Fact Memory for LLM Agents
 - **ID**: arxiv_2608.01742v2
@@ -7179,4 +7194,34 @@
 - **ID**: arxiv_2612.49652v1
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2612.49652v1](http://arxiv.org/abs/2612.49652v1)
+
+## Peacodec: Automatic Compressor Discovery with AI
+- **ID**: arxiv_2612.51042v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51042v1](http://arxiv.org/abs/2612.51042v1)
+
+## Fighting Goodhart's Law: Measuring Generalization Surprise in AI
+- **ID**: arxiv_2612.51058v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51058v1](http://arxiv.org/abs/2612.51058v1)
+
+## Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms
+- **ID**: arxiv_2612.51061v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51061v1](http://arxiv.org/abs/2612.51061v1)
+
+## Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access
+- **ID**: arxiv_2612.51072v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51072v1](http://arxiv.org/abs/2612.51072v1)
+
+## Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts
+- **ID**: arxiv_2612.51092v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51092v1](http://arxiv.org/abs/2612.51092v1)
+
+## Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior
+- **ID**: arxiv_2612.51184v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51184v1](http://arxiv.org/abs/2612.51184v1)
 

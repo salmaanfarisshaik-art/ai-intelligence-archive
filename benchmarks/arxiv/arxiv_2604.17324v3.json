@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2604.17324v3",
+  "schema_version": "1.0",
+  "name": "Nodes That Share Their Early Random-Walk Return Probabilities",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2604.17324v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2604.17324v3",
+    "updated": "2026-12-31T18:48:32Z",
+    "published": "2026-04-19T08:33:48Z",
+    "title": "Nodes That Share Their Early Random-Walk Return Probabilities",
+    "summary": "A node in a network can be described by the probabilities that a random walk started there is back after one step, after two steps, and so on up to some limit. We ask what two nodes with exactly the same list have in common. Each network is finite, connected and undirected, has at least two nodes, and has no loops or repeated edges. Every step goes to a neighbor chosen uniformly at random. The two nodes may lie in different networks. If their lists agree up to two steps fewer than the combined number of nodes of both networks, their return probabilities agree at all later times. If neither network has an odd cycle, agreement up to four steps fewer than the combined number of nodes is enough when this number is even, and up to three steps fewer when it is odd. For a shorter common list, the absolute difference of the return probabilities stays within any given tolerance up to a step proportional to the square of the list length, where the factor depends only on the tolerance. If both networks have an odd cycle and their walks converge at least at a given geometric rate, the difference of the long-run shares of visits to the two nodes has a bound that decreases exponentially with the length of the list, at a speed that depends on the given rate.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2027-01-01T10:42:35Z",
+  "last_updated": "2026-12-31T18:48:32Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2604.17324v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

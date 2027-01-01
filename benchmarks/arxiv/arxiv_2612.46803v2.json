@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.46803v2",
+  "schema_version": "1.0",
+  "name": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.46803v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.RO",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.46803v2",
+    "updated": "2026-12-31T17:57:06Z",
+    "published": "2026-12-29T15:32:43Z",
+    "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
+    "summary": "Robot-use agents (RUAs), in which a vision-language model directly controls a robot, are quickly gaining attention. The latest full-duplex RUAs can listen while they move and respond to a new instruction right away. Yet the communication mostly runs one way: the person speaks, and the robot listens. The robot does not say what it is about to do, so the person often notices a mistake only when it is too late to correct it. What if the robot spoke up first? We explore this idea with DuoRUA, a full-duplex RUA that communicates proactively. DuoRUA turns a request into a list of steps and announces each step before carrying it out. Speaking, listening and moving run at the same time and share this list, so the person can cut in at any time. DuoRUA interprets a reply in the context of what it has just said, and updates only the step the person means while the rest of the task continues. Each step stays open to change until the robot grasps or releases an object. We evaluate DuoRUA with simulated people in the LIBERO and RoboTwin simulators. When the robot's first choice is wrong, announcing the next step raises on-time success from 67.8% to 85.8%. When the person changes the step in progress, announcements raise it from 37.5% to 86.0%.",
+    "primary_category": "cs.RO"
+  },
+  "retrieval_timestamp": "2027-01-01T10:42:35Z",
+  "last_updated": "2026-12-31T17:57:06Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.46803v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

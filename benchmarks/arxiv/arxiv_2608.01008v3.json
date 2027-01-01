@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2608.01008v3",
+  "schema_version": "1.0",
+  "name": "Toward Fine-Grained Forgetting:Attribute Unlearning for Multimodal Large Language Models",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2608.01008v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2608.01008v3",
+    "updated": "2026-12-31T18:42:52Z",
+    "published": "2026-08-02T05:23:44Z",
+    "title": "Toward Fine-Grained Forgetting:Attribute Unlearning for Multimodal Large Language Models",
+    "summary": "Multimodal large language models (MLLMs) can memorize and disclose sensitive identity information, yet existing unlearning benchmarks largely evaluate coarse profile-level deletion. Practical privacy requests are often finer grained: a model should suppress a designated attribute (e.g., a birthplace or birth date) while retaining non-sensitive facts about the same person. We formalize attribute-level MLLM unlearning and introduce AMU-Bench, a benchmark spanning long-text, numeric, and short-text targets across multiple forget ratios and task formats, supported by a 180-sample two-annotator quality audit (98.9% overall pass rate; 100.0% attribute isolation). Evaluating gradient-based baselines and multimodal neuron pruning (MANU) reveals that shared visual and identity cues entangle target and retained attributes, inducing unstable forgetting--retention trade-offs. We propose Retain-Aware Subspace Projection (RASP), a training-free unlearning framework that residualizes target features against same-identity retain centroids, selects top-m mid-layers via scale-invariant, retain-relative target energy without activation patching, and applies unconditional orthogonal projections. Across LLaVA-1.5-7B and Qwen2.5-VL-3B (5% forget), RASP lowers target cloze accuracy to 0.00%--4.00%, preserves strong same-profile utility, substantially reduces membership inference (MIA) AUC, and transfers to pure-text queries.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2027-01-01T10:42:35Z",
+  "last_updated": "2026-12-31T18:42:52Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2608.01008v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

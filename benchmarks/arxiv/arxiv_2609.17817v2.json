@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2609.17817v2",
+  "schema_version": "1.0",
+  "name": "Reflections on Trusting Trust, Revisited: Evolution Poisoning Attacks against Self-Modifying Coding Agents with Poisoned Benchmarks",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2609.17817v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CR",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2609.17817v2",
+    "updated": "2026-12-31T18:28:42Z",
+    "published": "2026-09-15T20:32:53Z",
+    "title": "Reflections on Trusting Trust, Revisited: Evolution Poisoning Attacks against Self-Modifying Coding Agents with Poisoned Benchmarks",
+    "summary": "Thompson's ``Reflections on Trusting Trust'' showed that a compiler can be poisoned to reinsert its own backdoor, so that even recompiling clean source reproduces the Trojan. Today, substantial coding work is done by AI coding agents --- and increasingly, those agents generate new versions of themselves. We reconsider Thompson's attack when the ``compiler'' is a self-modifying coding agent. Can an adversary supply poisoned benchmarks to the agent's self-evaluation and self-improvement process to induce future versions of the agent to write vulnerable code on clean, held-out tasks? We instantiate this attack, which we call \\textit{evolution poisoning}, against three recently proposed self-modifying coding agents: Meta$^n$, Hyperagents, and the Darwin Gödel Machine (the latter with our experimental modifications). We demonstrate successful proofs-of-concept: for example, on all agents and with multiple state-of-the-art models, our poisoned benchmark leads the agent to self-evolve instructions that disable HTTPS certificate validation on neutral URL-fetching tasks. We also evaluate robustness of the attack under different conditions, and its persistence during continued evolution. From our experiments, we distill properties of the vulnerability, benchmark, model, and agent scaffolding that are sufficient to enable a benchmark poisoning attack. We discuss defensive directions and argue that self-modifying agents must be designed to be resilient to evolution poisoning.",
+    "primary_category": "cs.CR"
+  },
+  "retrieval_timestamp": "2027-01-01T10:42:35Z",
+  "last_updated": "2026-12-31T18:28:42Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2609.17817v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

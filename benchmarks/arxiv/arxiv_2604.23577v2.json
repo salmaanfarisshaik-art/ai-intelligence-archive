@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2604.23577v2",
+  "schema_version": "1.0",
+  "name": "The Worst-Case Expected Cost of Asking Language Models in Sequence",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2604.23577v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2604.23577v2",
+    "updated": "2026-12-31T18:51:49Z",
+    "published": "2026-04-26T07:34:36Z",
+    "title": "The Worst-Case Expected Cost of Asking Language Models in Sequence",
+    "summary": "Several language models can be asked in turn until an error-free check accepts an answer or the chosen sequence ends. The expected cost depends on how often the models fail on the same question, which their separate success rates do not in general determine. We suppose that these rates are all that is known about the successes. Each model has a known positive price, the same for every question, and a known nonnegative loss is paid if no model asked solves the question. We study sequences that are fixed in advance for all questions, ask each model at most once and may be empty. We determine the exact range of the expected cost of every sequence. One pattern of failures gives every sequence its highest expected cost, called its guaranteed cost: a model solves every question that a model with an equal or lower success rate solves. Once the models are sorted, a known algorithm finds a sequence with the lowest guaranteed cost and rising success rates in linear time. If this sequence is not empty, we bound the share of questions that it can leave unsolved. The bound is the best possible one that uses only the number of its models and the ratio of its first price to the loss.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2027-01-01T10:42:35Z",
+  "last_updated": "2026-12-31T18:51:49Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2604.23577v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

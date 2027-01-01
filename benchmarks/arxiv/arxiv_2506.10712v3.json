@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2506.10712v3",
+  "schema_version": "1.0",
+  "name": "Uncertainty-Masked Bernoulli Diffusion for Camouflaged Object Detection Refinement",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2506.10712v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2506.10712v3",
+    "updated": "2026-12-31T18:04:36Z",
+    "published": "2025-06-12T14:02:18Z",
+    "title": "Uncertainty-Masked Bernoulli Diffusion for Camouflaged Object Detection Refinement",
+    "summary": "Camouflaged Object Detection (COD) presents inherent challenges due to the subtle visual differences between targets and their backgrounds. While existing methods have made notable progress, there remains significant potential for post-processing refinement that has yet to be fully explored. To address this limitation, we propose the Uncertainty-Masked Bernoulli Diffusion (UMBD) model, the first generative refinement framework specifically designed for COD. UMBD introduces an uncertainty-guided masking mechanism that selectively applies Bernoulli diffusion to residual regions with poor segmentation quality, enabling targeted refinement while preserving correctly segmented areas. To support this process, we design the Hybrid Uncertainty Quantification Network (HUQNet), which employs a multi-branch architecture and fuses uncertainty from multiple sources to improve estimation accuracy. This enables adaptive guidance during the generative sampling process. The proposed UMBD framework can be seamlessly integrated with a wide range of existing Encoder-Decoder-based COD models, combining their discriminative capabilities with the generative advantages of diffusion-based refinement. Extensive experiments across multiple COD benchmarks demonstrate consistent performance improvements, achieving average gains of 5.5% in MAE and 3.2% in weighted F-measure with only modest computational overhead.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2027-01-01T10:42:35Z",
+  "last_updated": "2026-12-31T18:04:36Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2506.10712v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

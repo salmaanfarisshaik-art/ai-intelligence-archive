@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.51179v1",
+  "schema_version": "1.0",
+  "name": "Clio: Long Video Generation with Memory Caching",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.51179v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.51179v1",
+    "updated": "2026-12-31T18:56:41Z",
+    "published": "2026-12-31T18:56:41Z",
+    "title": "Clio: Long Video Generation with Memory Caching",
+    "summary": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long durations remains difficult because full attention over the entire video history is prohibitively expensive. Recent approaches based on neural memories offer a more scalable alternative, yet they can still struggle to retain and reuse relevant information from earlier video segments, leading to degraded coherence over long horizons. Motivated by this gap, We present Clio, a scalable framework for long video generation that enhances neural memories with a caching mechanism. Clio caches compact representations of video context at segment boundaries and retrieves relevant cached memories when generating segments. By integrating these retrieved memories with the online memory state, the model reuses long-range information without attending to all past tokens. Combining local self-attention for short-range visual detail with cached neural memories for long-range consistency, Clio enables efficient long video generation while better preserving temporal and semantic coherence across distant scenes.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2027-01-01T10:42:35Z",
+  "last_updated": "2026-12-31T18:56:41Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.51179v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2609.08914v3",
+  "schema_version": "1.0",
+  "name": "Confident but Narrow: Viewpoint Bias in Pseudo-Label Selection for Overhead CCTV Crosswalk Segmentation",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2609.08914v3",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CV",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2609.08914v3",
+    "updated": "2026-12-31T18:47:43Z",
+    "published": "2026-09-08T15:43:58Z",
+    "title": "Confident but Narrow: Viewpoint Bias in Pseudo-Label Selection for Overhead CCTV Crosswalk Segmentation",
+    "summary": "Self-training extends a small labeled set with pseudo-labels, usually chosen by model confidence. We examine how this choice affects viewpoint coverage in crosswalk segmentation from fixed overhead CCTV cameras. A DeepLabV3-ResNet50 teacher trained on 201 annotated frames reaches 88.91% IoU on 40 validation frames. We use it to rank 5,926 unlabeled frames from 64 cameras by pixel certainty and a mask-area prior, and retain the top 1,000. The retained frames come from only 15 cameras, whereas a random sample of the same size would cover essentially all 64. Of the top 100 frames, 76 come from one camera. The selection also under-represents late-day scenes: within the 15 selected cameras, 27% of frames recorded from 17:00 onward are retained, compared with 73% of earlier frames. Evaluation on held-out pseudo-labels does not reveal this bias, since the student reaches 98.52% IoU against its teacher's masks. We relate the effect to the scoring function, propose two coverage measures that require no annotation, and formulate a camera-balanced selection rule for future evaluation.",
+    "primary_category": "cs.CV"
+  },
+  "retrieval_timestamp": "2027-01-01T10:42:35Z",
+  "last_updated": "2026-12-31T18:47:43Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2609.08914v3"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

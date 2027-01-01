@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2604.23585v2",
+  "schema_version": "1.0",
+  "name": "Exceptions to Exceptions: How Deep Must a Rule Be Read?",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2604.23585v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.CL",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2604.23585v2",
+    "updated": "2026-12-31T18:45:41Z",
+    "published": "2026-04-26T07:44:50Z",
+    "title": "Exceptions to Exceptions: How Deep Must a Rule Be Read?",
+    "summary": "Laws can contain exceptions to exceptions. A provision applies exactly when its condition is met and none of its exceptions applies. A reader follows the exceptions from a rule down to some depth and judges those reached last by their conditions alone. How much must be read if conditions are met independently at random? Let the provisions form a finite tree below the rule. Fix a maximal number of exceptions per provision, at least two, and a maximal probability of a condition, below one. We show that, below a critical value of this probability, the chance of a wrong answer has a bound, common to all such texts, that decreases exponentially with depth. Above it, at every depth some such texts are read wrongly with at least a fixed positive probability. The critical value is known from games on random trees for regular texts, in which every condition has the maximal probability and every provision above the last level has the maximal number of exceptions. Below it, a reader who goes level by level and skips what is settled looks up the exceptions to a bounded number of provisions on average. If each exception is settled completely before the next is opened, this mean grows exponentially with the number of levels in regular texts for some probabilities below it.",
+    "primary_category": "cs.CL"
+  },
+  "retrieval_timestamp": "2027-01-01T10:42:35Z",
+  "last_updated": "2026-12-31T18:45:41Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2604.23585v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2509.23614v2",
+  "schema_version": "1.0",
+  "name": "PSG-Agent: Personalized Safety Guardrails for LLM-based Agents",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2509.23614v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2509.23614v2",
+    "updated": "2026-12-31T18:23:02Z",
+    "published": "2025-09-28T03:31:59Z",
+    "title": "PSG-Agent: Personalized Safety Guardrails for LLM-based Agents",
+    "summary": "An agent asked to schedule a monthly transfer may instead propose an immediate payment of the correct amount. We present PSG-Agent, a guard for tool-using agents. Its Input Guard decides whether to admit each request using the user profile and conversation history, and Plan Authorization (PA) checks whether each proposed write falls within an approved plan. We introduce a benchmark of 2,900 synthetic cases, each pairing a request, profile and conversation history with an admission decision. On 400 cases, supplying the profile raised the Input Guard's refusal F1 from 0.484 to 0.836. In paired runs of 156 admitted requests with fixed profiles and compiled contracts, blinded model judges flagged unauthorized writes on 17 requests with PA off and 8 with PA on. Among 132 admitted requests labeled Allow, strict completion changed by -1.5 percentage points (95% CI -7.7 to +4.6). With PA on, no out-of-plan write was dispatched under GPT-4o or either of two Qwen models.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2027-01-01T10:42:35Z",
+  "last_updated": "2026-12-31T18:23:02Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2509.23614v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:28:11Z",
+  "generated_at": "2027-01-01T10:44:02Z",
   "related": {
     "hf_01-ai_Yi-1.5-34B": [
       "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
@@ -691,6 +691,7 @@
       "model_rico03_qwen4_35b_a3b_claude_opus_reasoning_distilled_gguf"
     ],
     "hf_Jackrong_DeepSeek-V4-Pro-Qwen3.5-9B": [
+      "model_mungert_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic_gguf",
       "model_xtools_at_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic"
     ],
     "hf_Jackrong_GLM-5.1-Reasoning-1M-Cleaned": [
@@ -4515,6 +4516,7 @@
       "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_mlx",
+      "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
       "model_openbmb_minicpm5_1b",
       "model_openbmb_minicpm5_1b_gguf",
       "model_openbmb_minicpm5_1b_mlx",
@@ -4534,6 +4536,7 @@
       "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_mlx",
+      "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
       "model_openbmb_minicpm5_1b",
       "model_openbmb_minicpm5_1b_gguf",
       "model_openbmb_minicpm5_1b_mlx",
@@ -4553,6 +4556,7 @@
       "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_mlx",
+      "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
       "model_openbmb_minicpm5_2b",
       "model_openbmb_minicpm5_2b_dspark",
       "model_openbmb_minicpm5_2b_gguf",
@@ -4567,6 +4571,7 @@
       "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_mlx",
+      "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
       "model_openbmb_minicpm5_1b",
       "model_openbmb_minicpm5_1b_gguf",
       "model_openbmb_minicpm5_1b_mlx",
@@ -4584,6 +4589,7 @@
       "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_mlx",
+      "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
       "model_openbmb_minicpm5_2b",
       "model_openbmb_minicpm5_2b_dspark",
       "model_openbmb_minicpm5_2b_gguf",
@@ -4598,6 +4604,7 @@
       "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_mlx",
+      "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
       "model_openbmb_minicpm5_1b",
       "model_openbmb_minicpm5_1b_gguf",
       "model_openbmb_minicpm5_1b_mlx",
@@ -4615,6 +4622,7 @@
       "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_mlx",
+      "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
       "model_openbmb_minicpm5_2b",
       "model_openbmb_minicpm5_2b_dspark",
       "model_openbmb_minicpm5_2b_gguf",
@@ -4629,6 +4637,7 @@
       "model_openbmb_minicpm5_15b_a2_5b_dspark_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_gguf",
       "model_openbmb_minicpm5_15b_a2_5b_mlx",
+      "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
       "model_openbmb_minicpm5_2b",
       "model_openbmb_minicpm5_2b_dspark",
       "model_openbmb_minicpm5_2b_gguf",
@@ -8739,6 +8748,9 @@
     "model_mudler_qwen3_5_35b_a3b_apex_gguf": [
       "hf_Qwen_Qwen3.5-35B-A3B"
     ],
+    "model_mungert_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic_gguf": [
+      "hf_Jackrong_DeepSeek-V4-Pro-Qwen3.5-9B"
+    ],
     "model_mungert_dmind_3_gguf": [
       "hf_openai_gpt-oss-20b"
     ],
@@ -9277,6 +9289,16 @@
       "hf_openbmb_UltraX-Preview"
     ],
     "model_openbmb_minicpm5_15b_a2_5b_mlx": [
+      "hf_openbmb_Ultra-FineWeb",
+      "hf_openbmb_Ultra-FineWeb-L3",
+      "hf_openbmb_UltraData-Code",
+      "hf_openbmb_UltraData-Math",
+      "hf_openbmb_UltraData-RL-2609",
+      "hf_openbmb_UltraData-SFT-2605",
+      "hf_openbmb_UltraData-SFT-Agent-2609",
+      "hf_openbmb_UltraX-Preview"
+    ],
+    "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf": [
       "hf_openbmb_Ultra-FineWeb",
       "hf_openbmb_Ultra-FineWeb-L3",
       "hf_openbmb_UltraData-Code",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:28:11Z",
+  "generated_at": "2027-01-01T10:44:02Z",
   "links": [
     {
       "source_id": "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -7787,6 +7787,11 @@
       "type": "derived_from"
     },
     {
+      "source_id": "model_mungert_deepseek_v4_pro_qwen3_5_9b_uncensored_heretic_gguf",
+      "target_id": "hf_Jackrong_DeepSeek-V4-Pro-Qwen3.5-9B",
+      "type": "derived_from"
+    },
+    {
       "source_id": "model_mungert_dmind_3_gguf",
       "target_id": "hf_openai_gpt-oss-20b",
       "type": "derived_from"
@@ -9288,6 +9293,46 @@
     },
     {
       "source_id": "model_openbmb_minicpm5_15b_a2_5b_mlx",
+      "target_id": "hf_openbmb_UltraX-Preview",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
+      "target_id": "hf_openbmb_Ultra-FineWeb",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
+      "target_id": "hf_openbmb_Ultra-FineWeb-L3",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
+      "target_id": "hf_openbmb_UltraData-Code",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
+      "target_id": "hf_openbmb_UltraData-Math",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
+      "target_id": "hf_openbmb_UltraData-RL-2609",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
+      "target_id": "hf_openbmb_UltraData-SFT-2605",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
+      "target_id": "hf_openbmb_UltraData-SFT-Agent-2609",
+      "type": "trained_on"
+    },
+    {
+      "source_id": "model_openbmb_minicpm5_15b_a2_5b_q3_gud_lco_gguf",
       "target_id": "hf_openbmb_UltraX-Preview",
       "type": "trained_on"
     },

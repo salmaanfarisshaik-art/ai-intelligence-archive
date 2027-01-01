@@ -14,10 +14,10 @@
     "author": "openalphalab",
     "disabled": false,
     "gated": false,
-    "lastModified": "2027-01-01T02:27:04.000Z",
+    "lastModified": "2027-01-01T10:42:06.000Z",
     "likes": 9,
     "private": false,
-    "sha": "1b0427fc283218cd1d3e6198675c66a861c1b2bf",
+    "sha": "13861058d158a94728dc707ff8353d7661e7173e",
     "description": "\n\t\n\t\t\n\t\n\t\n\t\tGDELT News Reconstructions\n\t\n\n\nContent: multilingual news text reconstructed from GDELT Web News NGrams 3.0, including Type 1 and Type 2.\nFormat: Zstandard-compressed Parquet only, with small manifests and a coverage checkpoint.\nColumns: date, language, source_url, text, observation_id, type, metadata.\nMetadata: source-file timestamp, source checksum and reconstruction diagnostics. Observation IDs are stable for the same source group. No country, publisher, author or external… See the full description on the dataset page: https://huggingface.co/datasets/openalphalab/gdelt-news.",
     "downloads": 1706418,
     "tags": [
@@ -34,8 +34,8 @@
     "createdAt": "2026-09-21T22:52:44.000Z",
     "key": ""
   },
-  "retrieval_timestamp": "2027-01-01T02:27:18.326627+00:00",
-  "last_updated": "2027-01-01T02:27:04.000Z",
+  "retrieval_timestamp": "2027-01-01T10:42:41.016268+00:00",
+  "last_updated": "2027-01-01T10:42:06.000Z",
   "links": {
     "related_models": [
       "datasets/openalphalab"

@@ -15,3 +15,8 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2611.05341v1](http://arxiv.org/abs/2611.05341v1)
 
+## Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)
+- **ID**: arxiv_2612.51173v1
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2612.51173v1](http://arxiv.org/abs/2612.51173v1)
+

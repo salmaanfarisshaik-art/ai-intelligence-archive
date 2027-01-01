@@ -460,6 +460,11 @@
 - **Source**: ArXiv
 - **URL**: [http://arxiv.org/abs/2609.15939v1](http://arxiv.org/abs/2609.15939v1)
 
+## Reflections on Trusting Trust, Revisited: Evolution Poisoning Attacks against Self-Modifying Coding Agents with Poisoned Benchmarks
+- **ID**: arxiv_2609.17817v2
+- **Source**: ArXiv
+- **URL**: [http://arxiv.org/abs/2609.17817v2](http://arxiv.org/abs/2609.17817v2)
+
 ## ASLEval: Measuring Privacy Exposure Displacement in LLM Agent Sessions
 - **ID**: arxiv_2609.18864v1
 - **Source**: ArXiv

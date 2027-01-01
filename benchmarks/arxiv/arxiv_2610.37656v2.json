@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2610.37656v2",
+  "schema_version": "1.0",
+  "name": "Attention as Lattice Gauge Theory: Relations Interact Only Through Wilson Loops",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2610.37656v2",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.LG",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2610.37656v2",
+    "updated": "2026-12-31T18:14:12Z",
+    "published": "2026-10-27T17:58:48Z",
+    "title": "Attention as Lattice Gauge Theory: Relations Interact Only Through Wilson Loops",
+    "summary": "Relations compose through the entity they share: Alice is Bob's mother and Bob is Carol's father, so Alice is Carol's grandmother. The order matters, since a father's mother is not a mother's father, and checking a composed relation entails closing a loop. We ask what follows when each entity's coordinate axes may be changed independently by an orthogonal transformation (per-entity frame freedom) and the relation maps are orthogonal. Gauge fixing gives three answers. Relations that share no cycle cannot interact through their maps alone. The only invariant score of a triangle is a class function of its holonomy $H=T_{ij}T_{jk}T_{ki}$, a function of its Wilson loops $\\mathrm{tr}\\,H^r$. And every continuous equivariant update of an edge is $U=Ψ(H)T_{ij}$ with $Ψ$ conjugation-equivariant: the symmetry fixes the form and leaves only its coefficient functions to be chosen or learned. Three communities hold pieces of this form. Rotation-based knowledge-graph embeddings are its commuting sector; AlphaFold's triangle update and the Edge Transformer have its shape (an edge updated through a third vertex) without its constraints; lattice QCD builds it equivariantly. We instantiate this family as holonomy attention. Without training, it infers unobserved $S_4$ relations at 0.886 accuracy with a fifth of the observations corrupted, where any commuting-representation readout is capped at 0.083. Its loop score flags corrupted triangles at AUC 0.99 where a commuting score is capped at 0.76. On $SO(3)$, a 2,572-parameter constrained update trained on 200 graphs reaches $17.3^\\circ$ error versus $28.6^\\circ$ for an unconstrained triangular model with sixty times the parameters ($16.9^\\circ$ versus $24.2^\\circ$ at 5,000 graphs), and survives a frame-distribution shift that the latter does not ($17^\\circ$ versus $115^\\circ$). How relations compose is forced; what remains is learning the operators.",
+    "primary_category": "cs.LG"
+  },
+  "retrieval_timestamp": "2027-01-01T10:42:35Z",
+  "last_updated": "2026-12-31T18:14:12Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2610.37656v2"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

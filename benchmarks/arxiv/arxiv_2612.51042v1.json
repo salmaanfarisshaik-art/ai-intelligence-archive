@@ -1,0 +1,29 @@
+{
+  "unique_id": "arxiv_2612.51042v1",
+  "schema_version": "1.0",
+  "name": "Peacodec: Automatic Compressor Discovery with AI",
+  "model": "N/A",
+  "score": 0.0,
+  "source_url": "http://arxiv.org/abs/2612.51042v1",
+  "source_name": "ArXiv",
+  "source_type": "arxiv",
+  "category": "cs.AI",
+  "raw_payload": {
+    "id": "http://arxiv.org/abs/2612.51042v1",
+    "updated": "2026-12-31T18:08:57Z",
+    "published": "2026-12-31T18:08:57Z",
+    "title": "Peacodec: Automatic Compressor Discovery with AI",
+    "summary": "Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically discover compressors. Provided with representative data from a target modality, a rate-fidelity specification, and a time budget, Peacodec guides an agent to discover an expert-level compressor. The Multi-Session Recursive Self-Improvement (MS-RSI) workflow enables efficient accumulation of knowledge without ever-growing input context. Our evaluation spanning nine datasets, five rate-fidelity specifications, and four agents shows that Peacodec's best compressors outperform the strongest baseline on every task, in 3 h runs costing about $10 each. They reduce NMSE by 6.5-27.9 dB on sensing data and bitrate by 13.5-75.8% on scientific data, and surpass expert-designed media codecs such as JPEG XL and the Opus Audio Codec. We envision Peacodec helping researchers with future dataset exchange at scale, compressor design, and agent benchmarking. The code and website are at https://peacodec-site.pages.dev/.",
+    "primary_category": "cs.AI"
+  },
+  "retrieval_timestamp": "2027-01-01T10:42:35Z",
+  "last_updated": "2026-12-31T18:08:57Z",
+  "links": {
+    "related_models": [],
+    "related_papers": [
+      "2612.51042v1"
+    ],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}
