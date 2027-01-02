@@ -732,6 +732,10 @@
 - **ID**: model_bakon3_deepseek_v4_1_flash_1214_uncensored_radiance
 - **Source**: 
 
+## banyohavlusu23/Qwen4-35B-A3B-DeepSeek-V4.1-Flash-Coding-Distilled-GGUF
+- **ID**: model_banyohavlusu23_qwen4_35b_a3b_deepseek_v4_1_flash_coding_distilled_gguf
+- **Source**: 
+
 ## banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF
 - **ID**: model_banyohavlusu23_qwen4_35b_a3b_fable_5_coding_distilled_gguf
 - **Source**: 
@@ -1414,6 +1418,10 @@
 
 ## brutalai/ergo-1.1t-uncensored-r1-GGUF
 - **ID**: model_brutalai_ergo_1_1t_uncensored_r1_gguf
+- **Source**: 
+
+## brutalai/qwen3-235b-a22b-abliterated-p5-GGUF
+- **ID**: model_brutalai_qwen3_235b_a22b_abliterated_p5_gguf
 - **Source**: 
 
 ## BSC-LT/salamandra-7b-instruct
@@ -2570,6 +2578,10 @@
 
 ## Felladrin/Llama-160M-Chat-v1
 - **ID**: model_felladrin_llama_160m_chat_v1
+- **Source**: 
+
+## feng-ai-1022/Qwen4-35B-A3B-Uncensored-Abliterated-NSFW-Novel
+- **ID**: model_feng_ai_1022_qwen4_35b_a3b_uncensored_abliterated_nsfw_novel
 - **Source**: 
 
 ## FenomAI/Ornith-1.5-35B-A3B-NVFP4
@@ -5278,6 +5290,10 @@
 
 ## mmangkad/Qwen3.6-35B-A3B-NVFP4
 - **ID**: model_mmangkad_qwen3_6_35b_a3b_nvfp4
+- **Source**: 
+
+## mmprotest/Qwen4-35B-A3B-Humanlike-Chat-GGUF
+- **ID**: model_mmprotest_qwen4_35b_a3b_humanlike_chat_gguf
 - **Source**: 
 
 ## mobilint/Qwen3-VL-2B-Instruct
@@ -9752,6 +9768,10 @@
 - **ID**: model_xylolabs_glm_5_4_gguf
 - **Source**: 
 
+## Xylolabs/Hy4-flash-Uncensored-GGUF
+- **ID**: model_xylolabs_hy4_flash_uncensored_gguf
+- **Source**: 
+
 ## Xylolabs/NemoChonk-Flash-422B-A24B-Preview-GGUF
 - **ID**: model_xylolabs_nemochonk_flash_422b_a24b_preview_gguf
 - **Source**: 
@@ -9778,6 +9798,10 @@
 
 ## Xylolabs/Ornith-1.5-9B-GGUF
 - **ID**: model_xylolabs_ornith_1_5_9b_gguf
+- **Source**: 
+
+## Xylolabs/Phi-4-mini-reasoning-GGUF
+- **ID**: model_xylolabs_phi_4_mini_reasoning_gguf
 - **Source**: 
 
 ## Xylolabs/Qwen3.5-2B-GGUF

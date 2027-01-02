@@ -185,6 +185,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_adnanelassadi_openfoam_rebuild_tests
+- **Source**: 
+
+## 
 - **ID**: dataset_adollahamini1998_voxblink2_metadata
 - **Source**: 
 
@@ -1045,6 +1049,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_asimniaz_lmu_cuneimae_internal_benchmark
+- **Source**: 
+
+## 
 - **ID**: dataset_askhat777_quikstrike_data
 - **Source**: 
 
@@ -1309,6 +1317,14 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_axlote_mediaatlas_hydrus_originals_16
+- **Source**: 
+
+## 
+- **ID**: dataset_axlote_mediaatlas_hydrus_originals_19
+- **Source**: 
+
+## 
 - **ID**: dataset_axther_poketwo_spawn_images
 - **Source**: 
 
@@ -1342,6 +1358,10 @@
 
 ## 
 - **ID**: dataset_baber_piqa
+- **Source**: 
+
+## 
+- **ID**: dataset_babon_innovations_b_v_score_lib
 - **Source**: 
 
 ## 
@@ -1438,6 +1458,10 @@
 
 ## 
 - **ID**: dataset_bebhuvan1_sansad_corpus
+- **Source**: 
+
+## 
+- **ID**: dataset_bebhuvan_openindica
 - **Source**: 
 
 ## 
@@ -1849,6 +1873,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_bunqi_oanda_xcuusd_copper
+- **Source**: 
+
+## 
 - **ID**: dataset_burgediindeveltteibusgui_copyright_video_dataset
 - **Source**: 
 
@@ -1989,6 +2017,18 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_chahedicodelabs_m2tmnxslv
+- **Source**: 
+
+## 
+- **ID**: dataset_chahedicodelabs_m2tmnxslv_zarr
+- **Source**: 
+
+## 
+- **ID**: dataset_chainticks_perp_data
+- **Source**: 
+
+## 
 - **ID**: dataset_challenge_2026_challenge_data
 - **Source**: 
 
@@ -2110,6 +2150,10 @@
 
 ## 
 - **ID**: dataset_choucsan_mimo_claude_code_traces_1k
+- **Source**: 
+
+## 
+- **ID**: dataset_chrimerss_inunda_portfolio
 - **Source**: 
 
 ## 
@@ -2805,6 +2849,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_disguisequence_mediaatlas_hydrus_originals_17
+- **Source**: 
+
+## 
 - **ID**: dataset_dissidentai_ohlcv_1m_parquet_1992_2026_market_data
 - **Source**: 
 
@@ -3130,6 +3178,10 @@
 
 ## 
 - **ID**: dataset_enguyen_smollm_chunked
+- **Source**: 
+
+## 
+- **ID**: dataset_enronarchive_mail
 - **Source**: 
 
 ## 
@@ -4046,6 +4098,10 @@
 
 ## 
 - **ID**: dataset_gutoportelaa_dom_pi_pdfs_2025
+- **Source**: 
+
+## 
+- **ID**: dataset_gutoportelaa_segjusticidadania_pdfs
 - **Source**: 
 
 ## 
@@ -7037,6 +7093,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_justinsunyt_terminal_bench_2_leaderboard
+- **Source**: 
+
+## 
 - **ID**: dataset_jxcai_scale_hle_public_questions
 - **Source**: 
 
@@ -7169,6 +7229,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_khora_vie_khora_validation_data_public
+- **Source**: 
+
+## 
 - **ID**: dataset_khtao_openmind
 - **Source**: 
 
@@ -7278,6 +7342,10 @@
 
 ## 
 - **ID**: dataset_krox777_pdexplbench
+- **Source**: 
+
+## 
+- **ID**: dataset_ksokolovic_dec_pdfs
 - **Source**: 
 
 ## 
@@ -7421,6 +7489,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_layerdynamics_epstein_doj_files
+- **Source**: 
+
+## 
 - **ID**: dataset_lccshunli_mvbench
 - **Source**: 
 
@@ -7550,6 +7622,10 @@
 
 ## 
 - **ID**: dataset_lethuylinh2007_lethuylinh2007
+- **Source**: 
+
+## 
+- **ID**: dataset_letitiaaa_rxrxprofiler
 - **Source**: 
 
 ## 
@@ -9041,6 +9117,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_neurodeskorg_nextbrain_omezarr
+- **Source**: 
+
+## 
 - **ID**: dataset_neurodeskorg_webapps
 - **Source**: 
 
@@ -9514,6 +9594,10 @@
 
 ## 
 - **ID**: dataset_objearth_objearth_data
+- **Source**: 
+
+## 
+- **ID**: dataset_obswork_arxiv_ai_ml_100k_papers
 - **Source**: 
 
 ## 
@@ -10397,6 +10481,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_pointcept_bot_weatherbench2_1_0s
+- **Source**: 
+
+## 
 - **ID**: dataset_policyengine_populace_us
 - **Source**: 
 
@@ -10558,6 +10646,10 @@
 
 ## 
 - **ID**: dataset_ptb_text_only_ptb_text_only
+- **Source**: 
+
+## 
+- **ID**: dataset_publication_hub_publications
 - **Source**: 
 
 ## 
@@ -11265,6 +11357,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_sciencialab_mixed_article
+- **Source**: 
+
+## 
 - **ID**: dataset_scorpionjacketguy_physics_course_vids
 - **Source**: 
 
@@ -11714,6 +11810,10 @@
 
 ## 
 - **ID**: dataset_speedo0o_link
+- **Source**: 
+
+## 
+- **ID**: dataset_splitfnn_jepp_data
 - **Source**: 
 
 ## 
@@ -12649,6 +12749,10 @@
 - **Source**: 
 
 ## 
+- **ID**: dataset_umeshtharukamalaviarachchi_bio_datasets_1m
+- **Source**: 
+
+## 
 - **ID**: dataset_umtri_matpredict
 - **Source**: 
 
@@ -12674,6 +12778,10 @@
 
 ## 
 - **ID**: dataset_unitxt_data
+- **Source**: 
+
+## 
+- **ID**: dataset_unrn_ri_conicet
 - **Source**: 
 
 ## 
