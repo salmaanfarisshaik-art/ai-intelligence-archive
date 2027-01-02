@@ -1706,7 +1706,7 @@
 - **ID**: hf_ds_6a79b653bbedf556ad7b0f1d
 - **Source**: HuggingFace Datasets
 - **URL**: [https://huggingface.co/datasets/actiquest-dev/tarakanov-notes](https://huggingface.co/datasets/actiquest-dev/tarakanov-notes)
-- **Tags**: modality:audio, modality:document, modality:image, region:us
+- **Tags**: region:us
 
 ## ahnaftaz/locus-commit-pool-v1
 - **ID**: hf_ds_6a80b0577ce7785d1c42af57

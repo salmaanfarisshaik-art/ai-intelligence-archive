@@ -5,7 +5,7 @@
   "disabled": false,
   "gated": false,
   "lastModified": "2026-12-31T11:07:51.000Z",
-  "likes": 15,
+  "likes": 16,
   "private": false,
   "sha": "0f821611ad63892bfa2ecdd56b93e3e90e770b05",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tChina A-share Level 2 Trades\n\t\n\nCanonical Level 2 trade records for China A-shares, stored as one fact table.\n\n\t\n\t\t\n\t\n\t\n\t\tCoverage\n\t\n\n\nDate range: 2025-02-05 to 2026-12-31\nTrading days: 202\nRows: 29708697758\nParquet files: 1398\nCompressed local size: 240.62 GiB\n\n\n\t\n\t\t\n\t\n\t\n\t\tLayout\n\t\n\ndata/l2_trades/\n  trade_date=YYYY-MM-DD/\n    code_prefix=00/\n      part-00000.parquet\n\ncode_prefix is ticker[:2]. For example, 000001 -> 00, 300750 -> 30, 600519 -> 60, and 688981 -> 68.\nFiles are… See the full description on the dataset page: https://huggingface.co/datasets/phields/a-share-l2-trades.",
