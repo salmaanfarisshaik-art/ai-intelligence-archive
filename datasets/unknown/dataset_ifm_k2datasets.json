@@ -9,7 +9,7 @@
   "private": false,
   "sha": "17cd6d34bf7d2a5c68df74d3f5fc0b4d19c4bdf4",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tK2 Dataset Card\n\t\n\n\n\nThe following data mix was used to train K2 and achieve results in line with Llama 2 70B. \n\n\t\n\t\t\n\t\n\t\n\t\tDataset Details\n\t\n\nK2 was trained on 1.4T tokens across two stages. The data sources and data mix for each stage are listed below. \n\n\t\n\t\t\n\t\n\t\n\t\tDataset Description: Stage 1\n\t\n\n\n\n\n\t\n\t\t\nDataset\nStarting Tokens\nMultiplier\nTotal Tokens\n% of Total\n\n\n\t\t\ndm-math\n4.33B\n3x\n13B\n1%\n\n\npubmed-abstracts (from the Pile)\n4.77B\n3x\n14.3B\n1.1%\n\n\nuspto (from the Pile)\n4.77B\n3x… See the full description on the dataset page: https://huggingface.co/datasets/IFM/K2Datasets.",
-  "downloads": 88472,
+  "downloads": 90230,
   "tags": [
     "license:odc-by",
     "size_categories:100M<n<1B",

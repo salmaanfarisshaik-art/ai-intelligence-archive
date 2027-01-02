@@ -160766,6 +160766,11 @@
       "category": "text-generation"
     },
     {
+      "id": "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "label": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "category": "text-generation"
+    },
+    {
       "id": "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF",
       "label": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
       "category": "text-generation"
@@ -162906,6 +162911,11 @@
       "category": "text-generation"
     },
     {
+      "id": "hf_bartowski_Qwen4-35B-A3B-GGUF",
+      "label": "bartowski/Qwen4-35B-A3B-GGUF",
+      "category": "text-generation"
+    },
+    {
       "id": "hf_bartowski_SmolLM2-1.7B-Instruct-GGUF",
       "label": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
       "category": "text-generation"
@@ -164708,6 +164718,11 @@
     {
       "id": "hf_ds_6a6941268f214bd8f2a1221a",
       "label": "PNNL/NEPATEC3.0",
+      "category": "dataset"
+    },
+    {
+      "id": "hf_ds_6a6b7ce42ad8232fddf425c5",
+      "label": "danil-e/rlpinn-ablation-runs",
       "category": "dataset"
     },
     {
@@ -522765,6 +522780,11 @@
     {
       "source": "hf_ds_6a6941268f214bd8f2a1221a",
       "target": "datasets/PNNL",
+      "relationship": "related_models"
+    },
+    {
+      "source": "hf_ds_6a6b7ce42ad8232fddf425c5",
+      "target": "datasets/danil-e",
       "relationship": "related_models"
     },
     {

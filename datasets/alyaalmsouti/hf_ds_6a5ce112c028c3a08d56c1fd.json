@@ -3,7 +3,7 @@
   "schema_version": "1.0",
   "name": "alyaalmsouti/Pleural-Line-Segmentation-Masks",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tPleural-Line Masks with Stanford LUS Frames\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nThis dataset contains pleural-line masks and their corresponding lung-ultrasound frames for anatomy-guided video classification.\nThe mask set includes:\n\nmasks created by four human annotators via sam2 model point promting and video aggregation;\nmasks predicted by a U-Net and subsequently reviewed and validated; and\nthe metadata required to reproduce the training pipeline.\n\nThe ultrasound frames originate… See the full description on the dataset page: https://huggingface.co/datasets/alyaalmsouti/Pleural-Line-Segmentation-Masks.",
-  "size": "929959",
+  "size": "979059",
   "source_url": "https://huggingface.co/datasets/alyaalmsouti/Pleural-Line-Segmentation-Masks",
   "source_name": "HuggingFace Datasets",
   "source_type": "api",
@@ -19,7 +19,7 @@
     "private": false,
     "sha": "b7413dbb8a67a1b780fe9bb0c4032cd0822df533",
     "description": "\n\t\n\t\t\n\t\n\t\n\t\tPleural-Line Masks with Stanford LUS Frames\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nThis dataset contains pleural-line masks and their corresponding lung-ultrasound frames for anatomy-guided video classification.\nThe mask set includes:\n\nmasks created by four human annotators via sam2 model point promting and video aggregation;\nmasks predicted by a U-Net and subsequently reviewed and validated; and\nthe metadata required to reproduce the training pipeline.\n\nThe ultrasound frames originate… See the full description on the dataset page: https://huggingface.co/datasets/alyaalmsouti/Pleural-Line-Segmentation-Masks.",
-    "downloads": 929959,
+    "downloads": 979059,
     "tags": [
       "task_categories:image-segmentation",
       "task_categories:video-classification",
@@ -40,7 +40,7 @@
     "createdAt": "2026-07-19T14:37:06.000Z",
     "key": ""
   },
-  "retrieval_timestamp": "2027-01-01T18:44:11.087033+00:00",
+  "retrieval_timestamp": "2027-01-02T15:05:27.293357+00:00",
   "last_updated": "2026-07-21T15:31:56.000Z",
   "links": {
     "related_models": [

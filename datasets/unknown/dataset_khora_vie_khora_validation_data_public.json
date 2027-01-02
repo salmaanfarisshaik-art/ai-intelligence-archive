@@ -9,7 +9,7 @@
   "private": false,
   "sha": "f57600b76cd3fa3a40aff94ab8a36d4479de7856",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tKhora validation data (public)\n\t\n\nEgocentric video clips that Khora uses to test and train its AI layer. They come from two public datasets, EgoDex\nand EgoVerse. The in-house phone recordings are in a separate private dataset.\nThe folder layout matches data/raw/ in the Khora repos, so one download puts every file where the code expects it.\n\n\t\n\t\t\n\t\n\t\n\t\tWhat is in here\n\t\n\n\n\t\n\t\t\nFolder\nWhat it holds\nSize\n\n\n\t\t\negodex_lerobot/\nEgoDex test split, 52 tasks\n7.1 GB… See the full description on the dataset page: https://huggingface.co/datasets/khora-vie/khora-validation-data-public.",
-  "downloads": 117092,
+  "downloads": 117113,
   "tags": [
     "region:us",
     "egocentric-video",

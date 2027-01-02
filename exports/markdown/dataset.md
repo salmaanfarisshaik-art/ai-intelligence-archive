@@ -1672,6 +1672,12 @@
 - **URL**: [https://huggingface.co/datasets/PNNL/NEPATEC3.0](https://huggingface.co/datasets/PNNL/NEPATEC3.0)
 - **Tags**: environment, format:imagefolder, geoai, gis, language:en, library:datasets, library:mlcroissant, license:cc0-1.0, modality:image, nepa, permitting, region:us, size_categories:1K<n<10K, task_categories:image-classification, task_categories:text-classification, task_categories:text-generation
 
+## danil-e/rlpinn-ablation-runs
+- **ID**: hf_ds_6a6b7ce42ad8232fddf425c5
+- **Source**: HuggingFace Datasets
+- **URL**: [https://huggingface.co/datasets/danil-e/rlpinn-ablation-runs](https://huggingface.co/datasets/danil-e/rlpinn-ablation-runs)
+- **Tags**: ablation, format:imagefolder, library:datasets, library:mlcroissant, license:mit, modality:image, modality:text, pinn, region:us, reinforcement-learning, size_categories:10K<n<100K
+
 ## anilili/anilili-apk
 - **ID**: hf_ds_6a702b9b89beb4ee925c3e28
 - **Source**: HuggingFace Datasets

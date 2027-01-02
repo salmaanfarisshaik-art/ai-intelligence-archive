@@ -10,7 +10,7 @@
   "sha": "1ce71aa47b2ef72cda45cca1fa8a01803495d4dc",
   "citation": "@InProceedings{chalkidis-etal-2021-multieurlex,\n  author = {Chalkidis, Ilias\n                and Fergadiotis, Manos\n                and Androutsopoulos, Ion},\n  title = {MultiEURLEX -- A multi-lingual and multi-label legal document\n               classification dataset for zero-shot cross-lingual transfer},\n  booktitle = {Proceedings of the 2021 Conference on Empirical Methods\n               in Natural Language Processing},\n  year = {2021},\n  publisher = {Association for Computational Linguistics},\n  location = {Punta Cana, Dominican Republic},\n}",
   "description": "MultiEURLEX comprises 65k EU laws in 23 official EU languages (some low-ish resource).\nEach EU law has been annotated with EUROVOC concepts (labels) by the Publication Office of EU.\nAs with the English EURLEX, the goal is to predict the relevant EUROVOC concepts (labels);\nthis is multi-label classification task (given the text, predict multiple labels).",
-  "downloads": 144207,
+  "downloads": 153667,
   "tags": [
     "region:us"
   ],

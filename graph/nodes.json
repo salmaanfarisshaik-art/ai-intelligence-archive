@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:30:32.295540+00:00",
+  "generated_at": "2027-01-02T15:05:36.353927+00:00",
   "generated_by": "AI Intelligence Archive",
   "generator_phase": "phase_5",
   "nodes": [
@@ -160770,6 +160770,11 @@
     },
     {
       "category": "text-generation",
+      "id": "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "label": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF"
+    },
+    {
+      "category": "text-generation",
       "id": "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF",
       "label": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF"
     },
@@ -162910,6 +162915,11 @@
     },
     {
       "category": "text-generation",
+      "id": "hf_bartowski_Qwen4-35B-A3B-GGUF",
+      "label": "bartowski/Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "category": "text-generation",
       "id": "hf_bartowski_SmolLM2-1.7B-Instruct-GGUF",
       "label": "bartowski/SmolLM2-1.7B-Instruct-GGUF"
     },
@@ -164712,6 +164722,11 @@
       "category": "dataset",
       "id": "hf_ds_6a6941268f214bd8f2a1221a",
       "label": "PNNL/NEPATEC3.0"
+    },
+    {
+      "category": "dataset",
+      "id": "hf_ds_6a6b7ce42ad8232fddf425c5",
+      "label": "danil-e/rlpinn-ablation-runs"
     },
     {
       "category": "dataset",
@@ -483995,5 +484010,5 @@
     }
   ],
   "schema_version": "1.0",
-  "total_nodes": 96798
+  "total_nodes": 96801
 }

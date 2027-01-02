@@ -9,7 +9,7 @@
   "private": false,
   "sha": "7a36cb2f360a39ad71411342631321efff51f793",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\t🧬 Bio Datasets 1M\n\t\n\nOpen collection of up to 1,000,000 synthetic biology datasets for students worldwide.\nAuto-updated every 5 minutes from GitHub: https://github.com/umeshtharukaofficial/bio-datasets-1M\n\n\t\n\t\t\n\t\n\t\n\t\tCategories\n\t\n\nGenomics · Proteomics · Ecology · Microbiology · Botany · Zoology · Cell Biology · Neuroscience · Biochemistry · Bioinformatics\n\n\t\n\t\t\n\t\n\t\n\t\tLoad in Python\n\t\n\nfrom huggingface_hub import hf_hub_download\nimport pandas as pd\n\npath = hf_hub_download(… See the full description on the dataset page: https://huggingface.co/datasets/umeshtharukamalaviarachchi/bio-datasets-1M.",
-  "downloads": 97418,
+  "downloads": 97872,
   "tags": [
     "task_categories:tabular-classification",
     "task_categories:tabular-regression",

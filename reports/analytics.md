@@ -1,6 +1,6 @@
 # AI Ecosystem Analytics
 
-**Total Entities Tracked**: 96798
+**Total Entities Tracked**: 96801
 
 ## Category Distribution
 
@@ -13,8 +13,8 @@
 - **news**: 1542
 - **cs.AI**: 1445
 - **cs.CL**: 1375
-- **dataset**: 1324
-- **text-generation**: 1033
+- **dataset**: 1325
+- **text-generation**: 1035
 - **cs.LG**: 904
 - **cs.RO**: 378
 - **cs.CR**: 165
@@ -114,9 +114,9 @@
 - **Stanford Alpaca**: 52000
 - ****: 33213
 - **ArXiv**: 7518
-- **Hugging Face**: 2041
+- **Hugging Face**: 2043
 - **OpenAI Blog**: 1511
-- **HuggingFace Datasets**: 324
+- **HuggingFace Datasets**: 325
 - **GitHub Trending**: 60
 - **BAIR Blog**: 31
 - **Backend**: 10
@@ -156,21 +156,21 @@
 
 ## Top Tags
 
-- **region:us**: 436
-- **library:datasets**: 138
-- **library:mlcroissant**: 138
-- **modality:text**: 116
-- **text-generation**: 114
+- **region:us**: 439
+- **library:datasets**: 139
+- **library:mlcroissant**: 139
+- **modality:text**: 117
+- **text-generation**: 116
 - **language:en**: 108
-- **license:apache-2.0**: 101
-- **endpoints_compatible**: 95
-- **conversational**: 92
+- **license:apache-2.0**: 102
+- **endpoints_compatible**: 96
+- **conversational**: 93
 - **library:polars**: 87
 - **safetensors**: 83
 - **transformers**: 80
 - **format:parquet**: 69
-- **license:mit**: 65
-- **modality:image**: 49
+- **license:mit**: 67
+- **modality:image**: 50
 - **library:dask**: 45
 - **en**: 44
 - **task_categories:text-generation**: 44
@@ -179,20 +179,20 @@
 - **text-generation-inference**: 41
 - **modality:tabular**: 39
 - **size_categories:n<1K**: 35
-- **size_categories:10K<n<100K**: 33
+- **size_categories:10K<n<100K**: 34
+- **gguf**: 33
 - **modality:video**: 32
 - **size_categories:100K<n<1M**: 32
 - **deploy:sagemaker**: 31
-- **gguf**: 31
 - **license:cc-by-4.0**: 31
 - **deploy:azure**: 30
 - **eval-results**: 30
 - **enterprise**: 25
 - **qwen3**: 23
 - **task_categories:robotics**: 23
+- **format:imagefolder**: 19
 - **size_categories:1M<n<10M**: 19
 - **arxiv:2505.09388**: 18
-- **format:imagefolder**: 18
 - **robotics**: 18
 - **language:zh**: 17
 - **api**: 16
@@ -201,8 +201,8 @@
 - **size_categories:1K<n<10K**: 16
 - **size_categories:100M<n<1B**: 15
 - **source_datasets:original**: 15
+- **imatrix**: 14
 - **modality:audio**: 14
 - **multilinguality:monolingual**: 14
 - **pytorch**: 14
 - **size_categories:10M<n<100M**: 14
-- **format:json**: 13

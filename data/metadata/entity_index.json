@@ -374730,6 +374730,36 @@
     "local_path": "models/applied-innovation-center/hf_Applied-Innovation-Center_Karnak-40B-v1.0.json"
   },
   {
+    "id": "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+    "title": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+    "category": "text-generation",
+    "source": "Hugging Face",
+    "tags": [
+      "abliteration",
+      "atomic-chat",
+      "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "deepseek",
+      "deepseek41",
+      "gguf",
+      "gsq",
+      "license:mit",
+      "rco",
+      "refusal-direction",
+      "region:us",
+      "text-generation",
+      "uncensored"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+    "local_path": "models/atomicchat/hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF.json"
+  },
+  {
     "id": "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF",
     "title": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
     "category": "text-generation",
@@ -380002,6 +380032,31 @@
     "links": {},
     "source_url": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF",
     "local_path": "models/bartowski/hf_bartowski_Qwen2.5-Coder-7B-Instruct-GGUF.json"
+  },
+  {
+    "id": "hf_bartowski_Qwen4-35B-A3B-GGUF",
+    "title": "bartowski/Qwen4-35B-A3B-GGUF",
+    "category": "text-generation",
+    "source": "Hugging Face",
+    "tags": [
+      "base_model:Qwen/Qwen4-35B-A3B",
+      "base_model:quantized:Qwen/Qwen4-35B-A3B",
+      "conversational",
+      "endpoints_compatible",
+      "gguf",
+      "imatrix",
+      "license:apache-2.0",
+      "region:us",
+      "text-generation"
+    ],
+    "links": {
+      "related_models": [],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/bartowski/Qwen4-35B-A3B-GGUF",
+    "local_path": "models/bartowski/hf_bartowski_Qwen4-35B-A3B-GGUF.json"
   },
   {
     "id": "hf_bartowski_SmolLM2-1.7B-Instruct-GGUF",
@@ -389173,6 +389228,35 @@
     },
     "source_url": "https://huggingface.co/datasets/PNNL/NEPATEC3.0",
     "local_path": "datasets/pnnl/hf_ds_6a6941268f214bd8f2a1221a.json"
+  },
+  {
+    "id": "hf_ds_6a6b7ce42ad8232fddf425c5",
+    "title": "danil-e/rlpinn-ablation-runs",
+    "category": "dataset",
+    "source": "HuggingFace Datasets",
+    "tags": [
+      "ablation",
+      "format:imagefolder",
+      "library:datasets",
+      "library:mlcroissant",
+      "license:mit",
+      "modality:image",
+      "modality:text",
+      "pinn",
+      "region:us",
+      "reinforcement-learning",
+      "size_categories:10K<n<100K"
+    ],
+    "links": {
+      "related_models": [
+        "datasets/danil-e"
+      ],
+      "related_papers": [],
+      "related_datasets": [],
+      "related_tools": []
+    },
+    "source_url": "https://huggingface.co/datasets/danil-e/rlpinn-ablation-runs",
+    "local_path": "datasets/danil-e/hf_ds_6a6b7ce42ad8232fddf425c5.json"
   },
   {
     "id": "hf_ds_6a702b9b89beb4ee925c3e28",

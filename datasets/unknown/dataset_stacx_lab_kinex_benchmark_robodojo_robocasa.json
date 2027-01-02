@@ -1,0 +1,25 @@
+{
+  "_id": "6affe4998b578b8bb89fa338",
+  "id": "stacx-lab/kinex-benchmark-robodojo-robocasa",
+  "author": "stacx-lab",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-11-30T15:30:22.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "2cdff17c8005956da618e24ddd6e51e5a6a82482",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tKinex benchmark on RoboDojo\n\t\n\nRoboDojo covers 42 tasks at medium effort. Kinex with GPT-6.2 Astra and kinex-sim runs sampling seed 0 at layout slots 0 and 1. The GPT-6 Astra comparison uses rosbridge at seed 0, layout slot 0. The active results link each completed episode to its recordings, native verdict, session and usage.\nGPT-6 Astra uses Kinex c66849f and rosbridge 9862b78. GPT-6.2 Astra uses Kinex 7c83af52e0dd and kinex-sim f15094711f81. The earlier GPT-6 Astra results remain… See the full description on the dataset page: https://huggingface.co/datasets/stacx-lab/kinex-benchmark-robodojo-robocasa.",
+  "downloads": 87892,
+  "tags": [
+    "task_categories:robotics",
+    "license:mit",
+    "size_categories:n<1K",
+    "modality:image",
+    "modality:text",
+    "region:us"
+  ],
+  "createdAt": "2026-11-20T06:11:37.000Z",
+  "key": "",
+  "unique_id": "dataset_stacx_lab_kinex_benchmark_robodojo_robocasa",
+  "schema_version": "1.0"
+}

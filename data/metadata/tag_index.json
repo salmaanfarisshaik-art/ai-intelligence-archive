@@ -222,6 +222,9 @@
   "Waymo": [
     "hf_ds_67e58fa6625f0f6c8447f37c"
   ],
+  "ablation": [
+    "hf_ds_6a6b7ce42ad8232fddf425c5"
+  ],
   "abliterated": [
     "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
     "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
@@ -229,6 +232,7 @@
     "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF"
   ],
   "abliteration": [
+    "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
     "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF"
   ],
   "academic-papers": [
@@ -1012,6 +1016,7 @@
     "hf_ds_6a4cbc564cdc8fc41b0f1b93"
   ],
   "atomic-chat": [
+    "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
     "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF"
   ],
   "audio": [
@@ -1160,6 +1165,7 @@
   ],
   "base_model:Qwen/Qwen4-35B-A3B": [
     "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+    "hf_bartowski_Qwen4-35B-A3B-GGUF",
     "hf_joshuaswarren_SelfForge-35B",
     "hf_strata-engine_Qwen4-35B-A3B-Strata"
   ],
@@ -1174,6 +1180,9 @@
   ],
   "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1017": [
     "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF"
+  ],
+  "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214": [
+    "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF"
   ],
   "base_model:ego-ai/Gemma-4-31B-Persona-Voice": [
     "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF"
@@ -1330,6 +1339,7 @@
   ],
   "base_model:quantized:Qwen/Qwen4-35B-A3B": [
     "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+    "hf_bartowski_Qwen4-35B-A3B-GGUF",
     "hf_strata-engine_Qwen4-35B-A3B-Strata"
   ],
   "base_model:quantized:deepseek-ai/DeepSeek-V4-Flash": [
@@ -1337,6 +1347,9 @@
   ],
   "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1017": [
     "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF"
+  ],
+  "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214": [
+    "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF"
   ],
   "base_model:quantized:ego-ai/Gemma-4-31B-Persona-Voice": [
     "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF"
@@ -1613,6 +1626,7 @@
     "hf_Qwen_Qwen3-Coder-Next-FP8",
     "hf_TinyLlama_TinyLlama-1.1B-Chat-v1.0",
     "hf_antirez_deepseek-v4-gguf",
+    "hf_bartowski_Qwen4-35B-A3B-GGUF",
     "hf_deepreinforce-ai_Ornith-1.0-9B-GGUF",
     "hf_deepseek-ai_DeepSeek-R1",
     "hf_deepseek-ai_DeepSeek-R1-0528",
@@ -1940,6 +1954,7 @@
     "hf_ds_67d6c9b5ba56e14eeb14fab6"
   ],
   "deepseek": [
+    "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
     "hf_CMSManhattan_JiRackUltra_1b",
     "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
     "hf_antirez_deepseek-v4-gguf"
@@ -1949,6 +1964,9 @@
   ],
   "deepseek-v4-flash": [
     "hf_antirez_deepseek-v4-gguf"
+  ],
+  "deepseek41": [
+    "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF"
   ],
   "deepseek_v3": [
     "hf_deepseek-ai_DeepSeek-R1",
@@ -2297,6 +2315,7 @@
     "hf_Qwen_Qwen3-Reranker-4B",
     "hf_TinyLlama_TinyLlama-1.1B-Chat-v1.0",
     "hf_antirez_deepseek-v4-gguf",
+    "hf_bartowski_Qwen4-35B-A3B-GGUF",
     "hf_deepreinforce-ai_Ornith-1.0-9B-GGUF",
     "hf_deepseek-ai_DeepSeek-R1",
     "hf_deepseek-ai_DeepSeek-R1-0528",
@@ -2529,6 +2548,7 @@
     "hf_ds_6a5ce112c028c3a08d56c1fd",
     "hf_ds_6a625419fe2cfbf10faf98ec",
     "hf_ds_6a6941268f214bd8f2a1221a",
+    "hf_ds_6a6b7ce42ad8232fddf425c5",
     "hf_ds_6a96f1b1177b511ec1b92935",
     "hf_ds_6ae8bd4111b278c45dfbe88c"
   ],
@@ -2755,6 +2775,7 @@
   "gguf": [
     "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
     "hf_Andycurrent_Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_GGUF",
+    "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
     "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF",
     "hf_CMSManhattan_JiRackUltra_1b",
     "hf_DavidAU_LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF",
@@ -2767,6 +2788,7 @@
     "hf_Qwen_Qwen3-8B-GGUF",
     "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_antirez_deepseek-v4-gguf",
+    "hf_bartowski_Qwen4-35B-A3B-GGUF",
     "hf_deepreinforce-ai_Ornith-1.0-9B-GGUF",
     "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF",
     "hf_empero-ai_Qwen3.8-35B-A3B-Distill-GGUF",
@@ -2867,6 +2889,7 @@
     "hf_ds_6a041befe1a5a3103b518efb"
   ],
   "gsq": [
+    "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
     "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
     "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF"
@@ -2979,6 +3002,7 @@
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
     "hf_OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF",
     "hf_OsaurusAI_Diplodocus-preview-GGUF",
+    "hf_bartowski_Qwen4-35B-A3B-GGUF",
     "hf_ego-ai_Gemma-4-31B-Persona-Voice-GGUF",
     "hf_joshuaswarren_SelfForge-35B",
     "hf_peasantsmith_GLM-5.3-Flash-Maya-GGUF",
@@ -5306,6 +5330,7 @@
     "hf_ds_6a621659c3e05052122482a1",
     "hf_ds_6a625419fe2cfbf10faf98ec",
     "hf_ds_6a6941268f214bd8f2a1221a",
+    "hf_ds_6a6b7ce42ad8232fddf425c5",
     "hf_ds_6a7460ebf3031d8573c2fe30",
     "hf_ds_6a7609d6663f80dd30d388fc",
     "hf_ds_6a96f1b1177b511ec1b92935",
@@ -5463,6 +5488,7 @@
     "hf_ds_6a621659c3e05052122482a1",
     "hf_ds_6a625419fe2cfbf10faf98ec",
     "hf_ds_6a6941268f214bd8f2a1221a",
+    "hf_ds_6a6b7ce42ad8232fddf425c5",
     "hf_ds_6a7460ebf3031d8573c2fe30",
     "hf_ds_6a7609d6663f80dd30d388fc",
     "hf_ds_6a96f1b1177b511ec1b92935",
@@ -5669,6 +5695,7 @@
     "hf_Qwen_Qwen3-Reranker-4B",
     "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_TinyLlama_TinyLlama-1.1B-Chat-v1.0",
+    "hf_bartowski_Qwen4-35B-A3B-GGUF",
     "hf_distilbert_distilgpt2",
     "hf_dphn_dolphin-2.9.1-yi-1.5-34b",
     "hf_ds_621ffdd236468d709f181dba",
@@ -5846,6 +5873,7 @@
     "hf_meta-llama_Llama-3.2-1B-Instruct"
   ],
   "license:mit": [
+    "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
     "hf_CMSManhattan_JiRackUltra_1b",
     "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
     "hf_antirez_deepseek-v4-gguf",
@@ -5899,6 +5927,7 @@
     "hf_ds_6a12a89c37f564db4d5c51d1",
     "hf_ds_6a139a707f615e6fc818bde7",
     "hf_ds_6a5057faeddbe6c98682ed1a",
+    "hf_ds_6a6b7ce42ad8232fddf425c5",
     "hf_microsoft_Phi-3.5-vision-instruct",
     "hf_openai-community_gpt2",
     "hf_openai-community_gpt2-large",
@@ -6288,6 +6317,7 @@
     "hf_ds_6a622c79b2821966cdd3c17a",
     "hf_ds_6a625419fe2cfbf10faf98ec",
     "hf_ds_6a6941268f214bd8f2a1221a",
+    "hf_ds_6a6b7ce42ad8232fddf425c5",
     "hf_ds_6a7609d6663f80dd30d388fc",
     "hf_ds_6a96f1b1177b511ec1b92935",
     "hf_ds_6ab65a7f909092518dca860f",
@@ -6435,6 +6465,7 @@
     "hf_ds_6a60568ac2d6c31b7f81bdc8",
     "hf_ds_6a621659c3e05052122482a1",
     "hf_ds_6a64e0619e225460ba73064c",
+    "hf_ds_6a6b7ce42ad8232fddf425c5",
     "hf_ds_6a702b9b89beb4ee925c3e28",
     "hf_ds_6a7609d6663f80dd30d388fc",
     "hf_ds_6a9ea0a77ac9cae1afea0d24",
@@ -6816,6 +6847,9 @@
   "picbreeder": [
     "hf_ds_6a18ded575c463d5aecfcf4d"
   ],
+  "pinn": [
+    "hf_ds_6a6b7ce42ad8232fddf425c5"
+  ],
   "pl": [
     "hf_DavidAU_LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF"
   ],
@@ -7066,6 +7100,7 @@
     "hf_farbodtavakkoli_OTel-LLM-E4B-IT"
   ],
   "rco": [
+    "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
     "hf_ISTA-DASLab_DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
     "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_ukisai_Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF"
@@ -7116,6 +7151,7 @@
     "redis-caching-layer-implementation"
   ],
   "refusal-direction": [
+    "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
     "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF"
   ],
   "region:eu": [
@@ -7124,6 +7160,7 @@
   "region:us": [
     "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
     "hf_Andycurrent_Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_GGUF",
+    "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
     "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF",
     "hf_CMSManhattan_JiRackUltra_1b",
     "hf_DavidAU_LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF",
@@ -7170,6 +7207,7 @@
     "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_TinyLlama_TinyLlama-1.1B-Chat-v1.0",
     "hf_antirez_deepseek-v4-gguf",
+    "hf_bartowski_Qwen4-35B-A3B-GGUF",
     "hf_deepreinforce-ai_Ornith-1.0-9B-GGUF",
     "hf_deepseek-ai_DeepSeek-R1",
     "hf_deepseek-ai_DeepSeek-R1-0528",
@@ -7457,6 +7495,7 @@
     "hf_ds_6a68b4c932acc2b78df25e32",
     "hf_ds_6a68e4ea0c35d2a3ed8c033e",
     "hf_ds_6a6941268f214bd8f2a1221a",
+    "hf_ds_6a6b7ce42ad8232fddf425c5",
     "hf_ds_6a702b9b89beb4ee925c3e28",
     "hf_ds_6a7460ebf3031d8573c2fe30",
     "hf_ds_6a7609d6663f80dd30d388fc",
@@ -7560,7 +7599,8 @@
   ],
   "reinforcement-learning": [
     "hf_ds_64edb45c5c9245397fc83a26",
-    "hf_ds_6a2109cc17dad4ca26c80eb7"
+    "hf_ds_6a2109cc17dad4ca26c80eb7",
+    "hf_ds_6a6b7ce42ad8232fddf425c5"
   ],
   "research": [
     "hf_ds_6947232e01886522f0154ff9"
@@ -7883,6 +7923,7 @@
     "hf_ds_6a580014dab1978b184dc4a0",
     "hf_ds_6a64e0619e225460ba73064c",
     "hf_ds_6a68e4ea0c35d2a3ed8c033e",
+    "hf_ds_6a6b7ce42ad8232fddf425c5",
     "hf_ds_6a8c52a903fa052d1016eb4a",
     "hf_ds_6ac0e3e0aadad5e0492a39f0",
     "hf_ds_6adcd18137bf4e9e975fd5cd"
@@ -8581,6 +8622,7 @@
   "text-generation": [
     "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
     "hf_Andycurrent_Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_GGUF",
+    "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
     "hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF",
     "hf_CMSManhattan_JiRackUltra_1b",
     "hf_DavidAU_LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF",
@@ -8627,6 +8669,7 @@
     "hf_SC117_Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
     "hf_TinyLlama_TinyLlama-1.1B-Chat-v1.0",
     "hf_antirez_deepseek-v4-gguf",
+    "hf_bartowski_Qwen4-35B-A3B-GGUF",
     "hf_deepreinforce-ai_Ornith-1.0-9B-GGUF",
     "hf_deepseek-ai_DeepSeek-R1",
     "hf_deepseek-ai_DeepSeek-R1-0528",
@@ -8931,6 +8974,7 @@
   "uncensored": [
     "hf_0bserverx_Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
     "hf_Andycurrent_Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_GGUF",
+    "hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
     "hf_JonathanColetti_Qwen3.8-27B-Uncensored-GGUF",
     "hf_OS-Software_Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "hf_OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF",

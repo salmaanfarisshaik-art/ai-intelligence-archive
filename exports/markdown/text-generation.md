@@ -72,6 +72,12 @@
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/Applied-Innovation-Center/Karnak-40B-v1.0](https://huggingface.co/Applied-Innovation-Center/Karnak-40B-v1.0)
 
+## AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF
+- **ID**: hf_AtomicChat_DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF
+- **Source**: Hugging Face
+- **URL**: [https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF](https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF)
+- **Tags**: abliteration, atomic-chat, base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214, base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214, deepseek, deepseek41, gguf, gsq, license:mit, rco, refusal-direction, region:us, text-generation, uncensored
+
 ## AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF
 - **ID**: hf_AtomicChat_LFM2.5-24B-A2B-Uncensored-GGUF
 - **Source**: Hugging Face
@@ -2227,6 +2233,12 @@
 - **ID**: hf_bartowski_Qwen2.5-Coder-7B-Instruct-GGUF
 - **Source**: Hugging Face
 - **URL**: [https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF](https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF)
+
+## bartowski/Qwen4-35B-A3B-GGUF
+- **ID**: hf_bartowski_Qwen4-35B-A3B-GGUF
+- **Source**: Hugging Face
+- **URL**: [https://huggingface.co/bartowski/Qwen4-35B-A3B-GGUF](https://huggingface.co/bartowski/Qwen4-35B-A3B-GGUF)
+- **Tags**: base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B, conversational, endpoints_compatible, gguf, imatrix, license:apache-2.0, region:us, text-generation
 
 ## bartowski/SmolLM2-1.7B-Instruct-GGUF
 - **ID**: hf_bartowski_SmolLM2-1.7B-Instruct-GGUF

@@ -9,7 +9,7 @@
   "private": false,
   "sha": "f84e9ecd8f3db3e1f8cb0ac6f8564ab6f8ec4553",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tInunda Flood Simulation Portfolio\n\t\n\nGPU-accelerated 2D shallow-water flood simulations produced by\nInunda, validated against USGS streamgages\nand satellite/SAR flood maps. Each case is a CF-compliant Zarr v3 store\n(time x y x x) containing simulated water depth (h, m), x-flux (u, m^2/s), and\ny-flux (v, m^2/s) at hourly output intervals. Grid resolution is per-case (10 m\nNED/FABDEM for focused US basins up to 30–90 m FABDEM/HydroSHEDS for large global\ndomains).\n\n🌊 Explore every… See the full description on the dataset page: https://huggingface.co/datasets/chrimerss/inunda-portfolio.",
-  "downloads": 103295,
+  "downloads": 103298,
   "tags": [
     "task_categories:time-series-forecasting",
     "license:mit",

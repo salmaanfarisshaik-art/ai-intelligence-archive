@@ -1,0 +1,26 @@
+{
+  "_id": "6afa0eda983ccbc2306158a5",
+  "id": "morfagen/ResmiGazete_PDF",
+  "author": "morfagen",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-12-31T22:04:59.000Z",
+  "likes": 8,
+  "private": false,
+  "sha": "0dc7d5e5b1855eae4f831fc4b1f630c6c15e7ee3",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tResmî Gazete PDF Arşivi (2005–2026)\n\t\n\nresmigazete.gov.tr'de yayımlanan, PDF olarak sunulan Resmî Gazete maddelerinin özgün dosyaları (Yürütme/İdare, Yasama, Yargı bölümleri; ilan bölümü hariç).\nMarkdown'a çevrilmiş metinler için bkz. morfagen/ResmiGazete_Jsonl. Oradaki kaynak değeri pdf-metin ya da pdf-ocr olan kayıtların id'si buradaki dosya adıyla aynıdır.\n\n\t\n\t\t\n\t\n\t\n\t\tYapı\n\t\n\n\npdf/<Harf-yıl>/<AA-Ay>/<id>.pdf: özgün PDF, yayım tarihinin yılı ve ayına göre. Yıl klasörleri en… See the full description on the dataset page: https://huggingface.co/datasets/morfagen/ResmiGazete_PDF.",
+  "downloads": 89516,
+  "tags": [
+    "language:tr",
+    "license:cc-by-nc-4.0",
+    "modality:document",
+    "region:us",
+    "legal",
+    "turkish",
+    "pdf"
+  ],
+  "createdAt": "2026-11-15T19:58:18.000Z",
+  "key": "",
+  "unique_id": "dataset_morfagen_resmigazete_pdf",
+  "schema_version": "1.0"
+}

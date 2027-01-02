@@ -1,0 +1,49 @@
+{
+  "unique_id": "hf_ds_6a6b7ce42ad8232fddf425c5",
+  "schema_version": "1.0",
+  "name": "danil-e/rlpinn-ablation-runs",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tRLPINN ablation runs\n\t\n\nЛоги и результаты запусков абляции DQN-стека RL-агента (PINNacle).\nБуферы для этих запусков лежат в\ndanil-e/rlpinn-ablation-buffers.\n\n\t\n\t\t\n\t\n\t\n\t\tСтруктура\n\t\n\nruns/<pde>/<ablation>/<run_tag>/\n    params.json               # гиперпараметры запуска\n    metrics.jsonl             # по строке на лог метрик (шаг + ~30 метрик агента)\n    others.json\n    log.txt                   # полный stdout/stderr запуска\n    rl_model_snapshots/       # веса агента по шагам… See the full description on the dataset page: https://huggingface.co/datasets/danil-e/rlpinn-ablation-runs.",
+  "size": "815898",
+  "source_url": "https://huggingface.co/datasets/danil-e/rlpinn-ablation-runs",
+  "source_name": "HuggingFace Datasets",
+  "source_type": "api",
+  "category": "dataset",
+  "raw_payload": {
+    "_id": "6a6b7ce42ad8232fddf425c5",
+    "id": "danil-e/rlpinn-ablation-runs",
+    "author": "danil-e",
+    "disabled": false,
+    "gated": false,
+    "lastModified": "2026-12-31T07:05:36.000Z",
+    "likes": 0,
+    "private": false,
+    "sha": "38c38fff5c533101b5824e2c6824afc874b7143a",
+    "description": "\n\t\n\t\t\n\t\n\t\n\t\tRLPINN ablation runs\n\t\n\nЛоги и результаты запусков абляции DQN-стека RL-агента (PINNacle).\nБуферы для этих запусков лежат в\ndanil-e/rlpinn-ablation-buffers.\n\n\t\n\t\t\n\t\n\t\n\t\tСтруктура\n\t\n\nruns/<pde>/<ablation>/<run_tag>/\n    params.json               # гиперпараметры запуска\n    metrics.jsonl             # по строке на лог метрик (шаг + ~30 метрик агента)\n    others.json\n    log.txt                   # полный stdout/stderr запуска\n    rl_model_snapshots/       # веса агента по шагам… See the full description on the dataset page: https://huggingface.co/datasets/danil-e/rlpinn-ablation-runs.",
+    "downloads": 815898,
+    "tags": [
+      "license:mit",
+      "size_categories:10K<n<100K",
+      "format:imagefolder",
+      "modality:image",
+      "modality:text",
+      "library:datasets",
+      "library:mlcroissant",
+      "region:us",
+      "pinn",
+      "reinforcement-learning",
+      "ablation"
+    ],
+    "createdAt": "2026-07-30T16:33:40.000Z",
+    "key": ""
+  },
+  "retrieval_timestamp": "2027-01-02T15:05:27.293357+00:00",
+  "last_updated": "2026-12-31T07:05:36.000Z",
+  "links": {
+    "related_models": [
+      "datasets/danil-e"
+    ],
+    "related_papers": [],
+    "related_datasets": [],
+    "related_tools": []
+  }
+}

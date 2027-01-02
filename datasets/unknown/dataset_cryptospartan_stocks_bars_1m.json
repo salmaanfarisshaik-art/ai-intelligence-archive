@@ -9,7 +9,7 @@
   "private": false,
   "sha": "0c6f25f287918b1421c2572d2c9e2b75bd8959a9",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Details\n\t\n\nStock bars down to the 1 minute level from various stocks and ETFs. Data goes back to 2016.\nSchema (when in a polars DataFrame):\n\n\t\n\t\t\nColumn\nType\n\n\n\t\t\nopen\nFloat64\n\n\nhigh\nFloat64\n\n\nlow\nFloat64\n\n\nclose\nFloat64\n\n\ntrade_count\nUInt32\n\n\nvolume\nUInt32\n\n\nvol_weighted_avg_price\nFloat64\n\n\ntimestamp\nDatetime(time_unit='ms', time_zone='UTC')\n\n\nticker\nString\n\n\nname\nString\n\n\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tSource Data\n\t\n\nData was scraped from the alpaca.markets Historical Bars API\n",
-  "downloads": 82416,
+  "downloads": 92113,
   "tags": [
     "license:mit",
     "size_categories:100M<n<1B",

@@ -2,8 +2,8 @@
 # Repository Integrity Report
 
 **Status:** unhealthy
-**Generated:** 2027-01-02T07:30:33.976910+00:00
-**Warnings:** 7926
+**Generated:** 2027-01-02T15:05:38.290646+00:00
+**Warnings:** 7927
 **Errors:** 331
 
 ## Issues
@@ -8094,6 +8094,7 @@
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/bcv-commons
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/ACERobotics
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/PNNL
+- **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/danil-e
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/challenge-2026
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/RekaAI
 - **[WARNING]** `cross_links`: Orphaned graph edge target: datasets/gifoe

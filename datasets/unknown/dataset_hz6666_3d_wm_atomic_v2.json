@@ -1,0 +1,29 @@
+{
+  "_id": "6a178b745fe8cf2c61da9fa3",
+  "id": "hz6666/3d-wm-atomic-v2",
+  "author": "hz6666",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-06-05T04:01:24.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "61c4577809e5401814b793e0d55141864a058b8c",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\t3d-wm-atomic-v2 — Synthetic CAD construction videos\n\t\n\nPer-op animated frame sequences for CadQuery construction programs, with\nper-frame atomic op labels in continuous raw mm. Designed as training\ndata for video → action (IDM) and image → next frame\n(video-gen) models.\nFormat version: v2-continuous-mm (2026-05-29 onward).\n\n\t\n\t\t\n\t\n\t\n\t\tOne clip = one (case, view) pair\n\t\n\ndata_*/{bNNNN}/train/shard-NNNNNN.tar\n└── {case_uid}_v{NN}/\n    ├── 0000.png .. NNNN.png   # 256x256 rendered… See the full description on the dataset page: https://huggingface.co/datasets/hz6666/3d-wm-atomic-v2.",
+  "downloads": 90787,
+  "tags": [
+    "task_categories:video-classification",
+    "task_categories:other",
+    "license:cc-by-4.0",
+    "size_categories:100K<n<1M",
+    "modality:3d",
+    "region:us",
+    "cad",
+    "3d",
+    "inverse-dynamics",
+    "video-generation"
+  ],
+  "createdAt": "2026-05-28T00:25:24.000Z",
+  "key": "",
+  "unique_id": "dataset_hz6666_3d_wm_atomic_v2",
+  "schema_version": "1.0"
+}

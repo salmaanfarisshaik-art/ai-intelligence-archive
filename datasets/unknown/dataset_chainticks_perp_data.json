@@ -9,7 +9,7 @@
   "private": false,
   "sha": "54b07b4bebc5574a065d3fbf4432634cf9148f50",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tChainticks Perp Data\n\t\n\nFree, daily-updated perpetuals market data intended for quant research, backtesting, and market microstructure analysis.\nimport pandas as pd\n\nDATE = \"YYYY-MM-DD\"\nURL = \"https://huggingface.co/datasets/Chainticks/perp-data/resolve/main/hyperliquid_chain/trades/date={DATE}/part-0000.parquet\"\n\ntrades = pd.read_parquet(URL.format(DATE=DATE))  # first shard; see _manifest.json for all part files\nprint(trades.head())\n\nThis repository is initialized for… See the full description on the dataset page: https://huggingface.co/datasets/Chainticks/perp-data.",
-  "downloads": 86525,
+  "downloads": 96269,
   "tags": [
     "task_categories:tabular-regression",
     "license:cc-by-4.0",

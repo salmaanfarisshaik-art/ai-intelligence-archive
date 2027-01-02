@@ -9,7 +9,7 @@
   "private": false,
   "sha": "2c91278a85c3479b0c3453eb8f3f3402f3b2ecf3",
   "description": "\n\t\n\t\t\n\t\n\t\n\t\tDukascopy ticks\n\t\n\nDukascopy の公開ヒストリカルティックデータを\nparquet に変換したもの。bid/ask とそれぞれの出来高を 1 ティックずつ収録している。\n集約済みの OHLCV は\nqleap/fx_majors_tick_ohlcv\nにある。こちらはその元データにあたる。\n\n\t\n\t\t\n\t\n\t\n\t\t構成\n\t\n\n<pair>/<YYYY_MM>.parquet    月別ティック\n<pair>/legacy_full.parquet  期間通しの旧形式ファイル (一部ペアのみ)\n\n\n\t\n\t\t\nペア\nファイル数\n期間\nサイズ\n\n\n\t\t\naud_jpy\n78\n2020-04 〜 2026-08\n2.05 GiB\n\n\naud_usd\n78\n2020-04 〜 2026-08\n1.28 GiB\n\n\nchf_jpy\n78\n2020-04 〜 2026-08\n1.82 GiB\n\n\neur_jpy\n78\n2020-04 〜 2026-08\n2.87 GiB\n\n\neur_usd\n78\n2020-04 〜 2026-08\n1.65… See the full description on the dataset page: https://huggingface.co/datasets/expected-value/dukascopy-ticks.",
-  "downloads": 93266,
+  "downloads": 100204,
   "tags": [
     "license:mit",
     "size_categories:1B<n<10B",

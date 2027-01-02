@@ -1,0 +1,31 @@
+{
+  "_id": "6ab007521ce52d5482412943",
+  "id": "Henrik404/dukascopy-ticks",
+  "author": "Henrik404",
+  "disabled": false,
+  "gated": false,
+  "lastModified": "2026-09-21T11:52:23.000Z",
+  "likes": 1,
+  "private": false,
+  "sha": "5b39dfc0a8f0eb7196bf092807aba9a15912d54a",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tDukascopy Tick Data\n\t\n\nTick-level bid/ask quotes from Dukascopy's historical data feed.\nfrom datasets import load_dataset\n\nds = load_dataset(\"Henrik404/dukascopy-ticks\", \"EURUSD\", split=\"train\")\n\n\n\t\n\t\t\n\t\n\t\n\t\tSchema\n\t\n\n\n\t\n\t\t\ncolumn\ntype\nnotes\n\n\n\t\t\ntimestamp\ntimestamp[ms, tz=UTC]\n\n\n\nask\nint32\nraw, scaled by point\n\n\nbid\nint32\nraw, scaled by point\n\n\nask_volume\nfloat32\nmillions of base currency\n\n\nbid_volume\nfloat32\nmillions of base currency\n\n\n\t\n\nprice = raw / point, per-symbol values in… See the full description on the dataset page: https://huggingface.co/datasets/Henrik404/dukascopy-ticks.",
+  "downloads": 88597,
+  "tags": [
+    "license:unknown",
+    "size_categories:1B<n<10B",
+    "format:parquet",
+    "modality:tabular",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us",
+    "finance",
+    "forex",
+    "tick-data"
+  ],
+  "createdAt": "2026-09-20T16:18:26.000Z",
+  "key": "",
+  "unique_id": "dataset_henrik404_dukascopy_ticks",
+  "schema_version": "1.0"
+}
